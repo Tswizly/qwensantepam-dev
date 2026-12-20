@@ -1,0 +1,23 @@
+{
+  "title": [
+    {
+      "locale": "en",
+      "content": "How a patient visit works"
+    },
+    {
+      "locale": "fr",
+      "content": "Le déroulement d'une visite"
+    },
+    {
+      "locale": "ht",
+      "content": "Kijan yon vizit pasyan mache"
+    }
+  ],
+  "context": {
+    "duration": 90,
+    "user_roles": [
+      "nurse",
+      "nurse_supervisor"
+    ]
+  }
+}

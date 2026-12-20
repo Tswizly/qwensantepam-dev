@@ -1,0 +1,23 @@
+{
+  "title": [
+    {
+      "locale": "en",
+      "content": "Your monthly targets"
+    },
+    {
+      "locale": "fr",
+      "content": "Vos objectifs du mois"
+    },
+    {
+      "locale": "ht",
+      "content": "Objektif ou pou mwa a"
+    }
+  ],
+  "context": {
+    "duration": 90,
+    "user_roles": [
+      "nurse",
+      "nurse_supervisor"
+    ]
+  }
+}

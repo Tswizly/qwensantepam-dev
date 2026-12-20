@@ -328,7 +328,7 @@ Procedure:
 
 Procédure :
 
-- Nifédipine 10 mg à libération rapide, à prendre par voie sublinguale
+- Nifédipine 10 mg à libération rapide, sublinguale
 
 - Consultation hospitalière immédiate</value>
           </text>
@@ -526,7 +526,7 @@ Pwosedi:
             <value>Tansyon wo nivo 2</value>
           </text>
           <text id="/data/results_group/res_hypertension_grade_2_action:label">
-            <value>Pasyan an gen tansyon wo nivo 2. Soumèt fòm lan epi konplete egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy.</value>
+            <value>Pasyan an gen tansyon wo nivo 2. Soumèt fòm lan epi ranpli egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy.</value>
           </text>
           <text id="/data/results_group/res_hypertension_grade_3:label">
             <value>Tansyon wo nivo 3</value>
@@ -552,7 +552,7 @@ Pwosedi:
         </translation>
       </itext>
       <instance>
-        <data id="ADT_Form004_Hypertension" version="20261120090221" prefix="J1!ADT_Form004_Hypertension!" delimiter="#">
+        <data id="ADT_Form004_Hypertension" version="20261219200228" prefix="J1!ADT_Form004_Hypertension!" delimiter="#">
           <inputs>
             <meta>
               <location>
@@ -776,7 +776,7 @@ Pwosedi:
       <bind nodeset="/data/hypertension_assessment_group/bp_diastolic_remeasure" type="int" required="true()" relevant=" /data/hypertension_assessment_group/bp_remeasure  = 'true'" constraint=". &lt;= 999" jr:constraintMsg="jr:itext('/data/hypertension_assessment_group/bp_diastolic_remeasure:jr:constraintMsg')"/>
       <bind nodeset="/data/final_bp_systolic" type="string" calculate="if( /data/hypertension_assessment_group/bp_remeasure  = 'true', if( /data/hypertension_assessment_group/bp_systolic_remeasure  &lt;  /data/hypertension_assessment_group/bp_systolic ,  /data/hypertension_assessment_group/bp_systolic_remeasure ,  /data/hypertension_assessment_group/bp_systolic ),  /data/hypertension_assessment_group/bp_systolic )"/>
       <bind nodeset="/data/final_bp_diastolic" type="string" calculate="if( /data/hypertension_assessment_group/bp_remeasure  = 'true', if( /data/hypertension_assessment_group/bp_diastolic_remeasure  &lt;  /data/hypertension_assessment_group/bp_diastolic ,  /data/hypertension_assessment_group/bp_diastolic_remeasure ,  /data/hypertension_assessment_group/bp_diastolic ),  /data/hypertension_assessment_group/bp_diastolic )"/>
-      <bind nodeset="/data/calc_hypertensive_urgency" type="string" calculate="if(selected( /data/hypertension_assessment_group/danger_signs , 'headache') or selected( /data/hypertension_assessment_group/danger_signs , 'neck_pain') or selected( /data/hypertension_assessment_group/danger_signs , 'neck_stiffness') or selected( /data/hypertension_assessment_group/danger_signs , 'vertigo') or selected( /data/hypertension_assessment_group/danger_signs , 'nausea') or selected( /data/hypertension_assessment_group/danger_signs , 'blurry_vision') or selected( /data/hypertension_assessment_group/danger_signs , 'difficulty_speaking') or selected( /data/hypertension_assessment_group/danger_signs , 'disoriented'), 'true', 'false')"/>
+      <bind nodeset="/data/calc_hypertensive_urgency" type="string" calculate="if(( /data/final_bp_systolic  &gt; 150 or  /data/final_bp_diastolic  &gt; 110) and (selected( /data/hypertension_assessment_group/danger_signs , 'headache') or selected( /data/hypertension_assessment_group/danger_signs , 'neck_pain') or selected( /data/hypertension_assessment_group/danger_signs , 'neck_stiffness') or selected( /data/hypertension_assessment_group/danger_signs , 'vertigo') or selected( /data/hypertension_assessment_group/danger_signs , 'nausea') or selected( /data/hypertension_assessment_group/danger_signs , 'blurry_vision') or selected( /data/hypertension_assessment_group/danger_signs , 'difficulty_speaking') or selected( /data/hypertension_assessment_group/danger_signs , 'disoriented')), 'true', 'false')"/>
       <bind nodeset="/data/calc_hypertension_grade_3" type="string" calculate="if(( /data/final_bp_systolic  &gt; 180 or  /data/final_bp_diastolic  &gt; 110) and  /data/calc_hypertensive_urgency  != 'true', 'true', 'false')"/>
       <bind nodeset="/data/calc_hypertension_grade_2" type="string" calculate="if(( /data/final_bp_systolic  &gt; 150 or  /data/final_bp_diastolic  &gt; 100) and  /data/calc_hypertension_grade_3  != 'true' and  /data/calc_hypertensive_urgency  != 'true', 'true', 'false')"/>
       <bind nodeset="/data/calc_hypertension_grade_1" type="string" calculate="if(( /data/final_bp_systolic  &gt;= 140 or  /data/final_bp_diastolic  &gt;= 90) and  /data/calc_hypertension_grade_2  != 'true' and  /data/calc_hypertension_grade_3  != 'true' and  /data/calc_hypertensive_urgency  != 'true', 'true', 'false')"/>

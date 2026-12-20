@@ -1,0 +1,187 @@
+<?xml version="1.0"?>
+<h:html xmlns="http://www.w3.org/2002/xforms" xmlns:h="http://www.w3.org/1999/xhtml" xmlns:ev="http://www.w3.org/2001/xml-events" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms" xmlns:odk="http://www.opendatakit.org/xforms">
+  <h:head>
+    <h:title>Managing your medicine stock</h:title>
+    <model odk:xforms-version="1.0.0">
+      <itext>
+        <translation lang="en">
+          <text id="/data/card_1:label">
+            <value>Why stock matters</value>
+          </text>
+          <text id="/data/card_1/card_1_text:label">
+            <value>The app keeps track of the medicines in your zone. Your supervisor uses it to send more before you run out. It only works if your counts are correct.</value>
+            <value form="image">jr://images/card_1.png</value>
+          </text>
+          <text id="/data/card_2:label">
+            <value>Stock Count</value>
+          </text>
+          <text id="/data/card_2/card_2_text:label">
+            <value>Open **People**, then your zone (for example *Territory 1's Nurse 1 Zone*). Tap **+** and choose **Stock Count**.
+
+Count every item on your shelf and enter the number of units. Do this when your supervisor asks.</value>
+            <value form="image">jr://images/card_2.png</value>
+          </text>
+          <text id="/data/card_3:label">
+            <value>Medicines you give</value>
+          </text>
+          <text id="/data/card_3/card_3_text:label">
+            <value>Every medicine you confirm on a summary form is taken off your stock automatically. Confirm only what you actually gave, or your stock will be wrong.</value>
+            <value form="image">jr://images/card_3.png</value>
+          </text>
+          <text id="/data/card_4:label">
+            <value>Ordering more</value>
+          </text>
+          <text id="/data/card_4/card_4_text:label">
+            <value>From your zone, tap **+** and choose **Stock Order**. Enter what you need. Your supervisor gets a task to send it.</value>
+            <value form="image">jr://images/card_4.png</value>
+          </text>
+          <text id="/data/card_5:label">
+            <value>When stock arrives</value>
+          </text>
+          <text id="/data/card_5/card_5_text:label">
+            <value>A **Stock received** task appears when your supervisor sends medicines. Count what actually arrived and enter that number, even if it differs from what was sent. Your supervisor is asked to resolve any difference.</value>
+            <value form="image">jr://images/card_5.png</value>
+          </text>
+        </translation>
+        <translation lang="fr">
+          <text id="/data/card_1:label">
+            <value>Pourquoi le stock compte</value>
+          </text>
+          <text id="/data/card_1/card_1_text:label">
+            <value>L'application suit les médicaments de votre zone. Votre superviseur s'en sert pour vous réapprovisionner avant la rupture. Cela ne marche que si vos comptages sont justes.</value>
+            <value form="image">jr://images/card_1.png</value>
+          </text>
+          <text id="/data/card_2:label">
+            <value>Comptage des stocks</value>
+          </text>
+          <text id="/data/card_2/card_2_text:label">
+            <value>Ouvrez **Contacts**, puis votre zone. Touchez **+** et choisissez **Comptage des stocks**.
+
+Comptez chaque produit sur votre étagère et saisissez le nombre d'unités. Faites-le quand votre superviseur le demande.</value>
+            <value form="image">jr://images/card_2.png</value>
+          </text>
+          <text id="/data/card_3:label">
+            <value>Les médicaments que vous donnez</value>
+          </text>
+          <text id="/data/card_3/card_3_text:label">
+            <value>Chaque médicament confirmé sur un résumé est retiré automatiquement de votre stock. Ne confirmez que ce que vous avez vraiment donné, sinon votre stock sera faux.</value>
+            <value form="image">jr://images/card_3.png</value>
+          </text>
+          <text id="/data/card_4:label">
+            <value>Commander</value>
+          </text>
+          <text id="/data/card_4/card_4_text:label">
+            <value>Depuis votre zone, touchez **+** et choisissez **Stock Order**. Saisissez ce dont vous avez besoin. Votre superviseur reçoit une tâche pour vous l'envoyer.</value>
+            <value form="image">jr://images/card_4.png</value>
+          </text>
+          <text id="/data/card_5:label">
+            <value>À la réception du stock</value>
+          </text>
+          <text id="/data/card_5/card_5_text:label">
+            <value>Une tâche **Stock reçu** apparaît quand votre superviseur envoie des médicaments. Comptez ce qui est vraiment arrivé et saisissez ce nombre, même s'il diffère de l'envoi. Votre superviseur devra régler toute différence.</value>
+            <value form="image">jr://images/card_5.png</value>
+          </text>
+        </translation>
+        <translation lang="ht">
+          <text id="/data/card_1:label">
+            <value>Poukisa stòk enpòtan</value>
+          </text>
+          <text id="/data/card_1/card_1_text:label">
+            <value>Aplikasyon an swiv medikaman ki nan zòn ou. Sipèvizè w sèvi ak sa pou voye plis anvan ou fini. Sa mache sèlman si kantite ou konte yo kòrèk.</value>
+            <value form="image">jr://images/card_1.png</value>
+          </text>
+          <text id="/data/card_2:label">
+            <value>Konte Stok</value>
+          </text>
+          <text id="/data/card_2/card_2_text:label">
+            <value>Louvri **People**, apre sa zòn ou. Peze **+** epi chwazi **Konte Stok**.
+
+Konte chak pwodui ki sou etajè w epi antre kantite inite yo. Fè sa lè sipèvizè w mande w.</value>
+            <value form="image">jr://images/card_2.png</value>
+          </text>
+          <text id="/data/card_3:label">
+            <value>Medikaman ou bay</value>
+          </text>
+          <text id="/data/card_3/card_3_text:label">
+            <value>Chak medikaman ou konfime sou yon rezime soti otomatikman nan stòk ou. Konfime sèlman sa ou bay vre, sinon stòk ou ap fo.</value>
+            <value form="image">jr://images/card_3.png</value>
+          </text>
+          <text id="/data/card_4:label">
+            <value>Kòmande plis</value>
+          </text>
+          <text id="/data/card_4/card_4_text:label">
+            <value>Nan zòn ou, peze **+** epi chwazi **Stock Order**. Antre sa ou bezwen. Sipèvizè w ap resevwa yon travay pou voye l ba ou.</value>
+            <value form="image">jr://images/card_4.png</value>
+          </text>
+          <text id="/data/card_5:label">
+            <value>Lè stòk la rive</value>
+          </text>
+          <text id="/data/card_5/card_5_text:label">
+            <value>Yon travay **Stòk resevwa** parèt lè sipèvizè w voye medikaman. Konte sa ki rive vre epi antre kantite sa a, menm si li diferan de sa yo te voye a. Sipèvizè w ap gen pou rezoud nenpòt diferans.</value>
+            <value form="image">jr://images/card_5.png</value>
+          </text>
+        </translation>
+      </itext>
+      <instance>
+        <data id="training:stock_nurse" version="2026122002" prefix="J1!training:stock_nurse!" delimiter="#">
+          <card_1>
+            <card_1_text/>
+          </card_1>
+          <card_2>
+            <card_2_text/>
+          </card_2>
+          <card_3>
+            <card_3_text/>
+          </card_3>
+          <card_4>
+            <card_4_text/>
+          </card_4>
+          <card_5>
+            <card_5_text/>
+          </card_5>
+          <meta tag="hidden">
+            <instanceID/>
+          </meta>
+        </data>
+      </instance>
+      <bind nodeset="/data/card_1/card_1_text" readonly="true()" type="string"/>
+      <bind nodeset="/data/card_2/card_2_text" readonly="true()" type="string"/>
+      <bind nodeset="/data/card_3/card_3_text" readonly="true()" type="string"/>
+      <bind nodeset="/data/card_4/card_4_text" readonly="true()" type="string"/>
+      <bind nodeset="/data/card_5/card_5_text" readonly="true()" type="string"/>
+      <bind nodeset="/data/meta/instanceID" type="string" readonly="true()" jr:preload="uid"/>
+    </model>
+  </h:head>
+  <h:body class="pages">
+    <group appearance="field-list" ref="/data/card_1">
+      <label ref="jr:itext('/data/card_1:label')"/>
+      <input ref="/data/card_1/card_1_text">
+        <label ref="jr:itext('/data/card_1/card_1_text:label')"/>
+      </input>
+    </group>
+    <group appearance="field-list" ref="/data/card_2">
+      <label ref="jr:itext('/data/card_2:label')"/>
+      <input ref="/data/card_2/card_2_text">
+        <label ref="jr:itext('/data/card_2/card_2_text:label')"/>
+      </input>
+    </group>
+    <group appearance="field-list" ref="/data/card_3">
+      <label ref="jr:itext('/data/card_3:label')"/>
+      <input ref="/data/card_3/card_3_text">
+        <label ref="jr:itext('/data/card_3/card_3_text:label')"/>
+      </input>
+    </group>
+    <group appearance="field-list" ref="/data/card_4">
+      <label ref="jr:itext('/data/card_4:label')"/>
+      <input ref="/data/card_4/card_4_text">
+        <label ref="jr:itext('/data/card_4/card_4_text:label')"/>
+      </input>
+    </group>
+    <group appearance="field-list" ref="/data/card_5">
+      <label ref="jr:itext('/data/card_5:label')"/>
+      <input ref="/data/card_5/card_5_text">
+        <label ref="jr:itext('/data/card_5/card_5_text:label')"/>
+      </input>
+    </group>
+  </h:body>
+</h:html>

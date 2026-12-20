@@ -1,0 +1,291 @@
+<?xml version="1.0"?>
+<h:html xmlns="http://www.w3.org/2002/xforms" xmlns:h="http://www.w3.org/1999/xhtml" xmlns:ev="http://www.w3.org/2001/xml-events" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms" xmlns:odk="http://www.opendatakit.org/xforms">
+  <h:head>
+    <h:title>How a patient visit works</h:title>
+    <model odk:xforms-version="1.0.0">
+      <itext>
+        <translation lang="en">
+          <text id="/data/card_1:label">
+            <value>Welcome</value>
+          </text>
+          <text id="/data/card_1/card_1_text:label">
+            <value>This short training shows how one patient visit moves through the app, from triage to the final summary.
+
+It takes about 3 minutes and you will see it only once. Use the arrows at the bottom of the screen to move between pages.</value>
+            <value form="image">jr://images/card_1.png</value>
+          </text>
+          <text id="/data/card_2:label">
+            <value>Where things are</value>
+          </text>
+          <text id="/data/card_2/card_2_text:label">
+            <value>- **People**: find the patients in your zone and open their profile.
+- **Tasks**: the forms the app is asking you to fill next.
+- **Reports**: forms that are already submitted.
+- **Analytics**: your counts for this month.
+- **Messages**: SMS, if your project uses them.</value>
+            <value form="image">jr://images/card_2.png</value>
+          </text>
+          <text id="/data/card_3:label">
+            <value>Step 1: Find the patient</value>
+          </text>
+          <text id="/data/card_3/card_3_text:label">
+            <value>Open **People**, then your zone, then the patient.
+
+Check the patient's **age** and **sex** at the top of the profile. The app uses the age to choose every form for this visit, so a wrong date of birth means the wrong forms.</value>
+            <value form="image">jr://images/card_3.png</value>
+          </text>
+          <text id="/data/card_4:label">
+            <value>Step 2: Triage</value>
+          </text>
+          <text id="/data/card_4/card_4_text:label">
+            <value>On the patient's profile, tap **+** (New action) and choose **Triage Form**. The app shows the adult version for patients 18 and over and the child version for 17 and under.
+
+Choose **Begin triage**. If any emergency sign is present, answer **Yes**: the app tells you to refer at once and skips the vitals.</value>
+            <value form="image">jr://images/card_4.png</value>
+          </text>
+          <text id="/data/card_5:label">
+            <value>Step 3: Condition forms</value>
+          </text>
+          <text id="/data/card_5/card_5_text:label">
+            <value>The last triage page lists the forms the patient needs, for example the **Fever Form**.
+
+Submit triage. Each form now waits in **Tasks**, for example **Fever Follow-up Assessment**. Open each task and fill the form. Condition forms classify the problem; most treatment comes in the next step.</value>
+            <value form="image">jr://images/card_5.png</value>
+          </text>
+          <text id="/data/card_6:label">
+            <value>Step 4: The final summary</value>
+          </text>
+          <text id="/data/card_6/card_6_text:label">
+            <value>When every condition form is done, a final summary task appears, for example **Health Checkup Final Summary** for adults. It gathers all results with the medicines and counseling to give.
+
+Tick the confirmation for each medicine you gave. If you did not give it, leave it blank and write why.</value>
+            <value form="image">jr://images/card_6.png</value>
+          </text>
+          <text id="/data/card_7:label">
+            <value>Good to know</value>
+          </text>
+          <text id="/data/card_7/card_7_text:label">
+            <value>- Vitals alone can add a form: temperature above 38, BP 140/90 or more, SpO2 under 95, or breathing over 20 a minute (adults).
+- There is no fever form under 18. Pick Respiratory, Digestive or Other for a child with fever.
+- Hypertension, diabetes, stroke or asthma results add an **Update Patient Chronic Conditions** task after the summary.</value>
+            <value form="image">jr://images/card_7.png</value>
+          </text>
+        </translation>
+        <translation lang="fr">
+          <text id="/data/card_1:label">
+            <value>Bienvenue</value>
+          </text>
+          <text id="/data/card_1/card_1_text:label">
+            <value>Cette courte formation montre comment une visite de patient se déroule dans l'application, du triage au résumé final.
+
+Elle dure environ 3 minutes et ne s'affiche qu'une fois. Utilisez les flèches en bas de l'écran pour passer d'une page à l'autre.</value>
+            <value form="image">jr://images/card_1.png</value>
+          </text>
+          <text id="/data/card_2:label">
+            <value>Où trouver quoi</value>
+          </text>
+          <text id="/data/card_2/card_2_text:label">
+            <value>- **Contacts** : trouvez les patients de votre zone et ouvrez leur profil.
+- **Tâches** : les formulaires que l'application vous demande de remplir.
+- **Rapports** : les formulaires déjà envoyés.
+- **Analyse** : vos chiffres du mois.
+- **Messages** : les SMS, si votre projet les utilise.</value>
+            <value form="image">jr://images/card_2.png</value>
+          </text>
+          <text id="/data/card_3:label">
+            <value>Étape 1 : Trouver le patient</value>
+          </text>
+          <text id="/data/card_3/card_3_text:label">
+            <value>Ouvrez **Contacts**, puis votre zone, puis le patient.
+
+Vérifiez l'**âge** et le **sexe** en haut du profil. L'application utilise l'âge pour choisir tous les formulaires de la visite : une date de naissance erronée donne les mauvais formulaires.</value>
+            <value form="image">jr://images/card_3.png</value>
+          </text>
+          <text id="/data/card_4:label">
+            <value>Étape 2 : Le triage</value>
+          </text>
+          <text id="/data/card_4/card_4_text:label">
+            <value>Sur le profil du patient, touchez **+** (Nouvelle action) et choisissez **Formulaire de triage**. L'application affiche la version adulte à partir de 18 ans et la version enfant jusqu'à 17 ans.
+
+Choisissez **Commencer le triage**. Si un signe d'urgence est présent, répondez **Oui** : l'application vous dit de référer immédiatement et saute les signes vitaux.</value>
+            <value form="image">jr://images/card_4.png</value>
+          </text>
+          <text id="/data/card_5:label">
+            <value>Étape 3 : Les formulaires de condition</value>
+          </text>
+          <text id="/data/card_5/card_5_text:label">
+            <value>La dernière page du triage liste les formulaires dont le patient a besoin, par exemple le **Formulaire sur la fièvre**.
+
+Envoyez le triage. Chaque formulaire attend maintenant dans **Tâches**, par exemple **Suivi Fièvre**. Ouvrez chaque tâche et remplissez le formulaire. Ces formulaires classent le problème ; la plupart des traitements viennent à l'étape suivante.</value>
+            <value form="image">jr://images/card_5.png</value>
+          </text>
+          <text id="/data/card_6:label">
+            <value>Étape 4 : Le résumé final</value>
+          </text>
+          <text id="/data/card_6/card_6_text:label">
+            <value>Quand tous les formulaires de condition sont faits, une tâche de résumé final apparaît, par exemple **Bilan de santé adulte - Résumé final**. Elle rassemble tous les résultats avec les médicaments et les conseils à donner.
+
+Cochez la confirmation pour chaque médicament donné. Si vous ne l'avez pas donné, laissez vide et écrivez pourquoi.</value>
+            <value form="image">jr://images/card_6.png</value>
+          </text>
+          <text id="/data/card_7:label">
+            <value>Bon à savoir</value>
+          </text>
+          <text id="/data/card_7/card_7_text:label">
+            <value>- Les signes vitaux seuls peuvent ajouter un formulaire : température au-dessus de 38, TA de 140/90 ou plus, SpO2 sous 95, ou plus de 20 respirations par minute (adultes).
+- Il n'y a pas de formulaire fièvre avant 18 ans. Pour un enfant fiévreux, choisissez Respiratoire, Digestif ou Autre.
+- Un résultat d'hypertension, diabète, AVC ou asthme ajoute une tâche **Mettre à jour les maladies chroniques du patient** après le résumé.</value>
+            <value form="image">jr://images/card_7.png</value>
+          </text>
+        </translation>
+        <translation lang="ht">
+          <text id="/data/card_1:label">
+            <value>Byenveni</value>
+          </text>
+          <text id="/data/card_1/card_1_text:label">
+            <value>Ti fòmasyon sa a montre kijan yon vizit pasyan pase nan aplikasyon an, depi triyaj rive nan rezime final la.
+
+Li pran anviwon 3 minit e w ap wè l yon sèl fwa. Sèvi ak flèch ki anba ekran an pou pase de yon paj a yon lòt.</value>
+            <value form="image">jr://images/card_1.png</value>
+          </text>
+          <text id="/data/card_2:label">
+            <value>Ki kote bagay yo ye</value>
+          </text>
+          <text id="/data/card_2/card_2_text:label">
+            <value>- **People** (Moun): jwenn pasyan ki nan zòn ou epi louvri pwofil yo.
+- **Tasks** (Travay): fòm aplikasyon an mande w ranpli apre.
+- **Reports** (Rapò): fòm ou deja voye.
+- **Analytics** (Analiz): kantite travay ou fè mwa sa a.
+- **Messages** (Mesaj): SMS, si pwojè w la sèvi ak yo.</value>
+            <value form="image">jr://images/card_2.png</value>
+          </text>
+          <text id="/data/card_3:label">
+            <value>Etap 1: Jwenn pasyan an</value>
+          </text>
+          <text id="/data/card_3/card_3_text:label">
+            <value>Louvri **People**, apre sa zòn ou, apre sa pasyan an.
+
+Verifye **laj** ak **sèks** pasyan an anlè pwofil la. Aplikasyon an sèvi ak laj la pou chwazi tout fòm pou vizit sa a. Si dat nesans lan pa bon, fòm yo p ap bon.</value>
+            <value form="image">jr://images/card_3.png</value>
+          </text>
+          <text id="/data/card_4:label">
+            <value>Etap 2: Triyaj</value>
+          </text>
+          <text id="/data/card_4/card_4_text:label">
+            <value>Sou pwofil pasyan an, peze **+** (Nouvo aksyon) epi chwazi **Fòm triyaj**. Aplikasyon an montre vèsyon granmoun nan pou moun 18 an oswa plis, ak vèsyon timoun nan pou moun 17 an oswa mwens.
+
+Chwazi **Kòmanse triyaj**. Si gen nenpòt siy ijans, reponn **Wi**: aplikasyon an ap di w refere pasyan an touswit, e li sote siy vital yo.</value>
+            <value form="image">jr://images/card_4.png</value>
+          </text>
+          <text id="/data/card_5:label">
+            <value>Etap 3: Fòm pou chak pwoblèm</value>
+          </text>
+          <text id="/data/card_5/card_5_text:label">
+            <value>Dènye paj triyaj la bay lis fòm pasyan an bezwen, pa egzanp **Fòm lafyèv**.
+
+Voye triyaj la. Chak fòm ap tann ou nan **Tasks**, pa egzanp **Swivi Lafyèv**. Louvri chak travay epi ranpli fòm nan. Fòm sa yo klase pwoblèm nan; pi fò tretman vini nan pwochen etap la.</value>
+            <value form="image">jr://images/card_5.png</value>
+          </text>
+          <text id="/data/card_6:label">
+            <value>Etap 4: Rezime final la</value>
+          </text>
+          <text id="/data/card_6/card_6_text:label">
+            <value>Lè tout fòm yo fini, yon travay rezime final parèt, pa egzanp **Rezime final tchèkòp sante granmoun**. Li ranmase tout rezilta yo ansanm ak medikaman ak konsèy pou bay.
+
+Make konfimasyon an pou chak medikaman ou bay. Si ou pa t bay li, kite l vid epi ekri poukisa.</value>
+            <value form="image">jr://images/card_6.png</value>
+          </text>
+          <text id="/data/card_7:label">
+            <value>Bon pou konnen</value>
+          </text>
+          <text id="/data/card_7/card_7_text:label">
+            <value>- Siy vital yo pou kont yo ka ajoute yon fòm: tanperati plis pase 38, tansyon 140/90 oswa plis, SpO2 mwens pase 95, oswa plis pase 20 respirasyon pa minit (granmoun).
+- Pa gen fòm lafyèv pou moun ki poko gen 18 an. Pou yon timoun ki gen lafyèv, chwazi Respiratwa, Dijestif oswa Lòt.
+- Yon rezilta tansyon, dyabèt, estwòk oswa opresyon ajoute yon travay **Mete ajou maladi kwonik pasyan an** apre rezime a.</value>
+            <value form="image">jr://images/card_7.png</value>
+          </text>
+        </translation>
+      </itext>
+      <instance>
+        <data id="training:visit_flow" version="2026122002" prefix="J1!training:visit_flow!" delimiter="#">
+          <card_1>
+            <card_1_text/>
+          </card_1>
+          <card_2>
+            <card_2_text/>
+          </card_2>
+          <card_3>
+            <card_3_text/>
+          </card_3>
+          <card_4>
+            <card_4_text/>
+          </card_4>
+          <card_5>
+            <card_5_text/>
+          </card_5>
+          <card_6>
+            <card_6_text/>
+          </card_6>
+          <card_7>
+            <card_7_text/>
+          </card_7>
+          <meta tag="hidden">
+            <instanceID/>
+          </meta>
+        </data>
+      </instance>
+      <bind nodeset="/data/card_1/card_1_text" readonly="true()" type="string"/>
+      <bind nodeset="/data/card_2/card_2_text" readonly="true()" type="string"/>
+      <bind nodeset="/data/card_3/card_3_text" readonly="true()" type="string"/>
+      <bind nodeset="/data/card_4/card_4_text" readonly="true()" type="string"/>
+      <bind nodeset="/data/card_5/card_5_text" readonly="true()" type="string"/>
+      <bind nodeset="/data/card_6/card_6_text" readonly="true()" type="string"/>
+      <bind nodeset="/data/card_7/card_7_text" readonly="true()" type="string"/>
+      <bind nodeset="/data/meta/instanceID" type="string" readonly="true()" jr:preload="uid"/>
+    </model>
+  </h:head>
+  <h:body class="pages">
+    <group appearance="field-list" ref="/data/card_1">
+      <label ref="jr:itext('/data/card_1:label')"/>
+      <input ref="/data/card_1/card_1_text">
+        <label ref="jr:itext('/data/card_1/card_1_text:label')"/>
+      </input>
+    </group>
+    <group appearance="field-list" ref="/data/card_2">
+      <label ref="jr:itext('/data/card_2:label')"/>
+      <input ref="/data/card_2/card_2_text">
+        <label ref="jr:itext('/data/card_2/card_2_text:label')"/>
+      </input>
+    </group>
+    <group appearance="field-list" ref="/data/card_3">
+      <label ref="jr:itext('/data/card_3:label')"/>
+      <input ref="/data/card_3/card_3_text">
+        <label ref="jr:itext('/data/card_3/card_3_text:label')"/>
+      </input>
+    </group>
+    <group appearance="field-list" ref="/data/card_4">
+      <label ref="jr:itext('/data/card_4:label')"/>
+      <input ref="/data/card_4/card_4_text">
+        <label ref="jr:itext('/data/card_4/card_4_text:label')"/>
+      </input>
+    </group>
+    <group appearance="field-list" ref="/data/card_5">
+      <label ref="jr:itext('/data/card_5:label')"/>
+      <input ref="/data/card_5/card_5_text">
+        <label ref="jr:itext('/data/card_5/card_5_text:label')"/>
+      </input>
+    </group>
+    <group appearance="field-list" ref="/data/card_6">
+      <label ref="jr:itext('/data/card_6:label')"/>
+      <input ref="/data/card_6/card_6_text">
+        <label ref="jr:itext('/data/card_6/card_6_text:label')"/>
+      </input>
+    </group>
+    <group appearance="field-list" ref="/data/card_7">
+      <label ref="jr:itext('/data/card_7:label')"/>
+      <input ref="/data/card_7/card_7_text">
+        <label ref="jr:itext('/data/card_7/card_7_text:label')"/>
+      </input>
+    </group>
+  </h:body>
+</h:html>

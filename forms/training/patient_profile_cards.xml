@@ -1,0 +1,205 @@
+<?xml version="1.0"?>
+<h:html xmlns="http://www.w3.org/2002/xforms" xmlns:h="http://www.w3.org/1999/xhtml" xmlns:ev="http://www.w3.org/2001/xml-events" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms" xmlns:odk="http://www.opendatakit.org/xforms">
+  <h:head>
+    <h:title>Reading a patient's profile</h:title>
+    <model odk:xforms-version="1.0.0">
+      <itext>
+        <translation lang="en">
+          <text id="/data/card_1:label">
+            <value>Before every visit</value>
+          </text>
+          <text id="/data/card_1/card_1_text:label">
+            <value>Open the patient's profile and read it before you start triage. In one minute it tells you who the patient is, what they have, and what they were given last time.</value>
+            <value form="image">jr://images/card_1.png</value>
+          </text>
+          <text id="/data/card_2:label">
+            <value>The top of the profile</value>
+          </text>
+          <text id="/data/card_2/card_2_text:label">
+            <value>Shows the patient ID, age, sex, phone number, and the zone they belong to. Correct a wrong date of birth before triage, because age decides the forms.</value>
+            <value form="image">jr://images/card_2.png</value>
+          </text>
+          <text id="/data/card_3:label">
+            <value>Current Conditions card</value>
+          </text>
+          <text id="/data/card_3/card_3_text:label">
+            <value>- **Chronic Conditions**: hypertension, diabetes, previous stroke or asthma saved on the profile. They stay until someone edits the profile.
+- **Recent Conditions**: anything the patient screened positive for in the last 30 days, with how long ago, for example *Screened 3 days ago*.
+- **No active conditions** means nothing was found in 30 days.</value>
+            <value form="image">jr://images/card_3.png</value>
+          </text>
+          <text id="/data/card_4:label">
+            <value>Assessment History card</value>
+          </text>
+          <text id="/data/card_4/card_4_text:label">
+            <value>One entry for each completed summary, newest first:
+
+- **Assessment on** the date of the visit
+- **Screened positive for** the results found
+- **Drugs distributed** with the amounts given
+
+Use it to avoid giving the same medicine twice and to spot patients who keep coming back.</value>
+            <value form="image">jr://images/card_4.png</value>
+          </text>
+          <text id="/data/card_5:label">
+            <value>Using what you read</value>
+          </text>
+          <text id="/data/card_5/card_5_text:label">
+            <value>A known hypertensive patient gets a follow-up path on the hypertension form, so check the chronic conditions are right. If a chronic condition is missing, the summary will offer an **Update Patient Chronic Conditions** task.</value>
+            <value form="image">jr://images/card_5.png</value>
+          </text>
+        </translation>
+        <translation lang="fr">
+          <text id="/data/card_1:label">
+            <value>Avant chaque visite</value>
+          </text>
+          <text id="/data/card_1/card_1_text:label">
+            <value>Ouvrez le profil du patient et lisez-le avant le triage. En une minute, il vous dit qui est le patient, ce qu'il a et ce qu'il a reçu la dernière fois.</value>
+            <value form="image">jr://images/card_1.png</value>
+          </text>
+          <text id="/data/card_2:label">
+            <value>Le haut du profil</value>
+          </text>
+          <text id="/data/card_2/card_2_text:label">
+            <value>Montre l'identifiant, l'âge, le sexe, le téléphone et la zone du patient. Corrigez une date de naissance erronée avant le triage, car l'âge décide des formulaires.</value>
+            <value form="image">jr://images/card_2.png</value>
+          </text>
+          <text id="/data/card_3:label">
+            <value>Carte État de santé actuel</value>
+          </text>
+          <text id="/data/card_3/card_3_text:label">
+            <value>- **Maladies chroniques** : hypertension, diabète, AVC antérieur ou asthme enregistrés sur le profil. Elles restent jusqu'à ce que quelqu'un modifie le profil.
+- **Affections récentes** : tout dépistage positif des 30 derniers jours, avec depuis quand, par exemple *Dépisté il y a 3 jours*.
+- **Aucune affection active** veut dire que rien n'a été trouvé en 30 jours.</value>
+            <value form="image">jr://images/card_3.png</value>
+          </text>
+          <text id="/data/card_4:label">
+            <value>Carte Historique des évaluations</value>
+          </text>
+          <text id="/data/card_4/card_4_text:label">
+            <value>Une ligne par résumé terminé, du plus récent au plus ancien :
+
+- **Évaluation du** jour de la visite
+- **Dépisté positif pour** les résultats trouvés
+- **Médicaments distribués** avec les quantités
+
+Utilisez-la pour éviter de donner deux fois le même médicament et repérer les patients qui reviennent souvent.</value>
+            <value form="image">jr://images/card_4.png</value>
+          </text>
+          <text id="/data/card_5:label">
+            <value>Utiliser ce que vous lisez</value>
+          </text>
+          <text id="/data/card_5/card_5_text:label">
+            <value>Un patient hypertendu connu a un parcours de suivi dans le formulaire hypertension : vérifiez que les maladies chroniques sont justes. S'il en manque une, le résumé proposera une tâche **Mettre à jour les maladies chroniques du patient**.</value>
+            <value form="image">jr://images/card_5.png</value>
+          </text>
+        </translation>
+        <translation lang="ht">
+          <text id="/data/card_1:label">
+            <value>Anvan chak vizit</value>
+          </text>
+          <text id="/data/card_1/card_1_text:label">
+            <value>Louvri pwofil pasyan an epi li l anvan ou kòmanse triyaj. Nan yon minit li di w kiyès pasyan an ye, sa li genyen, ak sa yo te ba li dènye fwa.</value>
+            <value form="image">jr://images/card_1.png</value>
+          </text>
+          <text id="/data/card_2:label">
+            <value>Anlè pwofil la</value>
+          </text>
+          <text id="/data/card_2/card_2_text:label">
+            <value>Montre nimewo idantifikasyon pasyan an, laj, sèks, nimewo telefòn, ak zòn li. Korije yon move dat nesans anvan triyaj, paske laj la deside ki fòm yo.</value>
+            <value form="image">jr://images/card_2.png</value>
+          </text>
+          <text id="/data/card_3:label">
+            <value>Kat Eta sante aktyèl</value>
+          </text>
+          <text id="/data/card_3/card_3_text:label">
+            <value>- **Maladi kwonik**: tansyon, dyabèt, ansyen estwòk oswa opresyon ki anrejistre sou pwofil la. Yo rete la jiskaske yon moun modifye pwofil la.
+- **Maladi resan**: tout sa pasyan an te depiste pozitif pou li nan dènye 30 jou yo, ak depi konbyen tan.
+- **Pa gen maladi aktif** vle di yo pa jwenn anyen nan 30 jou.</value>
+            <value form="image">jr://images/card_3.png</value>
+          </text>
+          <text id="/data/card_4:label">
+            <value>Kat Istorik evalyasyon yo</value>
+          </text>
+          <text id="/data/card_4/card_4_text:label">
+            <value>Yon liy pou chak rezime ki fini, sa ki pi resan an anlè:
+
+- **Evalyasyon nan dat** vizit la
+- **Depiste pozitif pou** rezilta yo jwenn
+- **Medikaman distribye** ak kantite yo bay
+
+Sèvi ak li pou pa bay menm medikaman an de fwa, e pou wè pasyan ki toujou ap tounen.</value>
+            <value form="image">jr://images/card_4.png</value>
+          </text>
+          <text id="/data/card_5:label">
+            <value>Sèvi ak sa ou li</value>
+          </text>
+          <text id="/data/card_5/card_5_text:label">
+            <value>Yon pasyan ki konnen li fè tansyon gen yon chemen swivi nan fòm tansyon an, kidonk verifye maladi kwonik yo bon. Si youn manke, rezime a ap ofri yon travay **Mete ajou maladi kwonik pasyan an**.</value>
+            <value form="image">jr://images/card_5.png</value>
+          </text>
+        </translation>
+      </itext>
+      <instance>
+        <data id="training:patient_profile_cards" version="2026122002" prefix="J1!training:patient_profile_cards!" delimiter="#">
+          <card_1>
+            <card_1_text/>
+          </card_1>
+          <card_2>
+            <card_2_text/>
+          </card_2>
+          <card_3>
+            <card_3_text/>
+          </card_3>
+          <card_4>
+            <card_4_text/>
+          </card_4>
+          <card_5>
+            <card_5_text/>
+          </card_5>
+          <meta tag="hidden">
+            <instanceID/>
+          </meta>
+        </data>
+      </instance>
+      <bind nodeset="/data/card_1/card_1_text" readonly="true()" type="string"/>
+      <bind nodeset="/data/card_2/card_2_text" readonly="true()" type="string"/>
+      <bind nodeset="/data/card_3/card_3_text" readonly="true()" type="string"/>
+      <bind nodeset="/data/card_4/card_4_text" readonly="true()" type="string"/>
+      <bind nodeset="/data/card_5/card_5_text" readonly="true()" type="string"/>
+      <bind nodeset="/data/meta/instanceID" type="string" readonly="true()" jr:preload="uid"/>
+    </model>
+  </h:head>
+  <h:body class="pages">
+    <group appearance="field-list" ref="/data/card_1">
+      <label ref="jr:itext('/data/card_1:label')"/>
+      <input ref="/data/card_1/card_1_text">
+        <label ref="jr:itext('/data/card_1/card_1_text:label')"/>
+      </input>
+    </group>
+    <group appearance="field-list" ref="/data/card_2">
+      <label ref="jr:itext('/data/card_2:label')"/>
+      <input ref="/data/card_2/card_2_text">
+        <label ref="jr:itext('/data/card_2/card_2_text:label')"/>
+      </input>
+    </group>
+    <group appearance="field-list" ref="/data/card_3">
+      <label ref="jr:itext('/data/card_3:label')"/>
+      <input ref="/data/card_3/card_3_text">
+        <label ref="jr:itext('/data/card_3/card_3_text:label')"/>
+      </input>
+    </group>
+    <group appearance="field-list" ref="/data/card_4">
+      <label ref="jr:itext('/data/card_4:label')"/>
+      <input ref="/data/card_4/card_4_text">
+        <label ref="jr:itext('/data/card_4/card_4_text:label')"/>
+      </input>
+    </group>
+    <group appearance="field-list" ref="/data/card_5">
+      <label ref="jr:itext('/data/card_5:label')"/>
+      <input ref="/data/card_5/card_5_text">
+        <label ref="jr:itext('/data/card_5/card_5_text:label')"/>
+      </input>
+    </group>
+  </h:body>
+</h:html>

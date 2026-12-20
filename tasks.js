@@ -56,6 +56,8 @@ const CHILDREN_ROUTE_FORM_MAPPING = {
 // Mapping of route flags in triage forms to Youth/Adolescent follow-up form names
 const YOUTH_ROUTE_FORM_MAPPING = {
   route_anemia: ['YAA_Form008_Malnutrition_Anemia'],
+  // AGE-ALIGN v1: Child triage (used for ages 0-17) sets route_anemia_malnutrition, not route_anemia
+  route_anemia_malnutrition: ['YAA_Form008_Malnutrition_Anemia'],
   route_digestive: ['YAA_Form001_DigestiveConditions'],
   route_respiratory: ['YAA_Form002_RespiratoryConditions'],
   route_skin: ['YAA_Form003_SkinConditions'],
@@ -528,7 +530,7 @@ module.exports = [
 
     appliesIf: function(c, r) {
       if (c.contact && c.contact.muted) return false;
-      if (!r.fields || r.fields.patient_age_in_years < 18 || r.fields.patient_age_in_years > 64) return false;
+      if (!r.fields || r.fields.patient_age_in_years < 18 || r.fields.patient_age_in_years >= 65) return false;
       if (!isLatestTriageEncounter(c, r)) return false;
 
       const summaryAlreadySubmitted = (c.reports || []).some(report =>
@@ -582,7 +584,7 @@ module.exports = [
           content._result_appendicitis_cholecystitis = getEncounterFieldValue(encounterReports, '_result_appendicitis_cholecystitis');
 
           content._result_risk_malaria = getEncounterFieldValue(encounterReports, '_result_risk_malaria');
-          content._malaria_rapid_test_result = getEncounterFieldValue(encounterReports, '_malaria_rapid_test_result', '');
+          content._malaria_rapid_test_result = getEncounterFieldValue(encounterReports, '_rapid_test_result', '');
 
           content._result_hypertensive_urgency = getEncounterFieldValue(encounterReports, '_result_hypertensive_urgency');
           content._result_hypertension_grade_1 = getEncounterFieldValue(encounterReports, '_result_hypertension_grade_1');
@@ -690,7 +692,7 @@ module.exports = [
 
     appliesIf: function(c, r) {
       if (c.contact && c.contact.muted) return false;
-      if (!r.fields || r.fields.patient_age_in_years <= 64) return false;
+      if (!r.fields || r.fields.patient_age_in_years < 65) return false;
       if (!isLatestTriageEncounter(c, r)) return false;
 
       const summaryAlreadySubmitted = (c.reports || []).some(report =>
@@ -744,7 +746,7 @@ module.exports = [
           content._result_amoeba_giardia = getEncounterFieldValue(encounterReports, '_result_amoeba_giardia');
           content._result_appendicitis_cholecystitis = getEncounterFieldValue(encounterReports, '_result_appendicitis_cholecystitis');
           content._result_risk_malaria = getEncounterFieldValue(encounterReports, '_result_risk_malaria');
-          content._malaria_rapid_test_result = getEncounterFieldValue(encounterReports, '_malaria_rapid_test_result', '');
+          content._malaria_rapid_test_result = getEncounterFieldValue(encounterReports, '_rapid_test_result', '');
           content._result_hypertensive_urgency = getEncounterFieldValue(encounterReports, '_result_hypertensive_urgency');
           content._result_hypertension_grade_1 = getEncounterFieldValue(encounterReports, '_result_hypertension_grade_1');
           content._result_hypertension_grade_2 = getEncounterFieldValue(encounterReports, '_result_hypertension_grade_2');
@@ -885,7 +887,7 @@ module.exports = [
     appliesTo: 'reports',
     appliesToType: ['TRI_Form001_Triage', 'TRI_Form002_Child_Triage'],
     appliesIf: function(c, r) {
-      return !c.contact.muted && r.fields.route_other === 'true' && r.fields.patient_age_in_years > 64;
+      return !c.contact.muted && r.fields.route_other === 'true' && r.fields.patient_age_in_years >= 65;
     },
     actions: [{ form: 'ELD_Form013_Other' }],
     events: [{ start: 1, days: 1, end: 0 }]
@@ -916,7 +918,8 @@ module.exports = [
     appliesTo: 'reports',
     appliesToType: ['TRI_Form001_Triage', 'TRI_Form002_Child_Triage'],
     appliesIf: function(c, r) {
-      return !c.contact.muted && r.fields.route_anemia === 'true' && r.fields.patient_age_in_years >= 6 && r.fields.patient_age_in_years <= 17;
+      // AGE-ALIGN v1: also accept route_anemia_malnutrition, which is what Child triage sets for ages 6-17
+      return !c.contact.muted && (r.fields.route_anemia === 'true' || r.fields.route_anemia_malnutrition === 'true' || r.fields.route_malnutrition_anemia === 'true') && r.fields.patient_age_in_years >= 6 && r.fields.patient_age_in_years <= 17;
     },
     actions: [{ form: 'YAA_Form008_Malnutrition_Anemia' }],
     events: [{ start: 1, days: 1, end: 0 }]
@@ -1016,7 +1019,7 @@ module.exports = [
     appliesTo: 'reports',
     appliesToType: ['TRI_Form001_Triage', 'TRI_Form002_Child_Triage'],
     appliesIf: function(c, r) {
-      return !c.contact.muted && r.fields.route_pregnancy === 'true' && r.fields.patient_age_in_years >= 18 && r.fields.patient_age_in_years <= 64;
+      return !c.contact.muted && r.fields.route_pregnancy === 'true' && r.fields.patient_age_in_years >= 18 && r.fields.patient_age_in_years <= 59; 
     },
     actions: [{ form: 'ADT_Form005_Pregnancy' }],
     events: [{ start: 1, days: 1, end: 0 }]
@@ -1029,7 +1032,7 @@ module.exports = [
     appliesTo: 'reports',
     appliesToType: ['TRI_Form001_Triage', 'TRI_Form002_Child_Triage'],
     appliesIf: function(c, r) {
-      return !c.contact.muted && r.fields.route_pregnancy === 'true' && r.fields.patient_age_in_years >= 12 && r.fields.patient_age_in_years <= 17;
+      return !c.contact.muted && r.fields.route_pregnancy === 'true' && r.fields.patient_age_in_years >= 11 && r.fields.patient_age_in_years <= 17; 
     },
     actions: [{ form: 'ADT_Form005_Pregnancy'}],
     events: [{ start: 1, days: 1, end: 0 }]
@@ -1081,7 +1084,7 @@ module.exports = [
     appliesTo: 'reports',
     appliesToType: ['TRI_Form001_Triage', 'TRI_Form002_Child_Triage'],
     appliesIf: function(c, r) {
-      return !c.contact.muted && r.fields.route_respiratory === 'true' && r.fields.patient_age_in_years > 64;
+      return !c.contact.muted && r.fields.route_respiratory === 'true' && r.fields.patient_age_in_years >= 65;
     },
     actions: [{ form: 'ELD_Form006_RespiratoryConditions' }],
     events: [{ start: 1, days: 1, end: 0 }]
@@ -1097,7 +1100,7 @@ module.exports = [
     appliesTo: 'reports',
     appliesToType: ['TRI_Form001_Triage', 'TRI_Form002_Child_Triage'],
     appliesIf: function(c, r) {
-      return !c.contact.muted && r.fields.route_chronic_pain === 'true' && r.fields.patient_age_in_years > 64;
+      return !c.contact.muted && r.fields.route_chronic_pain === 'true' && r.fields.patient_age_in_years >= 65;
     },
     actions: [{ form: 'ELD_Form001_ChronicPain' }],
     events: [{ start: 1, days: 1, end: 0 }]
@@ -1193,7 +1196,7 @@ module.exports = [
     appliesTo: 'reports',
     appliesToType: ['TRI_Form001_Triage', 'TRI_Form002_Child_Triage'],
     appliesIf: function(c, r) {
-      return !c.contact.muted && r.fields.route_uti_std === 'true' && r.fields.patient_age_in_years > 64;
+      return !c.contact.muted && r.fields.route_uti_std === 'true' && r.fields.patient_age_in_years >= 65;
     },
     actions: [{ form: 'ELD_Form009_UTIandSTD' }],
     events: [{ start: 1, days: 1, end: 0 }]
@@ -1245,7 +1248,7 @@ module.exports = [
     appliesTo: 'reports',
     appliesToType: ['TRI_Form001_Triage', 'TRI_Form002_Child_Triage'],
     appliesIf: function(c, r) {
-      return !c.contact.muted && r.fields.route_wound === 'true' && r.fields.patient_age_in_years > 64;
+      return !c.contact.muted && r.fields.route_wound === 'true' && r.fields.patient_age_in_years >= 65;
     },
     actions: [{ form: 'ELD_Form011_Wounds' }],
     events: [{ start: 1, days: 1, end: 0 }]
@@ -1297,7 +1300,7 @@ module.exports = [
     appliesTo: 'reports',
     appliesToType: ['TRI_Form001_Triage', 'TRI_Form002_Child_Triage'],
     appliesIf: function(c, r) {
-      return !c.contact.muted && r.fields.route_vision === 'true' && r.fields.patient_age_in_years > 64;
+      return !c.contact.muted && r.fields.route_vision === 'true' && r.fields.patient_age_in_years >= 65;
     },
     actions: [{ form: 'ELD_Form010_Vision' }],
     events: [{ start: 1, days: 1, end: 0 }]

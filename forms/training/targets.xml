@@ -1,0 +1,162 @@
+<?xml version="1.0"?>
+<h:html xmlns="http://www.w3.org/2002/xforms" xmlns:h="http://www.w3.org/1999/xhtml" xmlns:ev="http://www.w3.org/2001/xml-events" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms" xmlns:odk="http://www.opendatakit.org/xforms">
+  <h:head>
+    <h:title>Your monthly targets</h:title>
+    <model odk:xforms-version="1.0.0">
+      <itext>
+        <translation lang="en">
+          <text id="/data/card_1:label">
+            <value>Where to find them</value>
+          </text>
+          <text id="/data/card_1/card_1_text:label">
+            <value>Open **Analytics**. It shows how many checkups you completed this month.</value>
+            <value form="image">jr://images/card_1.png</value>
+          </text>
+          <text id="/data/card_2:label">
+            <value>What is counted</value>
+          </text>
+          <text id="/data/card_2/card_2_text:label">
+            <value>- **Total Monthly Assessments**
+- Child (under 5), Youth (6 to 17), Adult (18 to 64) and Elderly (65 and over) assessments
+- Female and male assessments</value>
+            <value form="image">jr://images/card_2.png</value>
+          </text>
+          <text id="/data/card_3:label">
+            <value>How a visit counts</value>
+          </text>
+          <text id="/data/card_3/card_3_text:label">
+            <value>A visit counts when its **final summary** is submitted. Triage and condition forms alone do not count.
+
+The same patient counts once per day, so submitting a summary twice by mistake does not double your count. A patient seen on two different days counts twice.</value>
+            <value form="image">jr://images/card_3.png</value>
+          </text>
+          <text id="/data/card_4:label">
+            <value>Keep your numbers right</value>
+          </text>
+          <text id="/data/card_4/card_4_text:label">
+            <value>If your count looks low, check **Tasks** for summaries you have not finished. Sync your phone regularly so your supervisor sees your work.</value>
+            <value form="image">jr://images/card_4.png</value>
+          </text>
+        </translation>
+        <translation lang="fr">
+          <text id="/data/card_1:label">
+            <value>Où les trouver</value>
+          </text>
+          <text id="/data/card_1/card_1_text:label">
+            <value>Ouvrez **Analyse**. Vous y voyez combien de bilans de santé vous avez terminés ce mois-ci.</value>
+            <value form="image">jr://images/card_1.png</value>
+          </text>
+          <text id="/data/card_2:label">
+            <value>Ce qui est compté</value>
+          </text>
+          <text id="/data/card_2/card_2_text:label">
+            <value>- **Total des évaluations mensuelles**
+- Évaluations des enfants (moins de 5 ans), des jeunes (6 à 17 ans), des adultes (18 à 64 ans) et des personnes âgées (65 ans et plus)
+- Évaluations des femmes et des hommes</value>
+            <value form="image">jr://images/card_2.png</value>
+          </text>
+          <text id="/data/card_3:label">
+            <value>Comment une visite compte</value>
+          </text>
+          <text id="/data/card_3/card_3_text:label">
+            <value>Une visite compte quand son **résumé final** est envoyé. Le triage et les formulaires de condition seuls ne comptent pas.
+
+Un même patient compte une fois par jour : envoyer un résumé deux fois par erreur ne double pas votre chiffre. Un patient vu deux jours différents compte deux fois.</value>
+            <value form="image">jr://images/card_3.png</value>
+          </text>
+          <text id="/data/card_4:label">
+            <value>Gardez des chiffres justes</value>
+          </text>
+          <text id="/data/card_4/card_4_text:label">
+            <value>Si votre chiffre semble bas, vérifiez dans **Tâches** les résumés non terminés. Synchronisez souvent votre téléphone pour que votre superviseur voie votre travail.</value>
+            <value form="image">jr://images/card_4.png</value>
+          </text>
+        </translation>
+        <translation lang="ht">
+          <text id="/data/card_1:label">
+            <value>Ki kote pou jwenn yo</value>
+          </text>
+          <text id="/data/card_1/card_1_text:label">
+            <value>Louvri **Analytics**. Li montre konbyen tchèkòp ou fini mwa sa a.</value>
+            <value form="image">jr://images/card_1.png</value>
+          </text>
+          <text id="/data/card_2:label">
+            <value>Sa yo konte</value>
+          </text>
+          <text id="/data/card_2/card_2_text:label">
+            <value>- **Total evalyasyon mansyèl yo**
+- Evalyasyon timoun (mwens pase 5 an), jèn (6 a 17 an), granmoun (18 a 64 an) ak granmoun aje (65 an oswa plis)
+- Evalyasyon fi ak gason</value>
+            <value form="image">jr://images/card_2.png</value>
+          </text>
+          <text id="/data/card_3:label">
+            <value>Kijan yon vizit konte</value>
+          </text>
+          <text id="/data/card_3/card_3_text:label">
+            <value>Yon vizit konte lè ou voye **rezime final** li. Triyaj ak fòm pwoblèm yo pou kont yo pa konte.
+
+Menm pasyan an konte yon sèl fwa pa jou, kidonk si ou voye yon rezime de fwa pa erè, kantite a pa double. Yon pasyan ou wè de jou diferan konte de fwa.</value>
+            <value form="image">jr://images/card_3.png</value>
+          </text>
+          <text id="/data/card_4:label">
+            <value>Kenbe chif ou yo kòrèk</value>
+          </text>
+          <text id="/data/card_4/card_4_text:label">
+            <value>Si kantite a sanble ba, gade nan **Tasks** si gen rezime ou poko fini. Senkronize telefòn ou souvan pou sipèvizè w ka wè travay ou.</value>
+            <value form="image">jr://images/card_4.png</value>
+          </text>
+        </translation>
+      </itext>
+      <instance>
+        <data id="training:targets" version="2026122002" prefix="J1!training:targets!" delimiter="#">
+          <card_1>
+            <card_1_text/>
+          </card_1>
+          <card_2>
+            <card_2_text/>
+          </card_2>
+          <card_3>
+            <card_3_text/>
+          </card_3>
+          <card_4>
+            <card_4_text/>
+          </card_4>
+          <meta tag="hidden">
+            <instanceID/>
+          </meta>
+        </data>
+      </instance>
+      <bind nodeset="/data/card_1/card_1_text" readonly="true()" type="string"/>
+      <bind nodeset="/data/card_2/card_2_text" readonly="true()" type="string"/>
+      <bind nodeset="/data/card_3/card_3_text" readonly="true()" type="string"/>
+      <bind nodeset="/data/card_4/card_4_text" readonly="true()" type="string"/>
+      <bind nodeset="/data/meta/instanceID" type="string" readonly="true()" jr:preload="uid"/>
+    </model>
+  </h:head>
+  <h:body class="pages">
+    <group appearance="field-list" ref="/data/card_1">
+      <label ref="jr:itext('/data/card_1:label')"/>
+      <input ref="/data/card_1/card_1_text">
+        <label ref="jr:itext('/data/card_1/card_1_text:label')"/>
+      </input>
+    </group>
+    <group appearance="field-list" ref="/data/card_2">
+      <label ref="jr:itext('/data/card_2:label')"/>
+      <input ref="/data/card_2/card_2_text">
+        <label ref="jr:itext('/data/card_2/card_2_text:label')"/>
+      </input>
+    </group>
+    <group appearance="field-list" ref="/data/card_3">
+      <label ref="jr:itext('/data/card_3:label')"/>
+      <input ref="/data/card_3/card_3_text">
+        <label ref="jr:itext('/data/card_3/card_3_text:label')"/>
+      </input>
+    </group>
+    <group appearance="field-list" ref="/data/card_4">
+      <label ref="jr:itext('/data/card_4:label')"/>
+      <input ref="/data/card_4/card_4_text">
+        <label ref="jr:itext('/data/card_4/card_4_text:label')"/>
+      </input>
+    </group>
+  </h:body>
+</h:html>

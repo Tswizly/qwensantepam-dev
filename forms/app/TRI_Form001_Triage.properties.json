@@ -4,7 +4,7 @@
   "context": {
     "person": true,
     "place": false,
-    "expression": "ageInYears(contact) >= 17",
+    "expression": "ageInYears(contact) >= 18",
     "permission": "can_conduct_assessment_forms"
   }
 }

@@ -1,0 +1,23 @@
+{
+  "title": [
+    {
+      "locale": "en",
+      "content": "Working with tasks and forms"
+    },
+    {
+      "locale": "fr",
+      "content": "Travailler avec les tâches et les formulaires"
+    },
+    {
+      "locale": "ht",
+      "content": "Travay ak travay yo ak fòm yo"
+    }
+  ],
+  "context": {
+    "duration": 90,
+    "user_roles": [
+      "nurse",
+      "nurse_supervisor"
+    ]
+  }
+}

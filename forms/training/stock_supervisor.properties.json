@@ -1,0 +1,22 @@
+{
+  "title": [
+    {
+      "locale": "en",
+      "content": "Managing stock for your territory"
+    },
+    {
+      "locale": "fr",
+      "content": "Gérer le stock de votre territoire"
+    },
+    {
+      "locale": "ht",
+      "content": "Jere stòk teritwa ou"
+    }
+  ],
+  "context": {
+    "duration": 90,
+    "user_roles": [
+      "nurse_supervisor"
+    ]
+  }
+}

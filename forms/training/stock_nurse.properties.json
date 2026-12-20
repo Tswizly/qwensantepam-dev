@@ -1,0 +1,22 @@
+{
+  "title": [
+    {
+      "locale": "en",
+      "content": "Managing your medicine stock"
+    },
+    {
+      "locale": "fr",
+      "content": "Gérer votre stock de médicaments"
+    },
+    {
+      "locale": "ht",
+      "content": "Jere stòk medikaman ou"
+    }
+  ],
+  "context": {
+    "duration": 90,
+    "user_roles": [
+      "nurse"
+    ]
+  }
+}

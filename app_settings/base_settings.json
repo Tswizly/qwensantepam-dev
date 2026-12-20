@@ -1,5 +1,5 @@
 {
-  "_comment": "This is a note that locales below was added in order to catch errors thrown by the stock management system", 
+  "_comment": "This is a note that locales below was added in order to catch errors thrown by the stock management system",
   "locales": [
     {
       "code": "en",
@@ -13,7 +13,7 @@
       "code": "fr",
       "name": "French"
     }
-  ], 
+  ],
   "languages": [
     {
       "locale": "en",
@@ -149,12 +149,14 @@
       "gateway",
       "program_officer",
       "nurse_supervisor",
-      "nurse"
+      "nurse",
+      "che"
     ],
     "can_edit_profile": [
       "program_officer",
       "nurse_supervisor",
-      "nurse"
+      "nurse",
+      "che"
     ],
     "can_edit_verification": [
       "program_officer",
@@ -188,7 +190,8 @@
     "can_update_reports": [
       "program_officer",
       "nurse_supervisor",
-      "nurse"
+      "nurse",
+      "che"
     ],
     "can_update_users": [
       "program_officer"
@@ -206,34 +209,40 @@
       "analytics",
       "program_officer",
       "nurse_supervisor",
-      "nurse"
+      "nurse",
+      "che"
     ],
     "can_view_analytics_tab": [
       "program_officer",
       "nurse_supervisor",
-      "nurse"
+      "nurse",
+      "che"
     ],
     "can_view_call_action": [
       "program_officer",
       "nurse_supervisor",
-      "nurse"
+      "nurse",
+      "che"
     ],
     "can_view_contacts": [
       "program_officer",
       "nurse_supervisor",
-      "nurse"
+      "nurse",
+      "che"
     ],
     "can_view_contacts_tab": [
       "program_officer",
       "nurse_supervisor",
-      "nurse"
+      "nurse",
+      "che"
     ],
     "can_view_last_visited_date": [],
     "can_view_uhc_stats": [],
     "can_view_message_action": [
       "program_officer",
       "nurse_supervisor",
-      "nurse"
+      "nurse",
+      "che"
     ],
     "can_view_messages": [
       "program_officer",
@@ -251,20 +260,24 @@
     "can_view_reports": [
       "program_officer",
       "nurse_supervisor",
-      "nurse"
+      "nurse",
+      "che"
     ],
     "can_view_reports_tab": [
       "program_officer",
       "nurse_supervisor",
-      "nurse"
+      "nurse",
+      "che"
     ],
     "can_view_tasks": [
       "nurse_supervisor",
-      "nurse"
+      "nurse",
+      "che"
     ],
     "can_view_tasks_tab": [
       "nurse_supervisor",
-      "nurse"
+      "nurse",
+      "che"
     ],
     "can_view_tasks_group": [
       "nurse"
@@ -293,15 +306,18 @@
     "can_skip_password_change": [],
     "can_get_task_notifications": [
       "nurse",
-      "nurse_supervisor"
+      "nurse_supervisor",
+      "che"
     ],
     "can_export_devices_details": [
       "national_admin"
     ]
   },
-  "uhc": {
-  },
+  "uhc": {},
   "death_reporting": {
+    "mark_deceased_forms": ["GEN_Form005_DeathReport"],
+    "undo_deceased_forms": ["GEN_Form006_UndoDeathReport"],
+    "date_field": "fields.death_details.date_of_death"
   },
   "contact_types": [
     {
@@ -360,8 +376,7 @@
     }
   ],
   "contact_summary": "",
-  "tasks": {
-  },
+  "tasks": {},
   "create_user_for_contacts": {
     "replace_forms": [
       "replace_user"

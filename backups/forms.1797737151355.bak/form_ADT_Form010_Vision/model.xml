@@ -1,0 +1,206 @@
+
+  <model xmlns:odk="http://www.opendatakit.org/xforms" odk:xforms-version="1.0.0">
+    <instance>
+        <data xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms" id="ADT_Form010_Vision" version="20261205132629" prefix="J1!ADT_Form010_Vision!" delimiter="#">
+          <inputs>
+            <meta>
+              <location>
+                <lat/>
+                <long/>
+                <error/>
+                <message/>
+              </location>
+            </meta>
+            <source tag="hidden">user</source>
+            <source_id tag="hidden"/>
+            <user>
+              <contact_id tag="hidden"/>
+              <parent>
+                <_id tag="hidden"/>
+              </parent>
+              <facility_id tag="hidden"/>
+            </user>
+            <contact>
+              <_id tag="hidden"/>
+              <name/>
+              <short_name tag="hidden"/>
+              <patient_id tag="hidden"/>
+              <date_of_birth>0</date_of_birth>
+              <sex/>
+              <parent>
+                <_id tag="hidden"/>
+                <parent>
+                  <contact>
+                    <nurse_name tag="hidden"/>
+                    <phone tag="hidden"/>
+                  </contact>
+                </parent>
+              </parent>
+            </contact>
+          </inputs>
+          <source tag="hidden"/>
+          <source_id tag="hidden"/>
+          <patient_uuid tag="hidden"/>
+          <patient_id tag="hidden"/>
+          <patient_name tag="hidden"/>
+          <patient_short_name tag="hidden"/>
+          <patient_sex tag="hidden"/>
+          <patient_date_of_birth tag="hidden"/>
+          <patient_age_in_years tag="hidden"/>
+          <patient_age_in_months tag="hidden"/>
+          <patient_age_in_days tag="hidden"/>
+          <patient_age_in_weeks tag="hidden"/>
+          <case_history_group>
+            <blurred_vision tag="hidden"/>
+            <blurred_vision_label/>
+            <wears_spectacles tag="hidden"/>
+            <wears_spectacles_label/>
+            <eye_pain tag="hidden"/>
+            <eye_pain_label/>
+            <history_diabetes tag="hidden"/>
+            <history_diabetes_label/>
+            <history_hypertension tag="hidden"/>
+            <history_hypertension_label/>
+            <eye_medications tag="hidden"/>
+            <eye_medications_label/>
+          </case_history_group>
+          <screen_visual_acuity tag="hidden"/>
+          <screen_visual_acuity_label/>
+          <distance_va_group>
+            <distance_va_note tag="hidden"/>
+            <va_distance_right tag="hidden"/>
+            <va_distance_right_label/>
+            <va_distance_left tag="hidden"/>
+            <va_distance_left_label/>
+          </distance_va_group>
+          <near_va_group>
+            <near_va_note tag="hidden"/>
+            <va_near_both tag="hidden"/>
+            <va_near_both_label/>
+          </near_va_group>
+          <external_eye_group>
+            <external_eye_note tag="hidden"/>
+            <ext_crust_pus tag="hidden"/>
+            <ext_crust_pus_label/>
+            <ext_excessive_watering tag="hidden"/>
+            <ext_excessive_watering_label/>
+            <ext_inward_eyelashes tag="hidden"/>
+            <ext_inward_eyelashes_label/>
+            <ext_abnormal_lid_closure tag="hidden"/>
+            <ext_abnormal_lid_closure_label/>
+            <ext_red_conjunctiva tag="hidden"/>
+            <ext_red_conjunctiva_label/>
+            <ext_hazy_cornea tag="hidden"/>
+            <ext_hazy_cornea_label/>
+          </external_eye_group>
+          <calc_refer_systemic tag="hidden"/>
+          <calc_refer_medication tag="hidden"/>
+          <calc_refer_pain tag="hidden"/>
+          <calc_refer_distance_va tag="hidden"/>
+          <calc_refer_near_va tag="hidden"/>
+          <calc_refer_va tag="hidden"/>
+          <calc_refer_external tag="hidden"/>
+          <calc_vision_referral tag="hidden"/>
+          <calc_vision_pass tag="hidden"/>
+          <results_refer_group tag="hidden">
+            <res_refer_banner tag="hidden"/>
+            <res_refer_pain tag="hidden"/>
+            <res_refer_systemic tag="hidden"/>
+            <res_refer_medication tag="hidden"/>
+            <res_refer_dist_va tag="hidden"/>
+            <res_refer_near_va tag="hidden"/>
+            <res_refer_external tag="hidden"/>
+            <res_refer_protocol tag="hidden"/>
+          </results_refer_group>
+          <results_pass_group tag="hidden">
+            <res_pass_banner tag="hidden"/>
+            <res_pass_counseling tag="hidden"/>
+          </results_pass_group>
+          <data tag="hidden">
+            <_screening_result tag="hidden"/>
+            <_blurred_vision tag="hidden"/>
+            <_wears_spectacles tag="hidden"/>
+            <_eye_pain tag="hidden"/>
+            <_history_diabetes tag="hidden"/>
+            <_history_hypertension tag="hidden"/>
+            <_eye_medications tag="hidden"/>
+            <_va_distance_right tag="hidden"/>
+            <_va_distance_left tag="hidden"/>
+            <_va_near_both tag="hidden"/>
+            <_ext_crust_pus tag="hidden"/>
+            <_ext_excessive_watering tag="hidden"/>
+            <_ext_inward_eyelashes tag="hidden"/>
+            <_ext_abnormal_lid_closure tag="hidden"/>
+            <_ext_red_conjunctiva tag="hidden"/>
+            <_ext_hazy_cornea tag="hidden"/>
+            <_referral_reason_systemic tag="hidden"/>
+            <_referral_reason_pain tag="hidden"/>
+            <_referral_reason_medication tag="hidden"/>
+            <_referral_reason_va tag="hidden"/>
+            <_referral_reason_external tag="hidden"/>
+          </data>
+          <meta tag="hidden">
+            <instanceID/>
+          </meta>
+        </data>
+      </instance>
+    <instance id="contact-summary"/>
+    <instance id="user-contact-summary"/>
+    <instance id="yes_no">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>yes_no-0</itextId>
+            <name>yes</name>
+          </item>
+          <item>
+            <itextId>yes_no-1</itextId>
+            <name>no</name>
+          </item>
+        </root>
+      </instance>
+    <instance id="spectacle_type">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>spectacle_type-0</itextId>
+            <name>none</name>
+          </item>
+          <item>
+            <itextId>spectacle_type-1</itextId>
+            <name>distance</name>
+          </item>
+          <item>
+            <itextId>spectacle_type-2</itextId>
+            <name>reading</name>
+          </item>
+          <item>
+            <itextId>spectacle_type-3</itextId>
+            <name>both</name>
+          </item>
+        </root>
+      </instance>
+    <instance id="va_distance">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>va_distance-0</itextId>
+            <name>pass</name>
+          </item>
+          <item>
+            <itextId>va_distance-1</itextId>
+            <name>fail</name>
+          </item>
+        </root>
+      </instance>
+    <instance id="va_near">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>va_near-0</itextId>
+            <name>pass</name>
+          </item>
+          <item>
+            <itextId>va_near-1</itextId>
+            <name>fail</name>
+          </item>
+        </root>
+      </instance>
+  </model>
+

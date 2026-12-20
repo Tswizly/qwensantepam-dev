@@ -1,6 +1,7 @@
 const thisContact = contact;
 const thisLineage = lineage;
 const allReports = reports;
+const { getNewestReport } = require('./contact-summary-extras');
 
 // Stock monitoring
 const configs = require('./stock-monitoring.config.json');
@@ -350,6 +351,19 @@ const fields = [
   { appliesToType: 'person', label: 'contact.role', value: thisContact.role, translate: true, width: 4 }
 ];
 
+// --- Alive / deceased (DEATH-REPORTING v1) ---
+// The Death Report form shows when summary.alive is true, Undo when it is false.
+// The server sets contact.date_of_death via the death_reporting transition; the report check
+// below makes the status right on an offline device before that change has synced back.
+const latestDeathReport = getNewestReport(allReports, ['GEN_Form005_DeathReport']);
+const latestUndoReport = getNewestReport(allReports, ['GEN_Form006_UndoDeathReport']);
+let isAlive = !thisContact.date_of_death;
+if (latestDeathReport && (!latestUndoReport || latestDeathReport.reported_date > latestUndoReport.reported_date)) {
+  isAlive = false;
+} else if (latestUndoReport && (!latestDeathReport || latestUndoReport.reported_date > latestDeathReport.reported_date)) {
+  isAlive = true;
+}
+
 // --- Final Export ---
 
 const cards = [
@@ -361,5 +375,7 @@ const cards = [
 module.exports = {
   fields: fields,
   cards: cards,
-  context: {}
+  context: {
+    alive: isAlive
+  }
 };

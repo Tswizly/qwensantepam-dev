@@ -1,0 +1,23 @@
+{
+  "title": [
+    {
+      "locale": "en",
+      "content": "Reading a patient's profile"
+    },
+    {
+      "locale": "fr",
+      "content": "Lire le profil du patient"
+    },
+    {
+      "locale": "ht",
+      "content": "Li pwofil yon pasyan"
+    }
+  ],
+  "context": {
+    "duration": 90,
+    "user_roles": [
+      "nurse",
+      "nurse_supervisor"
+    ]
+  }
+}

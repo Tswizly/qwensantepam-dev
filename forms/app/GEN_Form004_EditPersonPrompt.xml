@@ -266,7 +266,7 @@
             <value>-</value>
           </text>
         </translation>
-        <translation lang="cr">
+        <translation lang="ht">
           <text id="yes_no-0">
             <value>Wi</value>
           </text>
@@ -426,7 +426,7 @@
         </translation>
       </itext>
       <instance>
-        <data id="GEN_Form004_EditPersonPrompt" version="20261124210405" prefix="J1!GEN_Form004_EditPersonPrompt!" delimiter="#">
+        <data id="GEN_Form004_EditPersonPrompt" version="20261219191952" prefix="J1!GEN_Form004_EditPersonPrompt!" delimiter="#">
           <inputs>
             <meta>
               <location>
