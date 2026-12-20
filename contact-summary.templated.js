@@ -80,6 +80,7 @@ const getReportConditions = (report) => {
   if (hasFlag('impetigo', '_result_impetigo', '_result_impetigo_folliculitis')) conditions.push({ key: 'condition.impetigo', type: 'temporary' });
   if (hasFlag('scabies', '_result_scabies')) conditions.push({ key: 'condition.scabies', type: 'temporary' });
   if (hasFlag('ringworm', '_result_ring_worm')) conditions.push({ key: 'condition.ringworm', type: 'temporary' });
+  if (hasFlag('_result_jaundice', 'skin_result_jaundice')) conditions.push({ key: 'condition.jaundice', type: 'temporary' });
 
   // Anemia & malnutrition
   if (hasFlag('_result_anemia')) conditions.push({ key: 'condition.anemia', type: 'temporary' });

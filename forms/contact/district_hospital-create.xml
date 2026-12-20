@@ -353,6 +353,9 @@ Date de naissance ISO : <output value=" /data/contact/ephemeral_dob/dob_iso "/><
           <text id="/data/district_hospital/type:label">
             <value>SANS ÉTIQUETTE</value>
           </text>
+          <text id="/data/district_hospital/contact_type:label">
+            <value>SANS ÉTIQUETTE</value>
+          </text>
           <text id="/data/district_hospital/is_name_generated:label">
             <value> Souhaiteriez-vous nommer le lieu d'après le contact principal : « <output value=" /data/init/generated_name_translation "/> » ?</value>
           </text>
@@ -395,7 +398,7 @@ Date de naissance ISO : <output value=" /data/contact/ephemeral_dob/dob_iso "/><
             <value>Dat nesans enkoni</value>
           </text>
           <text id="roles-0">
-            <value>Ofisye Pwogram nan</value>
+            <value>Ofisye Pwogram</value>
           </text>
           <text id="roles-1">
             <value>Enfimyè</value>
@@ -431,7 +434,7 @@ Date de naissance ISO : <output value=" /data/contact/ephemeral_dob/dob_iso "/><
             <value> Depatman <output value=" /data/init/contact_name "/> a</value>
           </text>
           <text id="generated_name-1">
-            <value> Rejyon <output value=" /data/init/contact_name "/> la</value>
+            <value> Rejyon <output value=" /data/init/contact_name "/> a</value>
           </text>
           <text id="generated_name-2">
             <value> Zòn <output value=" /data/init/contact_name "/> a</value>
@@ -564,6 +567,9 @@ Dat Nesans ISO: <output value=" /data/contact/ephemeral_dob/dob_iso "/></value>
           <text id="/data/district_hospital/type:label">
             <value>PA GEN_ETIKÈT</value>
           </text>
+          <text id="/data/district_hospital/contact_type:label">
+            <value>PA GEN_ETIKÈT</value>
+          </text>
           <text id="/data/district_hospital/is_name_generated:label">
             <value> Èske ou ta renmen bay kote a non kontak prensipal la: "<output value=" /data/init/generated_name_translation "/>"?</value>
           </text>
@@ -582,7 +588,7 @@ Dat Nesans ISO: <output value=" /data/contact/ephemeral_dob/dob_iso "/></value>
         </translation>
       </itext>
       <instance>
-        <data id="contact:district_hospital:create" version="2026-11-23  8-56" prefix="J1!contact:district_hospital:create!" delimiter="#">
+        <data id="contact:district_hospital:create" version="2026-12-19_17-34" prefix="J1!contact:district_hospital:create!" delimiter="#">
           <inputs>
             <meta>
               <location>
@@ -601,6 +607,7 @@ Dat Nesans ISO: <output value=" /data/contact/ephemeral_dob/dob_iso "/></value>
           <district_hospital>
             <parent>PARENT</parent>
             <type/>
+            <contact_type/>
             <is_name_generated>true</is_name_generated>
             <name/>
             <external_id/>
@@ -837,6 +844,7 @@ Dat Nesans ISO: <output value=" /data/contact/ephemeral_dob/dob_iso "/></value>
       <bind nodeset="/data/contact/meta/created_by_place_uuid" type="string" calculate="../../../inputs/user/facility_id"/>
       <bind nodeset="/data/district_hospital/parent" type="string"/>
       <bind nodeset="/data/district_hospital/type" type="string"/>
+      <bind nodeset="/data/district_hospital/contact_type" type="string"/>
       <bind nodeset="/data/district_hospital/is_name_generated" type="string" required="true()" relevant="not(selected( /data/init/create_new_person ,'none'))"/>
       <bind nodeset="/data/district_hospital/name" type="string" required="true()" calculate="if( ( selected( /data/district_hospital/is_name_generated , 'true') or selected( /data/district_hospital/is_name_generated , 'yes') ),  /data/init/generated_name_translation ,  /data/init/custom_place_name )"/>
       <bind nodeset="/data/district_hospital/external_id" type="string"/>

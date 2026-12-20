@@ -12,11 +12,11 @@
         },
         {
             "locale": "ht",
-            "content": "Stok Fini"
+            "content": "Stock Out"
         },
         {
             "locale": "fr",
-            "content": "Rupture de stock"
+            "content": "Stock Out"
         }
     ]
 }

@@ -1,5 +1,5 @@
 {
-  "title": "Hypertension",
+  "title": "form.adt.hypertension.title",
   "icon": "icon-disease-cardiovascular@2x",
   "context": {
     "person": false,

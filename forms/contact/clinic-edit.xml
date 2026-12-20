@@ -202,7 +202,7 @@
             <value> Depatman <output value=" /data/clinic/contact/contact_name "/> a</value>
           </text>
           <text id="generated_name-1">
-            <value> Rejyon <output value=" /data/clinic/contact/contact_name "/> la</value>
+            <value> Rejyon <output value=" /data/clinic/contact/contact_name "/> a</value>
           </text>
           <text id="generated_name-2">
             <value> Zòn <output value=" /data/clinic/contact/contact_name "/> a</value>
@@ -229,6 +229,9 @@
             <value>PA GEN_ETIKÈT</value>
           </text>
           <text id="/data/clinic/type:label">
+            <value>PA GEN_ETIKÈT</value>
+          </text>
+          <text id="/data/clinic/contact_type:label">
             <value>PA GEN_ETIKÈT</value>
           </text>
           <text id="/data/clinic/contact:label">
@@ -279,7 +282,7 @@
         </translation>
       </itext>
       <instance>
-        <data id="contact:clinic:edit" version="2026-11-23  8-56" prefix="J1!contact:clinic:edit!" delimiter="#">
+        <data id="contact:clinic:edit" version="2026-12-19_17-14" prefix="J1!contact:clinic:edit!" delimiter="#">
           <inputs>
             <meta>
               <location>
@@ -298,6 +301,7 @@
           <clinic>
             <parent/>
             <type/>
+            <contact_type/>
             <contact>
               <name/>
               <contact_name/>
@@ -435,6 +439,7 @@
       <bind nodeset="/data/inputs/user/name" type="string"/>
       <bind nodeset="/data/clinic/parent" type="string" readonly="true()"/>
       <bind nodeset="/data/clinic/type" type="string" readonly="true()"/>
+      <bind nodeset="/data/clinic/contact_type" type="string" readonly="true()"/>
       <bind nodeset="/data/clinic/contact/name" type="string"/>
       <bind nodeset="/data/clinic/contact/contact_name" type="string" calculate="../name"/>
       <bind nodeset="/data/clinic/contact/_id" type="string"/>

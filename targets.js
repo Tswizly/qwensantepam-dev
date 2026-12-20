@@ -1,3 +1,25 @@
+// function provides person ID, date as ID type. Targets count the number of unique ID types, so by adding the date, 
+//   patients cannot be double counted in the same day, allowing for accidental submissions, or re-evaluation without, 
+//   messing up the calculation of how many interactions the nurse has charged for 
+
+function getDailyPersonId(contact, report) {
+  // Resolve the patient/subject ID from the report or contact hierarchy
+  const personId =
+    (report && report.fields && report.fields.patient_id) ||
+    (contact && contact.contact && contact.contact._id) ||
+    (contact && contact._id) ||
+    'unknown_person';
+
+  // Format reported_date (epoch ms or ISO string) as YYYY-MM-DD
+  const rawDate = report && report.reported_date;
+  const dateObj = rawDate ? new Date(rawDate) : new Date();
+  const dayKey = Number.isNaN(dateObj.getTime())
+    ? 'unknown_date'
+    : dateObj.toISOString().slice(0, 10);
+
+  return `${personId}~${dayKey}`;
+}
+
 module.exports = [
   // 1. Assessment & Utilization Volume
   {
@@ -8,6 +30,7 @@ module.exports = [
     goal: -1,
     appliesTo: 'reports',
     appliesToType: ['CHD_Form009_Summary', 'YAA_Form009_Summary', 'ADT_Form014_Summary', 'ELD_Form012_Summary'],
+    idType: getDailyPersonId,
     date: 'reported'
   },
   {
@@ -18,6 +41,7 @@ module.exports = [
     goal: -1,
     appliesTo: 'reports',
     appliesToType: ['CHD_Form009_Summary'],
+    idType: getDailyPersonId,
     date: 'reported'
   },
   {
@@ -28,6 +52,7 @@ module.exports = [
     goal: -1,
     appliesTo: 'reports',
     appliesToType: ['YAA_Form009_Summary'],
+    idType: getDailyPersonId,
     date: 'reported'
   },
   {
@@ -38,6 +63,7 @@ module.exports = [
     goal: -1,
     appliesTo: 'reports',
     appliesToType: ['ADT_Form014_Summary'],
+    idType: getDailyPersonId,
     date: 'reported'
   },
   {
@@ -48,6 +74,7 @@ module.exports = [
     goal: -1,
     appliesTo: 'reports',
     appliesToType: ['ELD_Form012_Summary'],
+    idType: getDailyPersonId,
     date: 'reported'
   },
   {
@@ -59,6 +86,7 @@ module.exports = [
     appliesTo: 'reports',
     appliesToType: ['CHD_Form009_Summary', 'YAA_Form009_Summary', 'ADT_Form014_Summary', 'ELD_Form012_Summary'],
     date: 'reported',
+    idType: getDailyPersonId,
     appliesIf: function(contact, report) {
       return report.fields && report.fields.patient_sex === 'female';
     }
@@ -72,6 +100,7 @@ module.exports = [
     appliesTo: 'reports',
     appliesToType: ['CHD_Form009_Summary', 'YAA_Form009_Summary', 'ADT_Form014_Summary', 'ELD_Form012_Summary'],
     date: 'reported',
+    idType: getDailyPersonId,
     appliesIf: function(contact, report) {
       return report.fields && report.fields.patient_sex === 'male';
     }

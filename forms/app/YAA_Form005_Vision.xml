@@ -86,6 +86,9 @@
           <text id="/data/case_history_group/history_diabetes:label">
             <value>Has the patient been diagnosed with diabetes?</value>
           </text>
+          <text id="/data/screen_visual_acuity:label">
+            <value>Perform visual acuity screening?</value>
+          </text>
           <text id="/data/distance_va_group:label">
             <value>Distance Visual Acuity (3 meters)</value>
           </text>
@@ -249,6 +252,9 @@
           </text>
           <text id="/data/case_history_group/history_diabetes:label">
             <value>Le patient a-t-il reçu un diagnostic de diabète ?</value>
+          </text>
+          <text id="/data/screen_visual_acuity:label">
+            <value>Effectuer le dépistage de l'acuité visuelle ?</value>
           </text>
           <text id="/data/distance_va_group:label">
             <value>Acuité visuelle de loin (3 mètres)</value>
@@ -414,6 +420,9 @@
           <text id="/data/case_history_group/history_diabetes:label">
             <value>Èske yo te dyagnostike pasyan an ak dyabèt?</value>
           </text>
+          <text id="/data/screen_visual_acuity:label">
+            <value>Èske w ap fè tès depistaj akwite vizyèl la?</value>
+          </text>
           <text id="/data/distance_va_group:label">
             <value>Akwite vizyèl a distans (3 mèt)</value>
           </text>
@@ -556,6 +565,7 @@
             <history_diabetes tag="hidden"/>
             <history_diabetes_label/>
           </case_history_group>
+          <screen_visual_acuity/>
           <distance_va_group>
             <distance_va_note tag="hidden"/>
             <va_distance_right tag="hidden"/>
@@ -691,6 +701,8 @@
       <bind nodeset="/data/case_history_group/eye_pain_label" type="string" calculate="jr:choice-name( /data/case_history_group/eye_pain , ' /data/case_history_group/eye_pain ')"/>
       <bind nodeset="/data/case_history_group/history_diabetes" type="string" required="true()"/>
       <bind nodeset="/data/case_history_group/history_diabetes_label" type="string" calculate="jr:choice-name( /data/case_history_group/history_diabetes , ' /data/case_history_group/history_diabetes ')"/>
+      <bind nodeset="/data/screen_visual_acuity" type="string" required="true()"/>
+      <bind nodeset="/data/distance_va_group" relevant=" /data/screen_visual_acuity  = 'yes'"/>
       <bind nodeset="/data/distance_va_group/distance_va_note" readonly="true()" type="string"/>
       <bind nodeset="/data/distance_va_group/va_distance_right" type="string" required="true()"/>
       <bind nodeset="/data/distance_va_group/va_distance_right_label" type="string" calculate="jr:choice-name( /data/distance_va_group/va_distance_right , ' /data/distance_va_group/va_distance_right ')"/>
@@ -708,7 +720,7 @@
       <bind nodeset="/data/external_eye_group/ext_hazy_cornea" type="string" required="true()"/>
       <bind nodeset="/data/external_eye_group/ext_hazy_cornea_label" type="string" calculate="jr:choice-name( /data/external_eye_group/ext_hazy_cornea , ' /data/external_eye_group/ext_hazy_cornea ')"/>
       <bind nodeset="/data/calc_refer_history" type="string" calculate="if( /data/case_history_group/eye_pain  = 'yes' or  /data/case_history_group/history_diabetes  = 'yes', 'true', 'false')"/>
-      <bind nodeset="/data/calc_refer_va" type="string" calculate="if( /data/distance_va_group/va_distance_right  = 'fail' or  /data/distance_va_group/va_distance_left  = 'fail', 'true', 'false')"/>
+      <bind nodeset="/data/calc_refer_va" type="string" calculate="if( /data/screen_visual_acuity  = 'yes' and ( /data/distance_va_group/va_distance_right  = 'fail' or  /data/distance_va_group/va_distance_left  = 'fail'), 'true', 'false')"/>
       <bind nodeset="/data/calc_refer_external" type="string" calculate="if( /data/external_eye_group/ext_crust_pus  = 'yes' or  /data/external_eye_group/ext_excessive_watering  = 'yes' or  /data/external_eye_group/ext_inward_eyelashes  = 'yes' or  /data/external_eye_group/ext_red_conjunctiva  = 'yes' or  /data/external_eye_group/ext_hazy_cornea  = 'yes', 'true', 'false')"/>
       <bind nodeset="/data/calc_vision_referral" type="string" calculate="if( /data/calc_refer_history  = 'true' or  /data/calc_refer_va  = 'true' or  /data/calc_refer_external  = 'true', 'true', 'false')"/>
       <bind nodeset="/data/calc_vision_pass" type="string" calculate="if( /data/calc_vision_referral  = 'false', 'true', 'false')"/>
@@ -787,6 +799,13 @@
         </itemset>
       </select1>
     </group>
+    <select1 ref="/data/screen_visual_acuity">
+      <label ref="jr:itext('/data/screen_visual_acuity:label')"/>
+      <itemset nodeset="instance('yes_no')/root/item">
+        <value ref="name"/>
+        <label ref="jr:itext(itextId)"/>
+      </itemset>
+    </select1>
     <group appearance="field-list" ref="/data/distance_va_group">
       <label ref="jr:itext('/data/distance_va_group:label')"/>
       <input ref="/data/distance_va_group/distance_va_note">

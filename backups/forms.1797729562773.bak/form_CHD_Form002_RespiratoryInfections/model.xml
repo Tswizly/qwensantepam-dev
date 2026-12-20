@@ -1,0 +1,262 @@
+
+  <model xmlns:odk="http://www.opendatakit.org/xforms" odk:xforms-version="1.0.0">
+    <instance>
+        <data xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms" id="CHD_Form002_RespiratoryInfections" version="20261124201316" prefix="J1!CHD_Form002_RespiratoryInfections!" delimiter="#">
+          <inputs>
+            <meta>
+              <location>
+                <lat/>
+                <long/>
+                <error/>
+                <message/>
+              </location>
+            </meta>
+            <source>user</source>
+            <source_id/>
+            <user>
+              <contact_id/>
+              <parent>
+                <_id/>
+              </parent>
+              <facility_id/>
+            </user>
+            <contact>
+              <_id/>
+              <name/>
+              <short_name/>
+              <patient_id/>
+              <date_of_birth>0</date_of_birth>
+              <sex/>
+              <parent>
+                <_id/>
+                <parent>
+                  <contact>
+                    <nurse_name/>
+                    <phone/>
+                  </contact>
+                </parent>
+              </parent>
+            </contact>
+          </inputs>
+          <source tag="hidden"/>
+          <source_id tag="hidden"/>
+          <patient_uuid tag="hidden"/>
+          <patient_id tag="hidden"/>
+          <patient_name tag="hidden"/>
+          <patient_short_name tag="hidden"/>
+          <patient_sex tag="hidden"/>
+          <patient_date_of_birth tag="hidden"/>
+          <patient_age_in_years tag="hidden"/>
+          <patient_age_in_months tag="hidden"/>
+          <patient_age_in_days tag="hidden"/>
+          <patient_age_in_weeks tag="hidden"/>
+          <calc_fast_breathing tag="hidden"/>
+          <is_infant_under_7_days tag="hidden"/>
+          <respiratory_checkup_group>
+            <respiratory_danger_signs tag="hidden"/>
+            <respiratory_danger_signs_label/>
+            <infant_convulsions tag="hidden"/>
+            <infant_convulsions_label/>
+            <infant_feeding tag="hidden"/>
+            <infant_feeding_label/>
+            <infant_movement tag="hidden"/>
+            <infant_movement_label/>
+            <infant_infection_signs tag="hidden"/>
+            <infant_infection_signs_label/>
+            <fever_presence tag="hidden"/>
+            <fever_presence_label/>
+            <child_temperature/>
+            <fever_duration/>
+            <extended_fever_duration tag="hidden"/>
+            <extended_fever_duration_label/>
+            <child_coughing tag="hidden"/>
+            <child_coughing_label/>
+            <cough_duration/>
+            <breathing_rate/>
+            <oxygen_saturation/>
+            <cough_danger_signs tag="hidden"/>
+            <cough_danger_signs_label/>
+            <nebulizer_instructions_note/>
+            <has_nebulizer_equipment tag="hidden"/>
+            <has_nebulizer_equipment_label/>
+            <after_nebulising_breathing tag="hidden"/>
+            <after_nebulising_breathing_label/>
+            <after_nebulising_chest_indrawing tag="hidden"/>
+            <after_nebulising_chest_indrawing_label/>
+            <runny_nose tag="hidden"/>
+            <runny_nose_label/>
+            <poor_appetite tag="hidden"/>
+            <poor_appetite_label/>
+            <sore_throat tag="hidden"/>
+            <sore_throat_label/>
+            <throat_appearance tag="hidden"/>
+            <throat_appearance_label/>
+          </respiratory_checkup_group>
+          <nebulizer_administered tag="hidden"/>
+          <calc_severe_pneumonia tag="hidden"/>
+          <calc_psbi tag="hidden"/>
+          <calc_infant_pneumonia tag="hidden"/>
+          <calc_local_infection tag="hidden"/>
+          <calc_pneumonia tag="hidden"/>
+          <calc_tonsillitis tag="hidden"/>
+          <calc_flu_like_syndrome tag="hidden"/>
+          <calc_cough_or_cold tag="hidden"/>
+          <results_group tag="hidden">
+            <res_severe_pneumonia/>
+            <res_severe_pneumonia_action/>
+            <res_psbi/>
+            <res_psbi_action/>
+            <res_local_infection/>
+            <res_local_infection_action/>
+            <res_pneumonia/>
+            <res_pneumonia_action/>
+            <res_cough_or_cold/>
+            <res_cough_or_cold_action/>
+            <res_tonsillitis/>
+            <res_tonsillitis_action/>
+            <res_flu_like_syndrome/>
+            <res_flu_like_syndrome_action/>
+          </results_group>
+          <null_results_group tag="hidden">
+            <null_results_note/>
+          </null_results_group>
+          <data tag="hidden">
+            <_respiratory_danger_signs/>
+            <_infant_convulsions/>
+            <_infant_feeding/>
+            <_infant_movement/>
+            <_infant_infection_signs/>
+            <_fever_presence/>
+            <_child_temperature/>
+            <_fever_duration/>
+            <_extended_fever_duration/>
+            <_child_coughing/>
+            <_cough_duration/>
+            <_breathing_rate/>
+            <_oxygen_saturation/>
+            <_cough_danger_signs/>
+            <_after_nebulising_breathing/>
+            <_nebulizer_used/>
+            <_after_nebulising_chest_indrawing/>
+            <_runny_nose/>
+            <_poor_appetite/>
+            <_sore_throat/>
+            <_throat_appearance/>
+            <_result_severe_pneumonia/>
+            <_result_psbi/>
+            <_result_local_infection/>
+            <_result_pneumonia/>
+            <_result_tonsillitis/>
+            <_result_cough_or_cold/>
+            <_result_flu_like_syndrome/>
+            <_fast_breathing/>
+          </data>
+          <meta tag="hidden">
+            <instanceID/>
+          </meta>
+        </data>
+      </instance>
+    <instance id="contact-summary"/>
+    <instance id="user-contact-summary"/>
+    <instance id="yes_no">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>yes_no-0</itextId>
+            <name>yes</name>
+          </item>
+          <item>
+            <itextId>yes_no-1</itextId>
+            <name>no</name>
+          </item>
+        </root>
+      </instance>
+    <instance id="respiratory_danger_signs">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>respiratory_danger_signs-0</itextId>
+            <name>feeding_difficulty</name>
+          </item>
+          <item>
+            <itextId>respiratory_danger_signs-1</itextId>
+            <name>convulsions</name>
+          </item>
+          <item>
+            <itextId>respiratory_danger_signs-2</itextId>
+            <name>lethargy_unconscious</name>
+          </item>
+        </root>
+      </instance>
+    <instance id="cough_danger_signs">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>cough_danger_signs-0</itextId>
+            <name>chest_indrawing</name>
+          </item>
+          <item>
+            <itextId>cough_danger_signs-1</itextId>
+            <name>stridor</name>
+          </item>
+          <item>
+            <itextId>cough_danger_signs-2</itextId>
+            <name>wheezing</name>
+          </item>
+          <item>
+            <itextId>cough_danger_signs-3</itextId>
+            <name>nasal_flaring</name>
+          </item>
+          <item>
+            <itextId>cough_danger_signs-4</itextId>
+            <name>fast_breathing</name>
+          </item>
+        </root>
+      </instance>
+    <instance id="infant_feeding">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>infant_feeding-0</itextId>
+            <name>normal</name>
+          </item>
+          <item>
+            <itextId>infant_feeding-1</itextId>
+            <name>not_feeding_well</name>
+          </item>
+          <item>
+            <itextId>infant_feeding-2</itextId>
+            <name>not_able_to_feed</name>
+          </item>
+        </root>
+      </instance>
+    <instance id="infant_movement">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>infant_movement-0</itextId>
+            <name>normal</name>
+          </item>
+          <item>
+            <itextId>infant_movement-1</itextId>
+            <name>only_stimulated</name>
+          </item>
+          <item>
+            <itextId>infant_movement-2</itextId>
+            <name>no_movement</name>
+          </item>
+        </root>
+      </instance>
+    <instance id="infant_infection_signs">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>infant_infection_signs-0</itextId>
+            <name>umbilicus_red_pus</name>
+          </item>
+          <item>
+            <itextId>infant_infection_signs-1</itextId>
+            <name>skin_pustules</name>
+          </item>
+          <item>
+            <itextId>infant_infection_signs-2</itextId>
+            <name>none</name>
+          </item>
+        </root>
+      </instance>
+  </model>
+

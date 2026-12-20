@@ -1655,6 +1655,12 @@ OR
           <text id="/data/referrals/referral_location_other:label">
             <value>If other, which location?</value>
           </text>
+          <text id="/data/prescription_summary/fields:label">
+            <value>Stock uses</value>
+          </text>
+          <text id="/data/prescription_summary/fields/stock_out:label">
+            <value>Stock &lt;i class="fa fa-cubes"&gt;&lt;/i&gt;</value>
+          </text>
         </translation>
         <translation lang="fr">
           <text id="drug_confirmation-0">
@@ -3229,6 +3235,12 @@ OU
           </text>
           <text id="/data/referrals/referral_location_other:label">
             <value>Si autre, quel lieu ?</value>
+          </text>
+          <text id="/data/prescription_summary/fields:label">
+            <value>Utilisations des stocks</value>
+          </text>
+          <text id="/data/prescription_summary/fields/stock_out:label">
+            <value>Stock &lt;i class="fa fa-cubes"&gt;&lt;/i&gt;</value>
           </text>
           <text id="/data/inputs:label">
             <value>-</value>
@@ -5047,6 +5059,12 @@ OSWA
           <text id="/data/referrals/referral_location_other:label">
             <value>Si se yon lòt kote, ki kote?</value>
           </text>
+          <text id="/data/prescription_summary/fields:label">
+            <value>Itilizasyon stòk</value>
+          </text>
+          <text id="/data/prescription_summary/fields/stock_out:label">
+            <value>Stok &lt;i class="fa fa-cubes"&gt;&lt;/i&gt;</value>
+          </text>
           <text id="/data/inputs:label">
             <value>-</value>
           </text>
@@ -5431,7 +5449,7 @@ OSWA
         </translation>
       </itext>
       <instance>
-        <data id="ELD_Form012_Summary" version="20261124213732" prefix="J1!ELD_Form012_Summary!" delimiter="#">
+        <data id="ELD_Form012_Summary" version="20261219161945" prefix="J1!ELD_Form012_Summary!" delimiter="#">
           <inputs>
             <meta>
               <location>
@@ -6081,47 +6099,47 @@ OSWA
           <total_mioflex tag="hidden"/>
           <clinic_id tag="hidden"/>
           <prescription_summary db-doc="true">
-            <stock_monitoring_reported_date tag="hidden"/>
-            <place_id tag="hidden"/>
-            <type tag="hidden"/>
-            <created_from db-doc-ref="/data" tag="hidden"/>
-            <created_from_name tag="hidden"/>
-            <content_type tag="hidden"/>
-            <form tag="hidden"/>
+            <stock_monitoring_reported_date/>
+            <place_id/>
+            <type/>
+            <created_from db-doc-ref="/data"/>
+            <created_from_name/>
+            <content_type/>
+            <form/>
             <contact>
-              <_id tag="hidden"/>
+              <_id/>
             </contact>
             <fields>
-              <Medicine_out/>
-              <iv_line_used_in_ELD_Form012_Summary tag="hidden"/>
-              <litacid_gel_used_in_ELD_Form012_Summary tag="hidden"/>
-              <omeprazole_injectable_used_in_ELD_Form012_Summary tag="hidden"/>
-              <buscopan_injectable_used_in_ELD_Form012_Summary tag="hidden"/>
-              <benzathine_penicillin_injectable_used_in_ELD_Form012_Summary tag="hidden"/>
-              <dexamethasone_injectable_used_in_ELD_Form012_Summary tag="hidden"/>
-              <triple_antibiotic_ointment_used_in_ELD_Form012_Summary tag="hidden"/>
-              <benzyl_benzoate_25_used_in_ELD_Form012_Summary tag="hidden"/>
-              <calamine_lotion_used_in_ELD_Form012_Summary tag="hidden"/>
-              <antifungal_cream_used_in_ELD_Form012_Summary tag="hidden"/>
-              <nifedipine_20mg_used_in_ELD_Form012_Summary tag="hidden"/>
-              <paracetamol_500mg_used_in_ELD_Form012_Summary tag="hidden"/>
-              <amoxycillin_500mg_used_in_ELD_Form012_Summary tag="hidden"/>
-              <nifedipine_10mg_used_in_ELD_Form012_Summary tag="hidden"/>
-              <hctz_25mg_used_in_ELD_Form012_Summary tag="hidden"/>
-              <enalapril_10mg_used_in_ELD_Form012_Summary tag="hidden"/>
-              <metformin_500mg_used_in_ELD_Form012_Summary tag="hidden"/>
-              <omeprazole_20mg_used_in_ELD_Form012_Summary tag="hidden"/>
-              <metronidazole_500mg_used_in_ELD_Form012_Summary tag="hidden"/>
-              <tinidazole_500mg_used_in_ELD_Form012_Summary tag="hidden"/>
-              <ors_used_in_ELD_Form012_Summary tag="hidden"/>
-              <salbutamol_4mg_used_in_ELD_Form012_Summary tag="hidden"/>
-              <chloroquine_150mg_used_in_ELD_Form012_Summary tag="hidden"/>
-              <ciprofloxacin_500mg_used_in_ELD_Form012_Summary tag="hidden"/>
-              <doxycycline_100mg_used_in_ELD_Form012_Summary tag="hidden"/>
-              <cloxacillin_500mg_used_in_ELD_Form012_Summary tag="hidden"/>
-              <griseofulvin_125mg_used_in_ELD_Form012_Summary tag="hidden"/>
-              <iron_folic_acid_used_in_ELD_Form012_Summary tag="hidden"/>
-              <mioflex_used_in_ELD_Form012_Summary tag="hidden"/>
+              <stock_out/>
+              <litacid_gel_used_in_ELD_Form012_Summary/>
+              <calamine_lotion_used_in_ELD_Form012_Summary/>
+              <buscopan_inj_20mg_used_in_ELD_Form012_Summary/>
+              <cloxacillin_tab_500mg_used_in_ELD_Form012_Summary/>
+              <benzathine_penicillin_inj_2_4mu_used_in_ELD_Form012_Summary/>
+              <nifedipine_tab_20mg_used_in_ELD_Form012_Summary/>
+              <enalapril_tab_10mg_used_in_ELD_Form012_Summary/>
+              <ors_sachet_used_in_ELD_Form012_Summary/>
+              <metronidazole_tab_500mg_used_in_ELD_Form012_Summary/>
+              <omeprazole_tab_20mg_used_in_ELD_Form012_Summary/>
+              <nifedipine_tab_10mg_used_in_ELD_Form012_Summary/>
+              <mioflex_forte_tab_used_in_ELD_Form012_Summary/>
+              <tinidazole_tab_500mg_used_in_ELD_Form012_Summary/>
+              <dexamethasone_inj_8mg_used_in_ELD_Form012_Summary/>
+              <chloroquine_tab_150mg_used_in_ELD_Form012_Summary/>
+              <benzyl_benzoate_lotion_25pct_used_in_ELD_Form012_Summary/>
+              <doxycycline_tab_100mg_used_in_ELD_Form012_Summary/>
+              <hctz_tab_25mg_used_in_ELD_Form012_Summary/>
+              <omeprazole_inj_40mg_used_in_ELD_Form012_Summary/>
+              <paracetamol_tab_500mg_used_in_ELD_Form012_Summary/>
+              <ciprofloxacin_tab_500mg_used_in_ELD_Form012_Summary/>
+              <griseofulvin_tab_125mg_used_in_ELD_Form012_Summary/>
+              <amoxicillin_tab_500mg_used_in_ELD_Form012_Summary/>
+              <triple_antibiotic_oint_used_in_ELD_Form012_Summary/>
+              <metformin_tab_500mg_used_in_ELD_Form012_Summary/>
+              <ketoconazole_cream_used_in_ELD_Form012_Summary/>
+              <iron_folic_acid_tab_used_in_ELD_Form012_Summary/>
+              <salbutamol_tab_4mg_used_in_ELD_Form012_Summary/>
+              <iv_line_used_in_ELD_Form012_Summary/>
             </fields>
           </prescription_summary>
           <meta tag="hidden">
@@ -6776,36 +6794,36 @@ OSWA
       <bind nodeset="/data/prescription_summary/content_type" type="string" calculate="&quot;xml&quot;"/>
       <bind nodeset="/data/prescription_summary/form" type="string" calculate="&quot;prescription_summary&quot;"/>
       <bind nodeset="/data/prescription_summary/contact/_id" type="string" calculate=" /data/clinic_id "/>
-      <bind nodeset="/data/prescription_summary/fields/Medicine_out" readonly="true()" type="string"/>
-      <bind nodeset="/data/prescription_summary/fields/iv_line_used_in_ELD_Form012_Summary" type="string" calculate=" /data/total_iv_line "/>
+      <bind nodeset="/data/prescription_summary/fields/stock_out" readonly="true()" type="string"/>
       <bind nodeset="/data/prescription_summary/fields/litacid_gel_used_in_ELD_Form012_Summary" type="string" calculate=" /data/total_litacid_gel "/>
-      <bind nodeset="/data/prescription_summary/fields/omeprazole_injectable_used_in_ELD_Form012_Summary" type="string" calculate=" /data/total_omeprazole_40mg "/>
-      <bind nodeset="/data/prescription_summary/fields/buscopan_injectable_used_in_ELD_Form012_Summary" type="string" calculate=" /data/total_buscopan_20mg "/>
-      <bind nodeset="/data/prescription_summary/fields/benzathine_penicillin_injectable_used_in_ELD_Form012_Summary" type="string" calculate=" /data/total_benzathine_penicillin "/>
-      <bind nodeset="/data/prescription_summary/fields/dexamethasone_injectable_used_in_ELD_Form012_Summary" type="string" calculate=" /data/total_dexamethasone_8mg "/>
-      <bind nodeset="/data/prescription_summary/fields/triple_antibiotic_ointment_used_in_ELD_Form012_Summary" type="string" calculate=" /data/total_triple_antibiotic "/>
-      <bind nodeset="/data/prescription_summary/fields/benzyl_benzoate_25_used_in_ELD_Form012_Summary" type="string" calculate=" /data/total_benzyl_benzoate_25 "/>
       <bind nodeset="/data/prescription_summary/fields/calamine_lotion_used_in_ELD_Form012_Summary" type="string" calculate=" /data/total_calamine_lotion "/>
-      <bind nodeset="/data/prescription_summary/fields/antifungal_cream_used_in_ELD_Form012_Summary" type="string" calculate=" /data/total_antifungal_cream "/>
-      <bind nodeset="/data/prescription_summary/fields/nifedipine_20mg_used_in_ELD_Form012_Summary" type="string" calculate=" /data/total_nifedipine_20mg "/>
-      <bind nodeset="/data/prescription_summary/fields/paracetamol_500mg_used_in_ELD_Form012_Summary" type="string" calculate=" /data/total_paracetamol_500mg "/>
-      <bind nodeset="/data/prescription_summary/fields/amoxycillin_500mg_used_in_ELD_Form012_Summary" type="string" calculate=" /data/total_amoxycillin_500mg "/>
-      <bind nodeset="/data/prescription_summary/fields/nifedipine_10mg_used_in_ELD_Form012_Summary" type="string" calculate=" /data/total_nifedipine_10mg "/>
-      <bind nodeset="/data/prescription_summary/fields/hctz_25mg_used_in_ELD_Form012_Summary" type="string" calculate=" /data/total_hctz_25mg "/>
-      <bind nodeset="/data/prescription_summary/fields/enalapril_10mg_used_in_ELD_Form012_Summary" type="string" calculate=" /data/total_enalapril_10mg "/>
-      <bind nodeset="/data/prescription_summary/fields/metformin_500mg_used_in_ELD_Form012_Summary" type="string" calculate=" /data/total_metformin_500mg "/>
-      <bind nodeset="/data/prescription_summary/fields/omeprazole_20mg_used_in_ELD_Form012_Summary" type="string" calculate=" /data/total_omeprazole_20mg "/>
-      <bind nodeset="/data/prescription_summary/fields/metronidazole_500mg_used_in_ELD_Form012_Summary" type="string" calculate=" /data/total_metronidazole_500mg "/>
-      <bind nodeset="/data/prescription_summary/fields/tinidazole_500mg_used_in_ELD_Form012_Summary" type="string" calculate=" /data/total_tinidazole_500mg "/>
-      <bind nodeset="/data/prescription_summary/fields/ors_used_in_ELD_Form012_Summary" type="string" calculate=" /data/total_ors "/>
-      <bind nodeset="/data/prescription_summary/fields/salbutamol_4mg_used_in_ELD_Form012_Summary" type="string" calculate=" /data/total_salbutamol_4mg "/>
-      <bind nodeset="/data/prescription_summary/fields/chloroquine_150mg_used_in_ELD_Form012_Summary" type="string" calculate=" /data/total_chloroquine_150mg "/>
-      <bind nodeset="/data/prescription_summary/fields/ciprofloxacin_500mg_used_in_ELD_Form012_Summary" type="string" calculate=" /data/total_ciprofloxacin_500mg "/>
-      <bind nodeset="/data/prescription_summary/fields/doxycycline_100mg_used_in_ELD_Form012_Summary" type="string" calculate=" /data/total_doxycycline_100mg "/>
-      <bind nodeset="/data/prescription_summary/fields/cloxacillin_500mg_used_in_ELD_Form012_Summary" type="string" calculate=" /data/total_cloxacillin_500mg "/>
-      <bind nodeset="/data/prescription_summary/fields/griseofulvin_125mg_used_in_ELD_Form012_Summary" type="string" calculate=" /data/total_griseofulvin_125mg "/>
-      <bind nodeset="/data/prescription_summary/fields/iron_folic_acid_used_in_ELD_Form012_Summary" type="string" calculate=" /data/total_iron_folic_acid "/>
-      <bind nodeset="/data/prescription_summary/fields/mioflex_used_in_ELD_Form012_Summary" type="string" calculate=" /data/total_mioflex "/>
+      <bind nodeset="/data/prescription_summary/fields/buscopan_inj_20mg_used_in_ELD_Form012_Summary" type="string" calculate=" /data/total_buscopan_20mg "/>
+      <bind nodeset="/data/prescription_summary/fields/cloxacillin_tab_500mg_used_in_ELD_Form012_Summary" type="string" calculate=" /data/total_cloxacillin_500mg "/>
+      <bind nodeset="/data/prescription_summary/fields/benzathine_penicillin_inj_2_4mu_used_in_ELD_Form012_Summary" type="string" calculate=" /data/total_benzathine_penicillin "/>
+      <bind nodeset="/data/prescription_summary/fields/nifedipine_tab_20mg_used_in_ELD_Form012_Summary" type="string" calculate=" /data/total_nifedipine_20mg "/>
+      <bind nodeset="/data/prescription_summary/fields/enalapril_tab_10mg_used_in_ELD_Form012_Summary" type="string" calculate=" /data/total_enalapril_10mg "/>
+      <bind nodeset="/data/prescription_summary/fields/ors_sachet_used_in_ELD_Form012_Summary" type="string" calculate=" /data/total_ors "/>
+      <bind nodeset="/data/prescription_summary/fields/metronidazole_tab_500mg_used_in_ELD_Form012_Summary" type="string" calculate=" /data/total_metronidazole_500mg "/>
+      <bind nodeset="/data/prescription_summary/fields/omeprazole_tab_20mg_used_in_ELD_Form012_Summary" type="string" calculate=" /data/total_omeprazole_20mg "/>
+      <bind nodeset="/data/prescription_summary/fields/nifedipine_tab_10mg_used_in_ELD_Form012_Summary" type="string" calculate=" /data/total_nifedipine_10mg "/>
+      <bind nodeset="/data/prescription_summary/fields/mioflex_forte_tab_used_in_ELD_Form012_Summary" type="string" calculate=" /data/total_mioflex "/>
+      <bind nodeset="/data/prescription_summary/fields/tinidazole_tab_500mg_used_in_ELD_Form012_Summary" type="string" calculate=" /data/total_tinidazole_500mg "/>
+      <bind nodeset="/data/prescription_summary/fields/dexamethasone_inj_8mg_used_in_ELD_Form012_Summary" type="string" calculate=" /data/total_dexamethasone_8mg "/>
+      <bind nodeset="/data/prescription_summary/fields/chloroquine_tab_150mg_used_in_ELD_Form012_Summary" type="string" calculate=" /data/total_chloroquine_150mg "/>
+      <bind nodeset="/data/prescription_summary/fields/benzyl_benzoate_lotion_25pct_used_in_ELD_Form012_Summary" type="string" calculate=" /data/total_benzyl_benzoate_25 "/>
+      <bind nodeset="/data/prescription_summary/fields/doxycycline_tab_100mg_used_in_ELD_Form012_Summary" type="string" calculate=" /data/total_doxycycline_100mg "/>
+      <bind nodeset="/data/prescription_summary/fields/hctz_tab_25mg_used_in_ELD_Form012_Summary" type="string" calculate=" /data/total_hctz_25mg "/>
+      <bind nodeset="/data/prescription_summary/fields/omeprazole_inj_40mg_used_in_ELD_Form012_Summary" type="string" calculate=" /data/total_omeprazole_40mg "/>
+      <bind nodeset="/data/prescription_summary/fields/paracetamol_tab_500mg_used_in_ELD_Form012_Summary" type="string" calculate=" /data/total_paracetamol_500mg "/>
+      <bind nodeset="/data/prescription_summary/fields/ciprofloxacin_tab_500mg_used_in_ELD_Form012_Summary" type="string" calculate=" /data/total_ciprofloxacin_500mg "/>
+      <bind nodeset="/data/prescription_summary/fields/griseofulvin_tab_125mg_used_in_ELD_Form012_Summary" type="string" calculate=" /data/total_griseofulvin_125mg "/>
+      <bind nodeset="/data/prescription_summary/fields/amoxicillin_tab_500mg_used_in_ELD_Form012_Summary" type="string" calculate=" /data/total_amoxycillin_500mg "/>
+      <bind nodeset="/data/prescription_summary/fields/triple_antibiotic_oint_used_in_ELD_Form012_Summary" type="string" calculate=" /data/total_triple_antibiotic "/>
+      <bind nodeset="/data/prescription_summary/fields/metformin_tab_500mg_used_in_ELD_Form012_Summary" type="string" calculate=" /data/total_metformin_500mg "/>
+      <bind nodeset="/data/prescription_summary/fields/ketoconazole_cream_used_in_ELD_Form012_Summary" type="string" calculate=" /data/total_antifungal_cream "/>
+      <bind nodeset="/data/prescription_summary/fields/iron_folic_acid_tab_used_in_ELD_Form012_Summary" type="string" calculate=" /data/total_iron_folic_acid "/>
+      <bind nodeset="/data/prescription_summary/fields/salbutamol_tab_4mg_used_in_ELD_Form012_Summary" type="string" calculate=" /data/total_salbutamol_4mg "/>
+      <bind nodeset="/data/prescription_summary/fields/iv_line_used_in_ELD_Form012_Summary" type="string" calculate=" /data/total_iv_line "/>
       <bind nodeset="/data/meta/instanceID" type="string" readonly="true()" jr:preload="uid"/>
     </model>
   </h:head>
@@ -8104,7 +8122,10 @@ OSWA
     <group appearance="field-list summary" ref="/data/prescription_summary">
       <group ref="/data/prescription_summary/contact"/>
       <group ref="/data/prescription_summary/fields">
-        <input ref="/data/prescription_summary/fields/Medicine_out" appearance="hidden"/>
+        <label ref="jr:itext('/data/prescription_summary/fields:label')"/>
+        <input ref="/data/prescription_summary/fields/stock_out" appearance="hidden">
+          <label ref="jr:itext('/data/prescription_summary/fields/stock_out:label')"/>
+        </input>
       </group>
     </group>
   </h:body>

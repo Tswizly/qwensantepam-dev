@@ -1,0 +1,124 @@
+
+  <model xmlns:odk="http://www.opendatakit.org/xforms" odk:xforms-version="1.0.0">
+    <instance>
+        <data xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms" id="CHD_Form008_Malnutrition_Anemia" version="20261124201320" prefix="J1!CHD_Form008_Malnutrition_Anemia!" delimiter="#">
+          <inputs>
+            <meta>
+              <location>
+                <lat/>
+                <long/>
+                <error/>
+                <message/>
+              </location>
+            </meta>
+            <source>user</source>
+            <source_id/>
+            <user>
+              <contact_id/>
+              <parent>
+                <_id/>
+              </parent>
+              <facility_id/>
+            </user>
+            <contact>
+              <_id/>
+              <name/>
+              <short_name/>
+              <patient_id/>
+              <date_of_birth>0</date_of_birth>
+              <sex/>
+              <parent>
+                <_id/>
+                <parent>
+                  <contact>
+                    <nurse_name/>
+                    <phone/>
+                  </contact>
+                </parent>
+              </parent>
+            </contact>
+          </inputs>
+          <source tag="hidden"/>
+          <source_id tag="hidden"/>
+          <patient_uuid tag="hidden"/>
+          <patient_id tag="hidden"/>
+          <patient_name tag="hidden"/>
+          <patient_short_name tag="hidden"/>
+          <patient_sex tag="hidden"/>
+          <patient_date_of_birth tag="hidden"/>
+          <patient_age_in_years tag="hidden"/>
+          <patient_age_in_months tag="hidden"/>
+          <patient_age_in_days tag="hidden"/>
+          <patient_age_in_weeks tag="hidden"/>
+          <malnutrition_anemia_checkup_group>
+            <anemia_symptoms tag="hidden"/>
+            <anemia_symptoms_label/>
+            <muac_result tag="hidden"/>
+            <muac_result_label/>
+          </malnutrition_anemia_checkup_group>
+          <calc_severe_malnutrition_anemia tag="hidden"/>
+          <calc_severe_anemia tag="hidden"/>
+          <calc_moderate_anemia tag="hidden"/>
+          <results_group tag="hidden">
+            <res_severe_malnutrition_anemia/>
+            <res_severe_malnutrition_anemia_action/>
+            <res_severe_anemia/>
+            <res_severe_anemia_action/>
+            <res_moderate_anemia/>
+            <res_moderate_anemia_action/>
+          </results_group>
+          <null_results_group tag="hidden">
+            <res_null_results/>
+          </null_results_group>
+          <data tag="hidden">
+            <_anemia_symptoms/>
+            <_muac_result/>
+            <_result_severe_malnutrition_anemia/>
+            <_result_severe_anemia/>
+            <_result_moderate_anemia/>
+          </data>
+          <meta tag="hidden">
+            <instanceID/>
+          </meta>
+        </data>
+      </instance>
+    <instance id="contact-summary"/>
+    <instance id="user-contact-summary"/>
+    <instance id="anemia_symptoms">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>anemia_symptoms-0</itextId>
+            <name>lethargy</name>
+          </item>
+          <item>
+            <itextId>anemia_symptoms-1</itextId>
+            <name>oedema</name>
+          </item>
+          <item>
+            <itextId>anemia_symptoms-2</itextId>
+            <name>respiratory_distress</name>
+          </item>
+          <item>
+            <itextId>anemia_symptoms-3</itextId>
+            <name>pale_complexion</name>
+          </item>
+          <item>
+            <itextId>anemia_symptoms-4</itextId>
+            <name>sclera_abnormal</name>
+          </item>
+        </root>
+      </instance>
+    <instance id="muac_result">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>muac_result-0</itextId>
+            <name>muac_yellow_red</name>
+          </item>
+          <item>
+            <itextId>muac_result-1</itextId>
+            <name>muac_green</name>
+          </item>
+        </root>
+      </instance>
+  </model>
+

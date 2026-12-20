@@ -1,1425 +1,1797 @@
 {
-  "useItemCategory": true,
-  "categories": {
-    "stock": {
-      "name": "stock",
-      "label": {
-        "en": "Stock",
-        "fr": "Stock",
-        "ht": "Stok"
-      },
-      "description": {
-        "en": "Stock",
-        "fr": "Stock",
-        "ht": "Stok"
-      }
-    }
-  },
-  "features": {
-    "stock_count": {
-      "form_name": "stock_count",
-      "contact_types": [
-        {
-          "contact_type": "person",
-          "role": "nurse",
-          "place_type": "clinic"
-        },
-        {
-          "contact_type": "person",
-          "role": "nurse_supervisor",
-          "place_type": "health_center"
+    "useItemCategory": true,
+    "categories": {
+        "stock": {
+            "name": "stock",
+            "label": {
+                "en": "Stock",
+                "fr": "Stock",
+                "ht": "Stok"
+            },
+            "description": {
+                "en": "Stock",
+                "fr": "Stock",
+                "ht": "Stok"
+            }
         }
-      ],
-      "type": "action",
-      "title": {
-        "en": "Stock Count",
-        "fr": "Comptage des stocks",
-        "ht": "Konte Stok"
-      }
     },
-    "stock_supply": {
-      "form_name": "stock_supply",
-      "title": {
-        "en": "Stock Supply",
-        "fr": "Approvisionnement des stocks",
-        "ht": "Pwovizyon Stok"
-      },
-      "confirm_supply": {
-        "form_name": "stock_recieved",
-        "title": {
-          "en": "Stock Received",
-          "fr": "Stock Reçu",
-          "ht": "Stok Resevwa"
+    "features": {
+        "stock_count": {
+            "form_name": "stock_count",
+            "contact_types": [
+                {
+                    "contact_type": "person",
+                    "role": "nurse",
+                    "place_type": "clinic"
+                },
+                {
+                    "contact_type": "person",
+                    "role": "nurse_supervisor",
+                    "place_type": "health_center"
+                }
+            ],
+            "type": "action",
+            "title": {
+                "en": "Stock Count",
+                "fr": "Comptage des stocks",
+                "ht": "Konte Stok"
+            }
         },
-        "active": true
-      },
-      "discrepancy": {
-        "form_name": "stock_discrepancy_resolution",
-        "title": {
-          "en": "Stock Discrepancy Resolution",
-          "fr": "Résolution des écarts de stock",
-          "ht": "Rezolisyon Diferans Stok"
+        "stock_supply": {
+            "form_name": "stock_supply",
+            "title": {
+                "en": "Stock Supply",
+                "ht": "Stock Supply",
+                "fr": "Stock Supply"
+            },
+            "confirm_supply": {
+                "form_name": "stock_received",
+                "title": {
+                    "en": "Stock Received",
+                    "ht": "Stock Received",
+                    "fr": "Stock Received"
+                },
+                "active": true
+            },
+            "discrepancy": {
+                "form_name": "stock_discrepancy_resolution",
+                "title": {
+                    "en": "Stock Discrepancy Resolution",
+                    "ht": "Stock Discrepancy Resolution",
+                    "fr": "Stock Discrepancy Resolution"
+                }
+            }
+        },
+        "stock_out": {
+            "form_name": "stock_out",
+            "formular": "item_danger_qty",
+            "title": {
+                "en": "Stock Out",
+                "ht": "Stock Out",
+                "fr": "Stock Out"
+            }
+        },
+        "stock_order": {
+            "actors": [],
+            "form_name": "stock_order",
+            "title": {
+                "en": "Stock Order",
+                "ht": "Stock Order",
+                "fr": "Stock Order"
+            },
+            "stock_supply": {
+                "form_name": "stock_order_supply",
+                "title": {
+                    "en": "Stock Order Supply",
+                    "ht": "Stock Order Supply",
+                    "fr": "Stock Order Supply"
+                }
+            }
         }
-      }
     },
-    "stock_out": {
-      "form_name": "stock_out",
-      "formular": "item_danger_qty",
-      "title": {
-        "en": "Stock Out",
-        "fr": "Rupture de stock",
-        "ht": "Stok Fini"
-      }
-    },
-    "stock_return": {
-      "form_name": "stock_return",
-      "title": {
-        "en": "Stock Return",
-        "fr": "Retour de stock",
-        "ht": "Retounen Stok"
-      },
-      "confirmation": {
-        "form_name": "stock_returned",
-        "title": {
-          "en": "Stock Retourné",
-          "fr": "Stock Retourné",
-          "ht": "Stok Retounen"
+    "levels": {
+        "1": {
+            "contact_type": "person",
+            "role": "nurse",
+            "place_type": "clinic"
+        },
+        "2": {
+            "contact_type": "person",
+            "role": "nurse_supervisor",
+            "place_type": "health_center"
         }
-      }
     },
-    "stock_order": {
-      "actors": [],
-      "form_name": "stock_order",
-      "title": {
-        "en": "Stock Order",
-        "fr": "Commande de stock",
-        "ht": "Kòmand Stok"
-      },
-      "stock_supply": {
-        "form_name": "stock_order_supply",
-        "title": {
-          "en": "Stock Order Supply",
-          "fr": "Approvisionnement de commande de stock",
-          "ht": "Pwovizyon Kòmand Stok"
+    "languages": [
+        "en",
+        "ht",
+        "fr"
+    ],
+    "defaultLanguage": "en",
+    "forms": {
+        "CHD_Form009_Summary": {
+            "items": {
+                "albendazole_tab_400mg": {
+                    "deduction_type": "formula",
+                    "formular": "${albendazole_tab_400mg_used_in_CHD_Form009_Summary}"
+                },
+                "amoxicillin_susp_125mg_5ml": {
+                    "deduction_type": "formula",
+                    "formular": "${amoxicillin_susp_125mg_5ml_used_in_CHD_Form009_Summary}"
+                },
+                "amoxicillin_susp_250mg_5ml": {
+                    "deduction_type": "formula",
+                    "formular": "${amoxicillin_susp_250mg_5ml_used_in_CHD_Form009_Summary}"
+                },
+                "benzyl_benzoate_lotion_25pct": {
+                    "deduction_type": "formula",
+                    "formular": "${benzyl_benzoate_lotion_25pct_used_in_CHD_Form009_Summary}"
+                },
+                "calamine_lotion": {
+                    "deduction_type": "formula",
+                    "formular": "${calamine_lotion_used_in_CHD_Form009_Summary}"
+                },
+                "ciprofloxacin_susp_250mg_5ml": {
+                    "deduction_type": "formula",
+                    "formular": "${ciprofloxacin_susp_250mg_5ml_used_in_CHD_Form009_Summary}"
+                },
+                "cloxacillin_susp_250mg_5ml": {
+                    "deduction_type": "formula",
+                    "formular": "${cloxacillin_susp_250mg_5ml_used_in_CHD_Form009_Summary}"
+                },
+                "griseofulvin_tab_125mg": {
+                    "deduction_type": "formula",
+                    "formular": "${griseofulvin_tab_125mg_used_in_CHD_Form009_Summary}"
+                },
+                "iron_folic_acid_tab": {
+                    "deduction_type": "formula",
+                    "formular": "${iron_folic_acid_tab_used_in_CHD_Form009_Summary}"
+                },
+                "ketoconazole_cream": {
+                    "deduction_type": "formula",
+                    "formular": "${ketoconazole_cream_used_in_CHD_Form009_Summary}"
+                },
+                "litacid_gel": {
+                    "deduction_type": "formula",
+                    "formular": "${litacid_gel_used_in_CHD_Form009_Summary}"
+                },
+                "ors_sachet": {
+                    "deduction_type": "formula",
+                    "formular": "${ors_sachet_used_in_CHD_Form009_Summary}"
+                },
+                "paracetamol_syrup_120mg_5ml": {
+                    "deduction_type": "formula",
+                    "formular": "${paracetamol_syrup_120mg_5ml_used_in_CHD_Form009_Summary}"
+                },
+                "salbutamol_syrup_2mg_5ml": {
+                    "deduction_type": "formula",
+                    "formular": "${salbutamol_syrup_2mg_5ml_used_in_CHD_Form009_Summary}"
+                },
+                "triple_antibiotic_oint": {
+                    "deduction_type": "formula",
+                    "formular": "${triple_antibiotic_oint_used_in_CHD_Form009_Summary}"
+                },
+                "vitamin_a_cap": {
+                    "deduction_type": "formula",
+                    "formular": "${vitamin_a_cap_used_in_CHD_Form009_Summary}"
+                },
+                "zinc_tab_20mg": {
+                    "deduction_type": "formula",
+                    "formular": "${zinc_tab_20mg_used_in_CHD_Form009_Summary}"
+                }
+            },
+            "name": "CHD_Form009_Summary",
+            "reportedDate": "now()"
+        },
+        "ADT_Form014_Summary": {
+            "items": {
+                "amoxicillin_tab_500mg": {
+                    "deduction_type": "formula",
+                    "formular": "${amoxicillin_tab_500mg_used_in_ADT_Form014_Summary}"
+                },
+                "benzathine_penicillin_inj_2_4mu": {
+                    "deduction_type": "formula",
+                    "formular": "${benzathine_penicillin_inj_2_4mu_used_in_ADT_Form014_Summary}"
+                },
+                "benzyl_benzoate_lotion_25pct": {
+                    "deduction_type": "formula",
+                    "formular": "${benzyl_benzoate_lotion_25pct_used_in_ADT_Form014_Summary}"
+                },
+                "buscopan_inj_20mg": {
+                    "deduction_type": "formula",
+                    "formular": "${buscopan_inj_20mg_used_in_ADT_Form014_Summary}"
+                },
+                "calamine_lotion": {
+                    "deduction_type": "formula",
+                    "formular": "${calamine_lotion_used_in_ADT_Form014_Summary}"
+                },
+                "chloroquine_tab_150mg": {
+                    "deduction_type": "formula",
+                    "formular": "${chloroquine_tab_150mg_used_in_ADT_Form014_Summary}"
+                },
+                "ciprofloxacin_tab_500mg": {
+                    "deduction_type": "formula",
+                    "formular": "${ciprofloxacin_tab_500mg_used_in_ADT_Form014_Summary}"
+                },
+                "cloxacillin_tab_500mg": {
+                    "deduction_type": "formula",
+                    "formular": "${cloxacillin_tab_500mg_used_in_ADT_Form014_Summary}"
+                },
+                "dexamethasone_inj_8mg": {
+                    "deduction_type": "formula",
+                    "formular": "${dexamethasone_inj_8mg_used_in_ADT_Form014_Summary}"
+                },
+                "doxycycline_tab_100mg": {
+                    "deduction_type": "formula",
+                    "formular": "${doxycycline_tab_100mg_used_in_ADT_Form014_Summary}"
+                },
+                "enalapril_tab_10mg": {
+                    "deduction_type": "formula",
+                    "formular": "${enalapril_tab_10mg_used_in_ADT_Form014_Summary}"
+                },
+                "glucose_test_strip": {
+                    "deduction_type": "formula",
+                    "formular": "${glucose_test_strip_used_in_ADT_Form014_Summary}"
+                },
+                "griseofulvin_tab_125mg": {
+                    "deduction_type": "formula",
+                    "formular": "${griseofulvin_tab_125mg_used_in_ADT_Form014_Summary}"
+                },
+                "hctz_tab_25mg": {
+                    "deduction_type": "formula",
+                    "formular": "${hctz_tab_25mg_used_in_ADT_Form014_Summary}"
+                },
+                "iron_folic_acid_tab": {
+                    "deduction_type": "formula",
+                    "formular": "${iron_folic_acid_tab_used_in_ADT_Form014_Summary}"
+                },
+                "iv_line": {
+                    "deduction_type": "formula",
+                    "formular": "${iv_line_used_in_ADT_Form014_Summary}"
+                },
+                "ketoconazole_cream": {
+                    "deduction_type": "formula",
+                    "formular": "${ketoconazole_cream_used_in_ADT_Form014_Summary}"
+                },
+                "lancet": {
+                    "deduction_type": "formula",
+                    "formular": "${lancet_used_in_ADT_Form014_Summary}"
+                },
+                "litacid_gel": {
+                    "deduction_type": "formula",
+                    "formular": "${litacid_gel_used_in_ADT_Form014_Summary}"
+                },
+                "metformin_tab_500mg": {
+                    "deduction_type": "formula",
+                    "formular": "${metformin_tab_500mg_used_in_ADT_Form014_Summary}"
+                },
+                "metronidazole_tab_500mg": {
+                    "deduction_type": "formula",
+                    "formular": "${metronidazole_tab_500mg_used_in_ADT_Form014_Summary}"
+                },
+                "nifedipine_tab_10mg": {
+                    "deduction_type": "formula",
+                    "formular": "${nifedipine_tab_10mg_used_in_ADT_Form014_Summary}"
+                },
+                "nifedipine_tab_20mg": {
+                    "deduction_type": "formula",
+                    "formular": "${nifedipine_tab_20mg_used_in_ADT_Form014_Summary}"
+                },
+                "omeprazole_inj_40mg": {
+                    "deduction_type": "formula",
+                    "formular": "${omeprazole_inj_40mg_used_in_ADT_Form014_Summary}"
+                },
+                "omeprazole_tab_20mg": {
+                    "deduction_type": "formula",
+                    "formular": "${omeprazole_tab_20mg_used_in_ADT_Form014_Summary}"
+                },
+                "ors_sachet": {
+                    "deduction_type": "formula",
+                    "formular": "${ors_sachet_used_in_ADT_Form014_Summary}"
+                },
+                "paracetamol_tab_500mg": {
+                    "deduction_type": "formula",
+                    "formular": "${paracetamol_tab_500mg_used_in_ADT_Form014_Summary}"
+                },
+                "salbutamol_tab_4mg": {
+                    "deduction_type": "formula",
+                    "formular": "${salbutamol_tab_4mg_used_in_ADT_Form014_Summary}"
+                },
+                "tinidazole_tab_500mg": {
+                    "deduction_type": "formula",
+                    "formular": "${tinidazole_tab_500mg_used_in_ADT_Form014_Summary}"
+                },
+                "triple_antibiotic_oint": {
+                    "deduction_type": "formula",
+                    "formular": "${triple_antibiotic_oint_used_in_ADT_Form014_Summary}"
+                }
+            },
+            "name": "ADT_Form014_Summary",
+            "reportedDate": "now()"
+        },
+        "ELD_Form012_Summary": {
+            "items": {
+                "amoxicillin_tab_500mg": {
+                    "deduction_type": "formula",
+                    "formular": "${amoxicillin_tab_500mg_used_in_ELD_Form012_Summary}"
+                },
+                "benzathine_penicillin_inj_2_4mu": {
+                    "deduction_type": "formula",
+                    "formular": "${benzathine_penicillin_inj_2_4mu_used_in_ELD_Form012_Summary}"
+                },
+                "benzyl_benzoate_lotion_25pct": {
+                    "deduction_type": "formula",
+                    "formular": "${benzyl_benzoate_lotion_25pct_used_in_ELD_Form012_Summary}"
+                },
+                "buscopan_inj_20mg": {
+                    "deduction_type": "formula",
+                    "formular": "${buscopan_inj_20mg_used_in_ELD_Form012_Summary}"
+                },
+                "calamine_lotion": {
+                    "deduction_type": "formula",
+                    "formular": "${calamine_lotion_used_in_ELD_Form012_Summary}"
+                },
+                "chloroquine_tab_150mg": {
+                    "deduction_type": "formula",
+                    "formular": "${chloroquine_tab_150mg_used_in_ELD_Form012_Summary}"
+                },
+                "ciprofloxacin_tab_500mg": {
+                    "deduction_type": "formula",
+                    "formular": "${ciprofloxacin_tab_500mg_used_in_ELD_Form012_Summary}"
+                },
+                "cloxacillin_tab_500mg": {
+                    "deduction_type": "formula",
+                    "formular": "${cloxacillin_tab_500mg_used_in_ELD_Form012_Summary}"
+                },
+                "dexamethasone_inj_8mg": {
+                    "deduction_type": "formula",
+                    "formular": "${dexamethasone_inj_8mg_used_in_ELD_Form012_Summary}"
+                },
+                "doxycycline_tab_100mg": {
+                    "deduction_type": "formula",
+                    "formular": "${doxycycline_tab_100mg_used_in_ELD_Form012_Summary}"
+                },
+                "enalapril_tab_10mg": {
+                    "deduction_type": "formula",
+                    "formular": "${enalapril_tab_10mg_used_in_ELD_Form012_Summary}"
+                },
+                "griseofulvin_tab_125mg": {
+                    "deduction_type": "formula",
+                    "formular": "${griseofulvin_tab_125mg_used_in_ELD_Form012_Summary}"
+                },
+                "hctz_tab_25mg": {
+                    "deduction_type": "formula",
+                    "formular": "${hctz_tab_25mg_used_in_ELD_Form012_Summary}"
+                },
+                "iron_folic_acid_tab": {
+                    "deduction_type": "formula",
+                    "formular": "${iron_folic_acid_tab_used_in_ELD_Form012_Summary}"
+                },
+                "iv_line": {
+                    "deduction_type": "formula",
+                    "formular": "${iv_line_used_in_ELD_Form012_Summary}"
+                },
+                "ketoconazole_cream": {
+                    "deduction_type": "formula",
+                    "formular": "${ketoconazole_cream_used_in_ELD_Form012_Summary}"
+                },
+                "litacid_gel": {
+                    "deduction_type": "formula",
+                    "formular": "${litacid_gel_used_in_ELD_Form012_Summary}"
+                },
+                "metformin_tab_500mg": {
+                    "deduction_type": "formula",
+                    "formular": "${metformin_tab_500mg_used_in_ELD_Form012_Summary}"
+                },
+                "metronidazole_tab_500mg": {
+                    "deduction_type": "formula",
+                    "formular": "${metronidazole_tab_500mg_used_in_ELD_Form012_Summary}"
+                },
+                "mioflex_forte_tab": {
+                    "deduction_type": "formula",
+                    "formular": "${mioflex_forte_tab_used_in_ELD_Form012_Summary}"
+                },
+                "nifedipine_tab_10mg": {
+                    "deduction_type": "formula",
+                    "formular": "${nifedipine_tab_10mg_used_in_ELD_Form012_Summary}"
+                },
+                "nifedipine_tab_20mg": {
+                    "deduction_type": "formula",
+                    "formular": "${nifedipine_tab_20mg_used_in_ELD_Form012_Summary}"
+                },
+                "omeprazole_inj_40mg": {
+                    "deduction_type": "formula",
+                    "formular": "${omeprazole_inj_40mg_used_in_ELD_Form012_Summary}"
+                },
+                "omeprazole_tab_20mg": {
+                    "deduction_type": "formula",
+                    "formular": "${omeprazole_tab_20mg_used_in_ELD_Form012_Summary}"
+                },
+                "ors_sachet": {
+                    "deduction_type": "formula",
+                    "formular": "${ors_sachet_used_in_ELD_Form012_Summary}"
+                },
+                "paracetamol_tab_500mg": {
+                    "deduction_type": "formula",
+                    "formular": "${paracetamol_tab_500mg_used_in_ELD_Form012_Summary}"
+                },
+                "salbutamol_tab_4mg": {
+                    "deduction_type": "formula",
+                    "formular": "${salbutamol_tab_4mg_used_in_ELD_Form012_Summary}"
+                },
+                "tinidazole_tab_500mg": {
+                    "deduction_type": "formula",
+                    "formular": "${tinidazole_tab_500mg_used_in_ELD_Form012_Summary}"
+                },
+                "triple_antibiotic_oint": {
+                    "deduction_type": "formula",
+                    "formular": "${triple_antibiotic_oint_used_in_ELD_Form012_Summary}"
+                }
+            },
+            "name": "ELD_Form012_Summary",
+            "reportedDate": "now()"
+        },
+        "YAA_Form009_Summary": {
+            "items": {
+                "albendazole_tab_400mg": {
+                    "deduction_type": "formula",
+                    "formular": "${albendazole_tab_400mg_used_in_YAA_Form009_Summary}"
+                },
+                "amoxicillin_tab_500mg": {
+                    "deduction_type": "formula",
+                    "formular": "${amoxicillin_tab_500mg_used_in_YAA_Form009_Summary}"
+                },
+                "benzathine_penicillin_inj_2_4mu": {
+                    "deduction_type": "formula",
+                    "formular": "${benzathine_penicillin_inj_2_4mu_used_in_YAA_Form009_Summary}"
+                },
+                "benzyl_benzoate_lotion_25pct": {
+                    "deduction_type": "formula",
+                    "formular": "${benzyl_benzoate_lotion_25pct_used_in_YAA_Form009_Summary}"
+                },
+                "calamine_lotion": {
+                    "deduction_type": "formula",
+                    "formular": "${calamine_lotion_used_in_YAA_Form009_Summary}"
+                },
+                "ciprofloxacin_tab_500mg": {
+                    "deduction_type": "formula",
+                    "formular": "${ciprofloxacin_tab_500mg_used_in_YAA_Form009_Summary}"
+                },
+                "cloxacillin_tab_500mg": {
+                    "deduction_type": "formula",
+                    "formular": "${cloxacillin_tab_500mg_used_in_YAA_Form009_Summary}"
+                },
+                "cotrimoxazole_tab_400_80mg": {
+                    "deduction_type": "formula",
+                    "formular": "${cotrimoxazole_tab_400_80mg_used_in_YAA_Form009_Summary}"
+                },
+                "doxycycline_tab_100mg": {
+                    "deduction_type": "formula",
+                    "formular": "${doxycycline_tab_100mg_used_in_YAA_Form009_Summary}"
+                },
+                "furosemide_inj": {
+                    "deduction_type": "formula",
+                    "formular": "${furosemide_inj_used_in_YAA_Form009_Summary}"
+                },
+                "griseofulvin_tab_125mg": {
+                    "deduction_type": "formula",
+                    "formular": "${griseofulvin_tab_125mg_used_in_YAA_Form009_Summary}"
+                },
+                "iron_folic_acid_tab": {
+                    "deduction_type": "formula",
+                    "formular": "${iron_folic_acid_tab_used_in_YAA_Form009_Summary}"
+                },
+                "ketoconazole_cream": {
+                    "deduction_type": "formula",
+                    "formular": "${ketoconazole_cream_used_in_YAA_Form009_Summary}"
+                },
+                "litacid_gel": {
+                    "deduction_type": "formula",
+                    "formular": "${litacid_gel_used_in_YAA_Form009_Summary}"
+                },
+                "metamizol_inj": {
+                    "deduction_type": "formula",
+                    "formular": "${metamizol_inj_used_in_YAA_Form009_Summary}"
+                },
+                "nifedipine_tab_20mg": {
+                    "deduction_type": "formula",
+                    "formular": "${nifedipine_tab_20mg_used_in_YAA_Form009_Summary}"
+                },
+                "ors_sachet": {
+                    "deduction_type": "formula",
+                    "formular": "${ors_sachet_used_in_YAA_Form009_Summary}"
+                },
+                "paracetamol_tab_500mg": {
+                    "deduction_type": "formula",
+                    "formular": "${paracetamol_tab_500mg_used_in_YAA_Form009_Summary}"
+                },
+                "triple_antibiotic_oint": {
+                    "deduction_type": "formula",
+                    "formular": "${triple_antibiotic_oint_used_in_YAA_Form009_Summary}"
+                },
+                "zinc_tab_20mg": {
+                    "deduction_type": "formula",
+                    "formular": "${zinc_tab_20mg_used_in_YAA_Form009_Summary}"
+                }
+            },
+            "name": "YAA_Form009_Summary",
+            "reportedDate": "now()"
         }
-      }
-    }
-  },
-  "levels": {
-    "1": {
-      "contact_type": "person",
-      "role": "nurse",
-      "place_type": "clinic"
     },
-    "2": {
-      "contact_type": "person",
-      "role": "nurse_supervisor",
-      "place_type": "health_center"
-    }
-  },
-  "languages": [
-    "en",
-    "ht",
-    "fr"
-  ],
-  "defaultLanguage": "en",
-  "forms": {
-    "CHD_Form009_Summary": {
-      "items": {
-        "amoxicillin_suspension": {
-          "deduction_type": "formula",
-          "formular": "${amoxicillin_suspension_used_in_CHD_Form009_Summary}"
+    "items": {
+        "amoxicillin_tab_500mg": {
+            "name": "amoxicillin_tab_500mg",
+            "label": {
+                "en": "Amoxicillin 500mg",
+                "fr": "Amoxicilline 500mg",
+                "ht": "Amoksisilin 500mg"
+            },
+            "unit": {
+                "label": {
+                    "en": "Unit",
+                    "fr": "Unité",
+                    "ht": "Inite"
+                }
+            },
+            "warning_total": 10,
+            "danger_total": 1,
+            "max_total": -1,
+            "category": "stock"
         },
-        "paracetamol_syrup": {
-          "deduction_type": "formula",
-          "formular": "${paracetamol_syrup_used_in_CHD_Form009_Summary}"
+        "paracetamol_tab_500mg": {
+            "name": "paracetamol_tab_500mg",
+            "label": {
+                "en": "Paracetamol 500mg",
+                "fr": "Paracétamol 500mg",
+                "ht": "Parasetamol 500mg"
+            },
+            "unit": {
+                "label": {
+                    "en": "Unit",
+                    "fr": "Unité",
+                    "ht": "Inite"
+                }
+            },
+            "warning_total": 10,
+            "danger_total": 1,
+            "max_total": -1,
+            "category": "stock"
         },
-        "salbutamol_syrup": {
-          "deduction_type": "formula",
-          "formular": "${salbutamol_syrup_used_in_CHD_Form009_Summary}"
+        "salbutamol_tab_4mg": {
+            "name": "salbutamol_tab_4mg",
+            "label": {
+                "en": "Salbutamol 4mg",
+                "fr": "Salbutamol 4mg",
+                "ht": "Salbitamol 4mg"
+            },
+            "unit": {
+                "label": {
+                    "en": "Unit",
+                    "fr": "Unité",
+                    "ht": "Inite"
+                }
+            },
+            "warning_total": 10,
+            "danger_total": 1,
+            "max_total": -1,
+            "category": "stock"
         },
-        "ors": {
-          "deduction_type": "formula",
-          "formular": "${ors_used_in_CHD_Form009_Summary}"
+        "zinc_tab_20mg": {
+            "name": "zinc_tab_20mg",
+            "label": {
+                "en": "Zinc tablet 20 mg",
+                "fr": "Zinc comprimé 20 mg",
+                "ht": "Zenk tablèt 20 mg"
+            },
+            "unit": {
+                "label": {
+                    "en": "Unit",
+                    "fr": "Unité",
+                    "ht": "Inite"
+                }
+            },
+            "warning_total": 10,
+            "danger_total": 1,
+            "max_total": -1,
+            "category": "stock"
         },
-        "zinc_tablets": {
-          "deduction_type": "formula",
-          "formular": "${zinc_tablets_used_in_CHD_Form009_Summary}"
+        "ciprofloxacin_tab_500mg": {
+            "name": "ciprofloxacin_tab_500mg",
+            "label": {
+                "en": "Ciprofloxacin 500mg",
+                "fr": "Ciprofloxacine 500mg",
+                "ht": "Siprofloksasin 500mg"
+            },
+            "unit": {
+                "label": {
+                    "en": "Unit",
+                    "fr": "Unité",
+                    "ht": "Inite"
+                }
+            },
+            "warning_total": 10,
+            "danger_total": 1,
+            "max_total": -1,
+            "category": "stock"
         },
-        "ciprofloxacin_suspension": {
-          "deduction_type": "formula",
-          "formular": "${ciprofloxacin_suspension_used_in_CHD_Form009_Summary}"
+        "cloxacillin_tab_500mg": {
+            "name": "cloxacillin_tab_500mg",
+            "label": {
+                "en": "Cloxacillin 500mg",
+                "fr": "Cloxacilline 500mg",
+                "ht": "Kloksasilin 500mg"
+            },
+            "unit": {
+                "label": {
+                    "en": "Unit",
+                    "fr": "Unité",
+                    "ht": "Inite"
+                }
+            },
+            "warning_total": 10,
+            "danger_total": 1,
+            "max_total": -1,
+            "category": "stock"
+        },
+        "griseofulvin_tab_125mg": {
+            "name": "griseofulvin_tab_125mg",
+            "label": {
+                "en": "Griseofulvin tablet 125 mg",
+                "fr": "Griséofulvine comprimé 125 mg",
+                "ht": "Grizeyofulvin tablèt 125 mg"
+            },
+            "unit": {
+                "label": {
+                    "en": "Unit",
+                    "fr": "Unité",
+                    "ht": "Inite"
+                }
+            },
+            "warning_total": 10,
+            "danger_total": 1,
+            "max_total": -1,
+            "category": "stock"
+        },
+        "iron_folic_acid_tab": {
+            "name": "iron_folic_acid_tab",
+            "label": {
+                "en": "Iron and Folic Acid",
+                "fr": "Fer et Acide Folique",
+                "ht": "Fè ak Asid Folik"
+            },
+            "unit": {
+                "label": {
+                    "en": "Unit",
+                    "fr": "Unité",
+                    "ht": "Inite"
+                }
+            },
+            "warning_total": 10,
+            "danger_total": 1,
+            "max_total": -1,
+            "category": "stock"
+        },
+        "albendazole_tab_400mg": {
+            "name": "albendazole_tab_400mg",
+            "label": {
+                "en": "Albendazole tablet 400 mg",
+                "fr": "Albendazole comprimé 400 mg",
+                "ht": "Albendazòl tablèt 400 mg"
+            },
+            "unit": {
+                "label": {
+                    "en": "Unit",
+                    "fr": "Unité",
+                    "ht": "Inite"
+                }
+            },
+            "warning_total": 10,
+            "danger_total": 1,
+            "max_total": -1,
+            "category": "stock"
+        },
+        "omeprazole_tab_20mg": {
+            "name": "omeprazole_tab_20mg",
+            "label": {
+                "en": "Omeprazole 20mg",
+                "fr": "Oméprazole 20mg",
+                "ht": "Omeprazol 20mg"
+            },
+            "unit": {
+                "label": {
+                    "en": "Unit",
+                    "fr": "Unité",
+                    "ht": "Inite"
+                }
+            },
+            "warning_total": 10,
+            "danger_total": 1,
+            "max_total": -1,
+            "category": "stock"
+        },
+        "nifedipine_tab_10mg": {
+            "name": "nifedipine_tab_10mg",
+            "label": {
+                "en": "Nifedipine 10mg",
+                "fr": "Nifédipine 10mg",
+                "ht": "Nifedipin 10mg"
+            },
+            "unit": {
+                "label": {
+                    "en": "Unit",
+                    "fr": "Unité",
+                    "ht": "Inite"
+                }
+            },
+            "warning_total": 10,
+            "danger_total": 1,
+            "max_total": -1,
+            "category": "stock"
+        },
+        "nifedipine_tab_20mg": {
+            "name": "nifedipine_tab_20mg",
+            "label": {
+                "en": "Nifedipine 20mg",
+                "fr": "Nifédipine 20mg",
+                "ht": "Nifedipin 20mg"
+            },
+            "unit": {
+                "label": {
+                    "en": "Unit",
+                    "fr": "Unité",
+                    "ht": "Inite"
+                }
+            },
+            "warning_total": 10,
+            "danger_total": 1,
+            "max_total": -1,
+            "category": "stock"
+        },
+        "hctz_tab_25mg": {
+            "name": "hctz_tab_25mg",
+            "label": {
+                "en": "HCTZ tablet 25 mg",
+                "fr": "HCTZ comprimé 25 mg",
+                "ht": "HCTZ tablèt 25 mg"
+            },
+            "unit": {
+                "label": {
+                    "en": "Unit",
+                    "fr": "Unité",
+                    "ht": "Inite"
+                }
+            },
+            "warning_total": 10,
+            "danger_total": 1,
+            "max_total": -1,
+            "category": "stock"
+        },
+        "enalapril_tab_10mg": {
+            "name": "enalapril_tab_10mg",
+            "label": {
+                "en": "Enalapril 10mg",
+                "fr": "Énalapril 10mg",
+                "ht": "Enalapril 10mg"
+            },
+            "unit": {
+                "label": {
+                    "en": "Unit",
+                    "fr": "Unité",
+                    "ht": "Inite"
+                }
+            },
+            "warning_total": 10,
+            "danger_total": 1,
+            "max_total": -1,
+            "category": "stock"
+        },
+        "metformin_tab_500mg": {
+            "name": "metformin_tab_500mg",
+            "label": {
+                "en": "Metformin 500mg",
+                "fr": "Metformine 500mg",
+                "ht": "Mètformin 500mg"
+            },
+            "unit": {
+                "label": {
+                    "en": "Unit",
+                    "fr": "Unité",
+                    "ht": "Inite"
+                }
+            },
+            "warning_total": 10,
+            "danger_total": 1,
+            "max_total": -1,
+            "category": "stock"
+        },
+        "metronidazole_tab_500mg": {
+            "name": "metronidazole_tab_500mg",
+            "label": {
+                "en": "Metronidazole 500mg",
+                "fr": "Métronidazole 500mg",
+                "ht": "Metronidazol 500mg"
+            },
+            "unit": {
+                "label": {
+                    "en": "Unit",
+                    "fr": "Unité",
+                    "ht": "Inite"
+                }
+            },
+            "warning_total": 10,
+            "danger_total": 1,
+            "max_total": -1,
+            "category": "stock"
+        },
+        "tinidazole_tab_500mg": {
+            "name": "tinidazole_tab_500mg",
+            "label": {
+                "en": "Tinidazole 500mg",
+                "fr": "Tinidazole 500mg",
+                "ht": "Tinidazol 500mg"
+            },
+            "unit": {
+                "label": {
+                    "en": "Unit",
+                    "fr": "Unité",
+                    "ht": "Inite"
+                }
+            },
+            "warning_total": 10,
+            "danger_total": 1,
+            "max_total": -1,
+            "category": "stock"
+        },
+        "chloroquine_tab_150mg": {
+            "name": "chloroquine_tab_150mg",
+            "label": {
+                "en": "Chloroquine 150mg",
+                "fr": "Chloroquine 150mg",
+                "ht": "Klorokwokin 150mg"
+            },
+            "unit": {
+                "label": {
+                    "en": "Unit",
+                    "fr": "Unité",
+                    "ht": "Inite"
+                }
+            },
+            "warning_total": 10,
+            "danger_total": 1,
+            "max_total": -1,
+            "category": "stock"
+        },
+        "doxycycline_tab_100mg": {
+            "name": "doxycycline_tab_100mg",
+            "label": {
+                "en": "Doxycycline 100mg",
+                "fr": "Doxycycline 100mg",
+                "ht": "Doksiklin 100mg"
+            },
+            "unit": {
+                "label": {
+                    "en": "Unit",
+                    "fr": "Unité",
+                    "ht": "Inite"
+                }
+            },
+            "warning_total": 10,
+            "danger_total": 1,
+            "max_total": -1,
+            "category": "stock"
+        },
+        "cotrimoxazole_tab_400_80mg": {
+            "name": "cotrimoxazole_tab_400_80mg",
+            "label": {
+                "en": "Cotrimoxazole tablet 400/80 mg",
+                "fr": "Cotrimoxazole comprimé 400/80 mg",
+                "ht": "Kotrimoksazòl tablèt 400/80 mg"
+            },
+            "unit": {
+                "label": {
+                    "en": "Unit",
+                    "fr": "Unité",
+                    "ht": "Inite"
+                }
+            },
+            "warning_total": 10,
+            "danger_total": 1,
+            "max_total": -1,
+            "category": "stock"
+        },
+        "mioflex_forte_tab": {
+            "name": "mioflex_forte_tab",
+            "label": {
+                "en": "Mioflex Forte",
+                "fr": "Mioflex Forte",
+                "ht": "Mioflex Forte"
+            },
+            "unit": {
+                "label": {
+                    "en": "Unit",
+                    "fr": "Unité",
+                    "ht": "Inite"
+                }
+            },
+            "warning_total": 10,
+            "danger_total": 1,
+            "max_total": -1,
+            "category": "stock"
+        },
+        "azithromycin_tab_500mg": {
+            "name": "azithromycin_tab_500mg",
+            "label": {
+                "en": "Azithromycin tablet 500 mg",
+                "fr": "Azithromycine comprimé 500 mg",
+                "ht": "Azitromisin tablèt 500 mg"
+            },
+            "unit": {
+                "label": {
+                    "en": "Unit",
+                    "fr": "Unité",
+                    "ht": "Inite"
+                }
+            },
+            "warning_total": 10,
+            "danger_total": 1,
+            "max_total": -1,
+            "category": "stock"
+        },
+        "vitamin_c_tab": {
+            "name": "vitamin_c_tab",
+            "label": {
+                "en": "Vitamin C tablet",
+                "fr": "Vitamine C comprimé",
+                "ht": "Vitamin C tablèt"
+            },
+            "unit": {
+                "label": {
+                    "en": "Unit",
+                    "fr": "Unité",
+                    "ht": "Inite"
+                }
+            },
+            "warning_total": 10,
+            "danger_total": 1,
+            "max_total": -1,
+            "category": "stock"
+        },
+        "broncoviral_tab": {
+            "name": "broncoviral_tab",
+            "label": {
+                "en": "Broncoviral",
+                "fr": "Broncoviral",
+                "ht": "Broncoviral"
+            },
+            "unit": {
+                "label": {
+                    "en": "Unit",
+                    "fr": "Unité",
+                    "ht": "Inite"
+                }
+            },
+            "warning_total": 10,
+            "danger_total": 1,
+            "max_total": -1,
+            "category": "stock"
+        },
+        "amoxicillin_susp_250mg_5ml": {
+            "name": "amoxicillin_susp_250mg_5ml",
+            "label": {
+                "en": "Amoxicillin suspension 250 mg/5 ml",
+                "fr": "Amoxicilline suspension 250 mg/5 ml",
+                "ht": "Amoksisilin sispansyon 250 mg/5 ml"
+            },
+            "unit": {
+                "label": {
+                    "en": "Unit",
+                    "fr": "Unité",
+                    "ht": "Inite"
+                }
+            },
+            "warning_total": 10,
+            "danger_total": 1,
+            "max_total": -1,
+            "category": "stock"
+        },
+        "amoxicillin_susp_125mg_5ml": {
+            "name": "amoxicillin_susp_125mg_5ml",
+            "label": {
+                "en": "Amoxicillin suspension 125 mg/5 ml",
+                "fr": "Amoxicilline suspension 125 mg/5 ml",
+                "ht": "Amoksisilin sispansyon 125 mg/5 ml"
+            },
+            "unit": {
+                "label": {
+                    "en": "Unit",
+                    "fr": "Unité",
+                    "ht": "Inite"
+                }
+            },
+            "warning_total": 10,
+            "danger_total": 1,
+            "max_total": -1,
+            "category": "stock"
+        },
+        "paracetamol_syrup_120mg_5ml": {
+            "name": "paracetamol_syrup_120mg_5ml",
+            "label": {
+                "en": "Paracetamol syrup 120 mg/5 ml",
+                "fr": "Paracétamol sirop 120 mg/5 ml",
+                "ht": "Parasetamol siwo 120 mg/5 ml"
+            },
+            "unit": {
+                "label": {
+                    "en": "Unit",
+                    "fr": "Unité",
+                    "ht": "Inite"
+                }
+            },
+            "warning_total": 10,
+            "danger_total": 1,
+            "max_total": -1,
+            "category": "stock"
+        },
+        "salbutamol_syrup_2mg_5ml": {
+            "name": "salbutamol_syrup_2mg_5ml",
+            "label": {
+                "en": "Salbutamol syrup 2 mg/5 ml",
+                "fr": "Salbutamol sirop 2 mg/5 ml",
+                "ht": "Salbitamol siwo 2 mg/5 ml"
+            },
+            "unit": {
+                "label": {
+                    "en": "Unit",
+                    "fr": "Unité",
+                    "ht": "Inite"
+                }
+            },
+            "warning_total": 10,
+            "danger_total": 1,
+            "max_total": -1,
+            "category": "stock"
+        },
+        "ciprofloxacin_susp_250mg_5ml": {
+            "name": "ciprofloxacin_susp_250mg_5ml",
+            "label": {
+                "en": "Ciprofloxacin suspension 250 mg/5 ml",
+                "fr": "Ciprofloxacine suspension 250 mg/5 ml",
+                "ht": "Siprofloksasin sispansyon 250 mg/5 ml"
+            },
+            "unit": {
+                "label": {
+                    "en": "Unit",
+                    "fr": "Unité",
+                    "ht": "Inite"
+                }
+            },
+            "warning_total": 10,
+            "danger_total": 1,
+            "max_total": -1,
+            "category": "stock"
+        },
+        "cloxacillin_susp_250mg_5ml": {
+            "name": "cloxacillin_susp_250mg_5ml",
+            "label": {
+                "en": "Cloxacillin suspension 250 mg/5 ml",
+                "fr": "Cloxacilline suspension 250 mg/5 ml",
+                "ht": "Kloksasilin sispansyon 250 mg/5 ml"
+            },
+            "unit": {
+                "label": {
+                    "en": "Unit",
+                    "fr": "Unité",
+                    "ht": "Inite"
+                }
+            },
+            "warning_total": 10,
+            "danger_total": 1,
+            "max_total": -1,
+            "category": "stock"
+        },
+        "omeprazole_inj_40mg": {
+            "name": "omeprazole_inj_40mg",
+            "label": {
+                "en": "Omeprazole Injectable",
+                "fr": "Oméprazole Injectable",
+                "ht": "Omeprazol Enjektab"
+            },
+            "unit": {
+                "label": {
+                    "en": "Unit",
+                    "fr": "Unité",
+                    "ht": "Inite"
+                }
+            },
+            "warning_total": 10,
+            "danger_total": 1,
+            "max_total": -1,
+            "category": "stock"
+        },
+        "buscopan_inj_20mg": {
+            "name": "buscopan_inj_20mg",
+            "label": {
+                "en": "Buscopan Injectable",
+                "fr": "Buscopan Injectable",
+                "ht": "Biskopan Enjektab"
+            },
+            "unit": {
+                "label": {
+                    "en": "Unit",
+                    "fr": "Unité",
+                    "ht": "Inite"
+                }
+            },
+            "warning_total": 10,
+            "danger_total": 1,
+            "max_total": -1,
+            "category": "stock"
+        },
+        "benzathine_penicillin_inj_2_4mu": {
+            "name": "benzathine_penicillin_inj_2_4mu",
+            "label": {
+                "en": "Benzathine Penicillin Injectable",
+                "fr": "Pénicilline Benzathine Injectable",
+                "ht": "Penisilin Benzatin Enjektab"
+            },
+            "unit": {
+                "label": {
+                    "en": "Unit",
+                    "fr": "Unité",
+                    "ht": "Inite"
+                }
+            },
+            "warning_total": 10,
+            "danger_total": 1,
+            "max_total": -1,
+            "category": "stock"
+        },
+        "dexamethasone_inj_8mg": {
+            "name": "dexamethasone_inj_8mg",
+            "label": {
+                "en": "Dexamethasone Injectable",
+                "fr": "Dexaméthasone Injectable",
+                "ht": "Deksametazon Enjektab"
+            },
+            "unit": {
+                "label": {
+                    "en": "Unit",
+                    "fr": "Unité",
+                    "ht": "Inite"
+                }
+            },
+            "warning_total": 10,
+            "danger_total": 1,
+            "max_total": -1,
+            "category": "stock"
+        },
+        "metamizol_inj": {
+            "name": "metamizol_inj",
+            "label": {
+                "en": "Metamizol injectable",
+                "fr": "Métamizole injectable",
+                "ht": "Metamizòl enjektab"
+            },
+            "unit": {
+                "label": {
+                    "en": "Unit",
+                    "fr": "Unité",
+                    "ht": "Inite"
+                }
+            },
+            "warning_total": 10,
+            "danger_total": 1,
+            "max_total": -1,
+            "category": "stock"
+        },
+        "furosemide_inj": {
+            "name": "furosemide_inj",
+            "label": {
+                "en": "Furosemide injectable",
+                "fr": "Furosémide injectable",
+                "ht": "Furosemid enjektab"
+            },
+            "unit": {
+                "label": {
+                    "en": "Unit",
+                    "fr": "Unité",
+                    "ht": "Inite"
+                }
+            },
+            "warning_total": 10,
+            "danger_total": 1,
+            "max_total": -1,
+            "category": "stock"
+        },
+        "ceftriaxone_inj": {
+            "name": "ceftriaxone_inj",
+            "label": {
+                "en": "Ceftriaxone injectable",
+                "fr": "Ceftriaxone injectable",
+                "ht": "Seftriakson enjektab"
+            },
+            "unit": {
+                "label": {
+                    "en": "Unit",
+                    "fr": "Unité",
+                    "ht": "Inite"
+                }
+            },
+            "warning_total": 10,
+            "danger_total": 1,
+            "max_total": -1,
+            "category": "stock"
+        },
+        "glucose_inj": {
+            "name": "glucose_inj",
+            "label": {
+                "en": "Glucose injectable",
+                "fr": "Glucose injectable",
+                "ht": "Glikoz enjektab"
+            },
+            "unit": {
+                "label": {
+                    "en": "Unit",
+                    "fr": "Unité",
+                    "ht": "Inite"
+                }
+            },
+            "warning_total": 10,
+            "danger_total": 1,
+            "max_total": -1,
+            "category": "stock"
+        },
+        "ringer_lactate_iv": {
+            "name": "ringer_lactate_iv",
+            "label": {
+                "en": "Ringer Lactate injectable",
+                "fr": "Ringer Lactate injectable",
+                "ht": "Ringer Lactate enjektab"
+            },
+            "unit": {
+                "label": {
+                    "en": "Unit",
+                    "fr": "Unité",
+                    "ht": "Inite"
+                }
+            },
+            "warning_total": 10,
+            "danger_total": 1,
+            "max_total": -1,
+            "category": "stock"
         },
         "litacid_gel": {
-          "deduction_type": "formula",
-          "formular": "${litacid_gel_used_in_CHD_Form009_Summary}"
-        },
-        "cloxacillin_suspension": {
-          "deduction_type": "formula",
-          "formular": "${cloxacillin_suspension_used_in_CHD_Form009_Summary}"
-        },
-        "triple_antibiotic": {
-          "deduction_type": "formula",
-          "formular": "${triple_antibiotic_used_in_CHD_Form009_Summary}"
-        },
-        "antifungal_cream": {
-          "deduction_type": "formula",
-          "formular": "${antifungal_cream_used_in_CHD_Form009_Summary}"
-        },
-        "griseofulvin_tabs": {
-          "deduction_type": "formula",
-          "formular": "${griseofulvin_tabs_used_in_CHD_Form009_Summary}"
+            "name": "litacid_gel",
+            "label": {
+                "en": "Litacid Gel",
+                "fr": "Gel Litacid",
+                "ht": "Jèl Litacid"
+            },
+            "unit": {
+                "label": {
+                    "en": "Unit",
+                    "fr": "Unité",
+                    "ht": "Inite"
+                }
+            },
+            "warning_total": 10,
+            "danger_total": 1,
+            "max_total": -1,
+            "category": "stock"
         },
         "calamine_lotion": {
-          "deduction_type": "formula",
-          "formular": "${calamine_lotion_used_in_CHD_Form009_Summary}"
+            "name": "calamine_lotion",
+            "label": {
+                "en": "Calamine Lotion",
+                "fr": "Lotion à la calamine",
+                "ht": "Losyon Kalamin"
+            },
+            "unit": {
+                "label": {
+                    "en": "Unit",
+                    "fr": "Unité",
+                    "ht": "Inite"
+                }
+            },
+            "warning_total": 10,
+            "danger_total": 1,
+            "max_total": -1,
+            "category": "stock"
         },
-        "benzyl_benzoate": {
-          "deduction_type": "formula",
-          "formular": "${benzyl_benzoate_used_in_CHD_Form009_Summary}"
+        "benzyl_benzoate_lotion_25pct": {
+            "name": "benzyl_benzoate_lotion_25pct",
+            "label": {
+                "en": "Benzyl Benzoate 25% Lotion",
+                "fr": "Lotion de benzoate de benzyle 25%",
+                "ht": "Losyon Benzoat Benzil 25%"
+            },
+            "unit": {
+                "label": {
+                    "en": "Unit",
+                    "fr": "Unité",
+                    "ht": "Inite"
+                }
+            },
+            "warning_total": 10,
+            "danger_total": 1,
+            "max_total": -1,
+            "category": "stock"
         },
-        "iron_folic_acid": {
-          "deduction_type": "formula",
-          "formular": "${iron_folic_acid_used_in_CHD_Form009_Summary}"
+        "triple_antibiotic_oint": {
+            "name": "triple_antibiotic_oint",
+            "label": {
+                "en": "Triple Antibiotic Ointment",
+                "fr": "Pommade triple antibiotique",
+                "ht": "Pomad Trip Antibyotik"
+            },
+            "unit": {
+                "label": {
+                    "en": "Unit",
+                    "fr": "Unité",
+                    "ht": "Inite"
+                }
+            },
+            "warning_total": 10,
+            "danger_total": 1,
+            "max_total": -1,
+            "category": "stock"
         },
-        "albendazole": {
-          "deduction_type": "formula",
-          "formular": "${albendazole_used_in_CHD_Form009_Summary}"
+        "ketoconazole_cream": {
+            "name": "ketoconazole_cream",
+            "label": {
+                "en": "Ketoconazole Cream",
+                "fr": "Crème au kétoconazole",
+                "ht": "Krèm Ketokonazòl"
+            },
+            "unit": {
+                "label": {
+                    "en": "Unit",
+                    "fr": "Unité",
+                    "ht": "Inite"
+                }
+            },
+            "warning_total": 10,
+            "danger_total": 1,
+            "max_total": -1,
+            "category": "stock"
         },
-        "vitamin_a": {
-          "deduction_type": "formula",
-          "formular": "${vitamin_a_used_in_CHD_Form009_Summary}"
-        }
-      },
-      "name": "CHD_Form009_Summary",
-      "reportedDate": "now()"
-    },
-    "ADT_Form014_Summary": {
-      "items": {
+        "ors_sachet": {
+            "name": "ors_sachet",
+            "label": {
+                "en": "ORS Sachet",
+                "fr": "Sachet de SRO",
+                "ht": "Sachè Sewòm Oral"
+            },
+            "unit": {
+                "label": {
+                    "en": "Unit",
+                    "fr": "Unité",
+                    "ht": "Inite"
+                }
+            },
+            "warning_total": 10,
+            "danger_total": 1,
+            "max_total": -1,
+            "category": "stock"
+        },
+        "vitamin_a_cap": {
+            "name": "vitamin_a_cap",
+            "label": {
+                "en": "Vitamin A Capsule (pooled)",
+                "fr": "Capsule de vitamine A (total)",
+                "ht": "Kapsil Vitamin A (tout)"
+            },
+            "unit": {
+                "label": {
+                    "en": "Unit",
+                    "fr": "Unité",
+                    "ht": "Inite"
+                }
+            },
+            "warning_total": 10,
+            "danger_total": 1,
+            "max_total": -1,
+            "category": "stock"
+        },
         "iv_line": {
-          "deduction_type": "formula",
-          "formular": "${iv_line_used_in_ADT_Form014_Summary}"
+            "name": "iv_line",
+            "label": {
+                "en": "IV Line",
+                "fr": "Perfusion IV",
+                "ht": "Liy IV"
+            },
+            "unit": {
+                "label": {
+                    "en": "Unit",
+                    "fr": "Unité",
+                    "ht": "Inite"
+                }
+            },
+            "warning_total": 10,
+            "danger_total": 1,
+            "max_total": -1,
+            "category": "stock"
         },
-        "litacid_gel": {
-          "deduction_type": "formula",
-          "formular": "${litacid_gel_used_in_ADT_Form014_Summary}"
+        "lancet": {
+            "name": "lancet",
+            "label": {
+                "en": "Lancets",
+                "fr": "Lancettes",
+                "ht": "Lansèt"
+            },
+            "unit": {
+                "label": {
+                    "en": "Unit",
+                    "fr": "Unité",
+                    "ht": "Inite"
+                }
+            },
+            "warning_total": 10,
+            "danger_total": 1,
+            "max_total": -1,
+            "category": "stock"
         },
-        "omeprazole_injectable": {
-          "deduction_type": "formula",
-          "formular": "${omeprazole_injectable_used_in_ADT_Form014_Summary}"
+        "glucose_test_strip": {
+            "name": "glucose_test_strip",
+            "label": {
+                "en": "Glucose Test Strips",
+                "fr": "Bandelettes de glycémie",
+                "ht": "Bann Tès Glikoz"
+            },
+            "unit": {
+                "label": {
+                    "en": "Unit",
+                    "fr": "Unité",
+                    "ht": "Inite"
+                }
+            },
+            "warning_total": 10,
+            "danger_total": 1,
+            "max_total": -1,
+            "category": "stock"
         },
-        "buscopan_injectable": {
-          "deduction_type": "formula",
-          "formular": "${buscopan_injectable_used_in_ADT_Form014_Summary}"
+        "iv_catheter_16g": {
+            "name": "iv_catheter_16g",
+            "label": {
+                "en": "IV Catheter 16G",
+                "fr": "Cathéter IV 16G",
+                "ht": "Katetè IV 16G"
+            },
+            "unit": {
+                "label": {
+                    "en": "Unit",
+                    "fr": "Unité",
+                    "ht": "Inite"
+                }
+            },
+            "warning_total": 10,
+            "danger_total": 1,
+            "max_total": -1,
+            "category": "stock"
         },
-        "benzathine_penicillin_injectable": {
-          "deduction_type": "formula",
-          "formular": "${benzathine_penicillin_injectable_used_in_ADT_Form014_Summary}"
+        "iv_catheter_18g": {
+            "name": "iv_catheter_18g",
+            "label": {
+                "en": "IV Catheter 18G",
+                "fr": "Cathéter IV 18G",
+                "ht": "Katetè IV 18G"
+            },
+            "unit": {
+                "label": {
+                    "en": "Unit",
+                    "fr": "Unité",
+                    "ht": "Inite"
+                }
+            },
+            "warning_total": 10,
+            "danger_total": 1,
+            "max_total": -1,
+            "category": "stock"
         },
-        "dexamethasone_injectable": {
-          "deduction_type": "formula",
-          "formular": "${dexamethasone_injectable_used_in_ADT_Form014_Summary}"
+        "iv_catheter_20g": {
+            "name": "iv_catheter_20g",
+            "label": {
+                "en": "IV Catheter 20G",
+                "fr": "Cathéter IV 20G",
+                "ht": "Katetè IV 20G"
+            },
+            "unit": {
+                "label": {
+                    "en": "Unit",
+                    "fr": "Unité",
+                    "ht": "Inite"
+                }
+            },
+            "warning_total": 10,
+            "danger_total": 1,
+            "max_total": -1,
+            "category": "stock"
         },
-        "triple_antibiotic_ointment": {
-          "deduction_type": "formula",
-          "formular": "${triple_antibiotic_ointment_used_in_ADT_Form014_Summary}"
+        "iv_catheter_22g": {
+            "name": "iv_catheter_22g",
+            "label": {
+                "en": "IV Catheter 22G",
+                "fr": "Cathéter IV 22G",
+                "ht": "Katetè IV 22G"
+            },
+            "unit": {
+                "label": {
+                    "en": "Unit",
+                    "fr": "Unité",
+                    "ht": "Inite"
+                }
+            },
+            "warning_total": 10,
+            "danger_total": 1,
+            "max_total": -1,
+            "category": "stock"
         },
-        "benzyl_benzoate_25": {
-          "deduction_type": "formula",
-          "formular": "${benzyl_benzoate_25_used_in_ADT_Form014_Summary}"
+        "iv_catheter_24g": {
+            "name": "iv_catheter_24g",
+            "label": {
+                "en": "IV Catheter 24G",
+                "fr": "Cathéter IV 24G",
+                "ht": "Katetè IV 24G"
+            },
+            "unit": {
+                "label": {
+                    "en": "Unit",
+                    "fr": "Unité",
+                    "ht": "Inite"
+                }
+            },
+            "warning_total": 10,
+            "danger_total": 1,
+            "max_total": -1,
+            "category": "stock"
         },
-        "calamine_lotion": {
-          "deduction_type": "formula",
-          "formular": "${calamine_lotion_used_in_ADT_Form014_Summary}"
+        "levin_tube_5": {
+            "name": "levin_tube_5",
+            "label": {
+                "en": "Levin Tube size 5",
+                "fr": "Sonde de Levin taille 5",
+                "ht": "Tib Levin gwosè 5"
+            },
+            "unit": {
+                "label": {
+                    "en": "Unit",
+                    "fr": "Unité",
+                    "ht": "Inite"
+                }
+            },
+            "warning_total": 10,
+            "danger_total": 1,
+            "max_total": -1,
+            "category": "stock"
         },
-        "antifungal_cream": {
-          "deduction_type": "formula",
-          "formular": "${antifungal_cream_used_in_ADT_Form014_Summary}"
+        "levin_tube_6": {
+            "name": "levin_tube_6",
+            "label": {
+                "en": "Levin Tube size 6",
+                "fr": "Sonde de Levin taille 6",
+                "ht": "Tib Levin gwosè 6"
+            },
+            "unit": {
+                "label": {
+                    "en": "Unit",
+                    "fr": "Unité",
+                    "ht": "Inite"
+                }
+            },
+            "warning_total": 10,
+            "danger_total": 1,
+            "max_total": -1,
+            "category": "stock"
         },
-        "lancets": {
-          "deduction_type": "formula",
-          "formular": "${lancets_used_in_ADT_Form014_Summary}"
+        "levin_tube_8": {
+            "name": "levin_tube_8",
+            "label": {
+                "en": "Levin Tube size 8",
+                "fr": "Sonde de Levin taille 8",
+                "ht": "Tib Levin gwosè 8"
+            },
+            "unit": {
+                "label": {
+                    "en": "Unit",
+                    "fr": "Unité",
+                    "ht": "Inite"
+                }
+            },
+            "warning_total": 10,
+            "danger_total": 1,
+            "max_total": -1,
+            "category": "stock"
         },
-        "strips": {
-          "deduction_type": "formula",
-          "formular": "${strips_used_in_ADT_Form014_Summary}"
+        "syringe_5ml": {
+            "name": "syringe_5ml",
+            "label": {
+                "en": "Syringe 5 ml",
+                "fr": "Seringue 5 ml",
+                "ht": "Sereng 5 ml"
+            },
+            "unit": {
+                "label": {
+                    "en": "Unit",
+                    "fr": "Unité",
+                    "ht": "Inite"
+                }
+            },
+            "warning_total": 10,
+            "danger_total": 1,
+            "max_total": -1,
+            "category": "stock"
         },
-        "nifedipine_20mg": {
-          "deduction_type": "formula",
-          "formular": "${nifedipine_20mg_used_in_ADT_Form014_Summary}"
+        "gloves_clean_100": {
+            "name": "gloves_clean_100",
+            "label": {
+                "en": "Clean Gloves (box of 100)",
+                "fr": "Gants propres (boîte de 100)",
+                "ht": "Gan pwòp (bwat 100)"
+            },
+            "unit": {
+                "label": {
+                    "en": "Unit",
+                    "fr": "Unité",
+                    "ht": "Inite"
+                }
+            },
+            "warning_total": 10,
+            "danger_total": 1,
+            "max_total": -1,
+            "category": "stock"
         },
-        "paracetamol_500mg": {
-          "deduction_type": "formula",
-          "formular": "${paracetamol_500mg_used_in_ADT_Form014_Summary}"
+        "gloves_sterile_7_5": {
+            "name": "gloves_sterile_7_5",
+            "label": {
+                "en": "Sterile Gloves 7.5",
+                "fr": "Gants stériles 7,5",
+                "ht": "Gan esteril 7.5"
+            },
+            "unit": {
+                "label": {
+                    "en": "Unit",
+                    "fr": "Unité",
+                    "ht": "Inite"
+                }
+            },
+            "warning_total": 10,
+            "danger_total": 1,
+            "max_total": -1,
+            "category": "stock"
         },
-        "amoxycillin_500mg": {
-          "deduction_type": "formula",
-          "formular": "${amoxycillin_500mg_used_in_ADT_Form014_Summary}"
+        "gauze_sterile_4x4": {
+            "name": "gauze_sterile_4x4",
+            "label": {
+                "en": "Sterile Gauze 4x4",
+                "fr": "Gaze stérile 4x4",
+                "ht": "Gaz esteril 4x4"
+            },
+            "unit": {
+                "label": {
+                    "en": "Unit",
+                    "fr": "Unité",
+                    "ht": "Inite"
+                }
+            },
+            "warning_total": 10,
+            "danger_total": 1,
+            "max_total": -1,
+            "category": "stock"
         },
-        "nifedipine_10mg": {
-          "deduction_type": "formula",
-          "formular": "${nifedipine_10mg_used_in_ADT_Form014_Summary}"
+        "adhesive_tape_2_5cm": {
+            "name": "adhesive_tape_2_5cm",
+            "label": {
+                "en": "Adhesive Tape 2.5 cm",
+                "fr": "Sparadrap 2,5 cm",
+                "ht": "Taspadra 2.5 cm"
+            },
+            "unit": {
+                "label": {
+                    "en": "Unit",
+                    "fr": "Unité",
+                    "ht": "Inite"
+                }
+            },
+            "warning_total": 10,
+            "danger_total": 1,
+            "max_total": -1,
+            "category": "stock"
         },
-        "hctz_25mg": {
-          "deduction_type": "formula",
-          "formular": "${hctz_25mg_used_in_ADT_Form014_Summary}"
+        "face_mask": {
+            "name": "face_mask",
+            "label": {
+                "en": "Face Mask",
+                "fr": "Masque facial",
+                "ht": "Mask"
+            },
+            "unit": {
+                "label": {
+                    "en": "Unit",
+                    "fr": "Unité",
+                    "ht": "Inite"
+                }
+            },
+            "warning_total": 10,
+            "danger_total": 1,
+            "max_total": -1,
+            "category": "stock"
         },
-        "enalapril_10mg": {
-          "deduction_type": "formula",
-          "formular": "${enalapril_10mg_used_in_ADT_Form014_Summary}"
+        "urine_test_strip": {
+            "name": "urine_test_strip",
+            "label": {
+                "en": "Urine Test Strips",
+                "fr": "Bandelettes urinaires",
+                "ht": "Bann Tès Pipi"
+            },
+            "unit": {
+                "label": {
+                    "en": "Unit",
+                    "fr": "Unité",
+                    "ht": "Inite"
+                }
+            },
+            "warning_total": 10,
+            "danger_total": 1,
+            "max_total": -1,
+            "category": "stock"
         },
-        "metformin_500mg": {
-          "deduction_type": "formula",
-          "formular": "${metformin_500mg_used_in_ADT_Form014_Summary}"
+        "pregnancy_test": {
+            "name": "pregnancy_test",
+            "label": {
+                "en": "Pregnancy Test",
+                "fr": "Test de grossesse",
+                "ht": "Tès gwosès"
+            },
+            "unit": {
+                "label": {
+                    "en": "Unit",
+                    "fr": "Unité",
+                    "ht": "Inite"
+                }
+            },
+            "warning_total": 10,
+            "danger_total": 1,
+            "max_total": -1,
+            "category": "stock"
         },
-        "omeprazole_20mg": {
-          "deduction_type": "formula",
-          "formular": "${omeprazole_20mg_used_in_ADT_Form014_Summary}"
+        "h_pylori_test": {
+            "name": "h_pylori_test",
+            "label": {
+                "en": "H. pylori Test",
+                "fr": "Test H. pylori",
+                "ht": "Tès H. pylori"
+            },
+            "unit": {
+                "label": {
+                    "en": "Unit",
+                    "fr": "Unité",
+                    "ht": "Inite"
+                }
+            },
+            "warning_total": 10,
+            "danger_total": 1,
+            "max_total": -1,
+            "category": "stock"
         },
-        "metronidazole_500mg": {
-          "deduction_type": "formula",
-          "formular": "${metronidazole_500mg_used_in_ADT_Form014_Summary}"
-        },
-        "tinidazole_500mg": {
-          "deduction_type": "formula",
-          "formular": "${tinidazole_500mg_used_in_ADT_Form014_Summary}"
-        },
-        "ors": {
-          "deduction_type": "formula",
-          "formular": "${ors_used_in_ADT_Form014_Summary}"
-        },
-        "salbutamol_4mg": {
-          "deduction_type": "formula",
-          "formular": "${salbutamol_4mg_used_in_ADT_Form014_Summary}"
-        },
-        "chloroquine_150mg": {
-          "deduction_type": "formula",
-          "formular": "${chloroquine_150mg_used_in_ADT_Form014_Summary}"
-        },
-        "ciprofloxacin_500mg": {
-          "deduction_type": "formula",
-          "formular": "${ciprofloxacin_500mg_used_in_ADT_Form014_Summary}"
-        },
-        "doxycycline_100mg": {
-          "deduction_type": "formula",
-          "formular": "${doxycycline_100mg_used_in_ADT_Form014_Summary}"
-        },
-        "cloxacillin_500mg": {
-          "deduction_type": "formula",
-          "formular": "${cloxacillin_500mg_used_in_ADT_Form014_Summary}"
-        },
-        "griseofulvin_125mg": {
-          "deduction_type": "formula",
-          "formular": "${griseofulvin_125mg_used_in_ADT_Form014_Summary}"
-        },
-        "iron_folic_acid": {
-          "deduction_type": "formula",
-          "formular": "${iron_folic_acid_used_in_ADT_Form014_Summary}"
+        "malaria_rdt": {
+            "name": "malaria_rdt",
+            "label": {
+                "en": "Malaria Rapid Test",
+                "fr": "Test rapide du paludisme",
+                "ht": "Tès rapid malarya"
+            },
+            "unit": {
+                "label": {
+                    "en": "Unit",
+                    "fr": "Unité",
+                    "ht": "Inite"
+                }
+            },
+            "warning_total": 10,
+            "danger_total": 1,
+            "max_total": -1,
+            "category": "stock"
         }
-      },
-      "name": "ADT_Form014_Summary",
-      "reportedDate": "now()"
     },
-    "ELD_Form012_Summary": {
-      "items": {
-        "iv_line": {
-          "deduction_type": "formula",
-          "formular": "${iv_line_used_in_ELD_Form012_Summary}"
-        },
-        "litacid_gel": {
-          "deduction_type": "formula",
-          "formular": "${litacid_gel_used_in_ELD_Form012_Summary}"
-        },
-        "omeprazole_injectable": {
-          "deduction_type": "formula",
-          "formular": "${omeprazole_injectable_used_in_ELD_Form012_Summary}"
-        },
-        "buscopan_injectable": {
-          "deduction_type": "formula",
-          "formular": "${buscopan_injectable_used_in_ELD_Form012_Summary}"
-        },
-        "benzathine_penicillin_injectable": {
-          "deduction_type": "formula",
-          "formular": "${benzathine_penicillin_injectable_used_in_ELD_Form012_Summary}"
-        },
-        "dexamethasone_injectable": {
-          "deduction_type": "formula",
-          "formular": "${dexamethasone_injectable_used_in_ELD_Form012_Summary}"
-        },
-        "triple_antibiotic_ointment": {
-          "deduction_type": "formula",
-          "formular": "${triple_antibiotic_ointment_used_in_ELD_Form012_Summary}"
-        },
-        "benzyl_benzoate_25": {
-          "deduction_type": "formula",
-          "formular": "${benzyl_benzoate_25_used_in_ELD_Form012_Summary}"
-        },
-        "calamine_lotion": {
-          "deduction_type": "formula",
-          "formular": "${calamine_lotion_used_in_ELD_Form012_Summary}"
-        },
-        "antifungal_cream": {
-          "deduction_type": "formula",
-          "formular": "${antifungal_cream_used_in_ELD_Form012_Summary}"
-        },
-        "nifedipine_20mg": {
-          "deduction_type": "formula",
-          "formular": "${nifedipine_20mg_used_in_ELD_Form012_Summary}"
-        },
-        "paracetamol_500mg": {
-          "deduction_type": "formula",
-          "formular": "${paracetamol_500mg_used_in_ELD_Form012_Summary}"
-        },
-        "amoxycillin_500mg": {
-          "deduction_type": "formula",
-          "formular": "${amoxycillin_500mg_used_in_ELD_Form012_Summary}"
-        },
-        "nifedipine_10mg": {
-          "deduction_type": "formula",
-          "formular": "${nifedipine_10mg_used_in_ELD_Form012_Summary}"
-        },
-        "hctz_25mg": {
-          "deduction_type": "formula",
-          "formular": "${hctz_25mg_used_in_ELD_Form012_Summary}"
-        },
-        "enalapril_10mg": {
-          "deduction_type": "formula",
-          "formular": "${enalapril_10mg_used_in_ELD_Form012_Summary}"
-        },
-        "metformin_500mg": {
-          "deduction_type": "formula",
-          "formular": "${metformin_500mg_used_in_ELD_Form012_Summary}"
-        },
-        "omeprazole_20mg": {
-          "deduction_type": "formula",
-          "formular": "${omeprazole_20mg_used_in_ELD_Form012_Summary}"
-        },
-        "metronidazole_500mg": {
-          "deduction_type": "formula",
-          "formular": "${metronidazole_500mg_used_in_ELD_Form012_Summary}"
-        },
-        "tinidazole_500mg": {
-          "deduction_type": "formula",
-          "formular": "${tinidazole_500mg_used_in_ELD_Form012_Summary}"
-        },
-        "ors": {
-          "deduction_type": "formula",
-          "formular": "${ors_used_in_ELD_Form012_Summary}"
-        },
-        "salbutamol_4mg": {
-          "deduction_type": "formula",
-          "formular": "${salbutamol_4mg_used_in_ELD_Form012_Summary}"
-        },
-        "chloroquine_150mg": {
-          "deduction_type": "formula",
-          "formular": "${chloroquine_150mg_used_in_ELD_Form012_Summary}"
-        },
-        "ciprofloxacin_500mg": {
-          "deduction_type": "formula",
-          "formular": "${ciprofloxacin_500mg_used_in_ELD_Form012_Summary}"
-        },
-        "doxycycline_100mg": {
-          "deduction_type": "formula",
-          "formular": "${doxycycline_100mg_used_in_ELD_Form012_Summary}"
-        },
-        "cloxacillin_500mg": {
-          "deduction_type": "formula",
-          "formular": "${cloxacillin_500mg_used_in_ELD_Form012_Summary}"
-        },
-        "griseofulvin_125mg": {
-          "deduction_type": "formula",
-          "formular": "${griseofulvin_125mg_used_in_ELD_Form012_Summary}"
-        },
-        "iron_folic_acid": {
-          "deduction_type": "formula",
-          "formular": "${iron_folic_acid_used_in_ELD_Form012_Summary}"
-        },
-        "mioflex": {
-          "deduction_type": "formula",
-          "formular": "${mioflex_used_in_ELD_Form012_Summary}"
-        }
-      },
-      "name": "ELD_Form012_Summary",
-      "reportedDate": "now()"
-    },
-    "YAA_Form009_Summary": {
-      "items": {
-        "litacid_gel": {
-          "deduction_type": "formula",
-          "formular": "${litacid_gel_used_in_YAA_Form009_Summary}"
-        },
-        "metamizol_injectable": {
-          "deduction_type": "formula",
-          "formular": "${metamizol_injectable_used_in_YAA_Form009_Summary}"
-        },
-        "furosemide_injectable": {
-          "deduction_type": "formula",
-          "formular": "${furosemide_injectable_used_in_YAA_Form009_Summary}"
-        },
-        "benzathine_penicillin_injectable": {
-          "deduction_type": "formula",
-          "formular": "${benzathine_penicillin_injectable_used_in_YAA_Form009_Summary}"
-        },
-        "triple_antibiotic_ointment": {
-          "deduction_type": "formula",
-          "formular": "${triple_antibiotic_ointment_used_in_YAA_Form009_Summary}"
-        },
-        "benzyl_benzoate_25": {
-          "deduction_type": "formula",
-          "formular": "${benzyl_benzoate_25_used_in_YAA_Form009_Summary}"
-        },
-        "calamine_lotion": {
-          "deduction_type": "formula",
-          "formular": "${calamine_lotion_used_in_YAA_Form009_Summary}"
-        },
-        "antifungal_cream": {
-          "deduction_type": "formula",
-          "formular": "${antifungal_cream_used_in_YAA_Form009_Summary}"
-        },
-        "amoxycillin_500mg": {
-          "deduction_type": "formula",
-          "formular": "${amoxycillin_500mg_used_in_YAA_Form009_Summary}"
-        },
-        "paracetamol_500mg": {
-          "deduction_type": "formula",
-          "formular": "${paracetamol_500mg_used_in_YAA_Form009_Summary}"
-        },
-        "ciprofloxacin_500mg": {
-          "deduction_type": "formula",
-          "formular": "${ciprofloxacin_500mg_used_in_YAA_Form009_Summary}"
-        },
-        "cloxacillin_500mg": {
-          "deduction_type": "formula",
-          "formular": "${cloxacillin_500mg_used_in_YAA_Form009_Summary}"
-        },
-        "cotrimoxazole_400_80mg": {
-          "deduction_type": "formula",
-          "formular": "${cotrimoxazole_400_80mg_used_in_YAA_Form009_Summary}"
-        },
-        "doxycycline_100mg": {
-          "deduction_type": "formula",
-          "formular": "${doxycycline_100mg_used_in_YAA_Form009_Summary}"
-        },
-        "griseofulvin_125mg": {
-          "deduction_type": "formula",
-          "formular": "${griseofulvin_125mg_used_in_YAA_Form009_Summary}"
-        },
-        "iron_folic_acid": {
-          "deduction_type": "formula",
-          "formular": "${iron_folic_acid_used_in_YAA_Form009_Summary}"
-        },
-        "albendazole_400mg": {
-          "deduction_type": "formula",
-          "formular": "${albendazole_400mg_used_in_YAA_Form009_Summary}"
-        },
-        "zinc_20mg": {
-          "deduction_type": "formula",
-          "formular": "${zinc_20mg_used_in_YAA_Form009_Summary}"
-        },
-        "ors": {
-          "deduction_type": "formula",
-          "formular": "${ors_used_in_YAA_Form009_Summary}"
-        }
-      },
-      "name": "YAA_Form009_Summary",
-      "reportedDate": "now()"
-    }
-  },
-  "items": {
-    "litacid_gel": {
-      "name": "litacid_gel",
-      "label": {
-        "en": "Litacid Gel",
-        "fr": "Gel Litacid",
-        "ht": "Jèl Litacid"
-      },
-      "unit": {
-        "label": {
-          "en": "Unit",
-          "fr": "Unité",
-          "ht": "Inite"
-        }
-      },
-      "warning_total": 10,
-      "danger_total": 1,
-      "max_total": -1, 
-      "category": "stock"
-    },
-    "calamine_lotion": {
-      "name": "calamine_lotion",
-      "label": {
-        "en": "Calamine Lotion",
-        "fr": "Lotion à la calamine",
-        "ht": "Losyon Kalamin"
-      },
-      "unit": {
-        "label": {
-          "en": "Unit",
-          "fr": "Unité",
-          "ht": "Inite"
-        }
-      },
-      "warning_total": 10,
-      "danger_total": 1,
-      "max_total": -1, 
-      "category": "stock"
-    },
-    "cotrimoxazole_400_80mg": {
-      "name": "cotrimoxazole_400_80mg",
-      "label": {
-        "en": "Cotrimoxazole 400 80Mg",
-        "fr": "Cotrimoxazole 400 80Mg",
-        "ht": "Cotrimoxazole 400 80Mg"
-      },
-      "unit": {
-        "label": {
-          "en": "Unit",
-          "fr": "Unité",
-          "ht": "Inite"
-        }
-      },
-      "warning_total": 10,
-      "danger_total": 1,
-      "max_total": -1, 
-      "category": "stock"
-    },
-    "albendazole_400mg": {
-      "name": "albendazole_400mg",
-      "label": {
-        "en": "Albendazole 400Mg",
-        "fr": "Albendazole 400Mg",
-        "ht": "Albendazole 400Mg"
-      },
-      "unit": {
-        "label": {
-          "en": "Unit",
-          "fr": "Unité",
-          "ht": "Inite"
-        }
-      },
-      "warning_total": 10,
-      "danger_total": 1,
-      "max_total": -1, 
-      "category": "stock"
-    },
-    "buscopan_injectable": {
-      "name": "buscopan_injectable",
-      "label": {
-        "en": "Buscopan Injectable",
-        "fr": "Buscopan Injectable",
-        "ht": "Biskopan Enjektab"
-      },
-      "unit": {
-        "label": {
-          "en": "Unit",
-          "fr": "Unité",
-          "ht": "Inite"
-        }
-      },
-      "warning_total": 10,
-      "danger_total": 1,
-      "max_total": -1, 
-      "category": "stock"
-    },
-    "cloxacillin_500mg": {
-      "name": "cloxacillin_500mg",
-      "label": {
-        "en": "Cloxacillin 500mg",
-        "fr": "Cloxacilline 500mg",
-        "ht": "Kloksasilin 500mg"
-      },
-      "unit": {
-        "label": {
-          "en": "Unit",
-          "fr": "Unité",
-          "ht": "Inite"
-        }
-      },
-      "warning_total": 10,
-      "danger_total": 1,
-      "max_total": -1, 
-      "category": "stock"
-    },
-    "benzathine_penicillin_injectable": {
-      "name": "benzathine_penicillin_injectable",
-      "label": {
-        "en": "Benzathine Penicillin Injectable",
-        "fr": "Pénicilline Benzathine Injectable",
-        "ht": "Penisilin Benzatin Enjektab"
-      },
-      "unit": {
-        "label": {
-          "en": "Unit",
-          "fr": "Unité",
-          "ht": "Inite"
-        }
-      },
-      "warning_total": 10,
-      "danger_total": 1,
-      "max_total": -1, 
-      "category": "stock"
-    },
-    "vitamin_a": {
-      "name": "vitamin_a",
-      "label": {
-        "en": "Vitamin A",
-        "fr": "Vitamin A",
-        "ht": "Vitamin A"
-      },
-      "unit": {
-        "label": {
-          "en": "Unit",
-          "fr": "Unité",
-          "ht": "Inite"
-        }
-      },
-      "warning_total": 10,
-      "danger_total": 1,
-      "max_total": -1, 
-      "category": "stock"
-    },
-    "strips": {
-      "name": "strips",
-      "label": {
-        "en": "Strips",
-        "fr": "Bandelettes",
-        "ht": "Bann (Tès Sik)"
-      },
-      "unit": {
-        "label": {
-          "en": "Unit",
-          "fr": "Unité",
-          "ht": "Inite"
-        }
-      },
-      "warning_total": 10,
-      "danger_total": 1,
-      "max_total": -1, 
-      "category": "stock"
-    },
-    "triple_antibiotic": {
-      "name": "triple_antibiotic",
-      "label": {
-        "en": "Triple Antibiotic",
-        "fr": "Triple Antibiotic",
-        "ht": "Triple Antibiotic"
-      },
-      "unit": {
-        "label": {
-          "en": "Unit",
-          "fr": "Unité",
-          "ht": "Inite"
-        }
-      },
-      "warning_total": 10,
-      "danger_total": 1,
-      "max_total": -1, 
-      "category": "stock"
-    },
-    "furosemide_injectable": {
-      "name": "furosemide_injectable",
-      "label": {
-        "en": "Furosemide Injectable",
-        "fr": "Furosemide Injectable",
-        "ht": "Furosemide Injectable"
-      },
-      "unit": {
-        "label": {
-          "en": "Unit",
-          "fr": "Unité",
-          "ht": "Inite"
-        }
-      },
-      "warning_total": 10,
-      "danger_total": 1,
-      "max_total": -1, 
-      "category": "stock"
-    },
-    "nifedipine_20mg": {
-      "name": "nifedipine_20mg",
-      "label": {
-        "en": "Nifedipine 20mg",
-        "fr": "Nifédipine 20mg",
-        "ht": "Nifedipin 20mg"
-      },
-      "unit": {
-        "label": {
-          "en": "Unit",
-          "fr": "Unité",
-          "ht": "Inite"
-        }
-      },
-      "warning_total": 10,
-      "danger_total": 1,
-      "max_total": -1, 
-      "category": "stock"
-    },
-    "enalapril_10mg": {
-      "name": "enalapril_10mg",
-      "label": {
-        "en": "Enalapril 10mg",
-        "fr": "Énalapril 10mg",
-        "ht": "Enalapril 10mg"
-      },
-      "unit": {
-        "label": {
-          "en": "Unit",
-          "fr": "Unité",
-          "ht": "Inite"
-        }
-      },
-      "warning_total": 10,
-      "danger_total": 1,
-      "max_total": -1, 
-      "category": "stock"
-    },
-    "salbutamol_syrup": {
-      "name": "salbutamol_syrup",
-      "label": {
-        "en": "Salbutamol Syrup",
-        "fr": "Salbutamol Syrup",
-        "ht": "Salbutamol Syrup"
-      },
-      "unit": {
-        "label": {
-          "en": "Unit",
-          "fr": "Unité",
-          "ht": "Inite"
-        }
-      },
-      "warning_total": 10,
-      "danger_total": 1,
-      "max_total": -1, 
-      "category": "stock"
-    },
-    "ors": {
-      "name": "ors",
-      "label": {
-        "en": "ORS",
-        "fr": "SRO",
-        "ht": "Sewòm Oral"
-      },
-      "unit": {
-        "label": {
-          "en": "Unit",
-          "fr": "Unité",
-          "ht": "Inite"
-        }
-      },
-      "warning_total": 10,
-      "danger_total": 1,
-      "max_total": -1, 
-      "category": "stock"
-    },
-    "benzyl_benzoate": {
-      "name": "benzyl_benzoate",
-      "label": {
-        "en": "Benzyl Benzoate",
-        "fr": "Benzyl Benzoate",
-        "ht": "Benzyl Benzoate"
-      },
-      "unit": {
-        "label": {
-          "en": "Unit",
-          "fr": "Unité",
-          "ht": "Inite"
-        }
-      },
-      "warning_total": 10,
-      "danger_total": 1,
-      "max_total": -1, 
-      "category": "stock"
-    },
-    "metronidazole_500mg": {
-      "name": "metronidazole_500mg",
-      "label": {
-        "en": "Metronidazole 500mg",
-        "fr": "Métronidazole 500mg",
-        "ht": "Metronidazol 500mg"
-      },
-      "unit": {
-        "label": {
-          "en": "Unit",
-          "fr": "Unité",
-          "ht": "Inite"
-        }
-      },
-      "warning_total": 10,
-      "danger_total": 1,
-      "max_total": -1, 
-      "category": "stock"
-    },
-    "omeprazole_20mg": {
-      "name": "omeprazole_20mg",
-      "label": {
-        "en": "Omeprazole 20mg",
-        "fr": "Oméprazole 20mg",
-        "ht": "Omeprazol 20mg"
-      },
-      "unit": {
-        "label": {
-          "en": "Unit",
-          "fr": "Unité",
-          "ht": "Inite"
-        }
-      },
-      "warning_total": 10,
-      "danger_total": 1,
-      "max_total": -1, 
-      "category": "stock"
-    },
-    "nifedipine_10mg": {
-      "name": "nifedipine_10mg",
-      "label": {
-        "en": "Nifedipine 10mg",
-        "fr": "Nifédipine 10mg",
-        "ht": "Nifedipin 10mg"
-      },
-      "unit": {
-        "label": {
-          "en": "Unit",
-          "fr": "Unité",
-          "ht": "Inite"
-        }
-      },
-      "warning_total": 10,
-      "danger_total": 1,
-      "max_total": -1, 
-      "category": "stock"
-    },
-    "mioflex": {
-      "name": "mioflex",
-      "label": {
-        "en": "Mioflex",
-        "fr": "Mioflex",
-        "ht": "Mioflex"
-      },
-      "unit": {
-        "label": {
-          "en": "Unit",
-          "fr": "Unité",
-          "ht": "Inite"
-        }
-      },
-      "warning_total": 10,
-      "danger_total": 1,
-      "max_total": -1, 
-      "category": "stock"
-    },
-    "paracetamol_syrup": {
-      "name": "paracetamol_syrup",
-      "label": {
-        "en": "Paracetamol Syrup",
-        "fr": "Paracetamol Syrup",
-        "ht": "Paracetamol Syrup"
-      },
-      "unit": {
-        "label": {
-          "en": "Unit",
-          "fr": "Unité",
-          "ht": "Inite"
-        }
-      },
-      "warning_total": 10,
-      "danger_total": 1,
-      "max_total": -1, 
-      "category": "stock"
-    },
-    "tinidazole_500mg": {
-      "name": "tinidazole_500mg",
-      "label": {
-        "en": "Tinidazole 500mg",
-        "fr": "Tinidazole 500mg",
-        "ht": "Tinidazol 500mg"
-      },
-      "unit": {
-        "label": {
-          "en": "Unit",
-          "fr": "Unité",
-          "ht": "Inite"
-        }
-      },
-      "warning_total": 10,
-      "danger_total": 1,
-      "max_total": -1, 
-      "category": "stock"
-    },
-    "dexamethasone_injectable": {
-      "name": "dexamethasone_injectable",
-      "label": {
-        "en": "Dexamethasone Injectable",
-        "fr": "Dexaméthasone Injectable",
-        "ht": "Deksametazon Enjektab"
-      },
-      "unit": {
-        "label": {
-          "en": "Unit",
-          "fr": "Unité",
-          "ht": "Inite"
-        }
-      },
-      "warning_total": 10,
-      "danger_total": 1,
-      "max_total": -1, 
-      "category": "stock"
-    },
-    "griseofulvin_tabs": {
-      "name": "griseofulvin_tabs",
-      "label": {
-        "en": "Griseofulvin Tabs",
-        "fr": "Griseofulvin Tabs",
-        "ht": "Griseofulvin Tabs"
-      },
-      "unit": {
-        "label": {
-          "en": "Unit",
-          "fr": "Unité",
-          "ht": "Inite"
-        }
-      },
-      "warning_total": 10,
-      "danger_total": 1,
-      "max_total": -1, 
-      "category": "stock"
-    },
-    "chloroquine_150mg": {
-      "name": "chloroquine_150mg",
-      "label": {
-        "en": "Chloroquine 150mg",
-        "fr": "Chloroquine 150mg",
-        "ht": "Klorokwokin 150mg"
-      },
-      "unit": {
-        "label": {
-          "en": "Unit",
-          "fr": "Unité",
-          "ht": "Inite"
-        }
-      },
-      "warning_total": 10,
-      "danger_total": 1,
-      "max_total": -1, 
-      "category": "stock"
-    },
-    "benzyl_benzoate_25": {
-      "name": "benzyl_benzoate_25",
-      "label": {
-        "en": "Benzyl Benzoate 25%",
-        "fr": "Benzoate de Benzyle 25%",
-        "ht": "Benzoat Benzil 25%"
-      },
-      "unit": {
-        "label": {
-          "en": "Unit",
-          "fr": "Unité",
-          "ht": "Inite"
-        }
-      },
-      "warning_total": 10,
-      "danger_total": 1,
-      "max_total": -1, 
-      "category": "stock"
-    },
-    "doxycycline_100mg": {
-      "name": "doxycycline_100mg",
-      "label": {
-        "en": "Doxycycline 100mg",
-        "fr": "Doxycycline 100mg",
-        "ht": "Doksiklin 100mg"
-      },
-      "unit": {
-        "label": {
-          "en": "Unit",
-          "fr": "Unité",
-          "ht": "Inite"
-        }
-      },
-      "warning_total": 10,
-      "danger_total": 1,
-      "max_total": -1, 
-      "category": "stock"
-    },
-    "hctz_25mg": {
-      "name": "hctz_25mg",
-      "label": {
-        "en": "HCTZ 25mg",
-        "fr": "HCTZ 25mg",
-        "ht": "HCTZ 25mg"
-      },
-      "unit": {
-        "label": {
-          "en": "Unit",
-          "fr": "Unité",
-          "ht": "Inite"
-        }
-      },
-      "warning_total": 10,
-      "danger_total": 1,
-      "max_total": -1, 
-      "category": "stock"
-    },
-    "zinc_20mg": {
-      "name": "zinc_20mg",
-      "label": {
-        "en": "Zinc 20Mg",
-        "fr": "Zinc 20Mg",
-        "ht": "Zinc 20Mg"
-      },
-      "unit": {
-        "label": {
-          "en": "Unit",
-          "fr": "Unité",
-          "ht": "Inite"
-        }
-      },
-      "warning_total": 10,
-      "danger_total": 1,
-      "max_total": -1, 
-      "category": "stock"
-    },
-    "ciprofloxacin_suspension": {
-      "name": "ciprofloxacin_suspension",
-      "label": {
-        "en": "Ciprofloxacin Suspension",
-        "fr": "Ciprofloxacin Suspension",
-        "ht": "Ciprofloxacin Suspension"
-      },
-      "unit": {
-        "label": {
-          "en": "Unit",
-          "fr": "Unité",
-          "ht": "Inite"
-        }
-      },
-      "warning_total": 10,
-      "danger_total": 1,
-      "max_total": -1, 
-      "category": "stock"
-    },
-    "metamizol_injectable": {
-      "name": "metamizol_injectable",
-      "label": {
-        "en": "Metamizol Injectable",
-        "fr": "Metamizol Injectable",
-        "ht": "Metamizol Injectable"
-      },
-      "unit": {
-        "label": {
-          "en": "Unit",
-          "fr": "Unité",
-          "ht": "Inite"
-        }
-      },
-      "warning_total": 10,
-      "danger_total": 1,
-      "max_total": -1, 
-      "category": "stock"
-    },
-    "albendazole": {
-      "name": "albendazole",
-      "label": {
-        "en": "Albendazole",
-        "fr": "Albendazole",
-        "ht": "Albendazole"
-      },
-      "unit": {
-        "label": {
-          "en": "Unit",
-          "fr": "Unité",
-          "ht": "Inite"
-        }
-      },
-      "warning_total": 10,
-      "danger_total": 1,
-      "max_total": -1, 
-      "category": "stock"
-    },
-    "omeprazole_injectable": {
-      "name": "omeprazole_injectable",
-      "label": {
-        "en": "Omeprazole Injectable",
-        "fr": "Oméprazole Injectable",
-        "ht": "Omeprazol Enjektab"
-      },
-      "unit": {
-        "label": {
-          "en": "Unit",
-          "fr": "Unité",
-          "ht": "Inite"
-        }
-      },
-      "warning_total": 10,
-      "danger_total": 1,
-      "max_total": -1, 
-      "category": "stock"
-    },
-    "paracetamol_500mg": {
-      "name": "paracetamol_500mg",
-      "label": {
-        "en": "Paracetamol 500mg",
-        "fr": "Paracétamol 500mg",
-        "ht": "Parasetamol 500mg"
-      },
-      "unit": {
-        "label": {
-          "en": "Unit",
-          "fr": "Unité",
-          "ht": "Inite"
-        }
-      },
-      "warning_total": 10,
-      "danger_total": 1,
-      "max_total": -1, 
-      "category": "stock"
-    },
-    "ciprofloxacin_500mg": {
-      "name": "ciprofloxacin_500mg",
-      "label": {
-        "en": "Ciprofloxacin 500mg",
-        "fr": "Ciprofloxacine 500mg",
-        "ht": "Siprofloksasin 500mg"
-      },
-      "unit": {
-        "label": {
-          "en": "Unit",
-          "fr": "Unité",
-          "ht": "Inite"
-        }
-      },
-      "warning_total": 10,
-      "danger_total": 1,
-      "max_total": -1, 
-      "category": "stock"
-    },
-    "griseofulvin_125mg": {
-      "name": "griseofulvin_125mg",
-      "label": {
-        "en": "Griseofulvin 125mg",
-        "fr": "Griséofulvine 125mg",
-        "ht": "Grizeyofulvin 125mg"
-      },
-      "unit": {
-        "label": {
-          "en": "Unit",
-          "fr": "Unité",
-          "ht": "Inite"
-        }
-      },
-      "warning_total": 10,
-      "danger_total": 1,
-      "max_total": -1, 
-      "category": "stock"
-    },
-    "amoxycillin_500mg": {
-      "name": "amoxycillin_500mg",
-      "label": {
-        "en": "Amoxicillin 500mg",
-        "fr": "Amoxicilline 500mg",
-        "ht": "Amoksisilin 500mg"
-      },
-      "unit": {
-        "label": {
-          "en": "Unit",
-          "fr": "Unité",
-          "ht": "Inite"
-        }
-      },
-      "warning_total": 10,
-      "danger_total": 1,
-      "max_total": -1, 
-      "category": "stock"
-    },
-    "cloxacillin_suspension": {
-      "name": "cloxacillin_suspension",
-      "label": {
-        "en": "Cloxacillin Suspension",
-        "fr": "Cloxacillin Suspension",
-        "ht": "Cloxacillin Suspension"
-      },
-      "unit": {
-        "label": {
-          "en": "Unit",
-          "fr": "Unité",
-          "ht": "Inite"
-        }
-      },
-      "warning_total": 10,
-      "danger_total": 1,
-      "max_total": -1, 
-      "category": "stock"
-    },
-    "triple_antibiotic_ointment": {
-      "name": "triple_antibiotic_ointment",
-      "label": {
-        "en": "Triple Antibiotic Ointment",
-        "fr": "Pommade Triple Antibiotique",
-        "ht": "Pomad Trip Antibyotik"
-      },
-      "unit": {
-        "label": {
-          "en": "Unit",
-          "fr": "Unité",
-          "ht": "Inite"
-        }
-      },
-      "warning_total": 10,
-      "danger_total": 1,
-      "max_total": -1, 
-      "category": "stock"
-    },
-    "metformin_500mg": {
-      "name": "metformin_500mg",
-      "label": {
-        "en": "Metformin 500mg",
-        "fr": "Metformine 500mg",
-        "ht": "Mètformin 500mg"
-      },
-      "unit": {
-        "label": {
-          "en": "Unit",
-          "fr": "Unité",
-          "ht": "Inite"
-        }
-      },
-      "warning_total": 10,
-      "danger_total": 1,
-      "max_total": -1, 
-      "category": "stock"
-    },
-    "antifungal_cream": {
-      "name": "antifungal_cream",
-      "label": {
-        "en": "Antifungal Cream",
-        "fr": "Crème Antifongique",
-        "ht": "Krèm Antifonjik"
-      },
-      "unit": {
-        "label": {
-          "en": "Unit",
-          "fr": "Unité",
-          "ht": "Inite"
-        }
-      },
-      "warning_total": 10,
-      "danger_total": 1,
-      "max_total": -1, 
-      "category": "stock"
-    },
-    "iron_folic_acid": {
-      "name": "iron_folic_acid",
-      "label": {
-        "en": "Iron and Folic Acid",
-        "fr": "Fer et Acide Folique",
-        "ht": "Fè ak Asid Folik"
-      },
-      "unit": {
-        "label": {
-          "en": "Unit",
-          "fr": "Unité",
-          "ht": "Inite"
-        }
-      },
-      "warning_total": 10,
-      "danger_total": 1,
-      "max_total": -1, 
-      "category": "stock"
-    },
-    "salbutamol_4mg": {
-      "name": "salbutamol_4mg",
-      "label": {
-        "en": "Salbutamol 4mg",
-        "fr": "Salbutamol 4mg",
-        "ht": "Salbitamol 4mg"
-      },
-      "unit": {
-        "label": {
-          "en": "Unit",
-          "fr": "Unité",
-          "ht": "Inite"
-        }
-      },
-      "warning_total": 10,
-      "danger_total": 1,
-      "max_total": -1, 
-      "category": "stock"
-    },
-    "zinc_tablets": {
-      "name": "zinc_tablets",
-      "label": {
-        "en": "Zinc Tablets",
-        "fr": "Zinc Tablets",
-        "ht": "Zinc Tablets"
-      },
-      "unit": {
-        "label": {
-          "en": "Unit",
-          "fr": "Unité",
-          "ht": "Inite"
-        }
-      },
-      "warning_total": 10,
-      "danger_total": 1,
-      "max_total": -1, 
-      "category": "stock"
-    },
-    "iv_line": {
-      "name": "iv_line",
-      "label": {
-        "en": "Iv Line",
-        "fr": "Iv Line",
-        "ht": "Iv Line"
-      },
-      "unit": {
-        "label": {
-          "en": "Unit",
-          "fr": "Unité",
-          "ht": "Inite"
-        }
-      },
-      "warning_total": 10,
-      "danger_total": 1,
-      "max_total": -1, 
-      "category": "stock"
-    },
-    "amoxicillin_suspension": {
-      "name": "amoxicillin_suspension",
-      "label": {
-        "en": "Amoxicillin Suspension",
-        "fr": "Amoxicillin Suspension",
-        "ht": "Amoxicillin Suspension"
-      },
-      "unit": {
-        "label": {
-          "en": "Unit",
-          "fr": "Unité",
-          "ht": "Inite"
-        }
-      },
-      "warning_total": 10,
-      "danger_total": 1,
-      "max_total": -1, 
-      "category": "stock"
-    },
-    "lancets": {
-      "name": "lancets",
-      "label": {
-        "en": "Lancets",
-        "fr": "Lancettes",
-        "ht": "Lansèt"
-      },
-      "unit": {
-        "label": {
-          "en": "Unit",
-          "fr": "Unité",
-          "ht": "Inite"
-        }
-      },
-      "warning_total": 10,
-      "danger_total": 1,
-      "max_total": -1, 
-      "category": "stock"
-    }
-  },
-  "version": "1.2.2",
-  "last_update_date": "2026-11-07T00:00:00.000Z"
+    "version": "1.2.2",
+    "last_update_date": "2026-12-20T02:19:41.000Z"
 }

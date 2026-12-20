@@ -1,5 +1,5 @@
 {
-  "title": "Edit Person Directions",
+  "title": "form.gen.edit_person_prompt.title",
   "icon": "no_image_selected",
   "context": {
     "person": false,

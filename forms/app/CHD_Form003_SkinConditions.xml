@@ -26,6 +26,12 @@
           <text id="skin_symptoms-6">
             <value>Rash on body but not face</value>
           </text>
+          <text id="yes_no-0">
+            <value>Yes</value>
+          </text>
+          <text id="yes_no-1">
+            <value>No</value>
+          </text>
           <text id="/data/inputs/source:label">
             <value>Source</value>
           </text>
@@ -74,6 +80,9 @@
           <text id="/data/skin_checkup_group/skin_symptoms:label">
             <value>Skin symptoms to look and ask for.</value>
           </text>
+          <text id="/data/skin_checkup_group/yellow_skin:label">
+            <value>Does the infant have yellow skin?</value>
+          </text>
           <text id="/data/results_group:label">
             <value>Results</value>
           </text>
@@ -94,6 +103,12 @@
           </text>
           <text id="/data/results_group/res_scabies_action:label">
             <value>The child may have Scabies. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
+          </text>
+          <text id="/data/results_group/res_jaundice:label">
+            <value>Jaundice</value>
+          </text>
+          <text id="/data/results_group/res_jaundice_action:label">
+            <value>The infant may have Jaundice. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/null_results_group:label">
             <value>Null Results Group</value>
@@ -123,6 +138,12 @@
           </text>
           <text id="skin_symptoms-6">
             <value>Éruption cutanée sur le corps mais pas sur le visage</value>
+          </text>
+          <text id="yes_no-0">
+            <value>Oui</value>
+          </text>
+          <text id="yes_no-1">
+            <value>Non</value>
           </text>
           <text id="/data/inputs/source:label">
             <value>Source</value>
@@ -172,6 +193,9 @@
           <text id="/data/skin_checkup_group/skin_symptoms:label">
             <value>Symptômes cutanés à surveiller et à signaler.</value>
           </text>
+          <text id="/data/skin_checkup_group/yellow_skin:label">
+            <value>Le nourrisson a-t-il la peau jaune ?</value>
+          </text>
           <text id="/data/results_group:label">
             <value>Résultats</value>
           </text>
@@ -192,6 +216,12 @@
           </text>
           <text id="/data/results_group/res_scabies_action:label">
             <value>L'enfant pourrait avoir la gale. Veuillez remplir le formulaire et compléter l'examen médical, puis passer au formulaire récapitulatif des traitements médicamenteux et des consultations.</value>
+          </text>
+          <text id="/data/results_group/res_jaundice:label">
+            <value>Jaunisse</value>
+          </text>
+          <text id="/data/results_group/res_jaundice_action:label">
+            <value>Le nourrisson pourrait avoir la jaunisse. Veuillez soumettre le formulaire et compléter l'examen médical, puis passer au formulaire récapitulatif des traitements médicamenteux et des consultations.</value>
           </text>
           <text id="/data/null_results_group:label">
             <value>Groupe de résultats nuls</value>
@@ -258,6 +288,12 @@
           <text id="skin_symptoms-6">
             <value>Gratèl sou kò a men pa nan figi a</value>
           </text>
+          <text id="yes_no-0">
+            <value>Wi</value>
+          </text>
+          <text id="yes_no-1">
+            <value>Non</value>
+          </text>
           <text id="/data/inputs/source:label">
             <value>Sous</value>
           </text>
@@ -306,6 +342,9 @@
           <text id="/data/skin_checkup_group/skin_symptoms:label">
             <value>Sentòm po pou w chèche epi mande pou yo.</value>
           </text>
+          <text id="/data/skin_checkup_group/yellow_skin:label">
+            <value>Èske tibebe a gen po jòn?</value>
+          </text>
           <text id="/data/results_group:label">
             <value>Rezilta yo</value>
           </text>
@@ -326,6 +365,12 @@
           </text>
           <text id="/data/results_group/res_scabies_action:label">
             <value>Timoun nan ka gen gal. Soumèt fòm lan epi ranpli egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
+          </text>
+          <text id="/data/results_group/res_jaundice:label">
+            <value>Lajònis</value>
+          </text>
+          <text id="/data/results_group/res_jaundice_action:label">
+            <value>Tibebe a ka gen lajònis. Soumèt fòm lan epi ranpli egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
           </text>
           <text id="/data/null_results_group:label">
             <value>Gwoup rezilta nil</value>
@@ -372,7 +417,7 @@
         </translation>
       </itext>
       <instance>
-        <data id="CHD_Form003_SkinConditions" version="20261120130011" prefix="J1!CHD_Form003_SkinConditions!" delimiter="#">
+        <data id="CHD_Form003_SkinConditions" version="20261205132023" prefix="J1!CHD_Form003_SkinConditions!" delimiter="#">
           <inputs>
             <meta>
               <location>
@@ -424,10 +469,12 @@
           <skin_checkup_group>
             <skin_symptoms tag="hidden"/>
             <skin_symptoms_label/>
+            <yellow_skin tag="hidden"/>
           </skin_checkup_group>
           <calc_impetigo tag="hidden"/>
           <calc_ring_worm tag="hidden"/>
           <calc_scabies tag="hidden"/>
+          <calc_jaundice tag="hidden"/>
           <results_group tag="hidden">
             <res_impetigo/>
             <res_impetigo_action/>
@@ -435,6 +482,8 @@
             <res_ring_worm_action/>
             <res_scabies/>
             <res_scabies_action/>
+            <res_jaundice/>
+            <res_jaundice_action/>
           </results_group>
           <null_results_group tag="hidden">
             <res_null_results/>
@@ -444,6 +493,8 @@
             <_result_impetigo/>
             <_result_ring_worm/>
             <_result_scabies/>
+            <_yellow_skin/>
+            <_result_jaundice/>
           </data>
           <meta tag="hidden">
             <instanceID/>
@@ -484,6 +535,18 @@
           </item>
         </root>
       </instance>
+      <instance id="yes_no">
+        <root>
+          <item>
+            <itextId>yes_no-0</itextId>
+            <name>yes</name>
+          </item>
+          <item>
+            <itextId>yes_no-1</itextId>
+            <name>no</name>
+          </item>
+        </root>
+      </instance>
       <bind nodeset="/data/inputs" relevant="./source = 'user'"/>
       <bind nodeset="/data/inputs/source" type="string"/>
       <bind nodeset="/data/inputs/source_id" type="string"/>
@@ -513,22 +576,28 @@
       <bind nodeset="/data/patient_age_in_weeks" type="string" calculate="floor((decimal-date-time(today()) - decimal-date-time( /data/patient_date_of_birth )) div 7)"/>
       <bind nodeset="/data/skin_checkup_group/skin_symptoms" type="string"/>
       <bind nodeset="/data/skin_checkup_group/skin_symptoms_label" type="string" calculate="concat(if(selected-at( /data/skin_checkup_group/skin_symptoms , 0) != '', jr:choice-name(selected-at( /data/skin_checkup_group/skin_symptoms , 0), ' /data/skin_checkup_group/skin_symptoms '), ''), if(selected-at( /data/skin_checkup_group/skin_symptoms , 1) != '', concat(', ', jr:choice-name(selected-at( /data/skin_checkup_group/skin_symptoms , 1), ' /data/skin_checkup_group/skin_symptoms ')), ''), if(selected-at( /data/skin_checkup_group/skin_symptoms , 2) != '', concat(', ', jr:choice-name(selected-at( /data/skin_checkup_group/skin_symptoms , 2), ' /data/skin_checkup_group/skin_symptoms ')), ''), if(selected-at( /data/skin_checkup_group/skin_symptoms , 3) != '', concat(', ', jr:choice-name(selected-at( /data/skin_checkup_group/skin_symptoms , 3), ' /data/skin_checkup_group/skin_symptoms ')), ''), if(selected-at( /data/skin_checkup_group/skin_symptoms , 4) != '', concat(', ', jr:choice-name(selected-at( /data/skin_checkup_group/skin_symptoms , 4), ' /data/skin_checkup_group/skin_symptoms ')), ''), if(selected-at( /data/skin_checkup_group/skin_symptoms , 5) != '', concat(', ', jr:choice-name(selected-at( /data/skin_checkup_group/skin_symptoms , 5), ' /data/skin_checkup_group/skin_symptoms ')), ''), if(selected-at( /data/skin_checkup_group/skin_symptoms , 6) != '', concat(', ', jr:choice-name(selected-at( /data/skin_checkup_group/skin_symptoms , 6), ' /data/skin_checkup_group/skin_symptoms ')), ''))"/>
+      <bind nodeset="/data/skin_checkup_group/yellow_skin" type="string" relevant=" /data/patient_age_in_years  &lt; 1"/>
       <bind nodeset="/data/calc_impetigo" type="string" calculate="if(selected( /data/skin_checkup_group/skin_symptoms , 'crusts_lesions') or selected( /data/skin_checkup_group/skin_symptoms , 'blisters_sores_pustules'), 'true', 'false')"/>
       <bind nodeset="/data/calc_ring_worm" type="string" calculate="if(selected( /data/skin_checkup_group/skin_symptoms , 'itchy_lesions'), 'true', 'false')"/>
       <bind nodeset="/data/calc_scabies" type="string" calculate="if(selected( /data/skin_checkup_group/skin_symptoms , 'rash') and selected( /data/skin_checkup_group/skin_symptoms , 'web_space_wrists') and selected( /data/skin_checkup_group/skin_symptoms , 'face_spared'), 'true', 'false')"/>
-      <bind nodeset="/data/results_group" relevant=" /data/calc_impetigo  = 'true' or  /data/calc_ring_worm  = 'true' or  /data/calc_scabies  = 'true'"/>
+      <bind nodeset="/data/calc_jaundice" type="string" calculate="if( /data/skin_checkup_group/yellow_skin  = 'yes', 'true', 'false')"/>
+      <bind nodeset="/data/results_group" relevant=" /data/calc_impetigo  = 'true' or  /data/calc_ring_worm  = 'true' or  /data/calc_scabies  = 'true' or  /data/calc_jaundice  = 'true'"/>
       <bind nodeset="/data/results_group/res_impetigo" readonly="true()" type="string" relevant=" /data/calc_impetigo  = 'true'"/>
       <bind nodeset="/data/results_group/res_impetigo_action" readonly="true()" type="string" relevant=" /data/calc_impetigo  = 'true'"/>
       <bind nodeset="/data/results_group/res_ring_worm" readonly="true()" type="string" relevant=" /data/calc_ring_worm  = 'true'"/>
       <bind nodeset="/data/results_group/res_ring_worm_action" readonly="true()" type="string" relevant=" /data/calc_ring_worm  = 'true'"/>
       <bind nodeset="/data/results_group/res_scabies" readonly="true()" type="string" relevant=" /data/calc_scabies  = 'true'"/>
       <bind nodeset="/data/results_group/res_scabies_action" readonly="true()" type="string" relevant=" /data/calc_scabies  = 'true'"/>
-      <bind nodeset="/data/null_results_group" relevant=" /data/calc_impetigo  != 'true' and  /data/calc_ring_worm  != 'true' and  /data/calc_scabies  != 'true'"/>
+      <bind nodeset="/data/results_group/res_jaundice" readonly="true()" type="string" relevant=" /data/calc_jaundice  = 'true'"/>
+      <bind nodeset="/data/results_group/res_jaundice_action" readonly="true()" type="string" relevant=" /data/calc_jaundice  = 'true'"/>
+      <bind nodeset="/data/null_results_group" relevant=" /data/calc_impetigo  != 'true' and  /data/calc_ring_worm  != 'true' and  /data/calc_scabies  != 'true' and  /data/calc_jaundice  != 'true'"/>
       <bind nodeset="/data/null_results_group/res_null_results" readonly="true()" type="string"/>
       <bind nodeset="/data/data/_skin_symptoms" type="string" calculate="if( /data/skin_checkup_group/skin_symptoms  != '',  /data/skin_checkup_group/skin_symptoms , 'false')"/>
       <bind nodeset="/data/data/_result_impetigo" type="string" calculate="if( /data/calc_impetigo ='true', 'true', 'false')"/>
       <bind nodeset="/data/data/_result_ring_worm" type="string" calculate="if( /data/calc_ring_worm ='true', 'true', 'false')"/>
       <bind nodeset="/data/data/_result_scabies" type="string" calculate="if( /data/calc_scabies ='true', 'true', 'false')"/>
+      <bind nodeset="/data/data/_yellow_skin" type="string" calculate="if( /data/skin_checkup_group/yellow_skin  != '',  /data/skin_checkup_group/yellow_skin , 'false')"/>
+      <bind nodeset="/data/data/_result_jaundice" type="string" calculate="if( /data/calc_jaundice ='true', 'true', 'false')"/>
       <bind nodeset="/data/meta/instanceID" type="string" readonly="true()" jr:preload="uid"/>
     </model>
   </h:head>
@@ -561,6 +630,13 @@
           <label ref="jr:itext(itextId)"/>
         </itemset>
       </select>
+      <select1 ref="/data/skin_checkup_group/yellow_skin">
+        <label ref="jr:itext('/data/skin_checkup_group/yellow_skin:label')"/>
+        <itemset nodeset="instance('yes_no')/root/item">
+          <value ref="name"/>
+          <label ref="jr:itext(itextId)"/>
+        </itemset>
+      </select1>
     </group>
     <group appearance="field-list summary" ref="/data/results_group">
       <label ref="jr:itext('/data/results_group:label')"/>
@@ -581,6 +657,12 @@
       </input>
       <input ref="/data/results_group/res_scabies_action">
         <label ref="jr:itext('/data/results_group/res_scabies_action:label')"/>
+      </input>
+      <input ref="/data/results_group/res_jaundice" appearance="h1 yellow">
+        <label ref="jr:itext('/data/results_group/res_jaundice:label')"/>
+      </input>
+      <input ref="/data/results_group/res_jaundice_action">
+        <label ref="jr:itext('/data/results_group/res_jaundice_action:label')"/>
       </input>
     </group>
     <group appearance="field-list summary" ref="/data/null_results_group">

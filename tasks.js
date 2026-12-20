@@ -30,12 +30,12 @@ const ELDERLY_ROUTE_FORM_MAPPING = {
   route_digestive: ['ADT_Form002_DigestiveConditions'],
   route_fever: ['ADT_Form003_Fever'],
   route_hypertension: ['ADT_Form004_Hypertension'],
-  route_respiratory: ['ELD_Form006_RespiratoryConditions'], // Overridden
+  route_respiratory: ['ELD_Form006_RespiratoryConditions'], // adjusted for elderly
   route_skin: ['ADT_Form007_SkinConditions'],
   route_stroke: ['ADT_Form008_Stroke'],
-  route_uti_std: ['ELD_Form009_UTIandSTD'], // Overridden
-  route_wound: ['ELD_Form011_Wounds'], // Overridden
-  route_vision: ['ELD_Form010_Vision'], // Overridden
+  route_uti_std: ['ELD_Form009_UTIandSTD'], // adjusted for elderly
+  route_wound: ['ELD_Form011_Wounds'], // Elderly specific
+  route_vision: ['ELD_Form010_Vision'], // Elderly specific
   route_diabetes: ['ADT_Form001_Diabetes'],
   route_other: ['ELD_Form013_Other'], // Elderly specific
   route_anemia: ['ADT_Form013_Anemia'],
@@ -294,6 +294,7 @@ module.exports = [
           content._result_impetigo = getEncounterFieldValue(encounterReports, '_result_impetigo');
           content._result_ring_worm = getEncounterFieldValue(encounterReports, '_result_ring_worm');
           content._result_scabies = getEncounterFieldValue(encounterReports, '_result_scabies');
+          content._result_jaundice = getEncounterFieldValue(encounterReports, '_result_jaundice');
 
           // Vision Screening (from CHD_Form004)
           content._screening_result = getEncounterFieldValue(encounterReports, '_screening_result', '');

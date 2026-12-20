@@ -80,6 +80,9 @@
           <text id="/data/case_history_group/history_diabetes:label">
             <value>Has the child been diagnosed with diabetes or a systemic condition?</value>
           </text>
+          <text id="/data/screen_visual_acuity:label">
+            <value>Would you like to screen visual acuity?</value>
+          </text>
           <text id="/data/distance_va_group:label">
             <value>Distance Visual Acuity (3 meters)</value>
           </text>
@@ -112,6 +115,9 @@
           </text>
           <text id="/data/external_eye_group/ext_red_conjunctiva:label">
             <value>Abnormal redness or lesion on white part of eye (conjunctiva)?</value>
+          </text>
+          <text id="/data/external_eye_group/ext_red_puffiness_around_eyes:label">
+            <value>Redness or puffiness around the eyes?</value>
           </text>
           <text id="/data/external_eye_group/ext_hazy_cornea:label">
             <value>Abnormal haziness, cloudiness, or redness on coloured part (cornea/iris)?</value>
@@ -232,6 +238,9 @@
           <text id="/data/case_history_group/history_diabetes:label">
             <value>L'enfant a-t-il reçu un diagnostic de diabète ou d'une maladie systémique ?</value>
           </text>
+          <text id="/data/screen_visual_acuity:label">
+            <value>Souhaitez-vous dépister l'acuité visuelle ?</value>
+          </text>
           <text id="/data/distance_va_group:label">
             <value>Acuité visuelle à distance (3 mètres)</value>
           </text>
@@ -264,6 +273,9 @@
           </text>
           <text id="/data/external_eye_group/ext_red_conjunctiva:label">
             <value>Rougeur anormale ou lésion sur la partie blanche de l'œil (conjonctive) ?</value>
+          </text>
+          <text id="/data/external_eye_group/ext_red_puffiness_around_eyes:label">
+            <value>Rougeur ou gonflement autour des yeux ?</value>
           </text>
           <text id="/data/external_eye_group/ext_hazy_cornea:label">
             <value>Opacité, opacité ou rougeur anormales sur la partie colorée (cornée/iris) ?</value>
@@ -378,11 +390,14 @@
           <text id="/data/case_history_group/history_diabetes:label">
             <value>Èske yo te dyagnostike timoun nan ak dyabèt oswa yon pwoblèm sistemik?</value>
           </text>
+          <text id="/data/screen_visual_acuity:label">
+            <value>Èske ou ta renmen fè tès depistaj akwite vizyèl la?</value>
+          </text>
           <text id="/data/distance_va_group:label">
             <value>Akwite Vizyèl Distans (3 mèt)</value>
           </text>
           <text id="/data/distance_va_group/distance_va_note:label">
-            <value>Mete timoun nan 3 mèt lwen tablo senbòl HOTV oubyen LEA a. Teste chak je separeman nan limyè anbyen (avèk linèt si w ap mete). Papòt reyisit: 6/12 oubyen pi bon nan chak je.</value>
+            <value>Mete timoun nan 3 mèt lwen tablo senbòl HOTV oubyen LEA a. Teste chak je separeman nan limyè anbyen an (avèk linèt si w ap mete). Papòt reyisit: 6/12 oubyen pi bon nan chak je.</value>
           </text>
           <text id="/data/distance_va_group/va_distance_right:label">
             <value>Akwite vizyèl distans je dwat (3 mèt):</value>
@@ -391,10 +406,10 @@
             <value>Akwite vizyèl distans je gòch (3 mèt):</value>
           </text>
           <text id="/data/external_eye_group:label">
-            <value>Tès Ekstèn pou Je (Limyè Anbyen)</value>
+            <value>Tès Depistaj Je Ekstèn (Limyè Anbyen)</value>
           </text>
           <text id="/data/external_eye_group/external_eye_note:label">
-            <value>Egzamine ekstèn je a nan yon chanm ki gen bon ekleraj san oftalmoskòp oswa lanp plim. Pa touche je pasyan an.</value>
+            <value>Egzamine ekstèn je a nan yon chanm ki gen bon ekleraj san yon oftalmoskòp oswa yon lanp plim. Pa touche je pasyan an.</value>
           </text>
           <text id="/data/external_eye_group/ext_crust_pus:label">
             <value>Gen kwout oswa pi enpòtan sou rebò po je yo?</value>
@@ -410,6 +425,9 @@
           </text>
           <text id="/data/external_eye_group/ext_red_conjunctiva:label">
             <value>Woujè oswa lezyon anòmal sou pati blan je a (konjonktiv)?</value>
+          </text>
+          <text id="/data/external_eye_group/ext_red_puffiness_around_eyes:label">
+            <value>Woujè oswa anflamasyon alantou je yo?</value>
           </text>
           <text id="/data/external_eye_group/ext_hazy_cornea:label">
             <value>Yon aparans twoub, yon aparans twoub, oswa yon woujè anòmal sou pati ki gen koulè a ​​(kònè/iris)?</value>
@@ -427,7 +445,7 @@
             <value>• Istwa Risk: Akouchman prematire, pwa nesans ki ba, anomali konjenital, maladi sistemik, oswa enkyetid paran yo idantifye.</value>
           </text>
           <text id="/data/results_refer_group/res_refer_pain:label">
-            <value>• Sentòm nan je: Yo rapòte doulè nan je, malèz, oswa gwo gratèl.</value>
+            <value>• Sentòm nan je: Yo rapòte doulè, malèz, oswa gratèl grav nan je.</value>
           </text>
           <text id="/data/results_refer_group/res_refer_va:label">
             <value>• Akwite Vizyèl a Distans: Vizyon redwi (&lt; 6/12) nan youn oubyen toude je yo a 3 mèt.</value>
@@ -436,7 +454,7 @@
             <value>• Anomali ekstèn nan je detekte anba enspeksyon limyè anbyen.</value>
           </text>
           <text id="/data/results_refer_group/res_refer_protocol:label">
-            <value>Pwotokòl: Refere timoun nan bay yon optometris, yon enfimyè oftalmik, oswa yon oftalmològ nan lespas 30 jou. Ranpli fòm referans lan, eksplike rezilta yo bay paran/gadyen an, epi konseye sou ijyèn men ak je.</value>
+            <value>Pwotokòl: Refere timoun nan bay yon optometris, yon enfimyè oftalmik, oswa yon oftalmològ nan lespas 30 jou. Ranpli fòm referans lan, eksplike rezilta yo bay paran/moun kap pran swen an, epi konseye sou ijyèn men ak je.</value>
           </text>
           <text id="/data/results_pass_group:label">
             <value>Rezilta - Depistaj la reyisi</value>
@@ -512,6 +530,7 @@
             <history_diabetes tag="hidden"/>
             <history_diabetes_label/>
           </case_history_group>
+          <screen_visual_acuity/>
           <distance_va_group>
             <distance_va_note tag="hidden"/>
             <va_distance_right tag="hidden"/>
@@ -531,6 +550,8 @@
             <ext_excessive_watering_label/>
             <ext_red_conjunctiva tag="hidden"/>
             <ext_red_conjunctiva_label/>
+            <ext_red_puffiness_around_eyes tag="hidden"/>
+            <ext_red_puffiness_around_eyes_label/>
             <ext_hazy_cornea tag="hidden"/>
             <ext_hazy_cornea_label/>
             <ext_unequal_alignment tag="hidden"/>
@@ -632,7 +653,8 @@
       <bind nodeset="/data/case_history_group/history_eye_pain_label" type="string" calculate="jr:choice-name( /data/case_history_group/history_eye_pain , ' /data/case_history_group/history_eye_pain ')"/>
       <bind nodeset="/data/case_history_group/history_diabetes" type="string" required="true()"/>
       <bind nodeset="/data/case_history_group/history_diabetes_label" type="string" calculate="jr:choice-name( /data/case_history_group/history_diabetes , ' /data/case_history_group/history_diabetes ')"/>
-      <bind nodeset="/data/distance_va_group" relevant=" /data/patient_age_in_years  &gt;= 3 and  /data/patient_age_in_years  &lt;= 5"/>
+      <bind nodeset="/data/screen_visual_acuity" type="string" required="true()" relevant=" /data/patient_age_in_years  &gt;= 3 and  /data/patient_age_in_years  &lt;= 5"/>
+      <bind nodeset="/data/distance_va_group" relevant=" /data/screen_visual_acuity  = 'yes' and  /data/patient_age_in_years  &gt;= 3 and  /data/patient_age_in_years  &lt;= 5"/>
       <bind nodeset="/data/distance_va_group/distance_va_note" readonly="true()" type="string"/>
       <bind nodeset="/data/distance_va_group/va_distance_right" type="string" required="true()"/>
       <bind nodeset="/data/distance_va_group/va_distance_right_label" type="string" calculate="jr:choice-name( /data/distance_va_group/va_distance_right , ' /data/distance_va_group/va_distance_right ')"/>
@@ -649,13 +671,15 @@
       <bind nodeset="/data/external_eye_group/ext_excessive_watering_label" type="string" calculate="jr:choice-name( /data/external_eye_group/ext_excessive_watering , ' /data/external_eye_group/ext_excessive_watering ')"/>
       <bind nodeset="/data/external_eye_group/ext_red_conjunctiva" type="string" required="true()"/>
       <bind nodeset="/data/external_eye_group/ext_red_conjunctiva_label" type="string" calculate="jr:choice-name( /data/external_eye_group/ext_red_conjunctiva , ' /data/external_eye_group/ext_red_conjunctiva ')"/>
+      <bind nodeset="/data/external_eye_group/ext_red_puffiness_around_eyes" type="string" required="true()"/>
+      <bind nodeset="/data/external_eye_group/ext_red_puffiness_around_eyes_label" type="string" calculate="jr:choice-name( /data/external_eye_group/ext_red_puffiness_around_eyes , ' /data/external_eye_group/ext_red_puffiness_around_eyes ')"/>
       <bind nodeset="/data/external_eye_group/ext_hazy_cornea" type="string" required="true()"/>
       <bind nodeset="/data/external_eye_group/ext_hazy_cornea_label" type="string" calculate="jr:choice-name( /data/external_eye_group/ext_hazy_cornea , ' /data/external_eye_group/ext_hazy_cornea ')"/>
       <bind nodeset="/data/external_eye_group/ext_unequal_alignment" type="string" required="true()"/>
       <bind nodeset="/data/external_eye_group/ext_unequal_alignment_label" type="string" calculate="jr:choice-name( /data/external_eye_group/ext_unequal_alignment , ' /data/external_eye_group/ext_unequal_alignment ')"/>
       <bind nodeset="/data/calc_refer_history" type="string" calculate="if( /data/case_history_group/history_premature  = 'yes' or  /data/case_history_group/history_low_birth_weight  = 'yes' or  /data/case_history_group/history_birth_defects  = 'yes' or  /data/case_history_group/history_parent_concerns  = 'yes' or  /data/case_history_group/history_eye_pain  = 'yes' or  /data/case_history_group/history_diabetes  = 'yes', 'true', 'false')"/>
-      <bind nodeset="/data/calc_refer_va" type="string" calculate="if( /data/patient_age_in_years  &gt;= 3 and ( /data/distance_va_group/va_distance_right  = 'fail' or  /data/distance_va_group/va_distance_left  = 'fail'), 'true', 'false')"/>
-      <bind nodeset="/data/calc_refer_external" type="string" calculate="if( /data/external_eye_group/ext_crust_pus  = 'yes' or  /data/external_eye_group/ext_swelling  = 'yes' or  /data/external_eye_group/ext_abnormal_eyelashes  = 'yes' or  /data/external_eye_group/ext_excessive_watering  = 'yes' or  /data/external_eye_group/ext_red_conjunctiva  = 'yes' or  /data/external_eye_group/ext_hazy_cornea  = 'yes' or  /data/external_eye_group/ext_unequal_alignment  = 'yes', 'true', 'false')"/>
+      <bind nodeset="/data/calc_refer_va" type="string" calculate="if( /data/screen_visual_acuity  = 'yes' and  /data/patient_age_in_years  &gt;= 3 and ( /data/distance_va_group/va_distance_right  = 'fail' or  /data/distance_va_group/va_distance_left  = 'fail'), 'true', 'false')"/>
+      <bind nodeset="/data/calc_refer_external" type="string" calculate="if( /data/external_eye_group/ext_crust_pus  = 'yes' or  /data/external_eye_group/ext_swelling  = 'yes' or  /data/external_eye_group/ext_abnormal_eyelashes  = 'yes' or  /data/external_eye_group/ext_excessive_watering  = 'yes' or  /data/external_eye_group/ext_red_conjunctiva  = 'yes' or  /data/external_eye_group/ext_red_puffiness_around_eyes  = 'yes' or  /data/external_eye_group/ext_hazy_cornea  = 'yes' or  /data/external_eye_group/ext_unequal_alignment  = 'yes', 'true', 'false')"/>
       <bind nodeset="/data/calc_vision_referral" type="string" calculate="if( /data/calc_refer_history  = 'true' or  /data/calc_refer_va  = 'true' or  /data/calc_refer_external  = 'true', 'true', 'false')"/>
       <bind nodeset="/data/calc_vision_pass" type="string" calculate="if( /data/calc_vision_referral  = 'false', 'true', 'false')"/>
       <bind nodeset="/data/results_refer_group" relevant=" /data/calc_vision_referral  = 'true'"/>
@@ -744,6 +768,13 @@
         </itemset>
       </select1>
     </group>
+    <select1 ref="/data/screen_visual_acuity">
+      <label ref="jr:itext('/data/screen_visual_acuity:label')"/>
+      <itemset nodeset="instance('yes_no')/root/item">
+        <value ref="name"/>
+        <label ref="jr:itext(itextId)"/>
+      </itemset>
+    </select1>
     <group appearance="field-list" ref="/data/distance_va_group">
       <label ref="jr:itext('/data/distance_va_group:label')"/>
       <input ref="/data/distance_va_group/distance_va_note">
@@ -799,6 +830,13 @@
       </select1>
       <select1 ref="/data/external_eye_group/ext_red_conjunctiva">
         <label ref="jr:itext('/data/external_eye_group/ext_red_conjunctiva:label')"/>
+        <itemset nodeset="instance('yes_no')/root/item">
+          <value ref="name"/>
+          <label ref="jr:itext(itextId)"/>
+        </itemset>
+      </select1>
+      <select1 ref="/data/external_eye_group/ext_red_puffiness_around_eyes">
+        <label ref="jr:itext('/data/external_eye_group/ext_red_puffiness_around_eyes:label')"/>
         <itemset nodeset="instance('yes_no')/root/item">
           <value ref="name"/>
           <label ref="jr:itext(itextId)"/>

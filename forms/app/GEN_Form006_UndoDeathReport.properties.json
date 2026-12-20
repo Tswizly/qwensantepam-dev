@@ -1,9 +1,9 @@
 {
-  "title": "Undo Death Report",
+  "title": "form.gen.undo_death_report.title",
   "icon": "icon-death-general",
   "context": {
     "person": true,
     "place": false,
-    "expression": "contact.date_of_death"
+    "expression": "!summary.alive"
   }
 }

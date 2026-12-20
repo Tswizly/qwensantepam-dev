@@ -1,0 +1,276 @@
+
+  <model xmlns:odk="http://www.opendatakit.org/xforms" odk:xforms-version="1.0.0">
+    <instance>
+        <data xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms" id="ADT_Form011_Wounds" version="20261111164305" prefix="J1!ADT_Form011_Wounds!" delimiter="#">
+          <inputs>
+            <meta>
+              <location>
+                <lat/>
+                <long/>
+                <error/>
+                <message/>
+              </location>
+            </meta>
+            <source tag="hidden">user</source>
+            <source_id tag="hidden"/>
+            <user>
+              <contact_id tag="hidden"/>
+              <parent>
+                <_id tag="hidden"/>
+              </parent>
+            </user>
+            <contact>
+              <_id tag="hidden"/>
+              <name/>
+              <short_name tag="hidden"/>
+              <patient_id tag="hidden"/>
+              <date_of_birth/>
+              <sex/>
+              <parent>
+                <_id tag="hidden"/>
+                <parent>
+                  <contact>
+                    <nurse_name tag="hidden"/>
+                    <phone tag="hidden"/>
+                  </contact>
+                </parent>
+              </parent>
+            </contact>
+          </inputs>
+          <source tag="hidden"/>
+          <source_id tag="hidden"/>
+          <patient_uuid tag="hidden"/>
+          <patient_id tag="hidden"/>
+          <patient_name tag="hidden"/>
+          <patient_short_name tag="hidden"/>
+          <patient_sex tag="hidden"/>
+          <patient_date_of_birth tag="hidden"/>
+          <patient_age_in_years tag="hidden"/>
+          <patient_age_in_months tag="hidden"/>
+          <patient_age_in_days tag="hidden"/>
+          <patient_age_in_weeks tag="hidden"/>
+          <wound_assessment_group>
+            <wound_assessment_note tag="hidden"/>
+            <body_part tag="hidden"/>
+            <body_part_label/>
+            <body_part_other/>
+            <wound_types tag="hidden"/>
+            <wound_types_label/>
+            <wound_type_other/>
+            <severity_level tag="hidden"/>
+            <severity_level_label/>
+            <wound_duration tag="hidden"/>
+            <wound_duration_label/>
+            <bleeding tag="hidden"/>
+            <bleeding_label/>
+            <infection_symptoms tag="hidden"/>
+            <infection_symptoms_label/>
+            <tetanus_vaccine tag="hidden"/>
+            <tetanus_vaccine_label/>
+            <referral_needed tag="hidden"/>
+            <referral_needed_label/>
+            <wound_notes/>
+          </wound_assessment_group>
+          <summary_group>
+            <summary_banner tag="hidden"/>
+            <summary_note tag="hidden"/>
+            <submission_clinical_note/>
+          </summary_group>
+          <data>
+            <_body_part tag="hidden"/>
+            <_wound_types tag="hidden"/>
+            <_severity_level tag="hidden"/>
+            <_wound_duration tag="hidden"/>
+            <_bleeding tag="hidden"/>
+            <_infection_symptoms tag="hidden"/>
+            <_referral_needed tag="hidden"/>
+          </data>
+          <meta tag="hidden">
+            <instanceID/>
+          </meta>
+        </data>
+      </instance>
+    <instance id="contact-summary"/>
+    <instance id="user-contact-summary"/>
+    <instance id="yes_no">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>yes_no-0</itextId>
+            <name>yes</name>
+          </item>
+          <item>
+            <itextId>yes_no-1</itextId>
+            <name>no</name>
+          </item>
+        </root>
+      </instance>
+    <instance id="body_location">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>body_location-0</itextId>
+            <name>head_face</name>
+          </item>
+          <item>
+            <itextId>body_location-1</itextId>
+            <name>neck</name>
+          </item>
+          <item>
+            <itextId>body_location-2</itextId>
+            <name>chest</name>
+          </item>
+          <item>
+            <itextId>body_location-3</itextId>
+            <name>back</name>
+          </item>
+          <item>
+            <itextId>body_location-4</itextId>
+            <name>abdomen</name>
+          </item>
+          <item>
+            <itextId>body_location-5</itextId>
+            <name>upper_arm</name>
+          </item>
+          <item>
+            <itextId>body_location-6</itextId>
+            <name>lower_leg</name>
+          </item>
+          <item>
+            <itextId>body_location-7</itextId>
+            <name>other</name>
+          </item>
+        </root>
+      </instance>
+    <instance id="wound_type">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>wound_type-0</itextId>
+            <name>cut</name>
+          </item>
+          <item>
+            <itextId>wound_type-1</itextId>
+            <name>abrasion</name>
+          </item>
+          <item>
+            <itextId>wound_type-2</itextId>
+            <name>bruise</name>
+          </item>
+          <item>
+            <itextId>wound_type-3</itextId>
+            <name>puncture</name>
+          </item>
+          <item>
+            <itextId>wound_type-4</itextId>
+            <name>burn</name>
+          </item>
+          <item>
+            <itextId>wound_type-5</itextId>
+            <name>suspected_break</name>
+          </item>
+          <item>
+            <itextId>wound_type-6</itextId>
+            <name>bite</name>
+          </item>
+          <item>
+            <itextId>wound_type-7</itextId>
+            <name>ulcer</name>
+          </item>
+          <item>
+            <itextId>wound_type-8</itextId>
+            <name>other</name>
+          </item>
+        </root>
+      </instance>
+    <instance id="severity">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>severity-0</itextId>
+            <name>mild</name>
+          </item>
+          <item>
+            <itextId>severity-1</itextId>
+            <name>moderate</name>
+          </item>
+          <item>
+            <itextId>severity-2</itextId>
+            <name>severe</name>
+          </item>
+        </root>
+      </instance>
+    <instance id="duration">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>duration-0</itextId>
+            <name>today</name>
+          </item>
+          <item>
+            <itextId>duration-1</itextId>
+            <name>few_days</name>
+          </item>
+          <item>
+            <itextId>duration-2</itextId>
+            <name>past_week</name>
+          </item>
+          <item>
+            <itextId>duration-3</itextId>
+            <name>more_than_week</name>
+          </item>
+        </root>
+      </instance>
+    <instance id="bleeding_status">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>bleeding_status-0</itextId>
+            <name>none</name>
+          </item>
+          <item>
+            <itextId>bleeding_status-1</itextId>
+            <name>minor</name>
+          </item>
+          <item>
+            <itextId>bleeding_status-2</itextId>
+            <name>active_heavy</name>
+          </item>
+        </root>
+      </instance>
+    <instance id="infection_signs">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>infection_signs-0</itextId>
+            <name>none</name>
+          </item>
+          <item>
+            <itextId>infection_signs-1</itextId>
+            <name>redness_swelling</name>
+          </item>
+          <item>
+            <itextId>infection_signs-2</itextId>
+            <name>pus_discharge</name>
+          </item>
+          <item>
+            <itextId>infection_signs-3</itextId>
+            <name>foul_odor</name>
+          </item>
+          <item>
+            <itextId>infection_signs-4</itextId>
+            <name>fever_warmth</name>
+          </item>
+        </root>
+      </instance>
+    <instance id="tetanus_status">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>tetanus_status-0</itextId>
+            <name>up_to_date</name>
+          </item>
+          <item>
+            <itextId>tetanus_status-1</itextId>
+            <name>not_up_to_date</name>
+          </item>
+          <item>
+            <itextId>tetanus_status-2</itextId>
+            <name>unknown</name>
+          </item>
+        </root>
+      </instance>
+  </model>
+

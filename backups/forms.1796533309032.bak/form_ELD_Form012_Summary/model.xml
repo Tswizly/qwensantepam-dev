@@ -1,0 +1,757 @@
+
+  <model xmlns:odk="http://www.opendatakit.org/xforms" odk:xforms-version="1.0.0">
+    <instance>
+        <data xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms" id="ELD_Form012_Summary" version="20261124213732" prefix="J1!ELD_Form012_Summary!" delimiter="#">
+          <inputs>
+            <meta>
+              <location>
+                <lat/>
+                <long/>
+                <error/>
+                <message/>
+              </location>
+            </meta>
+            <source tag="hidden">user</source>
+            <source_id tag="hidden"/>
+            <user>
+              <contact_id tag="hidden"/>
+              <parent>
+                <_id tag="hidden"/>
+              </parent>
+              <facility_id tag="hidden"/>
+            </user>
+            <contact>
+              <_id tag="hidden"/>
+              <name/>
+              <short_name tag="hidden"/>
+              <patient_id tag="hidden"/>
+              <date_of_birth>0</date_of_birth>
+              <sex/>
+              <parent>
+                <_id tag="hidden"/>
+                <parent>
+                  <contact>
+                    <nurse_name tag="hidden"/>
+                    <phone tag="hidden"/>
+                  </contact>
+                </parent>
+              </parent>
+            </contact>
+          </inputs>
+          <source/>
+          <source_id/>
+          <patient_uuid/>
+          <patient_id/>
+          <patient_name/>
+          <patient_short_name/>
+          <patient_sex/>
+          <patient_date_of_birth/>
+          <patient_age_in_years tag="hidden"/>
+          <patient_age_in_months tag="hidden"/>
+          <patient_age_in_days tag="hidden"/>
+          <patient_age_in_weeks tag="hidden"/>
+          <_has_emergency_symptoms tag="hidden"/>
+          <_result_hyperglycemia_mild tag="hidden"/>
+          <_result_hyperglycemia_moderate tag="hidden"/>
+          <_result_hyperglycemia_severe tag="hidden"/>
+          <_metformin_dosage tag="hidden"/>
+          <_result_gastritis_serious tag="hidden"/>
+          <_result_gastritis_not_serious tag="hidden"/>
+          <_h_pylori_rapid_test_result tag="hidden"/>
+          <_result_risk_of_cholera tag="hidden"/>
+          <_result_acute_diarrhea tag="hidden"/>
+          <_result_amoeba_giardia tag="hidden"/>
+          <_result_appendicitis_cholecystitis tag="hidden"/>
+          <_result_risk_malaria tag="hidden"/>
+          <_malaria_rapid_test_result tag="hidden"/>
+          <_result_hypertensive_urgency tag="hidden"/>
+          <_result_hypertension_grade_1 tag="hidden"/>
+          <_result_hypertension_grade_2 tag="hidden"/>
+          <_result_hypertension_grade_3 tag="hidden"/>
+          <_result_arthroses_arthritis tag="hidden"/>
+          <_result_cardiac_decompensation_risk tag="hidden"/>
+          <_result_cardiac_decompensation tag="hidden"/>
+          <_result_prostate_concerns tag="hidden"/>
+          <_result_tuberculosis tag="hidden"/>
+          <_result_asthma tag="hidden"/>
+          <_result_pneumonia tag="hidden"/>
+          <_result_flu_like_syndrome tag="hidden"/>
+          <_result_impetigo_folliculitis tag="hidden"/>
+          <_result_ring_worm tag="hidden"/>
+          <_result_scabies tag="hidden"/>
+          <_result_transient_ischemic_attack tag="hidden"/>
+          <_result_stroke tag="hidden"/>
+          <_result_old_stroke tag="hidden"/>
+          <_result_uti tag="hidden"/>
+          <_result_std_discharge tag="hidden"/>
+          <_result_std_ulcer tag="hidden"/>
+          <_result_moderate_anemia tag="hidden"/>
+          <_screening_result tag="hidden"/>
+          <_blurred_vision tag="hidden"/>
+          <_wears_spectacles tag="hidden"/>
+          <_eye_pain tag="hidden"/>
+          <_history_diabetes tag="hidden"/>
+          <_history_hypertension tag="hidden"/>
+          <_eye_medications tag="hidden"/>
+          <_va_distance_right tag="hidden"/>
+          <_va_distance_left tag="hidden"/>
+          <_va_near_both tag="hidden"/>
+          <_ext_crust_pus tag="hidden"/>
+          <_ext_excessive_watering tag="hidden"/>
+          <_ext_inward_eyelashes tag="hidden"/>
+          <_ext_abnormal_lid_closure tag="hidden"/>
+          <_ext_red_conjunctiva tag="hidden"/>
+          <_ext_hazy_cornea tag="hidden"/>
+          <_trial_spectacle_power tag="hidden"/>
+          <_va_near_with_glasses tag="hidden"/>
+          <_reading_glasses_dispensed tag="hidden"/>
+          <_presbyopia_corrected tag="hidden"/>
+          <_referral_reason_systemic tag="hidden"/>
+          <_referral_reason_pain tag="hidden"/>
+          <_referral_reason_medication tag="hidden"/>
+          <_referral_reason_va tag="hidden"/>
+          <_referral_reason_external tag="hidden"/>
+          <_body_part tag="hidden"/>
+          <_wound_types tag="hidden"/>
+          <_severity_level tag="hidden"/>
+          <_wound_duration tag="hidden"/>
+          <_bleeding tag="hidden"/>
+          <_infection_symptoms tag="hidden"/>
+          <_referral_needed tag="hidden"/>
+          <_primary_body_system tag="hidden"/>
+          <_symptom_duration tag="hidden"/>
+          <_symptom_severity tag="hidden"/>
+          <_prior_similar_episodes tag="hidden"/>
+          <_current_medications_taken tag="hidden"/>
+          <_medication_details tag="hidden"/>
+          <_chronic_condition_history tag="hidden"/>
+          <_chronic_condition_details tag="hidden"/>
+          <_other_symptom_description tag="hidden"/>
+          <_symptoms_cardiovascular tag="hidden"/>
+          <_symptoms_respiratory tag="hidden"/>
+          <_symptoms_gastrointestinal tag="hidden"/>
+          <_symptoms_neurological tag="hidden"/>
+          <_symptoms_musculoskeletal tag="hidden"/>
+          <_symptoms_dermatological tag="hidden"/>
+          <_symptoms_genitourinary tag="hidden"/>
+          <_symptoms_ent_dental tag="hidden"/>
+          <_symptoms_ophthalmologic tag="hidden"/>
+          <_symptoms_mental_health tag="hidden"/>
+          <_symptoms_constitutional tag="hidden"/>
+          <_screening_type tag="hidden"/>
+          <_result_urgent_referral tag="hidden"/>
+          <has_positive_condition tag="hidden"/>
+          <summary_header tag="hidden">
+            <summary_overview tag="hidden"/>
+            <summary_instructions tag="hidden"/>
+            <res_triage_emergency tag="hidden"/>
+            <res_triage_emergency_protocol tag="hidden"/>
+            <res_diabetes_mild tag="hidden"/>
+            <res_diabetes_mild_protocol tag="hidden"/>
+            <res_diabetes_mod tag="hidden"/>
+            <res_diabetes_mod_protocol tag="hidden"/>
+            <res_diabetes_sev tag="hidden"/>
+            <res_diabetes_sev_protocol tag="hidden"/>
+            <res_gastritis_serious tag="hidden"/>
+            <res_gastritis_serious_protocol tag="hidden"/>
+            <res_gastritis_not_serious tag="hidden"/>
+            <res_gastritis_not_serious_protocol tag="hidden"/>
+            <res_cholera tag="hidden"/>
+            <res_cholera_protocol tag="hidden"/>
+            <res_acute_diarrhea tag="hidden"/>
+            <res_acute_diarrhea_protocol tag="hidden"/>
+            <res_amoeba_giardia tag="hidden"/>
+            <res_amoeba_giardia_protocol tag="hidden"/>
+            <res_appendicitis tag="hidden"/>
+            <res_appendicitis_protocol tag="hidden"/>
+            <res_malaria_pos tag="hidden"/>
+            <res_malaria_pos_protocol tag="hidden"/>
+            <res_malaria_neg tag="hidden"/>
+            <res_malaria_neg_protocol tag="hidden"/>
+            <res_htn_urgency tag="hidden"/>
+            <res_htn_urgency_protocol tag="hidden"/>
+            <res_htn_g1 tag="hidden"/>
+            <res_htn_g1_protocol tag="hidden"/>
+            <res_htn_g2 tag="hidden"/>
+            <res_htn_g2_protocol tag="hidden"/>
+            <res_htn_g3 tag="hidden"/>
+            <res_htn_g3_protocol tag="hidden"/>
+            <res_arthroses_arthritis tag="hidden"/>
+            <res_arthroses_arthritis_protocol tag="hidden"/>
+            <res_cardiac_decomp_risk tag="hidden"/>
+            <res_cardiac_decomp_risk_protocol tag="hidden"/>
+            <res_cardiac_decomp tag="hidden"/>
+            <res_cardiac_decomp_protocol tag="hidden"/>
+            <res_prostate_concerns tag="hidden"/>
+            <res_prostate_concerns_protocol tag="hidden"/>
+            <res_tb tag="hidden"/>
+            <res_tb_protocol tag="hidden"/>
+            <res_asthma tag="hidden"/>
+            <res_asthma_protocol tag="hidden"/>
+            <res_pneumonia tag="hidden"/>
+            <res_pneumonia_protocol tag="hidden"/>
+            <res_flu tag="hidden"/>
+            <res_flu_protocol tag="hidden"/>
+            <res_impetigo tag="hidden"/>
+            <res_impetigo_protocol tag="hidden"/>
+            <res_ringworm tag="hidden"/>
+            <res_ringworm_protocol tag="hidden"/>
+            <res_scabies tag="hidden"/>
+            <res_scabies_protocol tag="hidden"/>
+            <res_tia tag="hidden"/>
+            <res_tia_protocol tag="hidden"/>
+            <res_stroke_active tag="hidden"/>
+            <res_stroke_active_protocol tag="hidden"/>
+            <res_old_stroke tag="hidden"/>
+            <res_old_stroke_protocol tag="hidden"/>
+            <res_uti tag="hidden"/>
+            <res_uti_protocol tag="hidden"/>
+            <res_std_disc tag="hidden"/>
+            <res_std_disc_protocol tag="hidden"/>
+            <res_std_ulc tag="hidden"/>
+            <res_std_ulc_protocol tag="hidden"/>
+            <res_anemia tag="hidden"/>
+            <res_anemia_protocol tag="hidden"/>
+            <res_vision_refer tag="hidden"/>
+            <res_vision_protocol tag="hidden"/>
+            <res_presbyopia_corrected tag="hidden"/>
+            <res_presbyopia_corrected_protocol tag="hidden"/>
+            <res_wound_care tag="hidden"/>
+            <res_wound_protocol tag="hidden"/>
+            <res_other_symptoms tag="hidden"/>
+            <res_other_symptoms_protocol tag="hidden"/>
+            <res_urgent_ref tag="hidden"/>
+            <res_urgent_ref_protocol tag="hidden"/>
+            <res_no_condition tag="hidden"/>
+            <res_no_condition_protocol tag="hidden"/>
+          </summary_header>
+          <grp_triage_emergency>
+            <emergency_symptoms_during_triage_notification tag="hidden"/>
+            <emergency_symptoms_during_triage_protocol tag="hidden"/>
+            <confirm_iv_line tag="hidden"/>
+            <confirm_iv_line_label/>
+            <emergency_symptoms_during_triage_notes/>
+          </grp_triage_emergency>
+          <grp_arthroses_arthritis>
+            <arthroses_notification/>
+            <arthroses_protocol/>
+            <arthroses_counseling/>
+            <confirm_mioflex tag="hidden"/>
+            <confirm_mioflex_label/>
+            <_data_mioflex_distributed tag="hidden"/>
+            <arthroses_med_not_confirmed_reason/>
+            <arthroses_notes/>
+          </grp_arthroses_arthritis>
+          <grp_cardiac_decomp_risk>
+            <cardiac_decomp_risk_notification/>
+            <cardiac_decomp_risk_protocol/>
+            <cardiac_decomp_risk_counseling/>
+            <cardiac_decomp_risk_notes/>
+          </grp_cardiac_decomp_risk>
+          <grp_cardiac_decomp>
+            <cardiac_decomp_notification/>
+            <cardiac_decomp_protocol/>
+            <cardiac_decomp_counseling/>
+            <cardiac_decomp_notes/>
+          </grp_cardiac_decomp>
+          <grp_prostate_concerns>
+            <prostate_concerns_notification/>
+            <prostate_concerns_protocol/>
+            <prostate_concerns_counseling/>
+            <prostate_concerns_notes/>
+          </grp_prostate_concerns>
+          <grp_htn_urgency>
+            <htn_urgency_notification/>
+            <htn_urgency_protocol/>
+            <htn_urgency_counseling/>
+            <confirm_nifedipine_10mg_urgency tag="hidden"/>
+            <confirm_nifedipine_10mg_urgency_label/>
+            <_data_nifedipine_10mg_urgency_distributed tag="hidden"/>
+            <htn_urgency_med_not_confirmed_reason/>
+            <htn_urgency_notes/>
+          </grp_htn_urgency>
+          <grp_htn_grade_3>
+            <htn_g3_notification/>
+            <htn_g3_protocol/>
+            <htn_g3_counseling/>
+            <htn_g3_notes/>
+          </grp_htn_grade_3>
+          <grp_htn_grade_2>
+            <htn_g2_notification/>
+            <htn_g2_protocol/>
+            <htn_g2_counseling/>
+            <confirm_hctz_25mg_g2 tag="hidden"/>
+            <confirm_hctz_25mg_g2_label/>
+            <_data_hctz_25mg_g2_distributed tag="hidden"/>
+            <confirm_enalapril_10mg_g2 tag="hidden"/>
+            <confirm_enalapril_10mg_g2_label/>
+            <_data_enalapril_10mg_g2_distributed tag="hidden"/>
+            <htn_g2_med_not_confirmed_reason/>
+            <htn_g2_notes/>
+          </grp_htn_grade_2>
+          <grp_htn_grade_1>
+            <htn_g1_notification/>
+            <htn_g1_protocol/>
+            <htn_g1_counseling/>
+            <confirm_hctz_25mg_g1 tag="hidden"/>
+            <confirm_hctz_25mg_g1_label/>
+            <_data_hctz_25mg_g1_distributed tag="hidden"/>
+            <htn_g1_med_not_confirmed_reason/>
+            <htn_g1_notes/>
+          </grp_htn_grade_1>
+          <grp_stroke_active>
+            <stroke_notification/>
+            <stroke_protocol/>
+            <stroke_counseling/>
+            <stroke_notes/>
+          </grp_stroke_active>
+          <grp_tia>
+            <tia_notification/>
+            <tia_protocol/>
+            <tia_counseling/>
+            <tia_notes/>
+          </grp_tia>
+          <grp_old_stroke>
+            <old_stroke_notification/>
+            <old_stroke_protocol/>
+            <old_stroke_counseling/>
+            <old_stroke_notes/>
+          </grp_old_stroke>
+          <grp_diabetes_severe>
+            <diabetes_sev_notification/>
+            <diabetes_sev_protocol/>
+            <diabetes_sev_counseling/>
+            <diabetes_sev_notes/>
+          </grp_diabetes_severe>
+          <grp_diabetes_mod>
+            <diabetes_mod_notification/>
+            <diabetes_mod_protocol1/>
+            <diabetes_mod_protocol2 tag="hidden"/>
+            <diabetes_mod_protocol2_label/>
+            <diabetes_mod_protocol2_1/>
+            <diabetes_mod_protocol2_2/>
+            <diabetes_mod_protocol3 tag="hidden"/>
+            <diabetes_mod_protocol3_label/>
+            <diabetes_mod_protocol3_1/>
+            <diabetes_mod_protocol3_2/>
+            <diabetes_mod_protocol4 tag="hidden"/>
+            <diabetes_mod_protocol4_label/>
+            <diabetes_mod_protocol4_1/>
+            <diabetes_mod_protocol4_2/>
+            <diabetes_mod_protocol5/>
+            <diabetes_mod_counseling/>
+            <metformin_to_distribute tag="hidden"/>
+            <confirm_metformin_500mg tag="hidden"/>
+            <confirm_metformin_500mg_label/>
+            <_data_metformin_500mg_distributed tag="hidden"/>
+            <diabetes_mod_med_not_confirmed_reason/>
+            <diabetes_mod_notes/>
+          </grp_diabetes_mod>
+          <grp_diabetes_mild>
+            <diabetes_mild_notification/>
+            <diabetes_mild_protocol/>
+            <diabetes_mild_counseling/>
+            <diabetes_mild_notes/>
+          </grp_diabetes_mild>
+          <grp_appendicitis>
+            <appendicitis_notification/>
+            <appendicitis_protocol/>
+            <appendicitis_counseling/>
+            <appendicitis_notes/>
+          </grp_appendicitis>
+          <grp_cholera>
+            <cholera_notification/>
+            <cholera_protocol/>
+            <cholera_counseling/>
+            <cholera_notes/>
+          </grp_cholera>
+          <grp_gastritis_serious>
+            <gastritis_sev_notification/>
+            <gastritis_sev_protocol/>
+            <gastritis_sev_counseling/>
+            <confirm_litacid_gel_sev tag="hidden"/>
+            <confirm_litacid_gel_sev_label/>
+            <_data_litacid_gel_sev_distributed tag="hidden"/>
+            <confirm_omeprazole_40mg_sev tag="hidden"/>
+            <confirm_omeprazole_40mg_sev_label/>
+            <_data_omeprazole_40mg_sev_distributed tag="hidden"/>
+            <confirm_buscopan_20mg_sev tag="hidden"/>
+            <confirm_buscopan_20mg_sev_label/>
+            <_data_buscopan_20mg_sev_distributed tag="hidden"/>
+            <gastritis_sev_med_not_confirmed_reason/>
+            <gastritis_sev_notes/>
+          </grp_gastritis_serious>
+          <grp_gastritis_mild>
+            <gastritis_mild_notification/>
+            <gastritis_h_pylori_test_note/>
+            <gastritis_mild_protocol_negative_pylori/>
+            <gastritis_mild_protocol_positive_pylori/>
+            <gastritis_mild_counseling_hpylori_negative/>
+            <gastritis_mild_counseling_hpylori_positive/>
+            <confirm_omeprazole_20mg tag="hidden"/>
+            <confirm_omeprazole_20mg_label/>
+            <_data_omeprazole_20mg_distributed tag="hidden"/>
+            <confirm_litacid_gel tag="hidden"/>
+            <confirm_litacid_gel_label/>
+            <_data_litacid_gel_distributed tag="hidden"/>
+            <confirm_amoxycilline_500mg tag="hidden"/>
+            <confirm_amoxycilline_500mg_label/>
+            <_data_amoxycilline_500mg_distributed tag="hidden"/>
+            <confirm_metronidazole_500mg_gastritis tag="hidden"/>
+            <confirm_metronidazole_500mg_gastritis_label/>
+            <_data_metronidazole_500mg_distributed_gastritis tag="hidden"/>
+            <gastritis_mild_med_not_confirmed_reason/>
+            <gastritis_mild_notes/>
+          </grp_gastritis_mild>
+          <grp_amoeba_giardia>
+            <amoeba_notification/>
+            <amoeba_protocol/>
+            <amoeba_counseling/>
+            <tinidazole_availability tag="hidden"/>
+            <tinidazole_availability_label/>
+            <confirm_tinidazole_500mg tag="hidden"/>
+            <confirm_tinidazole_500mg_label/>
+            <_data_tinidazole_500mg_distributed tag="hidden"/>
+            <confirm_metronidazole_500mg_amoeba_giardia tag="hidden"/>
+            <confirm_metronidazole_500mg_amoeba_giardia_label/>
+            <_data_metronidazole_500mg_distributed_amoeba_giardia tag="hidden"/>
+            <amoeba_med_not_confirmed_reason/>
+            <amoeba_notes/>
+          </grp_amoeba_giardia>
+          <grp_acute_diarrhea>
+            <diarrhea_notification/>
+            <diarrhea_protocol/>
+            <diarrhea_counseling/>
+            <confirm_ors_acute_diarrhea tag="hidden"/>
+            <confirm_ors_acute_diarrhea_label/>
+            <_data_ors_diarrhea_distributed tag="hidden"/>
+            <diarrhea_med_not_confirmed_reason/>
+            <diarrhea_notes/>
+          </grp_acute_diarrhea>
+          <grp_tuberculosis>
+            <tb_notification/>
+            <tb_protocol/>
+            <tb_counseling/>
+            <tb_notes/>
+          </grp_tuberculosis>
+          <grp_asthma>
+            <asthma_notification/>
+            <asthma_protocol/>
+            <asthma_counseling/>
+            <confirm_salbutamol_4mg tag="hidden"/>
+            <confirm_salbutamol_4mg_label/>
+            <_data_salbutamol_4mg_distributed tag="hidden"/>
+            <confirm_dexamethasone_8mg tag="hidden"/>
+            <confirm_dexamethasone_8mg_label/>
+            <_data_dexamethasone_8mg_distributed tag="hidden"/>
+            <asthma_med_not_confirmed_reason/>
+            <asthma_notes/>
+          </grp_asthma>
+          <grp_pneumonia>
+            <pneumonia_notification/>
+            <pneumonia_protocol/>
+            <pneumonia_counseling/>
+            <confirm_amoxicillin_500mg_pneu tag="hidden"/>
+            <confirm_amoxicillin_500mg_pneu_label/>
+            <_data_amoxicillin_500mg_pneu_distributed tag="hidden"/>
+            <pneumonia_med_not_confirmed_reason/>
+            <pneumonia_notes/>
+          </grp_pneumonia>
+          <grp_flu_like>
+            <flu_notification/>
+            <flu_protocol/>
+            <flu_counseling/>
+            <flu_notes/>
+          </grp_flu_like>
+          <grp_malaria_pos>
+            <malaria_pos_notification/>
+            <malaria_pos_protocol/>
+            <malaria_pos_counseling/>
+            <confirm_chloroquine_150mg tag="hidden"/>
+            <confirm_chloroquine_150mg_label/>
+            <_data_chloroquine_150mg_distributed tag="hidden"/>
+            <malaria_pos_med_not_confirmed_reason/>
+            <malaria_pos_notes/>
+          </grp_malaria_pos>
+          <grp_malaria_neg>
+            <malaria_neg_notification/>
+            <malaria_neg_protocol/>
+            <malaria_neg_counseling/>
+            <confirm_paracetamol_500mg_mal_neg tag="hidden"/>
+            <confirm_paracetamol_500mg_mal_neg_label/>
+            <_data_paracetamol_500mg_mal_neg_distributed tag="hidden"/>
+            <malaria_neg_med_not_confirmed_reason/>
+            <malaria_neg_notes/>
+          </grp_malaria_neg>
+          <grp_std_ulcer>
+            <std_ulcer_notification/>
+            <std_ulcer_protocol/>
+            <std_ulcer_counseling/>
+            <confirm_benzathine_penicillin tag="hidden"/>
+            <confirm_benzathine_penicillin_label/>
+            <_data_benzathine_penicillin_distributed tag="hidden"/>
+            <std_ulcer_med_not_confirmed_reason/>
+            <std_ulcer_notes/>
+          </grp_std_ulcer>
+          <grp_std_discharge>
+            <std_disc_notification/>
+            <std_disc_protocol/>
+            <std_disc_counseling/>
+            <confirm_ciprofloxacin_500mg_std tag="hidden"/>
+            <confirm_ciprofloxacin_500mg_std_label/>
+            <_data_ciprofloxacin_500mg_std_distributed tag="hidden"/>
+            <confirm_doxycycline_100mg_std tag="hidden"/>
+            <confirm_doxycycline_100mg_std_label/>
+            <_data_doxycycline_100mg_std_distributed tag="hidden"/>
+            <std_disc_med_not_confirmed_reason/>
+            <std_disc_notes/>
+          </grp_std_discharge>
+          <grp_uti>
+            <uti_notification/>
+            <uti_protocol/>
+            <uti_counseling/>
+            <confirm_ciprofloxacin_500mg_uti tag="hidden"/>
+            <confirm_ciprofloxacin_500mg_uti_label/>
+            <_data_ciprofloxacin_500mg_uti_distributed tag="hidden"/>
+            <uti_med_not_confirmed_reason/>
+            <uti_notes/>
+          </grp_uti>
+          <grp_impetigo>
+            <impetigo_notification/>
+            <impetigo_protocol/>
+            <impetigo_counseling/>
+            <confirm_cloxacillin_500mg_yesno tag="hidden"/>
+            <confirm_cloxacillin_500mg_yesno_label/>
+            <confirm_cloxacillin_500mg tag="hidden"/>
+            <confirm_cloxacillin_500mg_label/>
+            <_data_cloxacillin_500mg_distributed tag="hidden"/>
+            <confirm_triple_antibiotic_ointment tag="hidden"/>
+            <confirm_triple_antibiotic_ointment_label/>
+            <_data_triple_antibiotic_distributed tag="hidden"/>
+            <impetigo_med_not_confirmed_reason/>
+            <impetigo_notes/>
+          </grp_impetigo>
+          <grp_scabies>
+            <scabies_notification/>
+            <scabies_protocol/>
+            <scabies_counseling/>
+            <confirm_benzyl_benzoate_25 tag="hidden"/>
+            <confirm_benzyl_benzoate_25_label/>
+            <_data_benzyl_benzoate_distributed tag="hidden"/>
+            <confirm_calamine_lotion tag="hidden"/>
+            <confirm_calamine_lotion_label/>
+            <_data_calamine_lotion_distributed tag="hidden"/>
+            <confirm_cloxaciline_500mg_scabies_yesno tag="hidden"/>
+            <confirm_cloxaciline_500mg_scabies_yesno_label/>
+            <confirm_cloxaciline_500mg_scabies tag="hidden"/>
+            <confirm_cloxaciline_500mg_scabies_label/>
+            <_data_cloxacilline_500mg_distributed_scabies tag="hidden"/>
+            <scabies_med_not_confirmed_reason/>
+            <scabies_notes/>
+          </grp_scabies>
+          <grp_ringworm>
+            <ringworm_notification/>
+            <ringworm_protocol/>
+            <ringworm_counseling/>
+            <confirm_antifungal_cream tag="hidden"/>
+            <confirm_antifungal_cream_label/>
+            <_data_antifungal_cream_distributed tag="hidden"/>
+            <confirm_griseofulvin_125mg_ringworm_yesno tag="hidden"/>
+            <confirm_griseofulvin_125mg_ringworm_yesno_label/>
+            <confirm_griseofulvin_125mg_ringworm tag="hidden"/>
+            <confirm_griseofulvin_125mg_ringworm_label/>
+            <_data_griseofulvin_125mg_distributed_ringworm tag="hidden"/>
+            <confirm_cloxaciline_500mg_ringworm_yesno tag="hidden"/>
+            <confirm_cloxaciline_500mg_ringworm_yesno_label/>
+            <confirm_cloxaciline_500mg_ringworm tag="hidden"/>
+            <confirm_cloxaciline_500mg_ringworm_label/>
+            <_data_cloxacilline_500mg_distributed_ringworm tag="hidden"/>
+            <ringworm_med_not_confirmed_reason/>
+            <ringworm_notes/>
+          </grp_ringworm>
+          <grp_moderate_anemia>
+            <anemia_notification/>
+            <anemia_protocol/>
+            <anemia_counseling/>
+            <confirm_iron_folic_acid tag="hidden"/>
+            <confirm_iron_folic_acid_label/>
+            <_data_iron_folic_acid_distributed tag="hidden"/>
+            <anemia_med_not_confirmed_reason/>
+            <anemia_notes/>
+          </grp_moderate_anemia>
+          <grp_vision_refer>
+            <vision_refer_notification tag="hidden"/>
+            <vision_refer_summary tag="hidden"/>
+            <vision_refer_protocol tag="hidden"/>
+            <vision_notes/>
+          </grp_vision_refer>
+          <grp_presbyopia>
+            <presbyopia_notification/>
+            <presbyopia_summary/>
+            <presbyopia_notes/>
+          </grp_presbyopia>
+          <grp_wound>
+            <wound_notification tag="hidden"/>
+            <wound_summary tag="hidden"/>
+            <wound_protocol tag="hidden"/>
+            <wound_summary_notes/>
+          </grp_wound>
+          <grp_other_symptoms>
+            <other_symptoms_notification tag="hidden"/>
+            <other_symptoms_summary tag="hidden"/>
+            <other_symptoms_protocol tag="hidden"/>
+            <other_symptoms_notes/>
+          </grp_other_symptoms>
+          <grp_additional_prescriptions>
+            <prescribe_additional_medication tag="hidden"/>
+            <prescribe_additional_medication_label/>
+            <additional_med_protocol/>
+            <confirm_paracetamol_500mg_additional tag="hidden"/>
+            <confirm_paracetamol_500mg_additional_label/>
+            <_data_paracetamol_500mg_additional_distributed tag="hidden"/>
+            <confirm_iron_folic_acid_additional tag="hidden"/>
+            <confirm_iron_folic_acid_additional_label/>
+            <_data_iron_folic_acid_additional_distributed tag="hidden"/>
+            <additional_med_not_confirmed_reason/>
+            <additional_med_notes/>
+          </grp_additional_prescriptions>
+          <referrals>
+            <referral_location tag="hidden"/>
+            <referral_location_label/>
+            <referral_location_other/>
+          </referrals>
+          <total_iv_line tag="hidden"/>
+          <total_nifedipine_20mg tag="hidden"/>
+          <total_paracetamol_500mg tag="hidden"/>
+          <total_amoxycillin_500mg tag="hidden"/>
+          <total_hctz_25mg tag="hidden"/>
+          <total_ciprofloxacin_500mg tag="hidden"/>
+          <total_metronidazole_500mg tag="hidden"/>
+          <total_cloxacillin_500mg tag="hidden"/>
+          <total_litacid_gel tag="hidden"/>
+          <total_iron_folic_acid tag="hidden"/>
+          <total_nifedipine_10mg tag="hidden"/>
+          <total_enalapril_10mg tag="hidden"/>
+          <total_metformin_500mg tag="hidden"/>
+          <total_omeprazole_40mg tag="hidden"/>
+          <total_buscopan_20mg tag="hidden"/>
+          <total_omeprazole_20mg tag="hidden"/>
+          <total_tinidazole_500mg tag="hidden"/>
+          <total_ors tag="hidden"/>
+          <total_salbutamol_4mg tag="hidden"/>
+          <total_dexamethasone_8mg tag="hidden"/>
+          <total_chloroquine_150mg tag="hidden"/>
+          <total_benzathine_penicillin tag="hidden"/>
+          <total_doxycycline_100mg tag="hidden"/>
+          <total_triple_antibiotic tag="hidden"/>
+          <total_benzyl_benzoate_25 tag="hidden"/>
+          <total_calamine_lotion tag="hidden"/>
+          <total_antifungal_cream tag="hidden"/>
+          <total_griseofulvin_125mg tag="hidden"/>
+          <total_mioflex tag="hidden"/>
+          <clinic_id tag="hidden"/>
+          <prescription_summary db-doc="true">
+            <stock_monitoring_reported_date/>
+            <place_id/>
+            <type/>
+            <created_from db-doc-ref="/data"/>
+            <created_from_name/>
+            <content_type/>
+            <form/>
+            <contact>
+              <_id/>
+            </contact>
+            <fields>
+              <stock_out/>
+              <litacid_gel_used_in_ELD_Form012_Summary/>
+              <calamine_lotion_used_in_ELD_Form012_Summary/>
+              <buscopan_injectable_used_in_ELD_Form012_Summary/>
+              <cloxacillin_500mg_used_in_ELD_Form012_Summary/>
+              <benzathine_penicillin_injectable_used_in_ELD_Form012_Summary/>
+              <nifedipine_20mg_used_in_ELD_Form012_Summary/>
+              <enalapril_10mg_used_in_ELD_Form012_Summary/>
+              <ors_used_in_ELD_Form012_Summary/>
+              <metronidazole_500mg_used_in_ELD_Form012_Summary/>
+              <omeprazole_20mg_used_in_ELD_Form012_Summary/>
+              <nifedipine_10mg_used_in_ELD_Form012_Summary/>
+              <mioflex_used_in_ELD_Form012_Summary/>
+              <tinidazole_500mg_used_in_ELD_Form012_Summary/>
+              <dexamethasone_injectable_used_in_ELD_Form012_Summary/>
+              <chloroquine_150mg_used_in_ELD_Form012_Summary/>
+              <benzyl_benzoate_25_used_in_ELD_Form012_Summary/>
+              <doxycycline_100mg_used_in_ELD_Form012_Summary/>
+              <hctz_25mg_used_in_ELD_Form012_Summary/>
+              <omeprazole_injectable_used_in_ELD_Form012_Summary/>
+              <paracetamol_500mg_used_in_ELD_Form012_Summary/>
+              <ciprofloxacin_500mg_used_in_ELD_Form012_Summary/>
+              <griseofulvin_125mg_used_in_ELD_Form012_Summary/>
+              <amoxycillin_500mg_used_in_ELD_Form012_Summary/>
+              <triple_antibiotic_ointment_used_in_ELD_Form012_Summary/>
+              <metformin_500mg_used_in_ELD_Form012_Summary/>
+              <antifungal_cream_used_in_ELD_Form012_Summary/>
+              <iron_folic_acid_used_in_ELD_Form012_Summary/>
+              <salbutamol_4mg_used_in_ELD_Form012_Summary/>
+              <iv_line_used_in_ELD_Form012_Summary/>
+            </fields>
+          </prescription_summary>
+          <meta tag="hidden">
+            <instanceID/>
+          </meta>
+        </data>
+      </instance>
+    <instance id="contact-summary"/>
+    <instance id="user-contact-summary"/>
+    <instance id="drug_confirmation">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>drug_confirmation-0</itextId>
+            <name>confirmation</name>
+          </item>
+        </root>
+      </instance>
+    <instance id="additional_medication">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>additional_medication-0</itextId>
+            <name>paracetamol</name>
+          </item>
+          <item>
+            <itextId>additional_medication-1</itextId>
+            <name>iron_folic_acid</name>
+          </item>
+        </root>
+      </instance>
+    <instance id="refer_location">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>refer_location-0</itextId>
+            <name>zl_cls</name>
+          </item>
+          <item>
+            <itextId>refer_location-1</itextId>
+            <name>hopital_sainte_therese</name>
+          </item>
+          <item>
+            <itextId>refer_location-2</itextId>
+            <name>hpital_alma_mater</name>
+          </item>
+          <item>
+            <itextId>refer_location-3</itextId>
+            <name>other</name>
+          </item>
+        </root>
+      </instance>
+    <instance id="yes_no">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>yes_no-0</itextId>
+            <name>yes</name>
+          </item>
+          <item>
+            <itextId>yes_no-1</itextId>
+            <name>no</name>
+          </item>
+        </root>
+      </instance>
+  </model>
+

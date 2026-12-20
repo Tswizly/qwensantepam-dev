@@ -1,5 +1,5 @@
 {
-  "title": "Fever",
+  "title": "form.adt.fever.title",
   "icon": "icon-condition-fever@2x",
   "context": {
     "person": false,

@@ -98,6 +98,9 @@
           <text id="/data/case_history_group/eye_medications:label">
             <value>Is the patient currently using eye drops or eye medications?</value>
           </text>
+          <text id="/data/screen_visual_acuity:label">
+            <value>Do you want to screen the patient's visual acuity?</value>
+          </text>
           <text id="/data/distance_va_group:label">
             <value>Distance Visual Acuity (3 meters)</value>
           </text>
@@ -231,6 +234,9 @@
           </text>
           <text id="/data/case_history_group/eye_medications:label">
             <value>Le patient utilise-t-il actuellement des gouttes ou médicaments pour les yeux ?</value>
+          </text>
+          <text id="/data/screen_visual_acuity:label">
+            <value>Voulez-vous dépister l'acuité visuelle du patient ?</value>
           </text>
           <text id="/data/distance_va_group:label">
             <value>Acuité visuelle de loin (3 mètres)</value>
@@ -528,6 +534,9 @@
           <text id="/data/case_history_group/eye_medications:label">
             <value>Èske pasyan an ap itilize gout oswa medikaman pou je kounye a ?</value>
           </text>
+          <text id="/data/screen_visual_acuity:label">
+            <value>Èske ou vle fè depistaj klere vizyèl pasyan an ?</value>
+          </text>
           <text id="/data/distance_va_group:label">
             <value>Klere vizyèl distans (3 mèt)</value>
           </text>
@@ -774,7 +783,7 @@
         </translation>
       </itext>
       <instance>
-        <data id="ADT_Form010_Vision" version="20261120104527" prefix="J1!ADT_Form010_Vision!" delimiter="#">
+        <data id="ADT_Form010_Vision" version="20261205132629" prefix="J1!ADT_Form010_Vision!" delimiter="#">
           <inputs>
             <meta>
               <location>
@@ -837,6 +846,8 @@
             <eye_medications tag="hidden"/>
             <eye_medications_label/>
           </case_history_group>
+          <screen_visual_acuity tag="hidden"/>
+          <screen_visual_acuity_label/>
           <distance_va_group>
             <distance_va_note tag="hidden"/>
             <va_distance_right tag="hidden"/>
@@ -1012,11 +1023,15 @@
       <bind nodeset="/data/case_history_group/history_hypertension_label" type="string" calculate="jr:choice-name( /data/case_history_group/history_hypertension , 'history_hypertension')"/>
       <bind nodeset="/data/case_history_group/eye_medications" type="string" required="true()"/>
       <bind nodeset="/data/case_history_group/eye_medications_label" type="string" calculate="jr:choice-name( /data/case_history_group/eye_medications , 'eye_medications')"/>
+      <bind nodeset="/data/screen_visual_acuity" type="string" required="true()"/>
+      <bind nodeset="/data/screen_visual_acuity_label" type="string" calculate="jr:choice-name( /data/screen_visual_acuity , 'screen_visual_acuity')"/>
+      <bind nodeset="/data/distance_va_group" relevant=" /data/screen_visual_acuity  = 'yes'"/>
       <bind nodeset="/data/distance_va_group/distance_va_note" readonly="true()" type="string"/>
       <bind nodeset="/data/distance_va_group/va_distance_right" type="string" required="true()"/>
       <bind nodeset="/data/distance_va_group/va_distance_right_label" type="string" calculate="jr:choice-name( /data/distance_va_group/va_distance_right , 'va_distance_right')"/>
       <bind nodeset="/data/distance_va_group/va_distance_left" type="string" required="true()"/>
       <bind nodeset="/data/distance_va_group/va_distance_left_label" type="string" calculate="jr:choice-name( /data/distance_va_group/va_distance_left , 'va_distance_left')"/>
+      <bind nodeset="/data/near_va_group" relevant=" /data/screen_visual_acuity  = 'yes'"/>
       <bind nodeset="/data/near_va_group/near_va_note" readonly="true()" type="string"/>
       <bind nodeset="/data/near_va_group/va_near_both" type="string" required="true()"/>
       <bind nodeset="/data/near_va_group/va_near_both_label" type="string" calculate="jr:choice-name( /data/near_va_group/va_near_both , 'va_near_both')"/>
@@ -1143,6 +1158,13 @@
         </itemset>
       </select1>
     </group>
+    <select1 ref="/data/screen_visual_acuity">
+      <label ref="jr:itext('/data/screen_visual_acuity:label')"/>
+      <itemset nodeset="instance('yes_no')/root/item">
+        <value ref="name"/>
+        <label ref="jr:itext(itextId)"/>
+      </itemset>
+    </select1>
     <group appearance="field-list" ref="/data/distance_va_group">
       <label ref="jr:itext('/data/distance_va_group:label')"/>
       <input ref="/data/distance_va_group/distance_va_note">

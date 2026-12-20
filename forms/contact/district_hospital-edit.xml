@@ -220,7 +220,7 @@
             <value> Depatman <output value=" /data/district_hospital/contact/contact_name "/> a</value>
           </text>
           <text id="generated_name-1">
-            <value> Rejyon <output value=" /data/district_hospital/contact/contact_name "/> la</value>
+            <value> Rejyon <output value=" /data/district_hospital/contact/contact_name "/> a</value>
           </text>
           <text id="generated_name-2">
             <value> Zòn <output value=" /data/district_hospital/contact/contact_name "/> a</value>
@@ -246,7 +246,7 @@
         </translation>
       </itext>
       <instance>
-        <data id="contact:district_hospital:edit" version="2026-11-23  8-57" prefix="J1!contact:district_hospital:edit!" delimiter="#">
+        <data id="contact:district_hospital:edit" version="2026-12-19_17-34" prefix="J1!contact:district_hospital:edit!" delimiter="#">
           <inputs>
             <meta>
               <location>
@@ -265,6 +265,7 @@
           <district_hospital>
             <parent/>
             <type/>
+            <contact_type/>
             <contact>
               <name/>
               <contact_name/>
@@ -410,6 +411,7 @@
       <bind nodeset="/data/inputs/user/name" type="string"/>
       <bind nodeset="/data/district_hospital/parent" type="string" readonly="true()"/>
       <bind nodeset="/data/district_hospital/type" type="string" readonly="true()"/>
+      <bind nodeset="/data/district_hospital/contact_type" type="string" readonly="true()"/>
       <bind nodeset="/data/district_hospital/contact/name" type="string"/>
       <bind nodeset="/data/district_hospital/contact/contact_name" type="string" calculate="../name"/>
       <bind nodeset="/data/district_hospital/contact/_id" type="string"/>

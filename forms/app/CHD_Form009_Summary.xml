@@ -26,6 +26,12 @@
           <text id="yes_no-1">
             <value>No</value>
           </text>
+          <text id="amox_susp_products-0">
+            <value>Amoxicillin suspension 250 mg/5 ml</value>
+          </text>
+          <text id="amox_susp_products-1">
+            <value>Amoxicillin suspension 125 mg/5 ml</value>
+          </text>
           <text id="/data/inputs/source:label">
             <value>Source</value>
           </text>
@@ -171,6 +177,9 @@
             <value>Passed from task</value>
           </text>
           <text id="/data/_result_scabies:label">
+            <value>Passed from task</value>
+          </text>
+          <text id="/data/_result_jaundice:label">
             <value>Passed from task</value>
           </text>
           <text id="/data/_result_severe_malnutrition_anemia:label">
@@ -326,6 +335,12 @@
           <text id="/data/summary_header/res_scabies_protocol:label">
             <value>You will apply calamine lotion, Benzyl Benzoate 25% topical lotion, and provide household hygiene counseling.</value>
           </text>
+          <text id="/data/summary_header/res_jaundice:label">
+            <value>Jaundice</value>
+          </text>
+          <text id="/data/summary_header/res_jaundice_protocol:label">
+            <value>TODO: Nurses to share protocol</value>
+          </text>
           <text id="/data/summary_header/res_sev_malnutrition:label">
             <value>Severe/Moderate Acute Malnutrition with Anemia</value>
           </text>
@@ -431,6 +446,16 @@
           <text id="/data/grp_triage_emergency/emergency_symptoms_during_triage_notes:label">
             <value>Clinical notes:</value>
           </text>
+          <text id="/data/grp_amox_susp_product:label">
+            <value>Amoxicillin suspension</value>
+          </text>
+          <text id="/data/grp_amox_susp_product/amox_susp_sku:label">
+            <value>Which amoxicillin suspension are you dispensing?</value>
+          </text>
+          <text id="/data/grp_amox_susp_product/amox_susp_dose_note:label">
+            <value> Protocol amount: <output value=" /data/qty_amoxicillin_suspension "/> ml of the 250 mg/5 ml product.
+For the product selected above you will dispense <output value=" /data/grp_amox_susp_product/amox_susp_units "/> ml.</value>
+          </text>
           <text id="/data/grp_severe_pneumonia:label">
             <value>Severe Pneumonia or Very Severe Disease</value>
           </text>
@@ -450,7 +475,7 @@
 - After 24 hours with respiratory distress and fever, go to the hospital</value>
           </text>
           <text id="/data/grp_severe_pneumonia/confirm_amoxicillin_suspension_sev_pneu:label">
-            <value> Did you distribute <output value=" /data/qty_amoxicillin_suspension "/> ml Amoxicillin suspension?</value>
+            <value> Did you distribute <output value=" /data/grp_amox_susp_product/amox_susp_units "/> ml of <output value=" /data/grp_amox_susp_product/amox_susp_label "/>?</value>
           </text>
           <text id="/data/grp_severe_pneumonia/confirm_paracetamol_syrup_sev_pneu:label">
             <value> Did you distribute <output value=" /data/qty_paracetamol_syrup "/> ml Paracetamol syrup?</value>
@@ -485,7 +510,7 @@
 - Explain how to measure and administer suspension with a syringe or spoon; nurse follow-up call in 7 days</value>
           </text>
           <text id="/data/grp_pneumonia/confirm_amoxicillin_suspension_pneu:label">
-            <value> Did you distribute <output value=" /data/qty_amoxicillin_suspension "/> ml Amoxicillin suspension?</value>
+            <value> Did you distribute <output value=" /data/grp_amox_susp_product/amox_susp_units "/> ml of <output value=" /data/grp_amox_susp_product/amox_susp_label "/>?</value>
           </text>
           <text id="/data/grp_pneumonia/confirm_salbutamol_syrup_pneu:label">
             <value> Did you distribute <output value=" /data/qty_salbutamol_syrup "/> ml Salbutamol syrup?</value>
@@ -546,7 +571,7 @@
 - Nurse follow-up call in 7 days</value>
           </text>
           <text id="/data/grp_tonsillitis/confirm_amoxicillin_suspension_tonsillitis:label">
-            <value> Did you distribute <output value=" /data/qty_amoxicillin_suspension "/> ml Amoxicillin suspension?</value>
+            <value> Did you distribute <output value=" /data/grp_amox_susp_product/amox_susp_units "/> ml of <output value=" /data/grp_amox_susp_product/amox_susp_label "/>?</value>
           </text>
           <text id="/data/grp_tonsillitis/confirm_paracetamol_syrup_tonsillitis:label">
             <value> Did you distribute <output value=" /data/qty_paracetamol_syrup "/> ml Paracetamol syrup?</value>
@@ -905,6 +930,21 @@
           <text id="/data/grp_scabies/scabies_notes:label">
             <value>Clinical notes:</value>
           </text>
+          <text id="/data/grp_jaundice:label">
+            <value>Jaundice</value>
+          </text>
+          <text id="/data/grp_jaundice/jaundice_notification:label">
+            <value>The infant has Jaundice</value>
+          </text>
+          <text id="/data/grp_jaundice/jaundice_protocol:label">
+            <value>TODO: Nurses to share protocol</value>
+          </text>
+          <text id="/data/grp_jaundice/jaundice_counseling:label">
+            <value>TODO: Nurses to share protocol</value>
+          </text>
+          <text id="/data/grp_jaundice/jaundice_notes:label">
+            <value>Clinical notes:</value>
+          </text>
           <text id="/data/grp_severe_malnutrition:label">
             <value>Severe or Moderate Acute Malnutrition with Anemia</value>
           </text>
@@ -1053,6 +1093,12 @@
           <text id="yes_no-1">
             <value>Non</value>
           </text>
+          <text id="amox_susp_products-0">
+            <value>Amoxicilline suspension 250 mg/5 ml</value>
+          </text>
+          <text id="amox_susp_products-1">
+            <value>Amoxicilline suspension 125 mg/5 ml</value>
+          </text>
           <text id="/data/summary_header:label">
             <value>Sommaire du patient pédiatrique</value>
           </text>
@@ -1158,6 +1204,9 @@
           <text id="/data/summary_header/res_scabies_protocol:label">
             <value>Vous appliquerez de la lotion à la calamine, du benzoate de benzyle à 25 % et donnerez des conseils d'hygiène.</value>
           </text>
+          <text id="/data/summary_header/res_jaundice:label">
+            <value>Jaunisse</value>
+          </text>
           <text id="/data/summary_header/res_sev_malnutrition:label">
             <value>Malnutrition aiguë sévère/modérée avec anémie</value>
           </text>
@@ -1234,7 +1283,7 @@
             <value>Avez-vous administré 1 sachet de SRO via un tube de Levine ?</value>
           </text>
           <text id="/data/grp_triage_emergency/treatment_respiratory_distress:label">
-            <value>Détresse respiratoire : Administrer la première dose de suspension orale d'amoxicilline, administrer de l'oxygène si disponible, dégager les voies respiratoires et installer confortablement l'enfant.</value>
+            <value>Détresse respiratoire : Administrer la première dose de suspension orale d'amoxicilline, administrer de l'oxygène si disponible, maintenir les voies respiratoires dégagées et installer confortablement l'enfant.</value>
           </text>
           <text id="/data/grp_triage_emergency/confirm_treatment_respiratory_distress:label">
             <value>Avez-vous administré la première dose de suspension orale d'amoxicilline ?</value>
@@ -1263,6 +1312,16 @@
           <text id="/data/grp_triage_emergency/emergency_symptoms_during_triage_notes:label">
             <value>Notes cliniques :</value>
           </text>
+          <text id="/data/grp_amox_susp_product:label">
+            <value>Suspension d'amoxicilline</value>
+          </text>
+          <text id="/data/grp_amox_susp_product/amox_susp_sku:label">
+            <value>Quelle suspension d'amoxicilline distribuez-vous ?</value>
+          </text>
+          <text id="/data/grp_amox_susp_product/amox_susp_dose_note:label">
+            <value> Quantité du protocole : <output value=" /data/qty_amoxicillin_suspension "/> ml du produit 250 mg/5 ml.
+Avec le produit choisi ci-dessus, vous distribuerez <output value=" /data/grp_amox_susp_product/amox_susp_units "/> ml.</value>
+          </text>
           <text id="/data/grp_severe_pneumonia:label">
             <value>Pneumonie grave ou maladie très grave</value>
           </text>
@@ -1285,7 +1344,7 @@
 - Après 24 heures de détresse respiratoire et de fièvre, rendez-vous à l'hôpital.</value>
           </text>
           <text id="/data/grp_severe_pneumonia/confirm_amoxicillin_suspension_sev_pneu:label">
-            <value> Avez-vous distribué <output value=" /data/qty_amoxicillin_suspension "/> ml d'amoxicilline suspension ?</value>
+            <value> Avez-vous distribué <output value=" /data/grp_amox_susp_product/amox_susp_units "/> ml de <output value=" /data/grp_amox_susp_product/amox_susp_label "/> ?</value>
           </text>
           <text id="/data/grp_severe_pneumonia/_data_amoxicillin_suspension_sev_pneu_distributed:label">
             <value>SANS ÉTIQUETTE</value>
@@ -1326,7 +1385,7 @@
 - Suivi infirmier prévu dans 7 jours</value>
           </text>
           <text id="/data/grp_pneumonia/confirm_amoxicillin_suspension_pneu:label">
-            <value> Avez-vous distribué <output value=" /data/qty_amoxicillin_suspension "/> ml d'amoxicilline suspension ?</value>
+            <value> Avez-vous distribué <output value=" /data/grp_amox_susp_product/amox_susp_units "/> ml de <output value=" /data/grp_amox_susp_product/amox_susp_label "/> ?</value>
           </text>
           <text id="/data/grp_pneumonia/_data_amoxicillin_suspension_pneu_distributed:label">
             <value>SANS ÉTIQUETTE</value>
@@ -1396,7 +1455,7 @@
 - Suivi infirmier dans 7 jours</value>
           </text>
           <text id="/data/grp_tonsillitis/confirm_amoxicillin_suspension_tonsillitis:label">
-            <value> Avez-vous distribué <output value=" /data/qty_amoxicillin_suspension "/> ml d'amoxicilline suspension ?</value>
+            <value> Avez-vous distribué <output value=" /data/grp_amox_susp_product/amox_susp_units "/> ml de <output value=" /data/grp_amox_susp_product/amox_susp_label "/> ?</value>
           </text>
           <text id="/data/grp_tonsillitis/_data_amoxicillin_suspension_tonsillitis_distributed:label">
             <value>SANS ÉTIQUETTE</value>
@@ -1808,6 +1867,15 @@
           <text id="/data/grp_scabies/scabies_notes:label">
             <value>Notes cliniques :</value>
           </text>
+          <text id="/data/grp_jaundice:label">
+            <value>Jaunisse</value>
+          </text>
+          <text id="/data/grp_jaundice/jaundice_notification:label">
+            <value>Le nourrisson a la jaunisse</value>
+          </text>
+          <text id="/data/grp_jaundice/jaundice_notes:label">
+            <value>Notes cliniques :</value>
+          </text>
           <text id="/data/grp_severe_malnutrition:label">
             <value>Malnutrition aiguë sévère/modérée avec anémie</value>
           </text>
@@ -2148,6 +2216,9 @@
           <text id="/data/_result_scabies:label">
             <value>-</value>
           </text>
+          <text id="/data/_result_jaundice:label">
+            <value>-</value>
+          </text>
           <text id="/data/_result_severe_malnutrition_anemia:label">
             <value>-</value>
           </text>
@@ -2253,6 +2324,9 @@
           <text id="/data/skin_result_scabies:label">
             <value>-</value>
           </text>
+          <text id="/data/skin_result_jaundice:label">
+            <value>-</value>
+          </text>
           <text id="/data/nutrition_result_severe_malnutrition:label">
             <value>-</value>
           </text>
@@ -2334,6 +2408,9 @@
           <text id="/data/qty_vitamin_a:label">
             <value>-</value>
           </text>
+          <text id="/data/summary_header/res_jaundice_protocol:label">
+            <value>-</value>
+          </text>
           <text id="/data/grp_triage_emergency/_data_treatment_severe_dehydration_distributed:label">
             <value>-</value>
           </text>
@@ -2344,6 +2421,24 @@
             <value>-</value>
           </text>
           <text id="/data/grp_triage_emergency/_data_treatment_acute_malnutrition_distributed:label">
+            <value>-</value>
+          </text>
+          <text id="/data/grp_amox_susp_product/amox_susp_ref_mg_per_ml:label">
+            <value>-</value>
+          </text>
+          <text id="/data/grp_amox_susp_product/amox_susp_mg_per_ml:label">
+            <value>-</value>
+          </text>
+          <text id="/data/grp_amox_susp_product/amox_susp_units:label">
+            <value>-</value>
+          </text>
+          <text id="/data/grp_amox_susp_product/amox_susp_label:label">
+            <value>-</value>
+          </text>
+          <text id="/data/grp_jaundice/jaundice_protocol:label">
+            <value>-</value>
+          </text>
+          <text id="/data/grp_jaundice/jaundice_counseling:label">
             <value>-</value>
           </text>
           <text id="/data/total_amoxicillin_suspension:label">
@@ -2541,52 +2636,55 @@
           <text id="/data/prescription_summary/fields/Medicine_out:label">
             <value>-</value>
           </text>
-          <text id="/data/prescription_summary/fields/amoxicillin_suspension_used_in_CHD_Form009_Summary:label">
+          <text id="/data/prescription_summary/fields/amoxicillin_susp_250mg_5ml_used_in_CHD_Form009_Summary:label">
             <value>-</value>
           </text>
-          <text id="/data/prescription_summary/fields/paracetamol_syrup_used_in_CHD_Form009_Summary:label">
+          <text id="/data/prescription_summary/fields/amoxicillin_susp_125mg_5ml_used_in_CHD_Form009_Summary:label">
             <value>-</value>
           </text>
-          <text id="/data/prescription_summary/fields/salbutamol_syrup_used_in_CHD_Form009_Summary:label">
+          <text id="/data/prescription_summary/fields/paracetamol_syrup_120mg_5ml_used_in_CHD_Form009_Summary:label">
             <value>-</value>
           </text>
-          <text id="/data/prescription_summary/fields/ors_used_in_CHD_Form009_Summary:label">
+          <text id="/data/prescription_summary/fields/salbutamol_syrup_2mg_5ml_used_in_CHD_Form009_Summary:label">
             <value>-</value>
           </text>
-          <text id="/data/prescription_summary/fields/zinc_tablets_used_in_CHD_Form009_Summary:label">
+          <text id="/data/prescription_summary/fields/ors_sachet_used_in_CHD_Form009_Summary:label">
             <value>-</value>
           </text>
-          <text id="/data/prescription_summary/fields/ciprofloxacin_suspension_used_in_CHD_Form009_Summary:label">
+          <text id="/data/prescription_summary/fields/zinc_tab_20mg_used_in_CHD_Form009_Summary:label">
+            <value>-</value>
+          </text>
+          <text id="/data/prescription_summary/fields/ciprofloxacin_susp_250mg_5ml_used_in_CHD_Form009_Summary:label">
             <value>-</value>
           </text>
           <text id="/data/prescription_summary/fields/litacid_gel_used_in_CHD_Form009_Summary:label">
             <value>-</value>
           </text>
-          <text id="/data/prescription_summary/fields/cloxacillin_suspension_used_in_CHD_Form009_Summary:label">
+          <text id="/data/prescription_summary/fields/cloxacillin_susp_250mg_5ml_used_in_CHD_Form009_Summary:label">
             <value>-</value>
           </text>
-          <text id="/data/prescription_summary/fields/triple_antibiotic_used_in_CHD_Form009_Summary:label">
+          <text id="/data/prescription_summary/fields/triple_antibiotic_oint_used_in_CHD_Form009_Summary:label">
             <value>-</value>
           </text>
-          <text id="/data/prescription_summary/fields/antifungal_cream_used_in_CHD_Form009_Summary:label">
+          <text id="/data/prescription_summary/fields/ketoconazole_cream_used_in_CHD_Form009_Summary:label">
             <value>-</value>
           </text>
-          <text id="/data/prescription_summary/fields/griseofulvin_tabs_used_in_CHD_Form009_Summary:label">
+          <text id="/data/prescription_summary/fields/griseofulvin_tab_125mg_used_in_CHD_Form009_Summary:label">
             <value>-</value>
           </text>
           <text id="/data/prescription_summary/fields/calamine_lotion_used_in_CHD_Form009_Summary:label">
             <value>-</value>
           </text>
-          <text id="/data/prescription_summary/fields/benzyl_benzoate_used_in_CHD_Form009_Summary:label">
+          <text id="/data/prescription_summary/fields/benzyl_benzoate_lotion_25pct_used_in_CHD_Form009_Summary:label">
             <value>-</value>
           </text>
-          <text id="/data/prescription_summary/fields/iron_folic_acid_used_in_CHD_Form009_Summary:label">
+          <text id="/data/prescription_summary/fields/iron_folic_acid_tab_used_in_CHD_Form009_Summary:label">
             <value>-</value>
           </text>
-          <text id="/data/prescription_summary/fields/albendazole_used_in_CHD_Form009_Summary:label">
+          <text id="/data/prescription_summary/fields/albendazole_tab_400mg_used_in_CHD_Form009_Summary:label">
             <value>-</value>
           </text>
-          <text id="/data/prescription_summary/fields/vitamin_a_used_in_CHD_Form009_Summary:label">
+          <text id="/data/prescription_summary/fields/vitamin_a_cap_used_in_CHD_Form009_Summary:label">
             <value>-</value>
           </text>
         </translation>
@@ -2611,6 +2709,12 @@
           </text>
           <text id="yes_no-1">
             <value>Non</value>
+          </text>
+          <text id="amox_susp_products-0">
+            <value>Amoksisilin sispansyon 250 mg/5 ml</value>
+          </text>
+          <text id="amox_susp_products-1">
+            <value>Amoksisilin sispansyon 125 mg/5 ml</value>
           </text>
           <text id="/data/summary_header:label">
             <value>Rezime pasyan timoun</value>
@@ -2717,6 +2821,9 @@
           <text id="/data/summary_header/res_scabies_protocol:label">
             <value>W ap mete losyon kalamin, losyon Benzyl Benzoate 25%, epi bay konsèy sou ijyèn pou tout kay la.</value>
           </text>
+          <text id="/data/summary_header/res_jaundice:label">
+            <value>Lajònis</value>
+          </text>
           <text id="/data/summary_header/res_sev_malnutrition:label">
             <value>Malnitrisyon egi grav/modere ak anemi</value>
           </text>
@@ -2757,13 +2864,13 @@
             <value>Depistaj Je Anòmal / Referans Nesesè</value>
           </text>
           <text id="/data/summary_header/res_vision_screening_protocol:label">
-            <value>W ap konseye fanmi an epi w ap refere timoun nan pou yon egzamen je ak yon espesyalis ki apwopriye.</value>
+            <value>W ap konseye fanmi an epi refere timoun nan pou yon egzamen je ak yon espesyalis ki apwopriye.</value>
           </text>
           <text id="/data/summary_header/res_severe_other_symptoms:label">
             <value>Sentòm Grav San Klasifikasyon</value>
           </text>
           <text id="/data/summary_header/res_severe_other_symptoms_protocol:label">
-            <value>Ou pral bay estabilizasyon ijans, siveye siy vital yo, epi voye pasyan an lopital IJANS.</value>
+            <value>Ou pral bay estabilizasyon ijans, siveye siy vital yo, epi refere pasyan an IJANSMAN nan lopital la.</value>
           </text>
           <text id="/data/summary_header/res_urgent_ref:label">
             <value>Referans Ijan / Ijans Obligatwa</value>
@@ -2784,7 +2891,7 @@
             <value>Pasyan an te gen sentòm ijans pandan triyaj la.</value>
           </text>
           <text id="/data/grp_triage_emergency/treatment_severe_dehydration:label">
-            <value>Dezidratasyon grav: Mete yon tib Levine, bay ORS atravè tib la, konseye manman an pou l bay ORS souvan epi kontinye bay tete pandan transfè a.</value>
+            <value>Dezidratasyon grav: Mete yon tib Levine, bay ORS atravè tib la, konseye manman an pou l bwè ORS souvan epi kontinye bay tete pandan transfè a.</value>
           </text>
           <text id="/data/grp_triage_emergency/confirm_treatment_severe_dehydration_levin_tube:label">
             <value>Èske ou te mete yon tib Levine?</value>
@@ -2822,6 +2929,16 @@
           <text id="/data/grp_triage_emergency/emergency_symptoms_during_triage_notes:label">
             <value>Nòt klinik:</value>
           </text>
+          <text id="/data/grp_amox_susp_product:label">
+            <value>Sispansyon amoksisilin</value>
+          </text>
+          <text id="/data/grp_amox_susp_product/amox_susp_sku:label">
+            <value>Ki sispansyon amoksisilin w ap bay la a ?</value>
+          </text>
+          <text id="/data/grp_amox_susp_product/amox_susp_dose_note:label">
+            <value> Kantite pwotokòl la : <output value=" /data/qty_amoxicillin_suspension "/> ml pwodwi 250 mg/5 ml.
+Avèk pwodwi ou chwazi anwo a, w ap bay <output value=" /data/grp_amox_susp_product/amox_susp_units "/> ml.</value>
+          </text>
           <text id="/data/grp_severe_pneumonia:label">
             <value>Nemoni grav oswa maladi ki trè grav</value>
           </text>
@@ -2841,7 +2958,7 @@
 - Apre 24 èdtan ak detrès respiratwa ak lafyèv, ale lopital</value>
           </text>
           <text id="/data/grp_severe_pneumonia/confirm_amoxicillin_suspension_sev_pneu:label">
-            <value> Èske ou te distribye <output value=" /data/qty_amoxicillin_suspension "/> ml siwo Amoksisilin?</value>
+            <value> Èske ou te distribye <output value=" /data/grp_amox_susp_product/amox_susp_units "/> ml <output value=" /data/grp_amox_susp_product/amox_susp_label "/> ?</value>
           </text>
           <text id="/data/grp_severe_pneumonia/_data_amoxicillin_suspension_sev_pneu_distributed:label">
             <value>PA GEN_ETIKÈT</value>
@@ -2882,7 +2999,7 @@
 - Enfimyè ap rele nan 7 jou pou pran nouvèl timoun nan</value>
           </text>
           <text id="/data/grp_pneumonia/confirm_amoxicillin_suspension_pneu:label">
-            <value> Èske ou te distribye <output value=" /data/qty_amoxicillin_suspension "/> ml siwo Amoksisilin?</value>
+            <value> Èske ou te distribye <output value=" /data/grp_amox_susp_product/amox_susp_units "/> ml <output value=" /data/grp_amox_susp_product/amox_susp_label "/> ?</value>
           </text>
           <text id="/data/grp_pneumonia/_data_amoxicillin_suspension_pneu_distributed:label">
             <value>PA GEN_ETIKÈT</value>
@@ -2952,7 +3069,7 @@
 - Enfimyè ap rele nan 7 jou</value>
           </text>
           <text id="/data/grp_tonsillitis/confirm_amoxicillin_suspension_tonsillitis:label">
-            <value> Èske ou te distribye <output value=" /data/qty_amoxicillin_suspension "/> ml siwo Amoksisilin?</value>
+            <value> Èske ou te distribye <output value=" /data/grp_amox_susp_product/amox_susp_units "/> ml <output value=" /data/grp_amox_susp_product/amox_susp_label "/> ?</value>
           </text>
           <text id="/data/grp_tonsillitis/_data_amoxicillin_suspension_tonsillitis_distributed:label">
             <value>PA GEN_ETIKÈT</value>
@@ -3364,6 +3481,15 @@
           <text id="/data/grp_scabies/scabies_notes:label">
             <value>Nòt klinik:</value>
           </text>
+          <text id="/data/grp_jaundice:label">
+            <value>Lajònis</value>
+          </text>
+          <text id="/data/grp_jaundice/jaundice_notification:label">
+            <value>Tibebe a gen lajònis</value>
+          </text>
+          <text id="/data/grp_jaundice/jaundice_notes:label">
+            <value>Nòt klinik:</value>
+          </text>
           <text id="/data/grp_severe_malnutrition:label">
             <value>Malnitrisyon egi grav/modere ak anemi</value>
           </text>
@@ -3704,6 +3830,9 @@
           <text id="/data/_result_scabies:label">
             <value>-</value>
           </text>
+          <text id="/data/_result_jaundice:label">
+            <value>-</value>
+          </text>
           <text id="/data/_result_severe_malnutrition_anemia:label">
             <value>-</value>
           </text>
@@ -3809,6 +3938,9 @@
           <text id="/data/skin_result_scabies:label">
             <value>-</value>
           </text>
+          <text id="/data/skin_result_jaundice:label">
+            <value>-</value>
+          </text>
           <text id="/data/nutrition_result_severe_malnutrition:label">
             <value>-</value>
           </text>
@@ -3890,6 +4022,9 @@
           <text id="/data/qty_vitamin_a:label">
             <value>-</value>
           </text>
+          <text id="/data/summary_header/res_jaundice_protocol:label">
+            <value>-</value>
+          </text>
           <text id="/data/grp_triage_emergency/_data_treatment_severe_dehydration_distributed:label">
             <value>-</value>
           </text>
@@ -3900,6 +4035,24 @@
             <value>-</value>
           </text>
           <text id="/data/grp_triage_emergency/_data_treatment_acute_malnutrition_distributed:label">
+            <value>-</value>
+          </text>
+          <text id="/data/grp_amox_susp_product/amox_susp_ref_mg_per_ml:label">
+            <value>-</value>
+          </text>
+          <text id="/data/grp_amox_susp_product/amox_susp_mg_per_ml:label">
+            <value>-</value>
+          </text>
+          <text id="/data/grp_amox_susp_product/amox_susp_units:label">
+            <value>-</value>
+          </text>
+          <text id="/data/grp_amox_susp_product/amox_susp_label:label">
+            <value>-</value>
+          </text>
+          <text id="/data/grp_jaundice/jaundice_protocol:label">
+            <value>-</value>
+          </text>
+          <text id="/data/grp_jaundice/jaundice_counseling:label">
             <value>-</value>
           </text>
           <text id="/data/total_amoxicillin_suspension:label">
@@ -4097,58 +4250,61 @@
           <text id="/data/prescription_summary/fields/Medicine_out:label">
             <value>-</value>
           </text>
-          <text id="/data/prescription_summary/fields/amoxicillin_suspension_used_in_CHD_Form009_Summary:label">
+          <text id="/data/prescription_summary/fields/amoxicillin_susp_250mg_5ml_used_in_CHD_Form009_Summary:label">
             <value>-</value>
           </text>
-          <text id="/data/prescription_summary/fields/paracetamol_syrup_used_in_CHD_Form009_Summary:label">
+          <text id="/data/prescription_summary/fields/amoxicillin_susp_125mg_5ml_used_in_CHD_Form009_Summary:label">
             <value>-</value>
           </text>
-          <text id="/data/prescription_summary/fields/salbutamol_syrup_used_in_CHD_Form009_Summary:label">
+          <text id="/data/prescription_summary/fields/paracetamol_syrup_120mg_5ml_used_in_CHD_Form009_Summary:label">
             <value>-</value>
           </text>
-          <text id="/data/prescription_summary/fields/ors_used_in_CHD_Form009_Summary:label">
+          <text id="/data/prescription_summary/fields/salbutamol_syrup_2mg_5ml_used_in_CHD_Form009_Summary:label">
             <value>-</value>
           </text>
-          <text id="/data/prescription_summary/fields/zinc_tablets_used_in_CHD_Form009_Summary:label">
+          <text id="/data/prescription_summary/fields/ors_sachet_used_in_CHD_Form009_Summary:label">
             <value>-</value>
           </text>
-          <text id="/data/prescription_summary/fields/ciprofloxacin_suspension_used_in_CHD_Form009_Summary:label">
+          <text id="/data/prescription_summary/fields/zinc_tab_20mg_used_in_CHD_Form009_Summary:label">
+            <value>-</value>
+          </text>
+          <text id="/data/prescription_summary/fields/ciprofloxacin_susp_250mg_5ml_used_in_CHD_Form009_Summary:label">
             <value>-</value>
           </text>
           <text id="/data/prescription_summary/fields/litacid_gel_used_in_CHD_Form009_Summary:label">
             <value>-</value>
           </text>
-          <text id="/data/prescription_summary/fields/cloxacillin_suspension_used_in_CHD_Form009_Summary:label">
+          <text id="/data/prescription_summary/fields/cloxacillin_susp_250mg_5ml_used_in_CHD_Form009_Summary:label">
             <value>-</value>
           </text>
-          <text id="/data/prescription_summary/fields/triple_antibiotic_used_in_CHD_Form009_Summary:label">
+          <text id="/data/prescription_summary/fields/triple_antibiotic_oint_used_in_CHD_Form009_Summary:label">
             <value>-</value>
           </text>
-          <text id="/data/prescription_summary/fields/antifungal_cream_used_in_CHD_Form009_Summary:label">
+          <text id="/data/prescription_summary/fields/ketoconazole_cream_used_in_CHD_Form009_Summary:label">
             <value>-</value>
           </text>
-          <text id="/data/prescription_summary/fields/griseofulvin_tabs_used_in_CHD_Form009_Summary:label">
+          <text id="/data/prescription_summary/fields/griseofulvin_tab_125mg_used_in_CHD_Form009_Summary:label">
             <value>-</value>
           </text>
           <text id="/data/prescription_summary/fields/calamine_lotion_used_in_CHD_Form009_Summary:label">
             <value>-</value>
           </text>
-          <text id="/data/prescription_summary/fields/benzyl_benzoate_used_in_CHD_Form009_Summary:label">
+          <text id="/data/prescription_summary/fields/benzyl_benzoate_lotion_25pct_used_in_CHD_Form009_Summary:label">
             <value>-</value>
           </text>
-          <text id="/data/prescription_summary/fields/iron_folic_acid_used_in_CHD_Form009_Summary:label">
+          <text id="/data/prescription_summary/fields/iron_folic_acid_tab_used_in_CHD_Form009_Summary:label">
             <value>-</value>
           </text>
-          <text id="/data/prescription_summary/fields/albendazole_used_in_CHD_Form009_Summary:label">
+          <text id="/data/prescription_summary/fields/albendazole_tab_400mg_used_in_CHD_Form009_Summary:label">
             <value>-</value>
           </text>
-          <text id="/data/prescription_summary/fields/vitamin_a_used_in_CHD_Form009_Summary:label">
+          <text id="/data/prescription_summary/fields/vitamin_a_cap_used_in_CHD_Form009_Summary:label">
             <value>-</value>
           </text>
         </translation>
       </itext>
       <instance>
-        <data id="CHD_Form009_Summary" version="20261124213719" prefix="J1!CHD_Form009_Summary!" delimiter="#">
+        <data id="CHD_Form009_Summary" version="20261219161942" prefix="J1!CHD_Form009_Summary!" delimiter="#">
           <inputs>
             <meta>
               <location>
@@ -4232,6 +4388,7 @@
           <_result_impetigo tag="hidden"/>
           <_result_ring_worm tag="hidden"/>
           <_result_scabies tag="hidden"/>
+          <_result_jaundice tag="hidden"/>
           <_result_severe_malnutrition_anemia tag="hidden"/>
           <_result_severe_anemia tag="hidden"/>
           <_result_moderate_anemia tag="hidden"/>
@@ -4267,6 +4424,7 @@
           <skin_result_impetigo tag="hidden"/>
           <skin_result_ringworm tag="hidden"/>
           <skin_result_scabies tag="hidden"/>
+          <skin_result_jaundice tag="hidden"/>
           <nutrition_result_severe_malnutrition tag="hidden"/>
           <nutrition_result_severe_anemia tag="hidden"/>
           <nutrition_result_moderate_anemia tag="hidden"/>
@@ -4329,6 +4487,8 @@
             <res_ringworm_protocol/>
             <res_scabies/>
             <res_scabies_protocol/>
+            <res_jaundice/>
+            <res_jaundice_protocol/>
             <res_sev_malnutrition/>
             <res_sev_malnutrition_protocol/>
             <res_severe_anemia/>
@@ -4374,6 +4534,14 @@
             <emergency_symptoms_during_triage_not_confirmed_reason/>
             <emergency_symptoms_during_triage_notes/>
           </grp_triage_emergency>
+          <grp_amox_susp_product>
+            <amox_susp_sku>amoxicillin_susp_250mg_5ml</amox_susp_sku>
+            <amox_susp_dose_note/>
+            <amox_susp_ref_mg_per_ml tag="hidden"/>
+            <amox_susp_mg_per_ml tag="hidden"/>
+            <amox_susp_units tag="hidden"/>
+            <amox_susp_label tag="hidden"/>
+          </grp_amox_susp_product>
           <grp_severe_pneumonia>
             <sev_pneu_notification/>
             <sev_pneu_protocol/>
@@ -4554,6 +4722,12 @@
             <scabies_med_not_confirmed_reason/>
             <scabies_notes/>
           </grp_scabies>
+          <grp_jaundice>
+            <jaundice_notification/>
+            <jaundice_protocol/>
+            <jaundice_counseling/>
+            <jaundice_notes/>
+          </grp_jaundice>
           <grp_severe_malnutrition>
             <sev_malnutrition_notification/>
             <sev_malnutrition_protocol/>
@@ -4674,22 +4848,23 @@
             </contact>
             <fields>
               <Medicine_out/>
-              <amoxicillin_suspension_used_in_CHD_Form009_Summary/>
-              <paracetamol_syrup_used_in_CHD_Form009_Summary/>
-              <salbutamol_syrup_used_in_CHD_Form009_Summary/>
-              <ors_used_in_CHD_Form009_Summary/>
-              <zinc_tablets_used_in_CHD_Form009_Summary/>
-              <ciprofloxacin_suspension_used_in_CHD_Form009_Summary/>
+              <amoxicillin_susp_250mg_5ml_used_in_CHD_Form009_Summary/>
+              <amoxicillin_susp_125mg_5ml_used_in_CHD_Form009_Summary/>
+              <paracetamol_syrup_120mg_5ml_used_in_CHD_Form009_Summary/>
+              <salbutamol_syrup_2mg_5ml_used_in_CHD_Form009_Summary/>
+              <ors_sachet_used_in_CHD_Form009_Summary/>
+              <zinc_tab_20mg_used_in_CHD_Form009_Summary/>
+              <ciprofloxacin_susp_250mg_5ml_used_in_CHD_Form009_Summary/>
               <litacid_gel_used_in_CHD_Form009_Summary/>
-              <cloxacillin_suspension_used_in_CHD_Form009_Summary/>
-              <triple_antibiotic_used_in_CHD_Form009_Summary/>
-              <antifungal_cream_used_in_CHD_Form009_Summary/>
-              <griseofulvin_tabs_used_in_CHD_Form009_Summary/>
+              <cloxacillin_susp_250mg_5ml_used_in_CHD_Form009_Summary/>
+              <triple_antibiotic_oint_used_in_CHD_Form009_Summary/>
+              <ketoconazole_cream_used_in_CHD_Form009_Summary/>
+              <griseofulvin_tab_125mg_used_in_CHD_Form009_Summary/>
               <calamine_lotion_used_in_CHD_Form009_Summary/>
-              <benzyl_benzoate_used_in_CHD_Form009_Summary/>
-              <iron_folic_acid_used_in_CHD_Form009_Summary/>
-              <albendazole_used_in_CHD_Form009_Summary/>
-              <vitamin_a_used_in_CHD_Form009_Summary/>
+              <benzyl_benzoate_lotion_25pct_used_in_CHD_Form009_Summary/>
+              <iron_folic_acid_tab_used_in_CHD_Form009_Summary/>
+              <albendazole_tab_400mg_used_in_CHD_Form009_Summary/>
+              <vitamin_a_cap_used_in_CHD_Form009_Summary/>
             </fields>
           </prescription_summary>
           <meta tag="hidden">
@@ -4736,6 +4911,22 @@
           <item>
             <itextId>yes_no-1</itextId>
             <name>no</name>
+          </item>
+        </root>
+      </instance>
+      <instance id="amox_susp_products">
+        <root>
+          <item>
+            <itextId>amox_susp_products-0</itextId>
+            <name>amoxicillin_susp_250mg_5ml</name>
+            <mg_per_ml>50</mg_per_ml>
+            <approved>yes</approved>
+          </item>
+          <item>
+            <itextId>amox_susp_products-1</itextId>
+            <name>amoxicillin_susp_125mg_5ml</name>
+            <mg_per_ml>25</mg_per_ml>
+            <approved>no</approved>
           </item>
         </root>
       </instance>
@@ -4801,6 +4992,7 @@
       <bind nodeset="/data/_result_impetigo" type="string"/>
       <bind nodeset="/data/_result_ring_worm" type="string"/>
       <bind nodeset="/data/_result_scabies" type="string"/>
+      <bind nodeset="/data/_result_jaundice" type="string"/>
       <bind nodeset="/data/_result_severe_malnutrition_anemia" type="string"/>
       <bind nodeset="/data/_result_severe_anemia" type="string"/>
       <bind nodeset="/data/_result_moderate_anemia" type="string"/>
@@ -4836,6 +5028,7 @@
       <bind nodeset="/data/skin_result_impetigo" type="string" calculate=" /data/_result_impetigo "/>
       <bind nodeset="/data/skin_result_ringworm" type="string" calculate=" /data/_result_ring_worm "/>
       <bind nodeset="/data/skin_result_scabies" type="string" calculate=" /data/_result_scabies "/>
+      <bind nodeset="/data/skin_result_jaundice" type="string" calculate=" /data/_result_jaundice "/>
       <bind nodeset="/data/nutrition_result_severe_malnutrition" type="string" calculate=" /data/_result_severe_malnutrition_anemia "/>
       <bind nodeset="/data/nutrition_result_severe_anemia" type="string" calculate=" /data/_result_severe_anemia "/>
       <bind nodeset="/data/nutrition_result_moderate_anemia" type="string" calculate=" /data/_result_moderate_anemia "/>
@@ -4845,7 +5038,7 @@
       <bind nodeset="/data/vision_screening_referral" type="string" calculate="if( /data/_screening_result  = 'refer', 'true', 'false')"/>
       <bind nodeset="/data/other_symptom_severity" type="string" calculate=" /data/_symptom_severity "/>
       <bind nodeset="/data/_result_urgent_referral" type="string" calculate="if( /data/_result_severe_pneumonia  = 'true' or  /data/_result_severe_dehydration  = 'true' or  /data/_calc_severe_dehydration  = 'true' or  /data/_result_persistent_diarrhea  = 'true' or  /data/_calc_persistent_diarrhea  = 'true' or  /data/_result_cholera  = 'true' or  /data/_calc_cholera  = 'true' or  /data/_result_severe_malnutrition_anemia  = 'true' or  /data/_result_severe_anemia  = 'true' or  /data/_has_emergency_symptoms  = 'true' or  /data/_result_psbi  = 'true' or  /data/_calc_infant_severe_dehydration  = 'true' or  /data/_referral_needed  = 'yes' or  /data/_severity_level  = 'severe' or  /data/_bleeding  = 'active_heavy' or  /data/_symptom_severity  = 'severe' or  /data/_screening_result  = 'refer', 'true', 'false')"/>
-      <bind nodeset="/data/has_positive_condition" type="string" calculate="if( /data/_result_urgent_referral  = 'true' or  /data/_result_pneumonia  = 'true' or  /data/_result_cough_or_cold  = 'true' or  /data/_result_tonsillitis  = 'true' or  /data/_result_flu_like_syndrome  = 'true' or  /data/_result_some_dehydration  = 'true' or  /data/_calc_some_dehydration  = 'true' or  /data/_result_no_dehydration  = 'true' or  /data/_calc_no_dehydration  = 'true' or  /data/_result_dysentery  = 'true' or  /data/_calc_dysentery  = 'true' or  /data/_result_gastritis  = 'true' or  /data/_calc_gastritis  = 'true' or  /data/_result_impetigo  = 'true' or  /data/_result_ring_worm  = 'true' or  /data/_result_scabies  = 'true' or  /data/_result_moderate_anemia  = 'true' or  /data/_has_emergency_symptoms  = 'true' or  /data/_result_psbi  = 'true' or  /data/_result_local_infection  = 'true' or  /data/_calc_infant_severe_dehydration  = 'true' or  /data/_calc_infant_some_dehydration  = 'true' or  /data/_calc_infant_no_dehydration  = 'true' or  /data/_screening_result  = 'refer' or  /data/_referral_needed  = 'yes' or  /data/_severity_level  = 'severe' or  /data/_bleeding  = 'active_heavy' or  /data/_infection_symptoms  != '' and  /data/_infection_symptoms  != 'none' or  /data/_symptom_severity  = 'severe', 'true', 'false')"/>
+      <bind nodeset="/data/has_positive_condition" type="string" calculate="if( /data/_result_urgent_referral  = 'true' or  /data/_result_pneumonia  = 'true' or  /data/_result_cough_or_cold  = 'true' or  /data/_result_tonsillitis  = 'true' or  /data/_result_flu_like_syndrome  = 'true' or  /data/_result_some_dehydration  = 'true' or  /data/_calc_some_dehydration  = 'true' or  /data/_result_no_dehydration  = 'true' or  /data/_calc_no_dehydration  = 'true' or  /data/_result_dysentery  = 'true' or  /data/_calc_dysentery  = 'true' or  /data/_result_gastritis  = 'true' or  /data/_calc_gastritis  = 'true' or  /data/_result_impetigo  = 'true' or  /data/_result_ring_worm  = 'true' or  /data/_result_scabies  = 'true' or  /data/_result_jaundice  = 'true' or  /data/_result_moderate_anemia  = 'true' or  /data/_has_emergency_symptoms  = 'true' or  /data/_result_psbi  = 'true' or  /data/_result_local_infection  = 'true' or  /data/_calc_infant_severe_dehydration  = 'true' or  /data/_calc_infant_some_dehydration  = 'true' or  /data/_calc_infant_no_dehydration  = 'true' or  /data/_screening_result  = 'refer' or  /data/_referral_needed  = 'yes' or  /data/_severity_level  = 'severe' or  /data/_bleeding  = 'active_heavy' or  /data/_infection_symptoms  != '' and  /data/_infection_symptoms  != 'none' or  /data/_symptom_severity  = 'severe', 'true', 'false')"/>
       <bind nodeset="/data/child_weight_num" type="string" calculate="if( /data/_child_weight  != '' and number( /data/_child_weight ) &gt; 0, number( /data/_child_weight ), 10)"/>
       <bind nodeset="/data/qty_amoxicillin_suspension" type="string" calculate="if( /data/child_weight_num  &lt; 10, 50, if( /data/child_weight_num  &lt; 15, 100, 150))"/>
       <bind nodeset="/data/qty_paracetamol_syrup" type="string" calculate="if( /data/child_weight_num  &lt; 6, 15, if( /data/child_weight_num  &lt; 10, 30, if( /data/child_weight_num  &lt; 14, 45, 60)))"/>
@@ -4897,6 +5090,8 @@
       <bind nodeset="/data/summary_header/res_ringworm_protocol" readonly="true()" type="string" relevant=" /data/_result_ring_worm  = 'true'"/>
       <bind nodeset="/data/summary_header/res_scabies" readonly="true()" type="string" relevant=" /data/_result_scabies  = 'true'"/>
       <bind nodeset="/data/summary_header/res_scabies_protocol" readonly="true()" type="string" relevant=" /data/_result_scabies  = 'true'"/>
+      <bind nodeset="/data/summary_header/res_jaundice" readonly="true()" type="string" relevant=" /data/_result_jaundice  = 'true'"/>
+      <bind nodeset="/data/summary_header/res_jaundice_protocol" readonly="true()" type="string" relevant=" /data/_result_jaundice  = 'true'"/>
       <bind nodeset="/data/summary_header/res_sev_malnutrition" readonly="true()" type="string" relevant=" /data/_result_severe_malnutrition_anemia  = 'true'"/>
       <bind nodeset="/data/summary_header/res_sev_malnutrition_protocol" readonly="true()" type="string" relevant=" /data/_result_severe_malnutrition_anemia  = 'true'"/>
       <bind nodeset="/data/summary_header/res_severe_anemia" readonly="true()" type="string" relevant=" /data/_result_severe_anemia  = 'true' and  /data/_result_severe_malnutrition_anemia  != 'true'"/>
@@ -4940,13 +5135,20 @@
       <bind nodeset="/data/grp_triage_emergency/treatment_bloated_extremities" readonly="true()" type="string" relevant=" /data/_emergency_bloated_extremities  = 'true'"/>
       <bind nodeset="/data/grp_triage_emergency/emergency_symptoms_during_triage_not_confirmed_reason" type="string" required="true()" relevant="( /data/_emergency_dehydration  = 'true' and (not(selected( /data/grp_triage_emergency/confirm_treatment_severe_dehydration_levin_tube , 'confirmation')) or not(selected( /data/grp_triage_emergency/confirm_treatment_severe_dehydration_ORS , 'confirmation')))) or ( /data/_emergency_respiratory_distress  = 'true' and not(selected( /data/grp_triage_emergency/confirm_treatment_respiratory_distress , 'confirmation'))) or ( /data/_emergency_altered_consciousness  = 'true' and not(selected( /data/grp_triage_emergency/confirm_treatment_altered_consciousness , 'confirmation'))) or ( /data/_emergency_acute_malnutrition  = 'true' and not(selected( /data/grp_triage_emergency/confirm_treatment_acute_malnutrition , 'confirmation')))"/>
       <bind nodeset="/data/grp_triage_emergency/emergency_symptoms_during_triage_notes" type="string"/>
+      <bind nodeset="/data/grp_amox_susp_product" relevant=" /data/_result_severe_pneumonia  = 'true' or  /data/_result_pneumonia  = 'true' or  /data/_result_tonsillitis  = 'true'"/>
+      <bind nodeset="/data/grp_amox_susp_product/amox_susp_sku" type="string" required="true()"/>
+      <bind nodeset="/data/grp_amox_susp_product/amox_susp_dose_note" readonly="true()" type="string"/>
+      <bind nodeset="/data/grp_amox_susp_product/amox_susp_ref_mg_per_ml" type="string" calculate="number(instance('amox_susp_products')/root/item[name = 'amoxicillin_susp_250mg_5ml']/mg_per_ml)"/>
+      <bind nodeset="/data/grp_amox_susp_product/amox_susp_mg_per_ml" type="string" calculate="number(instance('amox_susp_products')/root/item[name =  /data/grp_amox_susp_product/amox_susp_sku ]/mg_per_ml)"/>
+      <bind nodeset="/data/grp_amox_susp_product/amox_susp_units" type="string" calculate="if( /data/grp_amox_susp_product/amox_susp_mg_per_ml  &gt; 0, ceiling( /data/qty_amoxicillin_suspension  *  /data/grp_amox_susp_product/amox_susp_ref_mg_per_ml  div  /data/grp_amox_susp_product/amox_susp_mg_per_ml ),  /data/qty_amoxicillin_suspension )"/>
+      <bind nodeset="/data/grp_amox_susp_product/amox_susp_label" type="string" calculate="jr:choice-name( /data/grp_amox_susp_product/amox_susp_sku , ' /data/grp_amox_susp_product/amox_susp_sku ')"/>
       <bind nodeset="/data/grp_severe_pneumonia" relevant=" /data/_result_severe_pneumonia  = 'true'"/>
       <bind nodeset="/data/grp_severe_pneumonia/sev_pneu_notification" readonly="true()" type="string"/>
       <bind nodeset="/data/grp_severe_pneumonia/sev_pneu_protocol" readonly="true()" type="string"/>
       <bind nodeset="/data/grp_severe_pneumonia/sev_pneu_counseling" readonly="true()" type="string"/>
       <bind nodeset="/data/grp_severe_pneumonia/confirm_amoxicillin_suspension_sev_pneu" type="string"/>
       <bind nodeset="/data/grp_severe_pneumonia/confirm_amoxicillin_suspension_sev_pneu_label" type="string" calculate="concat(if(selected-at( /data/grp_severe_pneumonia/confirm_amoxicillin_suspension_sev_pneu , 0) != '', jr:choice-name(selected-at( /data/grp_severe_pneumonia/confirm_amoxicillin_suspension_sev_pneu , 0), ' /data/grp_severe_pneumonia/confirm_amoxicillin_suspension_sev_pneu '), ''))"/>
-      <bind nodeset="/data/grp_severe_pneumonia/_data_amoxicillin_suspension_sev_pneu_distributed" type="string" calculate="if(selected( /data/grp_severe_pneumonia/confirm_amoxicillin_suspension_sev_pneu , 'confirmation'),  /data/qty_amoxicillin_suspension , 0)"/>
+      <bind nodeset="/data/grp_severe_pneumonia/_data_amoxicillin_suspension_sev_pneu_distributed" type="string" calculate="if(selected( /data/grp_severe_pneumonia/confirm_amoxicillin_suspension_sev_pneu , 'confirmation'),  /data/grp_amox_susp_product/amox_susp_units , 0)"/>
       <bind nodeset="/data/grp_severe_pneumonia/confirm_paracetamol_syrup_sev_pneu" type="string"/>
       <bind nodeset="/data/grp_severe_pneumonia/confirm_paracetamol_syrup_sev_pneu_label" type="string" calculate="concat(if(selected-at( /data/grp_severe_pneumonia/confirm_paracetamol_syrup_sev_pneu , 0) != '', jr:choice-name(selected-at( /data/grp_severe_pneumonia/confirm_paracetamol_syrup_sev_pneu , 0), ' /data/grp_severe_pneumonia/confirm_paracetamol_syrup_sev_pneu '), ''))"/>
       <bind nodeset="/data/grp_severe_pneumonia/_data_paracetamol_syrup_sev_pneu_distributed" type="string" calculate="if(selected( /data/grp_severe_pneumonia/confirm_paracetamol_syrup_sev_pneu , 'confirmation'),  /data/qty_paracetamol_syrup , 0)"/>
@@ -4958,7 +5160,7 @@
       <bind nodeset="/data/grp_pneumonia/pneu_counseling" readonly="true()" type="string"/>
       <bind nodeset="/data/grp_pneumonia/confirm_amoxicillin_suspension_pneu" type="string"/>
       <bind nodeset="/data/grp_pneumonia/confirm_amoxicillin_suspension_pneu_label" type="string" calculate="concat(if(selected-at( /data/grp_pneumonia/confirm_amoxicillin_suspension_pneu , 0) != '', jr:choice-name(selected-at( /data/grp_pneumonia/confirm_amoxicillin_suspension_pneu , 0), ' /data/grp_pneumonia/confirm_amoxicillin_suspension_pneu '), ''))"/>
-      <bind nodeset="/data/grp_pneumonia/_data_amoxicillin_suspension_pneu_distributed" type="string" calculate="if(selected( /data/grp_pneumonia/confirm_amoxicillin_suspension_pneu , 'confirmation'),  /data/qty_amoxicillin_suspension , 0)"/>
+      <bind nodeset="/data/grp_pneumonia/_data_amoxicillin_suspension_pneu_distributed" type="string" calculate="if(selected( /data/grp_pneumonia/confirm_amoxicillin_suspension_pneu , 'confirmation'),  /data/grp_amox_susp_product/amox_susp_units , 0)"/>
       <bind nodeset="/data/grp_pneumonia/confirm_salbutamol_syrup_pneu" type="string"/>
       <bind nodeset="/data/grp_pneumonia/confirm_salbutamol_syrup_pneu_label" type="string" calculate="concat(if(selected-at( /data/grp_pneumonia/confirm_salbutamol_syrup_pneu , 0) != '', jr:choice-name(selected-at( /data/grp_pneumonia/confirm_salbutamol_syrup_pneu , 0), ' /data/grp_pneumonia/confirm_salbutamol_syrup_pneu '), ''))"/>
       <bind nodeset="/data/grp_pneumonia/_data_salbutamol_syrup_pneu_distributed" type="string" calculate="if(selected( /data/grp_pneumonia/confirm_salbutamol_syrup_pneu , 'confirmation'),  /data/qty_salbutamol_syrup , 0)"/>
@@ -4979,7 +5181,7 @@
       <bind nodeset="/data/grp_tonsillitis/tonsillitis_counseling" readonly="true()" type="string"/>
       <bind nodeset="/data/grp_tonsillitis/confirm_amoxicillin_suspension_tonsillitis" type="string"/>
       <bind nodeset="/data/grp_tonsillitis/confirm_amoxicillin_suspension_tonsillitis_label" type="string" calculate="concat(if(selected-at( /data/grp_tonsillitis/confirm_amoxicillin_suspension_tonsillitis , 0) != '', jr:choice-name(selected-at( /data/grp_tonsillitis/confirm_amoxicillin_suspension_tonsillitis , 0), ' /data/grp_tonsillitis/confirm_amoxicillin_suspension_tonsillitis '), ''))"/>
-      <bind nodeset="/data/grp_tonsillitis/_data_amoxicillin_suspension_tonsillitis_distributed" type="string" calculate="if(selected( /data/grp_tonsillitis/confirm_amoxicillin_suspension_tonsillitis , 'confirmation'),  /data/qty_amoxicillin_suspension , 0)"/>
+      <bind nodeset="/data/grp_tonsillitis/_data_amoxicillin_suspension_tonsillitis_distributed" type="string" calculate="if(selected( /data/grp_tonsillitis/confirm_amoxicillin_suspension_tonsillitis , 'confirmation'),  /data/grp_amox_susp_product/amox_susp_units , 0)"/>
       <bind nodeset="/data/grp_tonsillitis/confirm_paracetamol_syrup_tonsillitis" type="string"/>
       <bind nodeset="/data/grp_tonsillitis/confirm_paracetamol_syrup_tonsillitis_label" type="string" calculate="concat(if(selected-at( /data/grp_tonsillitis/confirm_paracetamol_syrup_tonsillitis , 0) != '', jr:choice-name(selected-at( /data/grp_tonsillitis/confirm_paracetamol_syrup_tonsillitis , 0), ' /data/grp_tonsillitis/confirm_paracetamol_syrup_tonsillitis '), ''))"/>
       <bind nodeset="/data/grp_tonsillitis/_data_paracetamol_syrup_tonsillitis_distributed" type="string" calculate="if(selected( /data/grp_tonsillitis/confirm_paracetamol_syrup_tonsillitis , 'confirmation'),  /data/qty_paracetamol_syrup , 0)"/>
@@ -5105,6 +5307,11 @@
       <bind nodeset="/data/grp_scabies/_data_benzyl_benzoate_scabies_distributed" type="string" calculate="if(selected( /data/grp_scabies/confirm_benzyl_benzoate_scabies , 'confirmation'),  /data/qty_benzyl_benzoate , 0)"/>
       <bind nodeset="/data/grp_scabies/scabies_med_not_confirmed_reason" type="string" required="true()" relevant="not(selected( /data/grp_scabies/confirm_calamine_lotion_scabies , 'confirmation')) or not(selected( /data/grp_scabies/confirm_benzyl_benzoate_scabies , 'confirmation'))"/>
       <bind nodeset="/data/grp_scabies/scabies_notes" type="string"/>
+      <bind nodeset="/data/grp_jaundice" relevant=" /data/_result_jaundice  = 'true'"/>
+      <bind nodeset="/data/grp_jaundice/jaundice_notification" readonly="true()" type="string"/>
+      <bind nodeset="/data/grp_jaundice/jaundice_protocol" readonly="true()" type="string"/>
+      <bind nodeset="/data/grp_jaundice/jaundice_counseling" readonly="true()" type="string"/>
+      <bind nodeset="/data/grp_jaundice/jaundice_notes" type="string"/>
       <bind nodeset="/data/grp_severe_malnutrition" relevant=" /data/_result_severe_malnutrition_anemia  = 'true'"/>
       <bind nodeset="/data/grp_severe_malnutrition/sev_malnutrition_notification" readonly="true()" type="string"/>
       <bind nodeset="/data/grp_severe_malnutrition/sev_malnutrition_protocol" readonly="true()" type="string"/>
@@ -5215,22 +5422,23 @@
       <bind nodeset="/data/prescription_summary/form" type="string" calculate="&quot;prescription_summary&quot;"/>
       <bind nodeset="/data/prescription_summary/contact/_id" type="string" calculate=" /data/clinic_id "/>
       <bind nodeset="/data/prescription_summary/fields/Medicine_out" readonly="true()" type="string"/>
-      <bind nodeset="/data/prescription_summary/fields/amoxicillin_suspension_used_in_CHD_Form009_Summary" type="string" calculate=" /data/total_amoxicillin_suspension "/>
-      <bind nodeset="/data/prescription_summary/fields/paracetamol_syrup_used_in_CHD_Form009_Summary" type="string" calculate=" /data/total_paracetamol_syrup "/>
-      <bind nodeset="/data/prescription_summary/fields/salbutamol_syrup_used_in_CHD_Form009_Summary" type="string" calculate=" /data/total_salbutamol_syrup "/>
-      <bind nodeset="/data/prescription_summary/fields/ors_used_in_CHD_Form009_Summary" type="string" calculate=" /data/total_ors "/>
-      <bind nodeset="/data/prescription_summary/fields/zinc_tablets_used_in_CHD_Form009_Summary" type="string" calculate=" /data/total_zinc_tablets "/>
-      <bind nodeset="/data/prescription_summary/fields/ciprofloxacin_suspension_used_in_CHD_Form009_Summary" type="string" calculate=" /data/total_ciprofloxacin_suspension "/>
+      <bind nodeset="/data/prescription_summary/fields/amoxicillin_susp_250mg_5ml_used_in_CHD_Form009_Summary" type="string" calculate="if( /data/grp_amox_susp_product/amox_susp_sku  = 'amoxicillin_susp_250mg_5ml',  /data/total_amoxicillin_suspension , 0)"/>
+      <bind nodeset="/data/prescription_summary/fields/amoxicillin_susp_125mg_5ml_used_in_CHD_Form009_Summary" type="string" calculate="if( /data/grp_amox_susp_product/amox_susp_sku  = 'amoxicillin_susp_125mg_5ml',  /data/total_amoxicillin_suspension , 0)"/>
+      <bind nodeset="/data/prescription_summary/fields/paracetamol_syrup_120mg_5ml_used_in_CHD_Form009_Summary" type="string" calculate=" /data/total_paracetamol_syrup "/>
+      <bind nodeset="/data/prescription_summary/fields/salbutamol_syrup_2mg_5ml_used_in_CHD_Form009_Summary" type="string" calculate=" /data/total_salbutamol_syrup "/>
+      <bind nodeset="/data/prescription_summary/fields/ors_sachet_used_in_CHD_Form009_Summary" type="string" calculate=" /data/total_ors "/>
+      <bind nodeset="/data/prescription_summary/fields/zinc_tab_20mg_used_in_CHD_Form009_Summary" type="string" calculate=" /data/total_zinc_tablets "/>
+      <bind nodeset="/data/prescription_summary/fields/ciprofloxacin_susp_250mg_5ml_used_in_CHD_Form009_Summary" type="string" calculate=" /data/total_ciprofloxacin_suspension "/>
       <bind nodeset="/data/prescription_summary/fields/litacid_gel_used_in_CHD_Form009_Summary" type="string" calculate=" /data/total_litacid_gel "/>
-      <bind nodeset="/data/prescription_summary/fields/cloxacillin_suspension_used_in_CHD_Form009_Summary" type="string" calculate=" /data/total_cloxacillin_suspension "/>
-      <bind nodeset="/data/prescription_summary/fields/triple_antibiotic_used_in_CHD_Form009_Summary" type="string" calculate=" /data/total_triple_antibiotic "/>
-      <bind nodeset="/data/prescription_summary/fields/antifungal_cream_used_in_CHD_Form009_Summary" type="string" calculate=" /data/total_antifungal_cream "/>
-      <bind nodeset="/data/prescription_summary/fields/griseofulvin_tabs_used_in_CHD_Form009_Summary" type="string" calculate=" /data/total_griseofulvin_tabs "/>
+      <bind nodeset="/data/prescription_summary/fields/cloxacillin_susp_250mg_5ml_used_in_CHD_Form009_Summary" type="string" calculate=" /data/total_cloxacillin_suspension "/>
+      <bind nodeset="/data/prescription_summary/fields/triple_antibiotic_oint_used_in_CHD_Form009_Summary" type="string" calculate=" /data/total_triple_antibiotic "/>
+      <bind nodeset="/data/prescription_summary/fields/ketoconazole_cream_used_in_CHD_Form009_Summary" type="string" calculate=" /data/total_antifungal_cream "/>
+      <bind nodeset="/data/prescription_summary/fields/griseofulvin_tab_125mg_used_in_CHD_Form009_Summary" type="string" calculate=" /data/total_griseofulvin_tabs "/>
       <bind nodeset="/data/prescription_summary/fields/calamine_lotion_used_in_CHD_Form009_Summary" type="string" calculate=" /data/total_calamine_lotion "/>
-      <bind nodeset="/data/prescription_summary/fields/benzyl_benzoate_used_in_CHD_Form009_Summary" type="string" calculate=" /data/total_benzyl_benzoate "/>
-      <bind nodeset="/data/prescription_summary/fields/iron_folic_acid_used_in_CHD_Form009_Summary" type="string" calculate=" /data/total_iron_folic_acid "/>
-      <bind nodeset="/data/prescription_summary/fields/albendazole_used_in_CHD_Form009_Summary" type="string" calculate=" /data/total_albendazole "/>
-      <bind nodeset="/data/prescription_summary/fields/vitamin_a_used_in_CHD_Form009_Summary" type="string" calculate=" /data/total_vitamin_a "/>
+      <bind nodeset="/data/prescription_summary/fields/benzyl_benzoate_lotion_25pct_used_in_CHD_Form009_Summary" type="string" calculate=" /data/total_benzyl_benzoate "/>
+      <bind nodeset="/data/prescription_summary/fields/iron_folic_acid_tab_used_in_CHD_Form009_Summary" type="string" calculate=" /data/total_iron_folic_acid "/>
+      <bind nodeset="/data/prescription_summary/fields/albendazole_tab_400mg_used_in_CHD_Form009_Summary" type="string" calculate=" /data/total_albendazole "/>
+      <bind nodeset="/data/prescription_summary/fields/vitamin_a_cap_used_in_CHD_Form009_Summary" type="string" calculate=" /data/total_vitamin_a "/>
       <bind nodeset="/data/meta/instanceID" type="string" readonly="true()" jr:preload="uid"/>
     </model>
   </h:head>
@@ -5358,6 +5566,12 @@
       <input ref="/data/summary_header/res_scabies_protocol">
         <label ref="jr:itext('/data/summary_header/res_scabies_protocol:label')"/>
       </input>
+      <input ref="/data/summary_header/res_jaundice" appearance="h1 yellow">
+        <label ref="jr:itext('/data/summary_header/res_jaundice:label')"/>
+      </input>
+      <input ref="/data/summary_header/res_jaundice_protocol">
+        <label ref="jr:itext('/data/summary_header/res_jaundice_protocol:label')"/>
+      </input>
       <input ref="/data/summary_header/res_sev_malnutrition" appearance="h1 red">
         <label ref="jr:itext('/data/summary_header/res_sev_malnutrition:label')"/>
       </input>
@@ -5480,6 +5694,19 @@
       </input>
       <input ref="/data/grp_triage_emergency/emergency_symptoms_during_triage_notes">
         <label ref="jr:itext('/data/grp_triage_emergency/emergency_symptoms_during_triage_notes:label')"/>
+      </input>
+    </group>
+    <group appearance="field-list" ref="/data/grp_amox_susp_product">
+      <label ref="jr:itext('/data/grp_amox_susp_product:label')"/>
+      <select1 ref="/data/grp_amox_susp_product/amox_susp_sku">
+        <label ref="jr:itext('/data/grp_amox_susp_product/amox_susp_sku:label')"/>
+        <itemset nodeset="instance('amox_susp_products')/root/item[approved = 'yes']">
+          <value ref="name"/>
+          <label ref="jr:itext(itextId)"/>
+        </itemset>
+      </select1>
+      <input ref="/data/grp_amox_susp_product/amox_susp_dose_note">
+        <label ref="jr:itext('/data/grp_amox_susp_product/amox_susp_dose_note:label')"/>
       </input>
     </group>
     <group appearance="field-list" ref="/data/grp_severe_pneumonia">
@@ -5940,6 +6167,21 @@
       </input>
       <input ref="/data/grp_scabies/scabies_notes">
         <label ref="jr:itext('/data/grp_scabies/scabies_notes:label')"/>
+      </input>
+    </group>
+    <group appearance="field-list" ref="/data/grp_jaundice">
+      <label ref="jr:itext('/data/grp_jaundice:label')"/>
+      <input ref="/data/grp_jaundice/jaundice_notification" appearance="h1 yellow">
+        <label ref="jr:itext('/data/grp_jaundice/jaundice_notification:label')"/>
+      </input>
+      <input ref="/data/grp_jaundice/jaundice_protocol">
+        <label ref="jr:itext('/data/grp_jaundice/jaundice_protocol:label')"/>
+      </input>
+      <input ref="/data/grp_jaundice/jaundice_counseling">
+        <label ref="jr:itext('/data/grp_jaundice/jaundice_counseling:label')"/>
+      </input>
+      <input ref="/data/grp_jaundice/jaundice_notes">
+        <label ref="jr:itext('/data/grp_jaundice/jaundice_notes:label')"/>
       </input>
     </group>
     <group appearance="field-list" ref="/data/grp_severe_malnutrition">

@@ -246,7 +246,7 @@
         </translation>
       </itext>
       <instance>
-        <data id="contact:health_center:edit" version="2026-11-23  8-58" prefix="J1!contact:health_center:edit!" delimiter="#">
+        <data id="contact:health_center:edit" version="2026-12-19_17-35" prefix="J1!contact:health_center:edit!" delimiter="#">
           <inputs>
             <meta>
               <location>
@@ -265,6 +265,7 @@
           <health_center>
             <parent/>
             <type/>
+            <contact_type/>
             <contact>
               <name/>
               <contact_name/>
@@ -410,6 +411,7 @@
       <bind nodeset="/data/inputs/user/name" type="string"/>
       <bind nodeset="/data/health_center/parent" type="string" readonly="true()"/>
       <bind nodeset="/data/health_center/type" type="string" readonly="true()"/>
+      <bind nodeset="/data/health_center/contact_type" type="string" readonly="true()"/>
       <bind nodeset="/data/health_center/contact/name" type="string"/>
       <bind nodeset="/data/health_center/contact/contact_name" type="string" calculate="../name"/>
       <bind nodeset="/data/health_center/contact/_id" type="string"/>

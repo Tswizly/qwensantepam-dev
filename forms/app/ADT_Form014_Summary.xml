@@ -2121,7 +2121,7 @@ OR
             <value>Vous maintiendrez les fonctions vitales et transférerez d'urgence à l'hôpital.</value>
           </text>
           <text id="/data/summary_header/res_old_stroke:label">
-            <value>AVC ancien / antérieur</value>
+            <value>Ancien AVC / AVC antérieur</value>
           </text>
           <text id="/data/summary_header/res_old_stroke_protocol:label">
             <value>Vous donnerez des conseils de prévention, contrôlerez la tension et référerez en réadaptation.</value>
@@ -2205,7 +2205,7 @@ OR
             <value>Pré-éclampsie</value>
           </text>
           <text id="/data/grp_pre_eclampsia/pre_eclampsia_notification:label">
-            <value>La patiente présente une pré-éclampsie.</value>
+            <value>La patiente présente une prééclampsie.</value>
           </text>
           <text id="/data/grp_pre_eclampsia/pre_eclampsia_protocol:label">
             <value>Protocole :
@@ -2292,7 +2292,7 @@ OR
 
 - Administrer immédiatement 1 comprimé de paracétamol 500 mg
 
-- Se rendre immédiatement à l'hôpital</value>
+- Transporter immédiatement le patient à l'hôpital</value>
           </text>
           <text id="/data/grp_threatened_miscarriage_lt20/miscarriage_lt20_counseling:label">
             <value>Accompagnement psychologique :
@@ -2328,7 +2328,7 @@ OR
 
 - Administrer immédiatement 1 comprimé de nifédipine 20 mg
 
-- Transférer immédiatement le patient à l'hôpital</value>
+- Transporter immédiatement le patient à l'hôpital</value>
           </text>
           <text id="/data/grp_gestational_htn_sev/gest_htn_sev_counseling:label">
             <value>Accompagnement psychologique :
@@ -3577,7 +3577,7 @@ Distribuer 18 comprimés de paracétamol 500 mg, à prendre à raison de 1 à 2 
           <text id="/data/grp_moderate_anemia/anemia_counseling:label">
             <value>Conseils diététiques :
 
-- Fournir des conseils nutritionnels sur les aliments riches en fer tels que les légumes verts à feuilles (moringa, lyann panye, boujon manyok, boujon pwa), les fruits, les carottes râpées et la betterave rouge.</value>
+- Fournir des conseils diététiques sur les aliments riches en fer tels que les légumes verts à feuilles (moringa, lyann panye, boujon manyok, boujon pwa), les fruits, les carottes râpées et la betterave rouge.</value>
           </text>
           <text id="/data/grp_moderate_anemia/confirm_iron_folic_acid:label">
             <value>Avez-vous distribué 14 comprimés de fer et d'acide folique ?</value>
@@ -3721,7 +3721,7 @@ OU
             <value>Référer</value>
           </text>
           <text id="/data/referrals/referral_location:label">
-            <value>De quel endroit parliez-vous ?</value>
+            <value>De quel lieu parliez-vous ?</value>
           </text>
           <text id="/data/referrals/referral_location_other:label">
             <value>Si autre, quel lieu ?</value>
@@ -4901,7 +4901,7 @@ Pwotokòl:
 - Limite gwo pòsyon diri, pen, pasta, ak lòt lanmidon rafine
 - Chwazi grenn antye, pwa, legim, ak fwi fre
 - Mete pwoteyin mèg (pwa, pwason, ze, bèt volay) nan repa yo
-- Evite twòp manje fri ak gra
+- Evite manje ki fri ak gra twòp
 - Konseye pasyan an pou l retounen pou yon tès glikoz nan san nan 1-2 semèn. Enfòme pasyan an pou l pa manje anvan l vini.</value>
           </text>
           <text id="/data/grp_diabetes_mod/confirm_metformin_500mg:label">
@@ -4950,7 +4950,7 @@ Pwotokòl:
 - Limite gwo pòsyon diri, pen, pasta, ak lòt lanmidon rafine
 - Chwazi grenn antye, pwa, legim, ak fwi fre
 - Mete pwoteyin mèg (pwa, pwason, ze, bèt volay) nan repa yo
-- Evite twòp manje fri ak gra
+- Evite manje ki fri ak gra twòp
 - Konseye pasyan an pou l retounen pou yon tès glikoz nan san nan 1-2 semèn. Enfòme pasyan an pou l pa manje anvan l vini.</value>
           </text>
           <text id="/data/grp_diabetes_mild/lancets_used_mild:jr:constraintMsg">
@@ -6189,7 +6189,7 @@ OSWA
         </translation>
       </itext>
       <instance>
-        <data id="ADT_Form014_Summary" version="20261124213743" prefix="J1!ADT_Form014_Summary!" delimiter="#">
+        <data id="ADT_Form014_Summary" version="20261219161943" prefix="J1!ADT_Form014_Summary!" delimiter="#">
           <inputs>
             <meta>
               <location>
@@ -6971,34 +6971,34 @@ OSWA
               <Medicine_out/>
               <iv_line_used_in_ADT_Form014_Summary/>
               <litacid_gel_used_in_ADT_Form014_Summary/>
-              <omeprazole_injectable_used_in_ADT_Form014_Summary/>
-              <buscopan_injectable_used_in_ADT_Form014_Summary/>
-              <benzathine_penicillin_injectable_used_in_ADT_Form014_Summary/>
-              <dexamethasone_injectable_used_in_ADT_Form014_Summary/>
-              <triple_antibiotic_ointment_used_in_ADT_Form014_Summary/>
-              <benzyl_benzoate_25_used_in_ADT_Form014_Summary/>
+              <omeprazole_inj_40mg_used_in_ADT_Form014_Summary/>
+              <buscopan_inj_20mg_used_in_ADT_Form014_Summary/>
+              <benzathine_penicillin_inj_2_4mu_used_in_ADT_Form014_Summary/>
+              <dexamethasone_inj_8mg_used_in_ADT_Form014_Summary/>
+              <triple_antibiotic_oint_used_in_ADT_Form014_Summary/>
+              <benzyl_benzoate_lotion_25pct_used_in_ADT_Form014_Summary/>
               <calamine_lotion_used_in_ADT_Form014_Summary/>
-              <antifungal_cream_used_in_ADT_Form014_Summary/>
-              <lancets_used_in_ADT_Form014_Summary/>
-              <strips_used_in_ADT_Form014_Summary/>
-              <nifedipine_20mg_used_in_ADT_Form014_Summary/>
-              <paracetamol_500mg_used_in_ADT_Form014_Summary/>
-              <amoxycillin_500mg_used_in_ADT_Form014_Summary/>
-              <nifedipine_10mg_used_in_ADT_Form014_Summary/>
-              <hctz_25mg_used_in_ADT_Form014_Summary/>
-              <enalapril_10mg_used_in_ADT_Form014_Summary/>
-              <metformin_500mg_used_in_ADT_Form014_Summary/>
-              <omeprazole_20mg_used_in_ADT_Form014_Summary/>
-              <metronidazole_500mg_used_in_ADT_Form014_Summary/>
-              <tinidazole_500mg_used_in_ADT_Form014_Summary/>
-              <ors_used_in_ADT_Form014_Summary/>
-              <salbutamol_4mg_used_in_ADT_Form014_Summary/>
-              <chloroquine_150mg_used_in_ADT_Form014_Summary/>
-              <ciprofloxacin_500mg_used_in_ADT_Form014_Summary/>
-              <doxycycline_100mg_used_in_ADT_Form014_Summary/>
-              <cloxacillin_500mg_used_in_ADT_Form014_Summary/>
-              <griseofulvin_125mg_used_in_ADT_Form014_Summary/>
-              <iron_folic_acid_used_in_ADT_Form014_Summary/>
+              <ketoconazole_cream_used_in_ADT_Form014_Summary/>
+              <lancet_used_in_ADT_Form014_Summary/>
+              <glucose_test_strip_used_in_ADT_Form014_Summary/>
+              <nifedipine_tab_20mg_used_in_ADT_Form014_Summary/>
+              <paracetamol_tab_500mg_used_in_ADT_Form014_Summary/>
+              <amoxicillin_tab_500mg_used_in_ADT_Form014_Summary/>
+              <nifedipine_tab_10mg_used_in_ADT_Form014_Summary/>
+              <hctz_tab_25mg_used_in_ADT_Form014_Summary/>
+              <enalapril_tab_10mg_used_in_ADT_Form014_Summary/>
+              <metformin_tab_500mg_used_in_ADT_Form014_Summary/>
+              <omeprazole_tab_20mg_used_in_ADT_Form014_Summary/>
+              <metronidazole_tab_500mg_used_in_ADT_Form014_Summary/>
+              <tinidazole_tab_500mg_used_in_ADT_Form014_Summary/>
+              <ors_sachet_used_in_ADT_Form014_Summary/>
+              <salbutamol_tab_4mg_used_in_ADT_Form014_Summary/>
+              <chloroquine_tab_150mg_used_in_ADT_Form014_Summary/>
+              <ciprofloxacin_tab_500mg_used_in_ADT_Form014_Summary/>
+              <doxycycline_tab_100mg_used_in_ADT_Form014_Summary/>
+              <cloxacillin_tab_500mg_used_in_ADT_Form014_Summary/>
+              <griseofulvin_tab_125mg_used_in_ADT_Form014_Summary/>
+              <iron_folic_acid_tab_used_in_ADT_Form014_Summary/>
             </fields>
           </prescription_summary>
           <meta tag="hidden">
@@ -7772,34 +7772,34 @@ OSWA
       <bind nodeset="/data/prescription_summary/fields/Medicine_out" readonly="true()" type="string"/>
       <bind nodeset="/data/prescription_summary/fields/iv_line_used_in_ADT_Form014_Summary" type="string" calculate=" /data/total_iv_line "/>
       <bind nodeset="/data/prescription_summary/fields/litacid_gel_used_in_ADT_Form014_Summary" type="string" calculate=" /data/total_litacid_gel "/>
-      <bind nodeset="/data/prescription_summary/fields/omeprazole_injectable_used_in_ADT_Form014_Summary" type="string" calculate=" /data/total_omeprazole_40mg "/>
-      <bind nodeset="/data/prescription_summary/fields/buscopan_injectable_used_in_ADT_Form014_Summary" type="string" calculate=" /data/total_buscopan_20mg "/>
-      <bind nodeset="/data/prescription_summary/fields/benzathine_penicillin_injectable_used_in_ADT_Form014_Summary" type="string" calculate=" /data/total_benzathine_penicillin "/>
-      <bind nodeset="/data/prescription_summary/fields/dexamethasone_injectable_used_in_ADT_Form014_Summary" type="string" calculate=" /data/total_dexamethasone_8mg "/>
-      <bind nodeset="/data/prescription_summary/fields/triple_antibiotic_ointment_used_in_ADT_Form014_Summary" type="string" calculate=" /data/total_triple_antibiotic "/>
-      <bind nodeset="/data/prescription_summary/fields/benzyl_benzoate_25_used_in_ADT_Form014_Summary" type="string" calculate=" /data/total_benzyl_benzoate_25 "/>
+      <bind nodeset="/data/prescription_summary/fields/omeprazole_inj_40mg_used_in_ADT_Form014_Summary" type="string" calculate=" /data/total_omeprazole_40mg "/>
+      <bind nodeset="/data/prescription_summary/fields/buscopan_inj_20mg_used_in_ADT_Form014_Summary" type="string" calculate=" /data/total_buscopan_20mg "/>
+      <bind nodeset="/data/prescription_summary/fields/benzathine_penicillin_inj_2_4mu_used_in_ADT_Form014_Summary" type="string" calculate=" /data/total_benzathine_penicillin "/>
+      <bind nodeset="/data/prescription_summary/fields/dexamethasone_inj_8mg_used_in_ADT_Form014_Summary" type="string" calculate=" /data/total_dexamethasone_8mg "/>
+      <bind nodeset="/data/prescription_summary/fields/triple_antibiotic_oint_used_in_ADT_Form014_Summary" type="string" calculate=" /data/total_triple_antibiotic "/>
+      <bind nodeset="/data/prescription_summary/fields/benzyl_benzoate_lotion_25pct_used_in_ADT_Form014_Summary" type="string" calculate=" /data/total_benzyl_benzoate_25 "/>
       <bind nodeset="/data/prescription_summary/fields/calamine_lotion_used_in_ADT_Form014_Summary" type="string" calculate=" /data/total_calamine_lotion "/>
-      <bind nodeset="/data/prescription_summary/fields/antifungal_cream_used_in_ADT_Form014_Summary" type="string" calculate=" /data/total_antifungal_cream "/>
-      <bind nodeset="/data/prescription_summary/fields/lancets_used_in_ADT_Form014_Summary" type="string" calculate=" /data/total_lancets "/>
-      <bind nodeset="/data/prescription_summary/fields/strips_used_in_ADT_Form014_Summary" type="string" calculate=" /data/total_strips "/>
-      <bind nodeset="/data/prescription_summary/fields/nifedipine_20mg_used_in_ADT_Form014_Summary" type="string" calculate=" /data/total_nifedipine_20mg "/>
-      <bind nodeset="/data/prescription_summary/fields/paracetamol_500mg_used_in_ADT_Form014_Summary" type="string" calculate=" /data/total_paracetamol_500mg "/>
-      <bind nodeset="/data/prescription_summary/fields/amoxycillin_500mg_used_in_ADT_Form014_Summary" type="string" calculate=" /data/total_amoxycillin_500mg "/>
-      <bind nodeset="/data/prescription_summary/fields/nifedipine_10mg_used_in_ADT_Form014_Summary" type="string" calculate=" /data/total_nifedipine_10mg "/>
-      <bind nodeset="/data/prescription_summary/fields/hctz_25mg_used_in_ADT_Form014_Summary" type="string" calculate=" /data/total_hctz_25mg "/>
-      <bind nodeset="/data/prescription_summary/fields/enalapril_10mg_used_in_ADT_Form014_Summary" type="string" calculate=" /data/total_enalapril_10mg "/>
-      <bind nodeset="/data/prescription_summary/fields/metformin_500mg_used_in_ADT_Form014_Summary" type="string" calculate=" /data/total_metformin_500mg "/>
-      <bind nodeset="/data/prescription_summary/fields/omeprazole_20mg_used_in_ADT_Form014_Summary" type="string" calculate=" /data/total_omeprazole_20mg "/>
-      <bind nodeset="/data/prescription_summary/fields/metronidazole_500mg_used_in_ADT_Form014_Summary" type="string" calculate=" /data/total_metronidazole_500mg "/>
-      <bind nodeset="/data/prescription_summary/fields/tinidazole_500mg_used_in_ADT_Form014_Summary" type="string" calculate=" /data/total_tinidazole_500mg "/>
-      <bind nodeset="/data/prescription_summary/fields/ors_used_in_ADT_Form014_Summary" type="string" calculate=" /data/total_ors "/>
-      <bind nodeset="/data/prescription_summary/fields/salbutamol_4mg_used_in_ADT_Form014_Summary" type="string" calculate=" /data/total_salbutamol_4mg "/>
-      <bind nodeset="/data/prescription_summary/fields/chloroquine_150mg_used_in_ADT_Form014_Summary" type="string" calculate=" /data/total_chloroquine_150mg "/>
-      <bind nodeset="/data/prescription_summary/fields/ciprofloxacin_500mg_used_in_ADT_Form014_Summary" type="string" calculate=" /data/total_ciprofloxacin_500mg "/>
-      <bind nodeset="/data/prescription_summary/fields/doxycycline_100mg_used_in_ADT_Form014_Summary" type="string" calculate=" /data/total_doxycycline_100mg "/>
-      <bind nodeset="/data/prescription_summary/fields/cloxacillin_500mg_used_in_ADT_Form014_Summary" type="string" calculate=" /data/total_cloxacillin_500mg "/>
-      <bind nodeset="/data/prescription_summary/fields/griseofulvin_125mg_used_in_ADT_Form014_Summary" type="string" calculate=" /data/total_griseofulvin_125mg "/>
-      <bind nodeset="/data/prescription_summary/fields/iron_folic_acid_used_in_ADT_Form014_Summary" type="string" calculate=" /data/total_iron_folic_acid "/>
+      <bind nodeset="/data/prescription_summary/fields/ketoconazole_cream_used_in_ADT_Form014_Summary" type="string" calculate=" /data/total_antifungal_cream "/>
+      <bind nodeset="/data/prescription_summary/fields/lancet_used_in_ADT_Form014_Summary" type="string" calculate=" /data/total_lancets "/>
+      <bind nodeset="/data/prescription_summary/fields/glucose_test_strip_used_in_ADT_Form014_Summary" type="string" calculate=" /data/total_strips "/>
+      <bind nodeset="/data/prescription_summary/fields/nifedipine_tab_20mg_used_in_ADT_Form014_Summary" type="string" calculate=" /data/total_nifedipine_20mg "/>
+      <bind nodeset="/data/prescription_summary/fields/paracetamol_tab_500mg_used_in_ADT_Form014_Summary" type="string" calculate=" /data/total_paracetamol_500mg "/>
+      <bind nodeset="/data/prescription_summary/fields/amoxicillin_tab_500mg_used_in_ADT_Form014_Summary" type="string" calculate=" /data/total_amoxycillin_500mg "/>
+      <bind nodeset="/data/prescription_summary/fields/nifedipine_tab_10mg_used_in_ADT_Form014_Summary" type="string" calculate=" /data/total_nifedipine_10mg "/>
+      <bind nodeset="/data/prescription_summary/fields/hctz_tab_25mg_used_in_ADT_Form014_Summary" type="string" calculate=" /data/total_hctz_25mg "/>
+      <bind nodeset="/data/prescription_summary/fields/enalapril_tab_10mg_used_in_ADT_Form014_Summary" type="string" calculate=" /data/total_enalapril_10mg "/>
+      <bind nodeset="/data/prescription_summary/fields/metformin_tab_500mg_used_in_ADT_Form014_Summary" type="string" calculate=" /data/total_metformin_500mg "/>
+      <bind nodeset="/data/prescription_summary/fields/omeprazole_tab_20mg_used_in_ADT_Form014_Summary" type="string" calculate=" /data/total_omeprazole_20mg "/>
+      <bind nodeset="/data/prescription_summary/fields/metronidazole_tab_500mg_used_in_ADT_Form014_Summary" type="string" calculate=" /data/total_metronidazole_500mg "/>
+      <bind nodeset="/data/prescription_summary/fields/tinidazole_tab_500mg_used_in_ADT_Form014_Summary" type="string" calculate=" /data/total_tinidazole_500mg "/>
+      <bind nodeset="/data/prescription_summary/fields/ors_sachet_used_in_ADT_Form014_Summary" type="string" calculate=" /data/total_ors "/>
+      <bind nodeset="/data/prescription_summary/fields/salbutamol_tab_4mg_used_in_ADT_Form014_Summary" type="string" calculate=" /data/total_salbutamol_4mg "/>
+      <bind nodeset="/data/prescription_summary/fields/chloroquine_tab_150mg_used_in_ADT_Form014_Summary" type="string" calculate=" /data/total_chloroquine_150mg "/>
+      <bind nodeset="/data/prescription_summary/fields/ciprofloxacin_tab_500mg_used_in_ADT_Form014_Summary" type="string" calculate=" /data/total_ciprofloxacin_500mg "/>
+      <bind nodeset="/data/prescription_summary/fields/doxycycline_tab_100mg_used_in_ADT_Form014_Summary" type="string" calculate=" /data/total_doxycycline_100mg "/>
+      <bind nodeset="/data/prescription_summary/fields/cloxacillin_tab_500mg_used_in_ADT_Form014_Summary" type="string" calculate=" /data/total_cloxacillin_500mg "/>
+      <bind nodeset="/data/prescription_summary/fields/griseofulvin_tab_125mg_used_in_ADT_Form014_Summary" type="string" calculate=" /data/total_griseofulvin_125mg "/>
+      <bind nodeset="/data/prescription_summary/fields/iron_folic_acid_tab_used_in_ADT_Form014_Summary" type="string" calculate=" /data/total_iron_folic_acid "/>
       <bind nodeset="/data/meta/instanceID" type="string" readonly="true()" jr:preload="uid"/>
     </model>
   </h:head>
@@ -9495,7 +9495,7 @@ OSWA
         <label ref="jr:itext('/data/referrals/referral_location_other:label')"/>
       </input>
     </group>
-    <group appearance="field-list summary" ref="/data/prescription_summary">
+    <group ref="/data/prescription_summary">
       <group ref="/data/prescription_summary/contact"/>
       <group ref="/data/prescription_summary/fields">
         <input ref="/data/prescription_summary/fields/Medicine_out" appearance="hidden"/>

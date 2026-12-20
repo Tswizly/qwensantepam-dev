@@ -1,0 +1,148 @@
+
+  <model xmlns:odk="http://www.opendatakit.org/xforms" odk:xforms-version="1.0.0">
+    <instance>
+        <data xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms" id="YAA_Form002_RespiratoryConditions" version="20261124210416" prefix="J1!YAA_Form002_RespiratoryConditions!" delimiter="#">
+          <inputs>
+            <meta>
+              <location>
+                <lat/>
+                <long/>
+                <error/>
+                <message/>
+              </location>
+            </meta>
+            <source>user</source>
+            <source_id/>
+            <user>
+              <contact_id/>
+              <parent>
+                <_id/>
+              </parent>
+              <facility_id/>
+            </user>
+            <contact>
+              <_id/>
+              <name/>
+              <short_name/>
+              <patient_id/>
+              <date_of_birth>0</date_of_birth>
+              <sex/>
+              <parent>
+                <_id/>
+                <parent>
+                  <contact>
+                    <nurse_name/>
+                    <phone/>
+                  </contact>
+                </parent>
+              </parent>
+            </contact>
+          </inputs>
+          <source tag="hidden"/>
+          <source_id tag="hidden"/>
+          <patient_uuid tag="hidden"/>
+          <patient_id tag="hidden"/>
+          <patient_name tag="hidden"/>
+          <patient_short_name tag="hidden"/>
+          <patient_sex tag="hidden"/>
+          <patient_date_of_birth tag="hidden"/>
+          <patient_age_in_years tag="hidden"/>
+          <patient_age_in_months tag="hidden"/>
+          <patient_age_in_days tag="hidden"/>
+          <patient_age_in_weeks tag="hidden"/>
+          <respiratory_assessment>
+            <fever_presence tag="hidden"/>
+            <fever_presence_label/>
+            <patient_temperature/>
+            <fever_duration/>
+            <extended_fever_duration tag="hidden"/>
+            <extended_fever_duration_label/>
+            <oxygen_saturation/>
+            <breathing_rate/>
+            <cough_presence tag="hidden"/>
+            <cough_presence_label/>
+            <cough_duration/>
+            <cough_danger_signs tag="hidden"/>
+            <cough_danger_signs_label/>
+            <runny_nose tag="hidden"/>
+            <runny_nose_label/>
+            <poor_appetite tag="hidden"/>
+            <poor_appetite_label/>
+            <sore_throat tag="hidden"/>
+            <sore_throat_label/>
+            <throat_appearance tag="hidden"/>
+            <throat_appearance_label/>
+          </respiratory_assessment>
+          <calc_flu_like_syndrome tag="hidden"/>
+          <calc_pneumonia_pink tag="hidden"/>
+          <calc_pneumonia_yellow tag="hidden"/>
+          <calc_tonsillitis tag="hidden"/>
+          <results_group tag="hidden">
+            <res_flu_like_syndrome/>
+            <res_flu_like_syndrome_action/>
+            <res_pneumonia_pink/>
+            <res_pneumonia_pink_action/>
+            <res_pneumonia_yellow/>
+            <res_pneumonia_yellow_action/>
+            <res_tonsillitis/>
+            <res_tonsillitis_action/>
+          </results_group>
+          <null_results_group tag="hidden">
+            <res_null/>
+          </null_results_group>
+          <data tag="hidden">
+            <_fever_presence/>
+            <_patient_temperature/>
+            <_fever_duration/>
+            <_extended_fever_duration/>
+            <_oxygen_saturation/>
+            <_breathing_rate/>
+            <_cough_presence/>
+            <_cough_duration/>
+            <_cough_danger_signs/>
+            <_runny_nose/>
+            <_poor_appetite/>
+            <_sore_throat/>
+            <_throat_appearance/>
+            <_result_flu_like_syndrome/>
+            <_result_pneumonia_pink/>
+            <_result_pneumonia_yellow/>
+            <_result_tonsillitis/>
+          </data>
+          <meta tag="hidden">
+            <instanceID/>
+          </meta>
+        </data>
+      </instance>
+    <instance id="contact-summary"/>
+    <instance id="user-contact-summary"/>
+    <instance id="yes_no">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>yes_no-0</itextId>
+            <name>yes</name>
+          </item>
+          <item>
+            <itextId>yes_no-1</itextId>
+            <name>no</name>
+          </item>
+        </root>
+      </instance>
+    <instance id="cough_danger_signs">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>cough_danger_signs-0</itextId>
+            <name>chest_indrawing</name>
+          </item>
+          <item>
+            <itextId>cough_danger_signs-1</itextId>
+            <name>stridor</name>
+          </item>
+          <item>
+            <itextId>cough_danger_signs-2</itextId>
+            <name>wheezing</name>
+          </item>
+        </root>
+      </instance>
+  </model>
+

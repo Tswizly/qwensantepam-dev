@@ -1,0 +1,415 @@
+
+  <model xmlns:odk="http://www.opendatakit.org/xforms" odk:xforms-version="1.0.0">
+    <instance>
+        <data xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms" id="TRI_Form001_Triage" version="20261124193714" prefix="J1!TRI_Form001_Triage!" delimiter="#">
+          <inputs>
+            <meta>
+              <location>
+                <lat/>
+                <long/>
+                <error/>
+                <message/>
+              </location>
+            </meta>
+            <source>user</source>
+            <source_id/>
+            <user>
+              <contact_id/>
+              <parent>
+                <_id/>
+              </parent>
+            </user>
+            <contact>
+              <_id/>
+              <name/>
+              <short_name/>
+              <patient_id/>
+              <date_of_birth>0</date_of_birth>
+              <sex/>
+              <parent>
+                <_id/>
+                <parent>
+                  <contact>
+                    <nurse_name/>
+                    <phone/>
+                  </contact>
+                </parent>
+              </parent>
+            </contact>
+          </inputs>
+          <source tag="hidden"/>
+          <source_id tag="hidden"/>
+          <patient_uuid tag="hidden"/>
+          <patient_id tag="hidden"/>
+          <patient_name tag="hidden"/>
+          <patient_short_name tag="hidden"/>
+          <patient_sex tag="hidden"/>
+          <patient_date_of_birth tag="hidden"/>
+          <patient_age_in_years tag="hidden"/>
+          <patient_age_in_months tag="hidden"/>
+          <patient_age_in_days tag="hidden"/>
+          <patient_age_in_weeks tag="hidden"/>
+          <intake_mode/>
+          <emergency_triage_group>
+            <has_emergency_symptoms tag="hidden"/>
+            <has_emergency_symptoms_label/>
+            <emergency_symptoms tag="hidden"/>
+            <emergency_symptoms_label/>
+          </emergency_triage_group>
+          <emergency_triage_summary tag="hidden">
+            <emergency_action_note/>
+            <emergency_action/>
+          </emergency_triage_summary>
+          <vitals_general_group>
+            <bp_systolic/>
+            <bp_diastolic/>
+            <temperature/>
+            <pulse_ox/>
+            <respiratory_rate/>
+            <heart_rate/>
+            <weight/>
+            <height/>
+            <pregnancy_status tag="hidden"/>
+            <pregnancy_status_label/>
+            <general_symptoms_elderly tag="hidden"/>
+            <general_symptoms_elderly_label/>
+            <general_symptoms_adults tag="hidden"/>
+            <general_symptoms_adults_label/>
+          </vitals_general_group>
+          <select_form>
+            <forms_elderly tag="hidden"/>
+            <forms_elderly_label/>
+            <forms_adults tag="hidden"/>
+            <forms_adults_label/>
+          </select_form>
+          <route_digestive tag="hidden"/>
+          <route_fever tag="hidden"/>
+          <route_hypertension tag="hidden"/>
+          <route_pregnancy tag="hidden"/>
+          <route_respiratory tag="hidden"/>
+          <route_skin tag="hidden"/>
+          <route_stroke tag="hidden"/>
+          <route_uti_std tag="hidden"/>
+          <route_wound tag="hidden"/>
+          <route_vision tag="hidden"/>
+          <route_diabetes tag="hidden"/>
+          <route_chronic_pain tag="hidden"/>
+          <route_vaccinations tag="hidden"/>
+          <route_anemia tag="hidden"/>
+          <route_anemia_malnutrition tag="hidden"/>
+          <route_other tag="hidden"/>
+          <_has_emergency_symptoms tag="hidden"/>
+          <next_steps_group tag="hidden">
+            <note_anemia/>
+            <note_anemia_malnutrition/>
+            <note_chronic_pain/>
+            <note_diabetes/>
+            <note_digestive/>
+            <note_fever/>
+            <note_hypertension/>
+            <note_pregnancy/>
+            <note_respiratory/>
+            <note_skin/>
+            <note_stroke/>
+            <note_uti_std/>
+            <note_vaccinations/>
+            <note_vision/>
+            <note_wound/>
+            <note_other/>
+            <note_tasks_will_appear/>
+            <note_no_forms/>
+          </next_steps_group>
+          <meta tag="hidden">
+            <instanceID/>
+          </meta>
+        </data>
+      </instance>
+    <instance id="contact-summary"/>
+    <instance id="user-contact-summary"/>
+    <instance id="yes_no">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>yes_no-0</itextId>
+            <name>yes</name>
+          </item>
+          <item>
+            <itextId>yes_no-1</itextId>
+            <name>no</name>
+          </item>
+        </root>
+      </instance>
+    <instance id="emergency_symptoms">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>emergency_symptoms-0</itextId>
+            <name>altered_consciousness</name>
+          </item>
+          <item>
+            <itextId>emergency_symptoms-1</itextId>
+            <name>shock</name>
+          </item>
+          <item>
+            <itextId>emergency_symptoms-2</itextId>
+            <name>chest_pain</name>
+          </item>
+          <item>
+            <itextId>emergency_symptoms-3</itextId>
+            <name>pregnancy_complications</name>
+            <max_age>64</max_age>
+          </item>
+        </root>
+      </instance>
+    <instance id="general_symptoms_adult">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>general_symptoms_adult-0</itextId>
+            <name>adt_diabetes</name>
+          </item>
+          <item>
+            <itextId>general_symptoms_adult-1</itextId>
+            <name>adt_digestive</name>
+          </item>
+          <item>
+            <itextId>general_symptoms_adult-2</itextId>
+            <name>adt_fever</name>
+          </item>
+          <item>
+            <itextId>general_symptoms_adult-3</itextId>
+            <name>adt_hypertension</name>
+          </item>
+          <item>
+            <itextId>general_symptoms_adult-4</itextId>
+            <name>adt_pregnancy</name>
+          </item>
+          <item>
+            <itextId>general_symptoms_adult-5</itextId>
+            <name>adt_respiratory</name>
+          </item>
+          <item>
+            <itextId>general_symptoms_adult-6</itextId>
+            <name>adt_skin</name>
+          </item>
+          <item>
+            <itextId>general_symptoms_adult-7</itextId>
+            <name>adt_stroke</name>
+          </item>
+          <item>
+            <itextId>general_symptoms_adult-8</itextId>
+            <name>adt_vision</name>
+          </item>
+          <item>
+            <itextId>general_symptoms_adult-9</itextId>
+            <name>adt_uti</name>
+          </item>
+          <item>
+            <itextId>general_symptoms_adult-10</itextId>
+            <name>adt_wound</name>
+          </item>
+          <item>
+            <itextId>general_symptoms_adult-11</itextId>
+            <name>adt_anemia</name>
+          </item>
+          <item>
+            <itextId>general_symptoms_adult-12</itextId>
+            <name>adt_other</name>
+          </item>
+        </root>
+      </instance>
+    <instance id="general_symptoms_elderly">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>general_symptoms_elderly-0</itextId>
+            <name>eld_chronic_pain</name>
+          </item>
+          <item>
+            <itextId>general_symptoms_elderly-1</itextId>
+            <name>eld_diabetes</name>
+          </item>
+          <item>
+            <itextId>general_symptoms_elderly-2</itextId>
+            <name>eld_digestive</name>
+          </item>
+          <item>
+            <itextId>general_symptoms_elderly-3</itextId>
+            <name>eld_fever</name>
+          </item>
+          <item>
+            <itextId>general_symptoms_elderly-4</itextId>
+            <name>eld_hypertension</name>
+          </item>
+          <item>
+            <itextId>general_symptoms_elderly-5</itextId>
+            <name>eld_respiratory</name>
+          </item>
+          <item>
+            <itextId>general_symptoms_elderly-6</itextId>
+            <name>eld_skin</name>
+          </item>
+          <item>
+            <itextId>general_symptoms_elderly-7</itextId>
+            <name>eld_stroke</name>
+          </item>
+          <item>
+            <itextId>general_symptoms_elderly-8</itextId>
+            <name>eld_vision</name>
+          </item>
+          <item>
+            <itextId>general_symptoms_elderly-9</itextId>
+            <name>eld_uti</name>
+          </item>
+          <item>
+            <itextId>general_symptoms_elderly-10</itextId>
+            <name>eld_wound</name>
+          </item>
+          <item>
+            <itextId>general_symptoms_elderly-11</itextId>
+            <name>eld_anemia</name>
+          </item>
+          <item>
+            <itextId>general_symptoms_elderly-12</itextId>
+            <name>eld_other</name>
+          </item>
+        </root>
+      </instance>
+    <instance id="referal_locations">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>referal_locations-0</itextId>
+            <name>zl</name>
+          </item>
+          <item>
+            <itextId>referal_locations-1</itextId>
+            <name>hst</name>
+          </item>
+          <item>
+            <itextId>referal_locations-2</itextId>
+            <name>other</name>
+          </item>
+        </root>
+      </instance>
+    <instance id="triage_choice">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>triage_choice-0</itextId>
+            <name>triage</name>
+          </item>
+          <item>
+            <itextId>triage_choice-1</itextId>
+            <name>manual_select</name>
+          </item>
+        </root>
+      </instance>
+    <instance id="forms_adult">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>forms_adult-0</itextId>
+            <name>adt_anemia</name>
+          </item>
+          <item>
+            <itextId>forms_adult-1</itextId>
+            <name>adt_diabetes</name>
+          </item>
+          <item>
+            <itextId>forms_adult-2</itextId>
+            <name>adt_digestive</name>
+          </item>
+          <item>
+            <itextId>forms_adult-3</itextId>
+            <name>adt_fever</name>
+          </item>
+          <item>
+            <itextId>forms_adult-4</itextId>
+            <name>adt_hypertension</name>
+          </item>
+          <item>
+            <itextId>forms_adult-5</itextId>
+            <name>adt_pregnancy</name>
+          </item>
+          <item>
+            <itextId>forms_adult-6</itextId>
+            <name>adt_respiratory</name>
+          </item>
+          <item>
+            <itextId>forms_adult-7</itextId>
+            <name>adt_skin</name>
+          </item>
+          <item>
+            <itextId>forms_adult-8</itextId>
+            <name>adt_stroke</name>
+          </item>
+          <item>
+            <itextId>forms_adult-9</itextId>
+            <name>adt_vision</name>
+          </item>
+          <item>
+            <itextId>forms_adult-10</itextId>
+            <name>adt_uti</name>
+          </item>
+          <item>
+            <itextId>forms_adult-11</itextId>
+            <name>adt_wound</name>
+          </item>
+          <item>
+            <itextId>forms_adult-12</itextId>
+            <name>adt_other</name>
+          </item>
+        </root>
+      </instance>
+    <instance id="forms_elderly">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>forms_elderly-0</itextId>
+            <name>eld_anemia</name>
+          </item>
+          <item>
+            <itextId>forms_elderly-1</itextId>
+            <name>eld_chronic_pain</name>
+          </item>
+          <item>
+            <itextId>forms_elderly-2</itextId>
+            <name>eld_diabetes</name>
+          </item>
+          <item>
+            <itextId>forms_elderly-3</itextId>
+            <name>eld_digestive</name>
+          </item>
+          <item>
+            <itextId>forms_elderly-4</itextId>
+            <name>eld_fever</name>
+          </item>
+          <item>
+            <itextId>forms_elderly-5</itextId>
+            <name>eld_hypertension</name>
+          </item>
+          <item>
+            <itextId>forms_elderly-6</itextId>
+            <name>eld_respiratory</name>
+          </item>
+          <item>
+            <itextId>forms_elderly-7</itextId>
+            <name>eld_skin</name>
+          </item>
+          <item>
+            <itextId>forms_elderly-8</itextId>
+            <name>eld_stroke</name>
+          </item>
+          <item>
+            <itextId>forms_elderly-9</itextId>
+            <name>eld_vision</name>
+          </item>
+          <item>
+            <itextId>forms_elderly-10</itextId>
+            <name>eld_uti</name>
+          </item>
+          <item>
+            <itextId>forms_elderly-11</itextId>
+            <name>eld_wound</name>
+          </item>
+          <item>
+            <itextId>forms_elderly-12</itextId>
+            <name>eld_other</name>
+          </item>
+        </root>
+      </instance>
+  </model>
+

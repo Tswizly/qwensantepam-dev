@@ -513,7 +513,7 @@ DOB ISO: <output value=" /data/contact/ephemeral_dob/dob_iso "/></value>
         </translation>
       </itext>
       <instance>
-        <data id="contact:clinic:create" version="2026-11-23  8-55" prefix="J1!contact:clinic:create!" delimiter="#">
+        <data id="contact:clinic:create" version="2026-12-19_17-14" prefix="J1!contact:clinic:create!" delimiter="#">
           <inputs>
             <meta>
               <location>
@@ -533,6 +533,7 @@ DOB ISO: <output value=" /data/contact/ephemeral_dob/dob_iso "/></value>
           <clinic>
             <parent>PARENT</parent>
             <type/>
+            <contact_type/>
             <is_name_generated>true</is_name_generated>
             <name/>
             <external_id/>
@@ -762,6 +763,7 @@ DOB ISO: <output value=" /data/contact/ephemeral_dob/dob_iso "/></value>
       <bind nodeset="/data/contact/meta/created_by_place_uuid" type="string" calculate="../../../inputs/user/facility_id"/>
       <bind nodeset="/data/clinic/parent" type="string"/>
       <bind nodeset="/data/clinic/type" type="string"/>
+      <bind nodeset="/data/clinic/contact_type" type="string"/>
       <bind nodeset="/data/clinic/is_name_generated" type="string" required="true()" relevant="not(selected( /data/init/create_new_person ,'none'))"/>
       <bind nodeset="/data/clinic/name" type="string" required="true()" calculate="if( ( selected( /data/clinic/is_name_generated , 'true') or selected( /data/clinic/is_name_generated , 'yes') ),  /data/init/generated_name_translation ,  /data/init/custom_place_name )"/>
       <bind nodeset="/data/clinic/external_id" type="string"/>

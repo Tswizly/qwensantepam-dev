@@ -12,11 +12,11 @@
         },
         {
             "locale": "ht",
-            "content": "Kòmand Stok"
+            "content": "Stock Order"
         },
         {
             "locale": "fr",
-            "content": "Commande de stock"
+            "content": "Stock Order"
         }
     ]
 }

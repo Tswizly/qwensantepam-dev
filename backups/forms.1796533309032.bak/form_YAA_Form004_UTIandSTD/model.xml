@@ -1,0 +1,182 @@
+
+  <model xmlns:odk="http://www.opendatakit.org/xforms" odk:xforms-version="1.0.0">
+    <instance>
+        <data xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms" id="YAA_Form004_UTIandSTD" version="20261124210409" prefix="J1!YAA_Form004_UTIandSTD!" delimiter="#">
+          <inputs>
+            <meta>
+              <location>
+                <lat/>
+                <long/>
+                <error/>
+                <message/>
+              </location>
+            </meta>
+            <source>user</source>
+            <source_id/>
+            <user>
+              <contact_id/>
+              <parent>
+                <_id/>
+              </parent>
+              <facility_id/>
+            </user>
+            <contact>
+              <_id/>
+              <name/>
+              <short_name/>
+              <patient_id/>
+              <date_of_birth>0</date_of_birth>
+              <sex/>
+              <parent>
+                <_id/>
+                <parent>
+                  <contact>
+                    <nurse_name/>
+                    <phone/>
+                  </contact>
+                </parent>
+              </parent>
+            </contact>
+          </inputs>
+          <source tag="hidden"/>
+          <source_id tag="hidden"/>
+          <patient_uuid tag="hidden"/>
+          <patient_id tag="hidden"/>
+          <patient_name tag="hidden"/>
+          <patient_short_name tag="hidden"/>
+          <patient_sex tag="hidden"/>
+          <patient_date_of_birth tag="hidden"/>
+          <patient_age_in_years tag="hidden"/>
+          <patient_age_in_months tag="hidden"/>
+          <patient_age_in_days tag="hidden"/>
+          <patient_age_in_weeks tag="hidden"/>
+          <perform_followup_group>
+            <uti_std_symptoms tag="hidden"/>
+            <uti_std_symptoms_label/>
+            <temperature/>
+            <urinary_strip_feasibility tag="hidden"/>
+            <urinary_strip_feasibility_label/>
+            <urinary_strip_result tag="hidden"/>
+            <urinary_strip_result_label/>
+          </perform_followup_group>
+          <calc_uti tag="hidden"/>
+          <calc_glomerulonephritis tag="hidden"/>
+          <calc_syphilis tag="hidden"/>
+          <calc_other_std tag="hidden"/>
+          <results_group tag="hidden">
+            <res_uti/>
+            <res_uti_action/>
+            <res_glomerulonephritis/>
+            <res_glomerulonephritis_action/>
+            <res_syphilis/>
+            <res_syphilis_action/>
+            <res_other_std/>
+            <res_other_std_action/>
+          </results_group>
+          <null_results_group tag="hidden">
+            <null_res_note/>
+          </null_results_group>
+          <data tag="hidden">
+            <_uti_std_symptoms/>
+            <_temperature/>
+            <_urinary_strip_feasibility/>
+            <_urinary_strip_result/>
+            <_result_uti/>
+            <_result_glomerulonephritis/>
+            <_result_syphilis/>
+            <_result_other_std/>
+            <_urine_strip_used/>
+          </data>
+          <meta tag="hidden">
+            <instanceID/>
+          </meta>
+        </data>
+      </instance>
+    <instance id="contact-summary"/>
+    <instance id="user-contact-summary"/>
+    <instance id="yes_no">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>yes_no-0</itextId>
+            <name>yes</name>
+          </item>
+          <item>
+            <itextId>yes_no-1</itextId>
+            <name>no</name>
+          </item>
+        </root>
+      </instance>
+    <instance id="Form_purpose">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>Form_purpose-0</itextId>
+            <name>register_condition</name>
+          </item>
+          <item>
+            <itextId>Form_purpose-1</itextId>
+            <name>perform_followup</name>
+          </item>
+        </root>
+      </instance>
+    <instance id="uti_std_symptoms">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>uti_std_symptoms-0</itextId>
+            <name>fever_above_38</name>
+          </item>
+          <item>
+            <itextId>uti_std_symptoms-1</itextId>
+            <name>nausea</name>
+          </item>
+          <item>
+            <itextId>uti_std_symptoms-2</itextId>
+            <name>diarrhea</name>
+          </item>
+          <item>
+            <itextId>uti_std_symptoms-3</itextId>
+            <name>abdominal_pain</name>
+          </item>
+          <item>
+            <itextId>uti_std_symptoms-4</itextId>
+            <name>yellow_urine</name>
+          </item>
+          <item>
+            <itextId>uti_std_symptoms-5</itextId>
+            <name>brown_urine</name>
+          </item>
+          <item>
+            <itextId>uti_std_symptoms-6</itextId>
+            <name>vaginal_or_urethral_discharge</name>
+          </item>
+          <item>
+            <itextId>uti_std_symptoms-7</itextId>
+            <name>ulcer_of_genital_parts</name>
+          </item>
+          <item>
+            <itextId>uti_std_symptoms-8</itextId>
+            <name>oedema</name>
+          </item>
+          <item>
+            <itextId>uti_std_symptoms-9</itextId>
+            <name>high_blood_pressure</name>
+          </item>
+        </root>
+      </instance>
+    <instance id="urine_strip_yes_no">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>urine_strip_yes_no-0</itextId>
+            <name>yes</name>
+          </item>
+          <item>
+            <itextId>urine_strip_yes_no-1</itextId>
+            <name>no</name>
+          </item>
+          <item>
+            <itextId>urine_strip_yes_no-2</itextId>
+            <name>did_not_run</name>
+          </item>
+        </root>
+      </instance>
+  </model>
+

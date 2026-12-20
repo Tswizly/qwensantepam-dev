@@ -101,15 +101,6 @@
           <text id="general_symptoms_elderly-12">
             <value>Other / unclassified symptoms</value>
           </text>
-          <text id="referal_locations-0">
-            <value>Zanmi Lasante health center in Cerca La Source</value>
-          </text>
-          <text id="referal_locations-1">
-            <value>Hopital Sainte Thérèse</value>
-          </text>
-          <text id="referal_locations-2">
-            <value>Other</value>
-          </text>
           <text id="triage_choice-0">
             <value>Begin triage</value>
           </text>
@@ -308,9 +299,6 @@
           <text id="/data/next_steps_group/note_anemia:label">
             <value>- Anemia Form</value>
           </text>
-          <text id="/data/next_steps_group/note_anemia_malnutrition:label">
-            <value>- Anemia and Malnutrition Form</value>
-          </text>
           <text id="/data/next_steps_group/note_chronic_pain:label">
             <value>- Chronic Pain Form</value>
           </text>
@@ -340,9 +328,6 @@
           </text>
           <text id="/data/next_steps_group/note_uti_std:label">
             <value>- UTI and STD Form</value>
-          </text>
-          <text id="/data/next_steps_group/note_vaccinations:label">
-            <value>- Vaccination and Deworming Form</value>
           </text>
           <text id="/data/next_steps_group/note_vision:label">
             <value>- Vision Form</value>
@@ -456,15 +441,6 @@
           </text>
           <text id="general_symptoms_elderly-12">
             <value>Autres / symptômes non classifiés</value>
-          </text>
-          <text id="referal_locations-0">
-            <value>Centre de santé Zanmi Lasante à Cerca La Source</value>
-          </text>
-          <text id="referal_locations-1">
-            <value>Hôpital Sainte Thérèse</value>
-          </text>
-          <text id="referal_locations-2">
-            <value>Autre</value>
           </text>
           <text id="triage_choice-0">
             <value>Commencer le triage</value>
@@ -664,9 +640,6 @@
           <text id="/data/next_steps_group/note_anemia:label">
             <value>- Formulaire Anémie</value>
           </text>
-          <text id="/data/next_steps_group/note_anemia_malnutrition:label">
-            <value>- Formulaire d'anémie et de malnutrition</value>
-          </text>
           <text id="/data/next_steps_group/note_chronic_pain:label">
             <value>- Formulaire de douleur chronique</value>
           </text>
@@ -696,9 +669,6 @@
           </text>
           <text id="/data/next_steps_group/note_uti_std:label">
             <value>- Formulaire IST et infections urinaires</value>
-          </text>
-          <text id="/data/next_steps_group/note_vaccinations:label">
-            <value>- Formulaire Vaccination et vermifugation</value>
           </text>
           <text id="/data/next_steps_group/note_vision:label">
             <value>- Formulaire Vision</value>
@@ -812,15 +782,6 @@
           </text>
           <text id="general_symptoms_elderly-12">
             <value>Lòt / sentòm ki pa klase</value>
-          </text>
-          <text id="referal_locations-0">
-            <value>Sant sante Zanmi Lasante nan Cerca La Source</value>
-          </text>
-          <text id="referal_locations-1">
-            <value>Lopital Sainte Thérèse</value>
-          </text>
-          <text id="referal_locations-2">
-            <value>Lòt</value>
           </text>
           <text id="triage_choice-0">
             <value>Kòmanse triyaj</value>
@@ -967,7 +928,7 @@
             <value>Sentòm Ijans Rapòte</value>
           </text>
           <text id="/data/emergency_triage_summary/emergency_action:label">
-            <value>Voye pasyan an imedyatman. Mete an plas yon liy IV si sa nesesè. Enfòme pasyan an sou mezi espesifik pou l pran pandan referans lan.</value>
+            <value>Voye pasyan an imedyatman. Mete an plas yon liy IV si sa nesesè. Enfòme pasyan an sou mezi espesifik pou pran pandan referans lan.</value>
           </text>
           <text id="/data/vitals_general_group:label">
             <value>Siy Vital ak Evalyasyon Jeneral</value>
@@ -1020,9 +981,6 @@
           <text id="/data/next_steps_group/note_anemia:label">
             <value>- Fòmilè Anemi</value>
           </text>
-          <text id="/data/next_steps_group/note_anemia_malnutrition:label">
-            <value>- Fòmilè Anemi ak Malnitrisyon</value>
-          </text>
           <text id="/data/next_steps_group/note_chronic_pain:label">
             <value>- Fòmilè Doulè Kwonik</value>
           </text>
@@ -1053,9 +1011,6 @@
           <text id="/data/next_steps_group/note_uti_std:label">
             <value>- Fòmilè Enfeksyon nan Pipi ak Maladi Transmèt Seksyèlman (IST)</value>
           </text>
-          <text id="/data/next_steps_group/note_vaccinations:label">
-            <value>- Fòmilè Vaksinasyon ak Vèmifijasyon</value>
-          </text>
           <text id="/data/next_steps_group/note_vision:label">
             <value>- Fòmilè Pwoblèm Je / Vizyon</value>
           </text>
@@ -1074,7 +1029,7 @@
         </translation>
       </itext>
       <instance>
-        <data id="TRI_Form001_Triage" version="20261124193714" prefix="J1!TRI_Form001_Triage!" delimiter="#">
+        <data id="TRI_Form001_Triage" version="20261207221951" prefix="J1!TRI_Form001_Triage!" delimiter="#">
           <inputs>
             <meta>
               <location>
@@ -1167,14 +1122,11 @@
           <route_vision tag="hidden"/>
           <route_diabetes tag="hidden"/>
           <route_chronic_pain tag="hidden"/>
-          <route_vaccinations tag="hidden"/>
           <route_anemia tag="hidden"/>
-          <route_anemia_malnutrition tag="hidden"/>
           <route_other tag="hidden"/>
           <_has_emergency_symptoms tag="hidden"/>
           <next_steps_group tag="hidden">
             <note_anemia/>
-            <note_anemia_malnutrition/>
             <note_chronic_pain/>
             <note_diabetes/>
             <note_digestive/>
@@ -1185,7 +1137,6 @@
             <note_skin/>
             <note_stroke/>
             <note_uti_std/>
-            <note_vaccinations/>
             <note_vision/>
             <note_wound/>
             <note_other/>
@@ -1228,7 +1179,6 @@
           <item>
             <itextId>emergency_symptoms-3</itextId>
             <name>pregnancy_complications</name>
-            <max_age>64</max_age>
           </item>
         </root>
       </instance>
@@ -1341,22 +1291,6 @@
           <item>
             <itextId>general_symptoms_elderly-12</itextId>
             <name>eld_other</name>
-          </item>
-        </root>
-      </instance>
-      <instance id="referal_locations">
-        <root>
-          <item>
-            <itextId>referal_locations-0</itextId>
-            <name>zl</name>
-          </item>
-          <item>
-            <itextId>referal_locations-1</itextId>
-            <name>hst</name>
-          </item>
-          <item>
-            <itextId>referal_locations-2</itextId>
-            <name>other</name>
           </item>
         </root>
       </instance>
@@ -1551,14 +1485,11 @@
       <bind nodeset="/data/route_vision" type="string" calculate="if(selected( /data/vitals_general_group/general_symptoms_elderly , 'eld_vision') or selected( /data/vitals_general_group/general_symptoms_adults , 'adt_vision') or selected( /data/select_form/forms_elderly , 'eld_vision') or selected( /data/select_form/forms_adults , 'adt_vision'), 'true', 'false')"/>
       <bind nodeset="/data/route_diabetes" type="string" calculate="if(selected( /data/vitals_general_group/general_symptoms_elderly , 'eld_diabetes') or selected( /data/vitals_general_group/general_symptoms_adults , 'adt_diabetes') or selected( /data/select_form/forms_elderly , 'eld_diabetes') or selected( /data/select_form/forms_adults , 'adt_diabetes'), 'true', 'false')"/>
       <bind nodeset="/data/route_chronic_pain" type="string" calculate="if(selected( /data/vitals_general_group/general_symptoms_elderly , 'eld_chronic_pain') or selected( /data/select_form/forms_elderly , 'eld_chronic_pain'), 'true', 'false')"/>
-      <bind nodeset="/data/route_vaccinations" type="string" calculate="'false'"/>
       <bind nodeset="/data/route_anemia" type="string" calculate="if(selected( /data/vitals_general_group/general_symptoms_elderly , 'eld_anemia') or selected( /data/vitals_general_group/general_symptoms_adults , 'adt_anemia') or selected( /data/select_form/forms_elderly , 'eld_anemia') or selected( /data/select_form/forms_adults , 'adt_anemia'), 'true', 'false')"/>
-      <bind nodeset="/data/route_anemia_malnutrition" type="string" calculate="'false'"/>
       <bind nodeset="/data/route_other" type="string" calculate="if(selected( /data/vitals_general_group/general_symptoms_elderly , 'eld_other') or selected( /data/vitals_general_group/general_symptoms_adults , 'adt_other') or selected( /data/select_form/forms_elderly , 'eld_other') or selected( /data/select_form/forms_adults , 'adt_other'), 'true', 'false')"/>
       <bind nodeset="/data/_has_emergency_symptoms" type="string" calculate="if( /data/emergency_triage_group/has_emergency_symptoms  = 'yes', 'true', 'false')"/>
       <bind nodeset="/data/next_steps_group" relevant="( /data/intake_mode  = 'triage' and  /data/emergency_triage_group/has_emergency_symptoms  = 'no') or  /data/intake_mode  = 'manual_select'"/>
       <bind nodeset="/data/next_steps_group/note_anemia" readonly="true()" type="string" relevant=" /data/route_anemia  = 'true'"/>
-      <bind nodeset="/data/next_steps_group/note_anemia_malnutrition" readonly="true()" type="string" relevant=" /data/route_anemia_malnutrition  = 'true'"/>
       <bind nodeset="/data/next_steps_group/note_chronic_pain" readonly="true()" type="string" relevant=" /data/route_chronic_pain  = 'true'"/>
       <bind nodeset="/data/next_steps_group/note_diabetes" readonly="true()" type="string" relevant=" /data/route_diabetes  = 'true'"/>
       <bind nodeset="/data/next_steps_group/note_digestive" readonly="true()" type="string" relevant=" /data/route_digestive  = 'true'"/>
@@ -1569,7 +1500,6 @@
       <bind nodeset="/data/next_steps_group/note_skin" readonly="true()" type="string" relevant=" /data/route_skin  = 'true'"/>
       <bind nodeset="/data/next_steps_group/note_stroke" readonly="true()" type="string" relevant=" /data/route_stroke  = 'true'"/>
       <bind nodeset="/data/next_steps_group/note_uti_std" readonly="true()" type="string" relevant=" /data/route_uti_std  = 'true'"/>
-      <bind nodeset="/data/next_steps_group/note_vaccinations" readonly="true()" type="string" relevant=" /data/route_vaccinations  = 'true'"/>
       <bind nodeset="/data/next_steps_group/note_vision" readonly="true()" type="string" relevant=" /data/route_vision  = 'true'"/>
       <bind nodeset="/data/next_steps_group/note_wound" readonly="true()" type="string" relevant=" /data/route_wound  = 'true'"/>
       <bind nodeset="/data/next_steps_group/note_other" readonly="true()" type="string" relevant=" /data/route_other  = 'true'"/>
@@ -1616,7 +1546,7 @@
       </select1>
       <select ref="/data/emergency_triage_group/emergency_symptoms">
         <label ref="jr:itext('/data/emergency_triage_group/emergency_symptoms:label')"/>
-        <itemset nodeset="instance('emergency_symptoms')/root/item[max_age = '' or  /data/patient_age_in_years  &lt;= max_age]">
+        <itemset nodeset="instance('emergency_symptoms')/root/item">
           <value ref="name"/>
           <label ref="jr:itext(itextId)"/>
         </itemset>
@@ -1701,9 +1631,6 @@
       <input ref="/data/next_steps_group/note_anemia">
         <label ref="jr:itext('/data/next_steps_group/note_anemia:label')"/>
       </input>
-      <input ref="/data/next_steps_group/note_anemia_malnutrition">
-        <label ref="jr:itext('/data/next_steps_group/note_anemia_malnutrition:label')"/>
-      </input>
       <input ref="/data/next_steps_group/note_chronic_pain">
         <label ref="jr:itext('/data/next_steps_group/note_chronic_pain:label')"/>
       </input>
@@ -1733,9 +1660,6 @@
       </input>
       <input ref="/data/next_steps_group/note_uti_std">
         <label ref="jr:itext('/data/next_steps_group/note_uti_std:label')"/>
-      </input>
-      <input ref="/data/next_steps_group/note_vaccinations">
-        <label ref="jr:itext('/data/next_steps_group/note_vaccinations:label')"/>
       </input>
       <input ref="/data/next_steps_group/note_vision">
         <label ref="jr:itext('/data/next_steps_group/note_vision:label')"/>

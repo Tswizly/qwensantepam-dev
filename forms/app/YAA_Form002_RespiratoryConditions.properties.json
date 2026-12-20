@@ -1,5 +1,5 @@
 {
-  "title": "Respiratory Conditions",
+  "title": "form.yaa.respiratory_conditions.title",
   "icon": "icon-condition-cough@2x",
   "context": {
     "person": false,

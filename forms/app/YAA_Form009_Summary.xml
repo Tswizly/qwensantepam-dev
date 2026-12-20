@@ -1283,6 +1283,12 @@ OR
           <text id="/data/referrals/referral_location_other:label">
             <value>If other, which location?</value>
           </text>
+          <text id="/data/prescription_summary/fields:label">
+            <value>Stock uses</value>
+          </text>
+          <text id="/data/prescription_summary/fields/stock_out:label">
+            <value>Stock &lt;i class="fa fa-cubes"&gt;&lt;/i&gt;</value>
+          </text>
         </translation>
         <translation lang="fr">
           <text id="drug_confirmation-0">
@@ -2355,6 +2361,12 @@ OU
           <text id="/data/referrals/referral_location_other:label">
             <value>Si autre, quel lieu ?</value>
           </text>
+          <text id="/data/prescription_summary/fields:label">
+            <value>Utilisations des stocks</value>
+          </text>
+          <text id="/data/prescription_summary/fields/stock_out:label">
+            <value>Stock &lt;i class="fa fa-cubes"&gt;&lt;/i&gt;</value>
+          </text>
           <text id="/data/inputs:label">
             <value>-</value>
           </text>
@@ -2853,88 +2865,7 @@ OU
           <text id="/data/clinic_id:label">
             <value>-</value>
           </text>
-          <text id="/data/prescription_summary/stock_monitoring_reported_date:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/place_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/type:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/created_from:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/created_from_name:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/content_type:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/form:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/contact/_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/litacid_gel_used_in_YAA_Form009_Summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/metamizol_injectable_used_in_YAA_Form009_Summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/furosemide_injectable_used_in_YAA_Form009_Summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/benzathine_penicillin_injectable_used_in_YAA_Form009_Summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/triple_antibiotic_ointment_used_in_YAA_Form009_Summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/benzyl_benzoate_25_used_in_YAA_Form009_Summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/calamine_lotion_used_in_YAA_Form009_Summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/antifungal_cream_used_in_YAA_Form009_Summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/amoxycillin_500mg_used_in_YAA_Form009_Summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/paracetamol_500mg_used_in_YAA_Form009_Summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/ciprofloxacin_500mg_used_in_YAA_Form009_Summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/cloxacillin_500mg_used_in_YAA_Form009_Summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/cotrimoxazole_400_80mg_used_in_YAA_Form009_Summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/doxycycline_100mg_used_in_YAA_Form009_Summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/griseofulvin_125mg_used_in_YAA_Form009_Summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/iron_folic_acid_used_in_YAA_Form009_Summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/albendazole_400mg_used_in_YAA_Form009_Summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/zinc_20mg_used_in_YAA_Form009_Summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/ors_used_in_YAA_Form009_Summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/nifedipine_20mg_used_in_YAA_Form009_Summary:label">
+          <text id="/data/prescription_summary/fields/nifedipine_tab_20mg_used_in_YAA_Form009_Summary:label">
             <value>-</value>
           </text>
         </translation>
@@ -3986,6 +3917,12 @@ OSWA
           <text id="/data/referrals/referral_location_other:label">
             <value>Si se yon lòt kote, ki kote?</value>
           </text>
+          <text id="/data/prescription_summary/fields:label">
+            <value>Itilizasyon stòk</value>
+          </text>
+          <text id="/data/prescription_summary/fields/stock_out:label">
+            <value>Stok &lt;i class="fa fa-cubes"&gt;&lt;/i&gt;</value>
+          </text>
           <text id="/data/inputs:label">
             <value>-</value>
           </text>
@@ -4484,94 +4421,13 @@ OSWA
           <text id="/data/clinic_id:label">
             <value>-</value>
           </text>
-          <text id="/data/prescription_summary/stock_monitoring_reported_date:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/place_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/type:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/created_from:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/created_from_name:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/content_type:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/form:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/contact/_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/litacid_gel_used_in_YAA_Form009_Summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/metamizol_injectable_used_in_YAA_Form009_Summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/furosemide_injectable_used_in_YAA_Form009_Summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/benzathine_penicillin_injectable_used_in_YAA_Form009_Summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/triple_antibiotic_ointment_used_in_YAA_Form009_Summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/benzyl_benzoate_25_used_in_YAA_Form009_Summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/calamine_lotion_used_in_YAA_Form009_Summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/antifungal_cream_used_in_YAA_Form009_Summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/amoxycillin_500mg_used_in_YAA_Form009_Summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/paracetamol_500mg_used_in_YAA_Form009_Summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/ciprofloxacin_500mg_used_in_YAA_Form009_Summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/cloxacillin_500mg_used_in_YAA_Form009_Summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/cotrimoxazole_400_80mg_used_in_YAA_Form009_Summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/doxycycline_100mg_used_in_YAA_Form009_Summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/griseofulvin_125mg_used_in_YAA_Form009_Summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/iron_folic_acid_used_in_YAA_Form009_Summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/albendazole_400mg_used_in_YAA_Form009_Summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/zinc_20mg_used_in_YAA_Form009_Summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/ors_used_in_YAA_Form009_Summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/nifedipine_20mg_used_in_YAA_Form009_Summary:label">
+          <text id="/data/prescription_summary/fields/nifedipine_tab_20mg_used_in_YAA_Form009_Summary:label">
             <value>-</value>
           </text>
         </translation>
       </itext>
       <instance>
-        <data id="YAA_Form009_Summary" version="20261014011540" prefix="J1!YAA_Form009_Summary!" delimiter="#">
+        <data id="YAA_Form009_Summary" version="20261219161947" prefix="J1!YAA_Form009_Summary!" delimiter="#">
           <inputs>
             <meta>
               <location>
@@ -5122,27 +4978,27 @@ OSWA
               <_id/>
             </contact>
             <fields>
-              <Medicine_out/>
+              <stock_out/>
               <litacid_gel_used_in_YAA_Form009_Summary/>
-              <metamizol_injectable_used_in_YAA_Form009_Summary/>
-              <furosemide_injectable_used_in_YAA_Form009_Summary/>
-              <benzathine_penicillin_injectable_used_in_YAA_Form009_Summary/>
-              <triple_antibiotic_ointment_used_in_YAA_Form009_Summary/>
-              <benzyl_benzoate_25_used_in_YAA_Form009_Summary/>
               <calamine_lotion_used_in_YAA_Form009_Summary/>
-              <antifungal_cream_used_in_YAA_Form009_Summary/>
-              <amoxycillin_500mg_used_in_YAA_Form009_Summary/>
-              <paracetamol_500mg_used_in_YAA_Form009_Summary/>
-              <ciprofloxacin_500mg_used_in_YAA_Form009_Summary/>
-              <cloxacillin_500mg_used_in_YAA_Form009_Summary/>
-              <cotrimoxazole_400_80mg_used_in_YAA_Form009_Summary/>
-              <doxycycline_100mg_used_in_YAA_Form009_Summary/>
-              <griseofulvin_125mg_used_in_YAA_Form009_Summary/>
-              <iron_folic_acid_used_in_YAA_Form009_Summary/>
-              <albendazole_400mg_used_in_YAA_Form009_Summary/>
-              <zinc_20mg_used_in_YAA_Form009_Summary/>
-              <ors_used_in_YAA_Form009_Summary/>
-              <nifedipine_20mg_used_in_YAA_Form009_Summary/>
+              <cotrimoxazole_tab_400_80mg_used_in_YAA_Form009_Summary/>
+              <albendazole_tab_400mg_used_in_YAA_Form009_Summary/>
+              <cloxacillin_tab_500mg_used_in_YAA_Form009_Summary/>
+              <benzathine_penicillin_inj_2_4mu_used_in_YAA_Form009_Summary/>
+              <furosemide_inj_used_in_YAA_Form009_Summary/>
+              <ors_sachet_used_in_YAA_Form009_Summary/>
+              <benzyl_benzoate_lotion_25pct_used_in_YAA_Form009_Summary/>
+              <doxycycline_tab_100mg_used_in_YAA_Form009_Summary/>
+              <zinc_tab_20mg_used_in_YAA_Form009_Summary/>
+              <metamizol_inj_used_in_YAA_Form009_Summary/>
+              <paracetamol_tab_500mg_used_in_YAA_Form009_Summary/>
+              <ciprofloxacin_tab_500mg_used_in_YAA_Form009_Summary/>
+              <griseofulvin_tab_125mg_used_in_YAA_Form009_Summary/>
+              <amoxicillin_tab_500mg_used_in_YAA_Form009_Summary/>
+              <triple_antibiotic_oint_used_in_YAA_Form009_Summary/>
+              <ketoconazole_cream_used_in_YAA_Form009_Summary/>
+              <iron_folic_acid_tab_used_in_YAA_Form009_Summary/>
+              <nifedipine_tab_20mg_used_in_YAA_Form009_Summary/>
             </fields>
           </prescription_summary>
           <meta tag="hidden">
@@ -5699,27 +5555,27 @@ OSWA
       <bind nodeset="/data/prescription_summary/content_type" type="string" calculate="&quot;xml&quot;"/>
       <bind nodeset="/data/prescription_summary/form" type="string" calculate="&quot;prescription_summary&quot;"/>
       <bind nodeset="/data/prescription_summary/contact/_id" type="string" calculate=" /data/clinic_id "/>
-      <bind nodeset="/data/prescription_summary/fields/Medicine_out" readonly="true()" type="string"/>
+      <bind nodeset="/data/prescription_summary/fields/stock_out" readonly="true()" type="string"/>
       <bind nodeset="/data/prescription_summary/fields/litacid_gel_used_in_YAA_Form009_Summary" type="string" calculate=" /data/total_litacid_gel "/>
-      <bind nodeset="/data/prescription_summary/fields/metamizol_injectable_used_in_YAA_Form009_Summary" type="string" calculate=" /data/total_metamizol_inj "/>
-      <bind nodeset="/data/prescription_summary/fields/furosemide_injectable_used_in_YAA_Form009_Summary" type="string" calculate=" /data/total_furosemide_inj "/>
-      <bind nodeset="/data/prescription_summary/fields/benzathine_penicillin_injectable_used_in_YAA_Form009_Summary" type="string" calculate=" /data/total_benzathine_penicillin "/>
-      <bind nodeset="/data/prescription_summary/fields/triple_antibiotic_ointment_used_in_YAA_Form009_Summary" type="string" calculate=" /data/total_triple_antibiotic "/>
-      <bind nodeset="/data/prescription_summary/fields/benzyl_benzoate_25_used_in_YAA_Form009_Summary" type="string" calculate=" /data/total_benzyl_benzoate_25 "/>
       <bind nodeset="/data/prescription_summary/fields/calamine_lotion_used_in_YAA_Form009_Summary" type="string" calculate=" /data/total_calamine_lotion "/>
-      <bind nodeset="/data/prescription_summary/fields/antifungal_cream_used_in_YAA_Form009_Summary" type="string" calculate=" /data/total_antifungal_cream "/>
-      <bind nodeset="/data/prescription_summary/fields/amoxycillin_500mg_used_in_YAA_Form009_Summary" type="string" calculate=" /data/total_amoxycillin_500mg "/>
-      <bind nodeset="/data/prescription_summary/fields/paracetamol_500mg_used_in_YAA_Form009_Summary" type="string" calculate=" /data/total_paracetamol_500mg "/>
-      <bind nodeset="/data/prescription_summary/fields/ciprofloxacin_500mg_used_in_YAA_Form009_Summary" type="string" calculate=" /data/total_ciprofloxacin_500mg "/>
-      <bind nodeset="/data/prescription_summary/fields/cloxacillin_500mg_used_in_YAA_Form009_Summary" type="string" calculate=" /data/total_cloxacillin_500mg "/>
-      <bind nodeset="/data/prescription_summary/fields/cotrimoxazole_400_80mg_used_in_YAA_Form009_Summary" type="string" calculate=" /data/total_cotrimoxazole_400_80mg "/>
-      <bind nodeset="/data/prescription_summary/fields/doxycycline_100mg_used_in_YAA_Form009_Summary" type="string" calculate=" /data/total_doxycycline_100mg "/>
-      <bind nodeset="/data/prescription_summary/fields/griseofulvin_125mg_used_in_YAA_Form009_Summary" type="string" calculate=" /data/total_griseofulvin_125mg "/>
-      <bind nodeset="/data/prescription_summary/fields/iron_folic_acid_used_in_YAA_Form009_Summary" type="string" calculate=" /data/total_iron_folic_acid "/>
-      <bind nodeset="/data/prescription_summary/fields/albendazole_400mg_used_in_YAA_Form009_Summary" type="string" calculate=" /data/total_albendazole_400mg "/>
-      <bind nodeset="/data/prescription_summary/fields/zinc_20mg_used_in_YAA_Form009_Summary" type="string" calculate=" /data/total_zinc_20mg "/>
-      <bind nodeset="/data/prescription_summary/fields/ors_used_in_YAA_Form009_Summary" type="string" calculate=" /data/total_ors "/>
-      <bind nodeset="/data/prescription_summary/fields/nifedipine_20mg_used_in_YAA_Form009_Summary" type="string" calculate=" /data/total_nifedipine_20mg "/>
+      <bind nodeset="/data/prescription_summary/fields/cotrimoxazole_tab_400_80mg_used_in_YAA_Form009_Summary" type="string" calculate=" /data/total_cotrimoxazole_400_80mg "/>
+      <bind nodeset="/data/prescription_summary/fields/albendazole_tab_400mg_used_in_YAA_Form009_Summary" type="string" calculate=" /data/total_albendazole_400mg "/>
+      <bind nodeset="/data/prescription_summary/fields/cloxacillin_tab_500mg_used_in_YAA_Form009_Summary" type="string" calculate=" /data/total_cloxacillin_500mg "/>
+      <bind nodeset="/data/prescription_summary/fields/benzathine_penicillin_inj_2_4mu_used_in_YAA_Form009_Summary" type="string" calculate=" /data/total_benzathine_penicillin "/>
+      <bind nodeset="/data/prescription_summary/fields/furosemide_inj_used_in_YAA_Form009_Summary" type="string" calculate=" /data/total_furosemide_inj "/>
+      <bind nodeset="/data/prescription_summary/fields/ors_sachet_used_in_YAA_Form009_Summary" type="string" calculate=" /data/total_ors "/>
+      <bind nodeset="/data/prescription_summary/fields/benzyl_benzoate_lotion_25pct_used_in_YAA_Form009_Summary" type="string" calculate=" /data/total_benzyl_benzoate_25 "/>
+      <bind nodeset="/data/prescription_summary/fields/doxycycline_tab_100mg_used_in_YAA_Form009_Summary" type="string" calculate=" /data/total_doxycycline_100mg "/>
+      <bind nodeset="/data/prescription_summary/fields/zinc_tab_20mg_used_in_YAA_Form009_Summary" type="string" calculate=" /data/total_zinc_20mg "/>
+      <bind nodeset="/data/prescription_summary/fields/metamizol_inj_used_in_YAA_Form009_Summary" type="string" calculate=" /data/total_metamizol_inj "/>
+      <bind nodeset="/data/prescription_summary/fields/paracetamol_tab_500mg_used_in_YAA_Form009_Summary" type="string" calculate=" /data/total_paracetamol_500mg "/>
+      <bind nodeset="/data/prescription_summary/fields/ciprofloxacin_tab_500mg_used_in_YAA_Form009_Summary" type="string" calculate=" /data/total_ciprofloxacin_500mg "/>
+      <bind nodeset="/data/prescription_summary/fields/griseofulvin_tab_125mg_used_in_YAA_Form009_Summary" type="string" calculate=" /data/total_griseofulvin_125mg "/>
+      <bind nodeset="/data/prescription_summary/fields/amoxicillin_tab_500mg_used_in_YAA_Form009_Summary" type="string" calculate=" /data/total_amoxycillin_500mg "/>
+      <bind nodeset="/data/prescription_summary/fields/triple_antibiotic_oint_used_in_YAA_Form009_Summary" type="string" calculate=" /data/total_triple_antibiotic "/>
+      <bind nodeset="/data/prescription_summary/fields/ketoconazole_cream_used_in_YAA_Form009_Summary" type="string" calculate=" /data/total_antifungal_cream "/>
+      <bind nodeset="/data/prescription_summary/fields/iron_folic_acid_tab_used_in_YAA_Form009_Summary" type="string" calculate=" /data/total_iron_folic_acid "/>
+      <bind nodeset="/data/prescription_summary/fields/nifedipine_tab_20mg_used_in_YAA_Form009_Summary" type="string" calculate=" /data/total_nifedipine_20mg "/>
       <bind nodeset="/data/meta/instanceID" type="string" readonly="true()" jr:preload="uid"/>
     </model>
   </h:head>
@@ -6781,7 +6637,10 @@ OSWA
     <group appearance="field-list summary" ref="/data/prescription_summary">
       <group ref="/data/prescription_summary/contact"/>
       <group ref="/data/prescription_summary/fields">
-        <input ref="/data/prescription_summary/fields/Medicine_out" appearance="hidden"/>
+        <label ref="jr:itext('/data/prescription_summary/fields:label')"/>
+        <input ref="/data/prescription_summary/fields/stock_out" appearance="hidden">
+          <label ref="jr:itext('/data/prescription_summary/fields/stock_out:label')"/>
+        </input>
       </group>
     </group>
   </h:body>

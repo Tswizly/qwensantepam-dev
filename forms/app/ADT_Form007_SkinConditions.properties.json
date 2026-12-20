@@ -1,5 +1,5 @@
 {
-  "title": "Skin Conditions",
+  "title": "form.adt.skin_conditions.title",
   "icon": "icon-condition-rash",
   "context": {
     "person": false,

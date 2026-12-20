@@ -35,7 +35,8 @@
   "forms_only_mode": false,
   "place_hierarchy_types": [
     "district_hospital",
-    "health_center"
+    "health_center",
+    "clinic"
   ],
   "default_responses": {
     "start_date": ""
