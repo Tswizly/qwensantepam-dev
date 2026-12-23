@@ -13,10 +13,10 @@
       "content": "Fòm enfeksyon pipi ak MST - Jèn (6-17 an)"
     }
   ],
-  "icon": "no_image_selected",
+  "icon": "icon-healthcare-shield",
   "context": {
     "person": false,
     "place": false,
     "expression": "ageInYears(contact) >= 6 && ageInYears(contact) <= 17"
   }
-}
+}

@@ -13,9 +13,9 @@
       "content": "Rapò ensidan"
     }
   ],
-  "icon": "no_image_selected",
+  "icon": "icon-warning-amber",
   "context": {
     "person": false,
     "place": true
   }
-}
+}

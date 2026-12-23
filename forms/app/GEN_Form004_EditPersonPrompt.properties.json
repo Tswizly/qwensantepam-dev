@@ -13,9 +13,9 @@
       "content": "Fòm pou modifye moun nan"
     }
   ],
-  "icon": "no_image_selected",
+  "icon": "icon-people-person-general@2x",
   "context": {
     "person": false,
     "place": false
   }
-}
+}

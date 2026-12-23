@@ -59,6 +59,9 @@
           <text id="/data/undo/undo_information:label">
             <value> Submitting this form will undo the death report of <output value=" /data/patient_display_name "/>. Are you sure you want to undo the death report?</value>
           </text>
+          <text id="/data/group_review:label">
+            <value>Summary</value>
+          </text>
           <text id="/data/group_review/submit:label">
             <value>&lt;h4 style="text-align:center;"&gt;To finish, be sure to click the Submit button.</value>
           </text>
@@ -70,6 +73,9 @@
           </text>
           <text id="/data/group_review/r_key_instruction:label">
             <value>Important Information</value>
+          </text>
+          <text id="/data/group_review/blank_note:label">
+            <value>Note</value>
           </text>
           <text id="/data/group_review/r_undo_confirm:label">
             <value> Submitting this form will undo the death report for <output value=" /data/patient_display_name "/> and allow follow-ups to resume.</value>
@@ -130,14 +136,14 @@
           <text id="/data/undo/undo_information:label">
             <value> La soumission de ce formulaire annulera le rapport de décès de <output value=" /data/patient_display_name "/>. Êtes-vous sûr(e) de vouloir annuler le rapport de décès ?</value>
           </text>
+          <text id="/data/group_review:label">
+            <value>Résumé</value>
+          </text>
           <text id="/data/group_review/submit:label">
             <value>#### Pour terminer, n'oubliez pas de cliquer sur le bouton Soumettre.</value>
           </text>
           <text id="/data/group_review/r_summary_details:label">
             <value>Détails du patient</value>
-          </text>
-          <text id="/data/group_review/c_patient_age:label">
-            <value>SANS ÉTIQUETTE</value>
           </text>
           <text id="/data/group_review/r_patient_details:label">
             <value><output value=" /data/patient_display_name "/> <output value=" /data/group_review/c_patient_age "/></value>
@@ -146,7 +152,7 @@
             <value>Informations importantes</value>
           </text>
           <text id="/data/group_review/blank_note:label">
-            <value>SANS ÉTIQUETTE</value>
+            <value>Note</value>
           </text>
           <text id="/data/group_review/r_undo_confirm:label">
             <value> La soumission de ce formulaire annulera le rapport de décès pour <output value=" /data/patient_display_name "/> et permettra la reprise des suivis.</value>
@@ -207,14 +213,14 @@
           <text id="/data/undo/undo_information:label">
             <value> Soumèt fòm sa a ap anile rapò lanmò pou <output value=" /data/patient_display_name "/>. Èske ou sèten ou vle anile rapò lanmò a?</value>
           </text>
+          <text id="/data/group_review:label">
+            <value>Rezime</value>
+          </text>
           <text id="/data/group_review/submit:label">
             <value>#### Pou fini, asire w ou klike sou bouton Soumèt la.</value>
           </text>
           <text id="/data/group_review/r_summary_details:label">
             <value>Detay Pasyan an</value>
-          </text>
-          <text id="/data/group_review/c_patient_age:label">
-            <value>PA GEN_ETIKÈT</value>
           </text>
           <text id="/data/group_review/r_patient_details:label">
             <value><output value=" /data/patient_display_name "/> <output value=" /data/group_review/c_patient_age "/></value>
@@ -223,7 +229,7 @@
             <value>Enfòmasyon enpòtan</value>
           </text>
           <text id="/data/group_review/blank_note:label">
-            <value>PA GEN_ETIKÈT</value>
+            <value>Nòt</value>
           </text>
           <text id="/data/group_review/r_undo_confirm:label">
             <value> Soumèt fòm sa a ap anile rapò lanmò pou <output value=" /data/patient_display_name "/> epi pèmèt swivi yo rekòmanse.</value>
@@ -328,7 +334,7 @@
       <bind nodeset="/data/inputs/user/contact_id" type="string"/>
       <bind nodeset="/data/inputs/user/parent/_id" type="string"/>
       <bind nodeset="/data/inputs/user/facility_id" type="string"/>
-      <bind nodeset="/data/inputs/contact/_id" type="db:person"/>
+      <bind nodeset="/data/inputs/contact/_id" type="string"/>
       <bind nodeset="/data/inputs/contact/name" type="string"/>
       <bind nodeset="/data/inputs/contact/short_name" type="string"/>
       <bind nodeset="/data/inputs/contact/patient_id" type="string"/>
@@ -374,15 +380,15 @@
         <input ref="/data/inputs/user/contact_id" appearance="select-contact type-person">
           <label ref="jr:itext('/data/inputs/user/contact_id:label')"/>
         </input>
-        <group ref="/data/inputs/user/parent"/>
+        <group appearance="field-list" ref="/data/inputs/user/parent"/>
       </group>
-      <group ref="/data/inputs/contact">
-        <input ref="/data/inputs/contact/_id" appearance="db-object">
+      <group appearance="field-list" ref="/data/inputs/contact">
+        <input ref="/data/inputs/contact/_id" appearance="select-contact type-person">
           <label ref="jr:itext('/data/inputs/contact/_id:label')"/>
         </input>
-        <group ref="/data/inputs/contact/parent">
-          <group ref="/data/inputs/contact/parent/parent">
-            <group ref="/data/inputs/contact/parent/parent/contact"/>
+        <group appearance="field-list" ref="/data/inputs/contact/parent">
+          <group appearance="field-list" ref="/data/inputs/contact/parent/parent">
+            <group appearance="field-list" ref="/data/inputs/contact/parent/parent/contact"/>
           </group>
         </group>
       </group>
@@ -397,6 +403,7 @@
       </select1>
     </group>
     <group appearance="field-list summary" ref="/data/group_review">
+      <label ref="jr:itext('/data/group_review:label')"/>
       <input ref="/data/group_review/submit">
         <label ref="jr:itext('/data/group_review/submit:label')"/>
       </input>
@@ -409,13 +416,15 @@
       <input ref="/data/group_review/r_key_instruction" appearance="h1 blue">
         <label ref="jr:itext('/data/group_review/r_key_instruction:label')"/>
       </input>
-      <input ref="/data/group_review/blank_note"/>
+      <input ref="/data/group_review/blank_note" appearance="hidden">
+        <label ref="jr:itext('/data/group_review/blank_note:label')"/>
+      </input>
       <input ref="/data/group_review/r_undo_confirm" appearance="h1 red">
         <label ref="jr:itext('/data/group_review/r_undo_confirm:label')"/>
       </input>
     </group>
-    <group appearance="hidden" ref="/data/data">
-      <group ref="/data/data/meta"/>
+    <group appearance="field-list" ref="/data/data">
+      <group appearance="field-list" ref="/data/data/meta"/>
     </group>
   </h:body>
 </h:html>

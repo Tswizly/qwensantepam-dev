@@ -125,12 +125,6 @@
           <text id="/data/external_eye_group/ext_unequal_alignment:label">
             <value>Unequal size of eyes or eyes not aligned (strabismus / turned eye)?</value>
           </text>
-          <text id="/data/calc_vision_referral:label">
-            <value form="audio">jr://audio/,</value>
-          </text>
-          <text id="/data/calc_vision_pass:label">
-            <value form="audio">jr://audio/,</value>
-          </text>
           <text id="/data/results_refer_group:label">
             <value>Results - Referral Required</value>
           </text>
@@ -622,7 +616,7 @@
       <bind nodeset="/data/inputs/source_id" type="string"/>
       <bind nodeset="/data/inputs/user/contact_id" type="string"/>
       <bind nodeset="/data/inputs/user/parent/_id" type="string"/>
-      <bind nodeset="/data/inputs/contact/_id" type="db:person"/>
+      <bind nodeset="/data/inputs/contact/_id" type="string"/>
       <bind nodeset="/data/inputs/contact/name" type="string"/>
       <bind nodeset="/data/inputs/contact/short_name" type="string"/>
       <bind nodeset="/data/inputs/contact/patient_id" type="string"/>
@@ -714,15 +708,15 @@
         <input ref="/data/inputs/user/contact_id" appearance="select-contact type-person">
           <label ref="jr:itext('/data/inputs/user/contact_id:label')"/>
         </input>
-        <group ref="/data/inputs/user/parent"/>
+        <group appearance="field-list" ref="/data/inputs/user/parent"/>
       </group>
-      <group ref="/data/inputs/contact">
-        <input ref="/data/inputs/contact/_id" appearance="db-object">
+      <group appearance="field-list" ref="/data/inputs/contact">
+        <input ref="/data/inputs/contact/_id" appearance="select-contact type-person">
           <label ref="jr:itext('/data/inputs/contact/_id:label')"/>
         </input>
-        <group ref="/data/inputs/contact/parent">
-          <group ref="/data/inputs/contact/parent/parent">
-            <group ref="/data/inputs/contact/parent/parent/contact"/>
+        <group appearance="field-list" ref="/data/inputs/contact/parent">
+          <group appearance="field-list" ref="/data/inputs/contact/parent/parent">
+            <group appearance="field-list" ref="/data/inputs/contact/parent/parent/contact"/>
           </group>
         </group>
       </group>
@@ -891,6 +885,6 @@
         <label ref="jr:itext('/data/results_pass_group/res_pass_counseling:label')"/>
       </input>
     </group>
-    <group appearance="hidden" ref="/data/data"/>
+    <group appearance="field-list" ref="/data/data"/>
   </h:body>
 </h:html>

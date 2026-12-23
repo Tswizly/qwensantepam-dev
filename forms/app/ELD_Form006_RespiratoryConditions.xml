@@ -41,6 +41,51 @@
           <text id="referal_locations-2">
             <value>Hopital Alma Mater in Gros Morne town</value>
           </text>
+          <text id="/data/inputs/source:label">
+            <value>Source</value>
+          </text>
+          <text id="/data/inputs/source_id:label">
+            <value>Source ID</value>
+          </text>
+          <text id="/data/inputs/user:label">
+            <value>User</value>
+          </text>
+          <text id="/data/inputs/user/contact_id:label">
+            <value>Contact ID</value>
+          </text>
+          <text id="/data/inputs/user/parent/_id:label">
+            <value>ParentID</value>
+          </text>
+          <text id="/data/inputs/contact/_id:label">
+            <value>What is the patient's name?</value>
+          </text>
+          <text id="/data/inputs/contact/name:label">
+            <value>Name</value>
+          </text>
+          <text id="/data/inputs/contact/short_name:label">
+            <value>Short Name</value>
+          </text>
+          <text id="/data/inputs/contact/patient_id:label">
+            <value>Patient ID</value>
+          </text>
+          <text id="/data/inputs/contact/date_of_birth:label">
+            <value>Date of Birth</value>
+          </text>
+          <text id="/data/inputs/contact/sex:label">
+            <value>Sex</value>
+          </text>
+          <text id="/data/inputs/contact/chronic_asthma:label">
+            <value>Chronic Asthma</value>
+          </text>
+          <text id="/data/inputs/contact/parent/_id:label">
+            <value>Parent ID</value>
+          </text>
+          <text id="/data/inputs/contact/parent/parent/contact/nurse_name:label">
+            <value>Nurse name</value>
+          </text>
+          <text id="/data/inputs/contact/parent/parent/contact/phone:label">
+            <value>Nurse phone</value>
+          </text>
           <text id="/data/respiratory_conditions_group:label">
             <value>Respiratory Conditions</value>
           </text>
@@ -199,6 +244,15 @@ Procedure:
           <text id="referal_locations-2">
             <value>Hôpital Alma Mater dans la ville de Gros Morne</value>
           </text>
+          <text id="/data/inputs/user:label">
+            <value>Utilisateur</value>
+          </text>
+          <text id="/data/inputs/user/contact_id:label">
+            <value>ID du contact</value>
+          </text>
+          <text id="/data/inputs/contact/_id:label">
+            <value>Quel est le nom du patient ?</value>
+          </text>
           <text id="/data/respiratory_conditions_group:label">
             <value>Conditions Respiratoires</value>
           </text>
@@ -320,6 +374,42 @@ Procédure :
           <text id="/data/null_results_group/null_results_note:label">
             <value>Aucune condition n'a été remplie. Veuillez soumettre le formulaire et compléter le bilan de santé, puis passer au formulaire récapitulatif des procédures médicales et de consultation.</value>
           </text>
+          <text id="/data/inputs/source:label">
+            <value>-</value>
+          </text>
+          <text id="/data/inputs/source_id:label">
+            <value>-</value>
+          </text>
+          <text id="/data/inputs/user/parent/_id:label">
+            <value>-</value>
+          </text>
+          <text id="/data/inputs/contact/name:label">
+            <value>-</value>
+          </text>
+          <text id="/data/inputs/contact/short_name:label">
+            <value>-</value>
+          </text>
+          <text id="/data/inputs/contact/patient_id:label">
+            <value>-</value>
+          </text>
+          <text id="/data/inputs/contact/date_of_birth:label">
+            <value>-</value>
+          </text>
+          <text id="/data/inputs/contact/sex:label">
+            <value>-</value>
+          </text>
+          <text id="/data/inputs/contact/chronic_asthma:label">
+            <value>-</value>
+          </text>
+          <text id="/data/inputs/contact/parent/_id:label">
+            <value>-</value>
+          </text>
+          <text id="/data/inputs/contact/parent/parent/contact/nurse_name:label">
+            <value>-</value>
+          </text>
+          <text id="/data/inputs/contact/parent/parent/contact/phone:label">
+            <value>-</value>
+          </text>
         </translation>
         <translation lang="ht">
           <text id="yes_no-0">
@@ -357,6 +447,15 @@ Procédure :
           </text>
           <text id="referal_locations-2">
             <value>Lopital Alma Mater nan vil Gros Morne</value>
+          </text>
+          <text id="/data/inputs/user:label">
+            <value>Itilizatè</value>
+          </text>
+          <text id="/data/inputs/user/contact_id:label">
+            <value>ID kontak</value>
+          </text>
+          <text id="/data/inputs/contact/_id:label">
+            <value>Ki non pasyan an?</value>
           </text>
           <text id="/data/respiratory_conditions_group:label">
             <value>Kondisyon Respiratwa</value>
@@ -477,6 +576,42 @@ Pwosedi:
           </text>
           <text id="/data/null_results_group/null_results_note:label">
             <value>Pa gen okenn kondisyon ki te ranpli. Soumèt fòm lan epi konplete egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
+          </text>
+          <text id="/data/inputs/source:label">
+            <value>-</value>
+          </text>
+          <text id="/data/inputs/source_id:label">
+            <value>-</value>
+          </text>
+          <text id="/data/inputs/user/parent/_id:label">
+            <value>-</value>
+          </text>
+          <text id="/data/inputs/contact/name:label">
+            <value>-</value>
+          </text>
+          <text id="/data/inputs/contact/short_name:label">
+            <value>-</value>
+          </text>
+          <text id="/data/inputs/contact/patient_id:label">
+            <value>-</value>
+          </text>
+          <text id="/data/inputs/contact/date_of_birth:label">
+            <value>-</value>
+          </text>
+          <text id="/data/inputs/contact/sex:label">
+            <value>-</value>
+          </text>
+          <text id="/data/inputs/contact/chronic_asthma:label">
+            <value>-</value>
+          </text>
+          <text id="/data/inputs/contact/parent/_id:label">
+            <value>-</value>
+          </text>
+          <text id="/data/inputs/contact/parent/parent/contact/nurse_name:label">
+            <value>-</value>
+          </text>
+          <text id="/data/inputs/contact/parent/parent/contact/phone:label">
+            <value>-</value>
           </text>
         </translation>
       </itext>
@@ -692,7 +827,7 @@ Pwosedi:
       <bind nodeset="/data/inputs/user/contact_id" type="string"/>
       <bind nodeset="/data/inputs/user/parent/_id" type="string"/>
       <bind nodeset="/data/inputs/user/facility_id" type="string"/>
-      <bind nodeset="/data/inputs/contact/_id" type="db:person"/>
+      <bind nodeset="/data/inputs/contact/_id" type="string"/>
       <bind nodeset="/data/inputs/contact/name" type="string"/>
       <bind nodeset="/data/inputs/contact/short_name" type="string"/>
       <bind nodeset="/data/inputs/contact/patient_id" type="string"/>
@@ -797,28 +932,20 @@ Pwosedi:
   </h:head>
   <h:body class="pages">
     <group appearance="field-list" ref="/data/inputs">
-      <label>NO_LABEL</label>
       <group ref="/data/inputs/user">
-        <label>User</label>
+        <label ref="jr:itext('/data/inputs/user:label')"/>
         <input ref="/data/inputs/user/contact_id" appearance="select-contact type-person">
-          <label>Contact ID</label>
+          <label ref="jr:itext('/data/inputs/user/contact_id:label')"/>
         </input>
-        <group ref="/data/inputs/user/parent">
-          <label>NO_LABEL</label>
-        </group>
+        <group appearance="field-list" ref="/data/inputs/user/parent"/>
       </group>
-      <group ref="/data/inputs/contact">
-        <label>NO_LABEL</label>
-        <input ref="/data/inputs/contact/_id" appearance="db-object">
-          <label>What is the patient's name?</label>
+      <group appearance="field-list" ref="/data/inputs/contact">
+        <input ref="/data/inputs/contact/_id" appearance="select-contact type-person">
+          <label ref="jr:itext('/data/inputs/contact/_id:label')"/>
         </input>
-        <group ref="/data/inputs/contact/parent">
-          <label>NO_LABEL</label>
-          <group ref="/data/inputs/contact/parent/parent">
-            <label>NO_LABEL</label>
-            <group ref="/data/inputs/contact/parent/parent/contact">
-              <label>NO_LABEL</label>
-            </group>
+        <group appearance="field-list" ref="/data/inputs/contact/parent">
+          <group appearance="field-list" ref="/data/inputs/contact/parent/parent">
+            <group appearance="field-list" ref="/data/inputs/contact/parent/parent/contact"/>
           </group>
         </group>
       </group>
@@ -982,6 +1109,6 @@ Pwosedi:
         <label ref="jr:itext('/data/null_results_group/null_results_note:label')"/>
       </input>
     </group>
-    <group ref="/data/data"/>
+    <group appearance="field-list" ref="/data/data"/>
   </h:body>
 </h:html>

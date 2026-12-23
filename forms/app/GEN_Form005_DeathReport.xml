@@ -80,6 +80,9 @@
           <text id="/data/death_details/death_information:label">
             <value> Provide any relevant information related to the death of <output value=" /data/patient_name "/>.</value>
           </text>
+          <text id="/data/group_review:label">
+            <value>Summary</value>
+          </text>
           <text id="/data/group_review/submit:label">
             <value>&lt;h4 style="text-align:center;"&gt;To finish, be sure to click the Submit button.&lt;/h4&gt;</value>
           </text>
@@ -96,6 +99,9 @@ Date of Death: <output value=" /data/death_details/date_of_death "/>&lt;/div&gt;
           </text>
           <text id="/data/group_review/r_key_instruction:label">
             <value>&lt;b&gt;Important Information&lt;/b&gt;&lt;i class="fa fa-warning"&gt;&lt;/i&gt;</value>
+          </text>
+          <text id="/data/group_review/blank_note:label">
+            <value>Note</value>
           </text>
           <text id="/data/group_review/r_referral:label">
             <value> &lt;b&gt;You will never be able to do any follow ups on <output value=" /data/patient_name "/> when you submit this death report.&lt;/b&gt;</value>
@@ -180,14 +186,14 @@ Date of Death: <output value=" /data/death_details/date_of_death "/>&lt;/div&gt;
           <text id="/data/death_details/death_information:label">
             <value> Veuillez fournir toute information pertinente relative au décès de <output value=" /data/patient_name "/>.</value>
           </text>
+          <text id="/data/group_review:label">
+            <value>Résumé</value>
+          </text>
           <text id="/data/group_review/submit:label">
             <value>&lt;h4 style="text-align:center;"&gt;Pour terminer, n'oubliez pas de cliquer sur le bouton Soumettre.&lt;/h4&gt;</value>
           </text>
           <text id="/data/group_review/r_summary_details:label">
             <value>Détails du patient&lt;I class="fa fa-user"&gt;&lt;/i&gt;</value>
-          </text>
-          <text id="/data/group_review/c_patient_age:label">
-            <value>SANS ÉTIQUETTE</value>
           </text>
           <text id="/data/group_review/r_patient_details:label">
             <value> &lt;div style="text-align:center;"&gt;<output value=" /data/patient_name "/>
@@ -201,49 +207,13 @@ Date de décès : <output value=" /data/death_details/date_of_death "/>&lt;/div&
             <value>&lt;b&gt;Informations importantes&lt;/b&gt;&lt;i class="fa fa-warning"&gt;&lt;/i&gt;</value>
           </text>
           <text id="/data/group_review/blank_note:label">
-            <value>SANS ÉTIQUETTE</value>
+            <value>Note</value>
           </text>
           <text id="/data/group_review/r_referral:label">
             <value> &lt;b&gt;Vous ne pourrez plus effectuer aucun suivi concernant <output value=" /data/patient_name "/> après avoir soumis ce rapport de décès.&lt;/b&gt;</value>
           </text>
           <text id="/data/group_review/r_undo:label">
             <value>Vous pourrez annuler ce signalement de décès ultérieurement, si nécessaire.</value>
-          </text>
-          <text id="/data/group_review:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/__date_of_death:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/__place_of_death:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/__place_of_death_other:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/__death_information:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/meta:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/meta/__patient_uuid:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/meta/__patient_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/meta/__household_uuid:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/meta/__source:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/meta/__source_id:label">
-            <value>-</value>
           </text>
         </translation>
         <translation lang="ht">
@@ -322,14 +292,14 @@ Date de décès : <output value=" /data/death_details/date_of_death "/>&lt;/div&
           <text id="/data/death_details/death_information:label">
             <value> Bay nenpòt enfòmasyon ki enpòtan konsènan lanmò <output value=" /data/patient_name "/>.</value>
           </text>
+          <text id="/data/group_review:label">
+            <value>Rezime</value>
+          </text>
           <text id="/data/group_review/submit:label">
             <value>&lt;h4 style="text-align:center;"&gt;Pou fini, asire w ou klike sou bouton Soumèt la.&lt;/h4&gt;</value>
           </text>
           <text id="/data/group_review/r_summary_details:label">
             <value>Detay Pasyan an&lt;I class="fa fa-user"&gt;&lt;/i&gt;</value>
-          </text>
-          <text id="/data/group_review/c_patient_age:label">
-            <value>PA GEN_ETIKÈT</value>
           </text>
           <text id="/data/group_review/r_patient_details:label">
             <value> &lt;div style="text-align:center;"&gt;<output value=" /data/patient_name "/>
@@ -343,49 +313,13 @@ Dat Lanmò: <output value=" /data/death_details/date_of_death "/>&lt;/div&gt;</v
             <value>&lt;b&gt;Enfòmasyon enpòtan&lt;/b&gt;&lt;i class="fa fa-warning"&gt;&lt;/i&gt;</value>
           </text>
           <text id="/data/group_review/blank_note:label">
-            <value>PA GEN_ETIKÈT</value>
+            <value>Nòt</value>
           </text>
           <text id="/data/group_review/r_referral:label">
             <value> Ou p'ap janm ka fè okenn swivi sou <output value=" /data/patient_name "/> lè ou soumèt rapò lanmò sa a.</value>
           </text>
           <text id="/data/group_review/r_undo:label">
             <value>Ou ap kapab anile rapò lanmò sa a pita, si sa nesesè.</value>
-          </text>
-          <text id="/data/group_review:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/__date_of_death:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/__place_of_death:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/__place_of_death_other:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/__death_information:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/meta:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/meta/__patient_uuid:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/meta/__patient_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/meta/__household_uuid:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/meta/__source:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/meta/__source_id:label">
-            <value>-</value>
           </text>
         </translation>
       </itext>
@@ -510,7 +444,7 @@ Dat Lanmò: <output value=" /data/death_details/date_of_death "/>&lt;/div&gt;</v
       <bind nodeset="/data/inputs/user/contact_id" type="string"/>
       <bind nodeset="/data/inputs/user/parent/_id" type="string"/>
       <bind nodeset="/data/inputs/user/facility_id" type="string"/>
-      <bind nodeset="/data/inputs/contact/_id" type="db:person"/>
+      <bind nodeset="/data/inputs/contact/_id" type="string"/>
       <bind nodeset="/data/inputs/contact/name" type="string"/>
       <bind nodeset="/data/inputs/contact/short_name" type="string"/>
       <bind nodeset="/data/inputs/contact/patient_id" type="string"/>
@@ -563,15 +497,15 @@ Dat Lanmò: <output value=" /data/death_details/date_of_death "/>&lt;/div&gt;</v
         <input ref="/data/inputs/user/contact_id" appearance="select-contact type-person">
           <label ref="jr:itext('/data/inputs/user/contact_id:label')"/>
         </input>
-        <group ref="/data/inputs/user/parent"/>
+        <group appearance="field-list" ref="/data/inputs/user/parent"/>
       </group>
-      <group ref="/data/inputs/contact">
-        <input ref="/data/inputs/contact/_id" appearance="db-object">
+      <group appearance="field-list" ref="/data/inputs/contact">
+        <input ref="/data/inputs/contact/_id" appearance="select-contact type-person">
           <label ref="jr:itext('/data/inputs/contact/_id:label')"/>
         </input>
-        <group ref="/data/inputs/contact/parent">
-          <group ref="/data/inputs/contact/parent/parent">
-            <group ref="/data/inputs/contact/parent/parent/contact"/>
+        <group appearance="field-list" ref="/data/inputs/contact/parent">
+          <group appearance="field-list" ref="/data/inputs/contact/parent/parent">
+            <group appearance="field-list" ref="/data/inputs/contact/parent/parent/contact"/>
           </group>
         </group>
       </group>
@@ -596,6 +530,7 @@ Dat Lanmò: <output value=" /data/death_details/date_of_death "/>&lt;/div&gt;</v
       </input>
     </group>
     <group appearance="field-list summary" ref="/data/group_review">
+      <label ref="jr:itext('/data/group_review:label')"/>
       <input ref="/data/group_review/submit">
         <label ref="jr:itext('/data/group_review/submit:label')"/>
       </input>
@@ -611,7 +546,9 @@ Dat Lanmò: <output value=" /data/death_details/date_of_death "/>&lt;/div&gt;</v
       <input ref="/data/group_review/r_key_instruction" appearance="h1 blue">
         <label ref="jr:itext('/data/group_review/r_key_instruction:label')"/>
       </input>
-      <input ref="/data/group_review/blank_note"/>
+      <input ref="/data/group_review/blank_note" appearance="hidden">
+        <label ref="jr:itext('/data/group_review/blank_note:label')"/>
+      </input>
       <input ref="/data/group_review/r_referral" appearance="h1 red">
         <label ref="jr:itext('/data/group_review/r_referral:label')"/>
       </input>
@@ -619,8 +556,8 @@ Dat Lanmò: <output value=" /data/death_details/date_of_death "/>&lt;/div&gt;</v
         <label ref="jr:itext('/data/group_review/r_undo:label')"/>
       </input>
     </group>
-    <group appearance="hidden" ref="/data/data">
-      <group ref="/data/data/meta"/>
+    <group appearance="field-list" ref="/data/data">
+      <group appearance="field-list" ref="/data/data/meta"/>
     </group>
   </h:body>
 </h:html>

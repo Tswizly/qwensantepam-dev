@@ -194,80 +194,158 @@
           <text id="/data/incidence_report:label">
             <value>Incident Report</value>
           </text>
+          <text id="/data/incidence_report/incident_date_time:jr:constraintMsg">
+            <value>The incident date cannot be in the future.</value>
+          </text>
           <text id="/data/incidence_report/incident_date_time:label">
+            <value>When did the incident occur?</value>
+          </text>
+          <text id="/data/incidence_report/incident_date_time:hint">
             <value>When did the incident occur?</value>
           </text>
           <text id="/data/incidence_report/incident_location_type:label">
             <value>Where did the incident occur?</value>
           </text>
+          <text id="/data/incidence_report/incident_location_type:hint">
+            <value>Select the primary setting where the incident took place</value>
+          </text>
           <text id="/data/incidence_report/incident_location_other:label">
             <value>Specify other location</value>
+          </text>
+          <text id="/data/incidence_report/incident_location_other:hint">
+            <value>Provide details about where the incident occurred</value>
           </text>
           <text id="/data/incidence_report/incident_address_details:label">
             <value>Share the location address or landmark description</value>
           </text>
+          <text id="/data/incidence_report/incident_address_details:hint">
+            <value>Include street name, community zone, landmark, or room/facility section</value>
+          </text>
           <text id="/data/incidence_report/incident_category:label">
             <value>Primary Incident Classification</value>
+          </text>
+          <text id="/data/incidence_report/incident_category:hint">
+            <value>Select the primary nature of the incident</value>
           </text>
           <text id="/data/incidence_report/incident_category_other:label">
             <value>Specify other incident type</value>
           </text>
+          <text id="/data/incidence_report/incident_category_other:hint">
+            <value>Briefly describe the nature of this incident</value>
+          </text>
           <text id="/data/incidence_report/clinical_incident_type:label">
             <value>Clinical / Safety incident specifics</value>
+          </text>
+          <text id="/data/incidence_report/clinical_incident_type:hint">
+            <value>Select the specific clinical issue encountered</value>
           </text>
           <text id="/data/incidence_report/incident_severity:label">
             <value>Incident Severity Level</value>
           </text>
+          <text id="/data/incidence_report/incident_severity:hint">
+            <value>Assess the overall severity and immediate operational impact</value>
+          </text>
           <text id="/data/incidence_report/incident_description:label">
             <value>Detailed description of what happened</value>
+          </text>
+          <text id="/data/incidence_report/incident_description:hint">
+            <value>Describe the events leading up to, during, and immediately following the incident</value>
           </text>
           <text id="/data/incidence_report/environmental_contributing_factors:label">
             <value>Contributing factors (weather, crowd, lighting, equipment failure)</value>
           </text>
+          <text id="/data/incidence_report/environmental_contributing_factors:hint">
+            <value>Note any situational or physical conditions that contributed to the incident</value>
+          </text>
           <text id="/data/incidence_report/persons_involved:label">
             <value>Who was directly involved or affected?</value>
+          </text>
+          <text id="/data/incidence_report/persons_involved:hint">
+            <value>Select all that apply</value>
           </text>
           <text id="/data/incidence_report/persons_involved_other:label">
             <value>Specify other persons involved</value>
           </text>
+          <text id="/data/incidence_report/persons_involved_other:hint">
+            <value>Provide names or roles of other persons involved</value>
+          </text>
           <text id="/data/incidence_report/witness_names_contacts:label">
             <value>Witness names and contact information</value>
+          </text>
+          <text id="/data/incidence_report/witness_names_contacts:hint">
+            <value>List any staff, patients, or community members who witnessed the incident</value>
           </text>
           <text id="/data/incidence_report/any_injuries:label">
             <value>Were any physical injuries sustained?</value>
           </text>
+          <text id="/data/incidence_report/any_injuries:hint">
+            <value>Record whether anyone suffered physical harm or injury</value>
+          </text>
           <text id="/data/incidence_report/injury_details:label">
             <value>Describe injuries and immediate first aid administered</value>
+          </text>
+          <text id="/data/incidence_report/injury_details:hint">
+            <value>Detail who was injured, severity of injury, and first aid or medical care provided</value>
           </text>
           <text id="/data/incidence_report/biohazard_exposure:label">
             <value>Was there a sharps injury or blood/body fluid exposure?</value>
           </text>
+          <text id="/data/incidence_report/biohazard_exposure:hint">
+            <value>Includes needlestick, splash to mucous membranes, or non-intact skin contact</value>
+          </text>
           <text id="/data/incidence_report/pep_initiated:label">
             <value>Post-Exposure Prophylaxis (PEP) status</value>
+          </text>
+          <text id="/data/incidence_report/pep_initiated:hint">
+            <value>PEP must be evaluated and initiated within 72 hours for potential HIV/HBV exposure</value>
           </text>
           <text id="/data/incidence_report/pep_initiation_time:label">
             <value>Date and time PEP was initiated or medical facility attended</value>
           </text>
+          <text id="/data/incidence_report/pep_initiation_time:hint">
+            <value>Record time of clinical evaluation or PEP medication dispensing</value>
+          </text>
           <text id="/data/incidence_report/immediate_actions_taken:label">
             <value>Immediate actions taken to secure safety</value>
+          </text>
+          <text id="/data/incidence_report/immediate_actions_taken:hint">
+            <value>Evacuation, de-escalation, calling security, locking doors, securing medication/assets</value>
           </text>
           <text id="/data/incidence_report/police_reported:label">
             <value>Was the incident reported to local police or authorities?</value>
           </text>
+          <text id="/data/incidence_report/police_reported:hint">
+            <value>Record whether law enforcement or community authorities were engaged</value>
+          </text>
           <text id="/data/incidence_report/police_report_reference:label">
             <value>Police station, case number, or officer name</value>
+          </text>
+          <text id="/data/incidence_report/police_report_reference:hint">
+            <value>Enter report reference number or authority details</value>
           </text>
           <text id="/data/incidence_report/supervisor_notified:label">
             <value>Has your franchise supervisor / coordinator been notified?</value>
           </text>
+          <text id="/data/incidence_report/supervisor_notified:hint">
+            <value>Immediate supervisor notification is required within 2 hours of incident</value>
+          </text>
           <text id="/data/incidence_report/supervisor_contact_method:label">
             <value>How was the supervisor notified?</value>
+          </text>
+          <text id="/data/incidence_report/supervisor_contact_method:hint">
+            <value>Select primary communication channel used</value>
           </text>
           <text id="/data/incidence_report/support_needed:label">
             <value>Support or follow-up requested from franchise leadership</value>
           </text>
+          <text id="/data/incidence_report/support_needed:hint">
+            <value>Select all forms of assistance needed</value>
+          </text>
           <text id="/data/incidence_report/support_needed_other:label">
             <value>Specify other support needed</value>
+          </text>
+          <text id="/data/incidence_report/support_needed_other:hint">
+            <value>Describe specific resource, security, or clinical need</value>
           </text>
           <text id="/data/incidence_report/report_submission_note:label">
             <value>Thank you for completing this incident report. Your supervisor will review this report immediately. If you are in immediate danger, contact your emergency coordinator or local security contact now.</value>
@@ -418,86 +496,173 @@
           <text id="support_needed-6">
             <value>Autre soutien</value>
           </text>
+          <text id="/data/inputs/user:label">
+            <value>Utilisateur</value>
+          </text>
+          <text id="/data/inputs/user/contact_id:label">
+            <value>ID du contact</value>
+          </text>
+          <text id="/data/inputs/contact/_id:label">
+            <value>Quel est le nom du patient ?</value>
+          </text>
+          <text id="/data/incidence_report:label">
+            <value>Rapport d'incident</value>
+          </text>
+          <text id="/data/incidence_report/incident_date_time:jr:constraintMsg">
+            <value>La date de l'incident ne peut pas être dans le futur.</value>
+          </text>
           <text id="/data/incidence_report/incident_date_time:label">
             <value>Date et heure de l'incident</value>
+          </text>
+          <text id="/data/incidence_report/incident_date_time:hint">
+            <value>Quand l'incident s'est-il produit ?</value>
           </text>
           <text id="/data/incidence_report/incident_location_type:label">
             <value>Où l'incident s'est-il produit ?</value>
           </text>
+          <text id="/data/incidence_report/incident_location_type:hint">
+            <value>Sélectionnez le lieu principal où l'incident s'est produit</value>
+          </text>
           <text id="/data/incidence_report/incident_location_other:label">
             <value>Précisez l'autre lieu</value>
+          </text>
+          <text id="/data/incidence_report/incident_location_other:hint">
+            <value>Donnez des précisions sur le lieu de l'incident</value>
           </text>
           <text id="/data/incidence_report/incident_address_details:label">
             <value>Adresse du lieu ou description du point de repère</value>
           </text>
+          <text id="/data/incidence_report/incident_address_details:hint">
+            <value>Indiquez la rue, la zone, un point de repère ou la pièce/section de l'établissement</value>
+          </text>
           <text id="/data/incidence_report/incident_category:label">
             <value>Classification principale de l'incident</value>
+          </text>
+          <text id="/data/incidence_report/incident_category:hint">
+            <value>Sélectionnez la nature principale de l'incident</value>
           </text>
           <text id="/data/incidence_report/incident_category_other:label">
             <value>Précisez l'autre type d'incident</value>
           </text>
+          <text id="/data/incidence_report/incident_category_other:hint">
+            <value>Décrivez brièvement la nature de cet incident</value>
+          </text>
           <text id="/data/incidence_report/clinical_incident_type:label">
             <value>Détails de l'incident clinique ou de sécurité</value>
+          </text>
+          <text id="/data/incidence_report/clinical_incident_type:hint">
+            <value>Sélectionnez le problème clinique précis rencontré</value>
           </text>
           <text id="/data/incidence_report/incident_severity:label">
             <value>Niveau de gravité de l'incident</value>
           </text>
+          <text id="/data/incidence_report/incident_severity:hint">
+            <value>Évaluez la gravité globale et l'impact immédiat sur le travail</value>
+          </text>
           <text id="/data/incidence_report/incident_description:label">
             <value>Description détaillée des faits</value>
+          </text>
+          <text id="/data/incidence_report/incident_description:hint">
+            <value>Décrivez ce qui s'est passé avant, pendant et juste après l'incident</value>
           </text>
           <text id="/data/incidence_report/environmental_contributing_factors:label">
             <value>Facteurs contributifs (météo, foule, éclairage, panne de matériel)</value>
           </text>
+          <text id="/data/incidence_report/environmental_contributing_factors:hint">
+            <value>Notez les conditions qui ont contribué à l'incident</value>
+          </text>
           <text id="/data/incidence_report/persons_involved:label">
             <value>Qui a été directement impliqué ou affecté ?</value>
+          </text>
+          <text id="/data/incidence_report/persons_involved:hint">
+            <value>Sélectionnez tout ce qui s'applique</value>
           </text>
           <text id="/data/incidence_report/persons_involved_other:label">
             <value>Précisez les autres personnes impliquées</value>
           </text>
+          <text id="/data/incidence_report/persons_involved_other:hint">
+            <value>Indiquez le nom ou le rôle des autres personnes impliquées</value>
+          </text>
           <text id="/data/incidence_report/witness_names_contacts:label">
             <value>Noms et coordonnées des témoins</value>
+          </text>
+          <text id="/data/incidence_report/witness_names_contacts:hint">
+            <value>Indiquez le personnel, les patients ou les membres de la communauté témoins de l'incident</value>
           </text>
           <text id="/data/incidence_report/any_injuries:label">
             <value>Y a-t-il eu des blessures corporelles ?</value>
           </text>
+          <text id="/data/incidence_report/any_injuries:hint">
+            <value>Indiquez si quelqu'un a été blessé</value>
+          </text>
           <text id="/data/incidence_report/injury_details:label">
             <value>Décrivez les blessures et les premiers secours administrés</value>
+          </text>
+          <text id="/data/incidence_report/injury_details:hint">
+            <value>Précisez qui a été blessé, la gravité et les premiers soins ou soins médicaux donnés</value>
           </text>
           <text id="/data/incidence_report/biohazard_exposure:label">
             <value>Y a-t-il eu piqûre d'aiguille ou exposition au sang/liquides biologiques ?</value>
           </text>
+          <text id="/data/incidence_report/biohazard_exposure:hint">
+            <value>Y compris piqûre d'aiguille, projection sur les muqueuses ou contact avec une peau lésée</value>
+          </text>
           <text id="/data/incidence_report/pep_initiated:label">
             <value>Statut de la prophylaxie post-exposition (PEP)</value>
+          </text>
+          <text id="/data/incidence_report/pep_initiated:hint">
+            <value>La PPE doit être évaluée et commencée dans les 72 heures en cas d'exposition possible au VIH/VHB</value>
           </text>
           <text id="/data/incidence_report/pep_initiation_time:label">
             <value>Date et heure du début de la PEP ou de la consultation médicale</value>
           </text>
+          <text id="/data/incidence_report/pep_initiation_time:hint">
+            <value>Notez l'heure de l'évaluation clinique ou de la remise des médicaments de PPE</value>
+          </text>
           <text id="/data/incidence_report/immediate_actions_taken:label">
             <value>Mesures immédiates prises pour assurer la sécurité</value>
+          </text>
+          <text id="/data/incidence_report/immediate_actions_taken:hint">
+            <value>Évacuation, désescalade, appel à la sécurité, portes verrouillées, médicaments et biens mis en sécurité</value>
           </text>
           <text id="/data/incidence_report/police_reported:label">
             <value>L'incident a-t-il été signalé à la police ou aux autorités locales ?</value>
           </text>
+          <text id="/data/incidence_report/police_reported:hint">
+            <value>Indiquez si la police ou les autorités locales ont été contactées</value>
+          </text>
           <text id="/data/incidence_report/police_report_reference:label">
             <value>Commissariat de police, numéro de dossier ou nom de l'agent</value>
+          </text>
+          <text id="/data/incidence_report/police_report_reference:hint">
+            <value>Entrez le numéro du rapport ou les coordonnées de l'autorité</value>
           </text>
           <text id="/data/incidence_report/supervisor_notified:label">
             <value>Votre superviseur / coordinateur de franchise a-t-il été informé ?</value>
           </text>
+          <text id="/data/incidence_report/supervisor_notified:hint">
+            <value>Le superviseur immédiat doit être prévenu dans les 2 heures suivant l'incident</value>
+          </text>
           <text id="/data/incidence_report/supervisor_contact_method:label">
             <value>Comment le superviseur a-t-il été informé ?</value>
+          </text>
+          <text id="/data/incidence_report/supervisor_contact_method:hint">
+            <value>Sélectionnez le principal moyen de communication utilisé</value>
           </text>
           <text id="/data/incidence_report/support_needed:label">
             <value>Soutien ou suivi demandé à la direction de la franchise</value>
           </text>
+          <text id="/data/incidence_report/support_needed:hint">
+            <value>Sélectionnez toutes les formes d'aide nécessaires</value>
+          </text>
           <text id="/data/incidence_report/support_needed_other:label">
             <value>Précisez l'autre soutien nécessaire</value>
           </text>
+          <text id="/data/incidence_report/support_needed_other:hint">
+            <value>Décrivez le besoin précis en ressources, en sécurité ou en soins</value>
+          </text>
           <text id="/data/incidence_report/report_submission_note:label">
             <value>Merci d'avoir rempli ce rapport d'incident. Votre superviseur l'examinera immédiatement. Si vous êtes en danger immédiat, contactez dès maintenant votre coordinateur d'urgence ou la sécurité locale.</value>
-          </text>
-          <text id="/data/inputs:label">
-            <value>-</value>
           </text>
           <text id="/data/inputs/source:label">
             <value>-</value>
@@ -505,22 +670,7 @@
           <text id="/data/inputs/source_id:label">
             <value>-</value>
           </text>
-          <text id="/data/inputs/user:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/user/contact_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/user/parent:label">
-            <value>-</value>
-          </text>
           <text id="/data/inputs/user/parent/_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact/_id:label">
             <value>-</value>
           </text>
           <text id="/data/inputs/contact/name:label">
@@ -538,97 +688,13 @@
           <text id="/data/inputs/contact/sex:label">
             <value>-</value>
           </text>
-          <text id="/data/inputs/contact/parent:label">
-            <value>-</value>
-          </text>
           <text id="/data/inputs/contact/parent/_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact/parent/parent:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact/parent/parent/contact:label">
             <value>-</value>
           </text>
           <text id="/data/inputs/contact/parent/parent/contact/nurse_name:label">
             <value>-</value>
           </text>
           <text id="/data/inputs/contact/parent/parent/contact/phone:label">
-            <value>-</value>
-          </text>
-          <text id="/data/source:label">
-            <value>-</value>
-          </text>
-          <text id="/data/source_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_uuid:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_name:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_short_name:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_sex:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_date_of_birth:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_age_in_years:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_age_in_months:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_age_in_days:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_age_in_weeks:label">
-            <value>-</value>
-          </text>
-          <text id="/data/incidence_report:label">
-            <value>-</value>
-          </text>
-          <text id="/data/incidence_report/incident_location_type_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/incidence_report/incident_category_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/incidence_report/clinical_incident_type_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/incidence_report/incident_severity_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/incidence_report/persons_involved_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/incidence_report/any_injuries_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/incidence_report/biohazard_exposure_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/incidence_report/pep_initiated_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/incidence_report/police_reported_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/incidence_report/supervisor_notified_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/incidence_report/supervisor_contact_method_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/incidence_report/support_needed_label:label">
             <value>-</value>
           </text>
         </translation>
@@ -777,86 +843,173 @@
           <text id="support_needed-6">
             <value>Lòt sipò</value>
           </text>
+          <text id="/data/inputs/user:label">
+            <value>Itilizatè</value>
+          </text>
+          <text id="/data/inputs/user/contact_id:label">
+            <value>ID kontak</value>
+          </text>
+          <text id="/data/inputs/contact/_id:label">
+            <value>Ki non pasyan an?</value>
+          </text>
+          <text id="/data/incidence_report:label">
+            <value>Rapò ensidan</value>
+          </text>
+          <text id="/data/incidence_report/incident_date_time:jr:constraintMsg">
+            <value>Dat ensidan an pa ka nan lavni.</value>
+          </text>
           <text id="/data/incidence_report/incident_date_time:label">
             <value>Dat ak lè ensidan an te pase</value>
+          </text>
+          <text id="/data/incidence_report/incident_date_time:hint">
+            <value>Kilè ensidan an te rive?</value>
           </text>
           <text id="/data/incidence_report/incident_location_type:label">
             <value>Ki kote ensidan an te pase?</value>
           </text>
+          <text id="/data/incidence_report/incident_location_type:hint">
+            <value>Chwazi prensipal kote ensidan an te rive a</value>
+          </text>
           <text id="/data/incidence_report/incident_location_other:label">
             <value>Presize lòt kote a</value>
+          </text>
+          <text id="/data/incidence_report/incident_location_other:hint">
+            <value>Bay detay sou kote ensidan an te rive a</value>
           </text>
           <text id="/data/incidence_report/incident_address_details:label">
             <value>Adrès oswa deskripsyon kote a</value>
           </text>
+          <text id="/data/incidence_report/incident_address_details:hint">
+            <value>Mete non lari a, zòn nan, yon pwen repè, oswa chanm/seksyon etablisman an</value>
+          </text>
           <text id="/data/incidence_report/incident_category:label">
             <value>Klasifikasyon prensipal ensidan an</value>
+          </text>
+          <text id="/data/incidence_report/incident_category:hint">
+            <value>Chwazi prensipal kalite ensidan an</value>
           </text>
           <text id="/data/incidence_report/incident_category_other:label">
             <value>Presize lòt kalite ensidan an</value>
           </text>
+          <text id="/data/incidence_report/incident_category_other:hint">
+            <value>Dekri kalite ensidan sa a an kèk mo</value>
+          </text>
           <text id="/data/incidence_report/clinical_incident_type:label">
             <value>Detay ensidan klinik oswa sekirite</value>
+          </text>
+          <text id="/data/incidence_report/clinical_incident_type:hint">
+            <value>Chwazi pwoblèm klinik presi ki te rive a</value>
           </text>
           <text id="/data/incidence_report/incident_severity:label">
             <value>Nivo gravite ensidan an</value>
           </text>
+          <text id="/data/incidence_report/incident_severity:hint">
+            <value>Evalye gravite jeneral la ak efè imedya sou travay la</value>
+          </text>
           <text id="/data/incidence_report/incident_description:label">
             <value>Deskripsyon detaye sa ki te pase a</value>
+          </text>
+          <text id="/data/incidence_report/incident_description:hint">
+            <value>Dekri sa ki te pase anvan, pandan ak touswit apre ensidan an</value>
           </text>
           <text id="/data/incidence_report/environmental_contributing_factors:label">
             <value>Faktè ki kontribye (kondisyon meteyo, foul moun, limyè, pann materyèl)</value>
           </text>
+          <text id="/data/incidence_report/environmental_contributing_factors:hint">
+            <value>Note kondisyon ki te kontribye nan ensidan an</value>
+          </text>
           <text id="/data/incidence_report/persons_involved:label">
             <value>Ki moun ki te enplike dirèkteman oswa ki te afekte?</value>
+          </text>
+          <text id="/data/incidence_report/persons_involved:hint">
+            <value>Chwazi tout sa ki aplike</value>
           </text>
           <text id="/data/incidence_report/persons_involved_other:label">
             <value>Presize lòt moun ki te enplike yo</value>
           </text>
+          <text id="/data/incidence_report/persons_involved_other:hint">
+            <value>Bay non oswa wòl lòt moun ki enplike yo</value>
+          </text>
           <text id="/data/incidence_report/witness_names_contacts:label">
             <value>Non ak kontak temwen yo</value>
+          </text>
+          <text id="/data/incidence_report/witness_names_contacts:hint">
+            <value>Mete non manm pèsonèl, pasyan, oswa moun nan kominote a ki te temwen ensidan an</value>
           </text>
           <text id="/data/incidence_report/any_injuries:label">
             <value>Èske te gen moun ki blese fizikman?</value>
           </text>
+          <text id="/data/incidence_report/any_injuries:hint">
+            <value>Di si yon moun te blese</value>
+          </text>
           <text id="/data/incidence_report/injury_details:label">
             <value>Dekri blesi yo ak premye swen ki te bay imedyatman</value>
+          </text>
+          <text id="/data/incidence_report/injury_details:hint">
+            <value>Di kiyès ki te blese, ki jan blesi a grav, ak premye swen oswa swen medikal yo te bay</value>
           </text>
           <text id="/data/incidence_report/biohazard_exposure:label">
             <value>Èske te gen blesi ak zegwi oswa kontak ak san/likid kòporèl?</value>
           </text>
+          <text id="/data/incidence_report/biohazard_exposure:hint">
+            <value>Sa gen ladan piki zegwi, likid ki vole sou manbràn mikez, oswa kontak ak po ki blese</value>
+          </text>
           <text id="/data/incidence_report/pep_initiated:label">
             <value>Estati pwofilaksi apre ekspoze (PEP)</value>
+          </text>
+          <text id="/data/incidence_report/pep_initiated:hint">
+            <value>Yo dwe evalye epi kòmanse PEP nan 72 èdtan si te gen ekspozisyon posib ak VIH/VHB</value>
           </text>
           <text id="/data/incidence_report/pep_initiation_time:label">
             <value>Dat ak lè PEP la te kòmanse oswa pasyan an te ale nan sant sante a</value>
           </text>
+          <text id="/data/incidence_report/pep_initiation_time:hint">
+            <value>Note lè yo te fè evalyasyon klinik la oswa lè yo te bay medikaman PEP yo</value>
+          </text>
           <text id="/data/incidence_report/immediate_actions_taken:label">
             <value>Aksyon imedya ki te pran pou asire sekirite</value>
+          </text>
+          <text id="/data/incidence_report/immediate_actions_taken:hint">
+            <value>Evakyasyon, kalme sitiyasyon an, rele sekirite, fèmen pòt yo, mete medikaman ak byen an sekirite</value>
           </text>
           <text id="/data/incidence_report/police_reported:label">
             <value>Èske ensidan an te rapòte bay lapolis oswa otorite lokal yo?</value>
           </text>
+          <text id="/data/incidence_report/police_reported:hint">
+            <value>Di si yo te kontakte lapolis oswa otorite kominote a</value>
+          </text>
           <text id="/data/incidence_report/police_report_reference:label">
             <value>Komisarya lapolis, nimewo dosye oswa non ofisye a</value>
+          </text>
+          <text id="/data/incidence_report/police_report_reference:hint">
+            <value>Antre nimewo rapò a oswa enfòmasyon sou otorite a</value>
           </text>
           <text id="/data/incidence_report/supervisor_notified:label">
             <value>Èske sipèvizè / kowòdonatè franchiz ou a te enfòme deja?</value>
           </text>
+          <text id="/data/incidence_report/supervisor_notified:hint">
+            <value>Yo dwe avèti sipèvizè imedya a nan 2 èdtan apre ensidan an</value>
+          </text>
           <text id="/data/incidence_report/supervisor_contact_method:label">
             <value>Kouman sipèvizè a te enfòme?</value>
+          </text>
+          <text id="/data/incidence_report/supervisor_contact_method:hint">
+            <value>Chwazi prensipal mwayen kominikasyon yo te itilize a</value>
           </text>
           <text id="/data/incidence_report/support_needed:label">
             <value>Sipò oswa swivi ou mande lidèchip franchiz la</value>
           </text>
+          <text id="/data/incidence_report/support_needed:hint">
+            <value>Chwazi tout kalite èd ki nesesè</value>
+          </text>
           <text id="/data/incidence_report/support_needed_other:label">
             <value>Presize lòt sipò ki nesesè a</value>
           </text>
+          <text id="/data/incidence_report/support_needed_other:hint">
+            <value>Dekri bezwen presi a: resous, sekirite, oswa swen klinik</value>
+          </text>
           <text id="/data/incidence_report/report_submission_note:label">
             <value>Mèsi paske ou ranpli rapò ensidan sa a. Sipèvizè ou ap revize li touswit. Si ou an danje kounye a, kontakte kowòdonatè ijans ou oswa sekirite lokal touswit.</value>
-          </text>
-          <text id="/data/inputs:label">
-            <value>-</value>
           </text>
           <text id="/data/inputs/source:label">
             <value>-</value>
@@ -864,22 +1017,7 @@
           <text id="/data/inputs/source_id:label">
             <value>-</value>
           </text>
-          <text id="/data/inputs/user:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/user/contact_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/user/parent:label">
-            <value>-</value>
-          </text>
           <text id="/data/inputs/user/parent/_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact/_id:label">
             <value>-</value>
           </text>
           <text id="/data/inputs/contact/name:label">
@@ -897,97 +1035,13 @@
           <text id="/data/inputs/contact/sex:label">
             <value>-</value>
           </text>
-          <text id="/data/inputs/contact/parent:label">
-            <value>-</value>
-          </text>
           <text id="/data/inputs/contact/parent/_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact/parent/parent:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact/parent/parent/contact:label">
             <value>-</value>
           </text>
           <text id="/data/inputs/contact/parent/parent/contact/nurse_name:label">
             <value>-</value>
           </text>
           <text id="/data/inputs/contact/parent/parent/contact/phone:label">
-            <value>-</value>
-          </text>
-          <text id="/data/source:label">
-            <value>-</value>
-          </text>
-          <text id="/data/source_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_uuid:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_name:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_short_name:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_sex:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_date_of_birth:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_age_in_years:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_age_in_months:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_age_in_days:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_age_in_weeks:label">
-            <value>-</value>
-          </text>
-          <text id="/data/incidence_report:label">
-            <value>-</value>
-          </text>
-          <text id="/data/incidence_report/incident_location_type_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/incidence_report/incident_category_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/incidence_report/clinical_incident_type_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/incidence_report/incident_severity_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/incidence_report/persons_involved_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/incidence_report/any_injuries_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/incidence_report/biohazard_exposure_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/incidence_report/pep_initiated_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/incidence_report/police_reported_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/incidence_report/supervisor_notified_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/incidence_report/supervisor_contact_method_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/incidence_report/support_needed_label:label">
             <value>-</value>
           </text>
         </translation>
@@ -1321,7 +1375,7 @@
       <bind nodeset="/data/inputs/source_id" type="string"/>
       <bind nodeset="/data/inputs/user/contact_id" type="string"/>
       <bind nodeset="/data/inputs/user/parent/_id" type="string"/>
-      <bind nodeset="/data/inputs/contact/_id" type="db:person"/>
+      <bind nodeset="/data/inputs/contact/_id" type="string"/>
       <bind nodeset="/data/inputs/contact/name" type="string"/>
       <bind nodeset="/data/inputs/contact/short_name" type="string"/>
       <bind nodeset="/data/inputs/contact/patient_id" type="string"/>
@@ -1342,7 +1396,7 @@
       <bind nodeset="/data/patient_age_in_months" type="string" calculate="difference-in-months(  /data/patient_date_of_birth , today() )"/>
       <bind nodeset="/data/patient_age_in_days" type="string" calculate="floor( decimal-date-time(today()) - decimal-date-time( /data/patient_date_of_birth ) )"/>
       <bind nodeset="/data/patient_age_in_weeks" type="string" calculate="floor((decimal-date-time(today()) - decimal-date-time( /data/patient_date_of_birth )) div 7)"/>
-      <bind nodeset="/data/incidence_report/incident_date_time" type="dateTime" required="true()" constraint=". &lt;= today()" jr:constraintMsg="The incident date cannot be in the future."/>
+      <bind nodeset="/data/incidence_report/incident_date_time" type="dateTime" required="true()" constraint=". &lt;= today()" jr:constraintMsg="jr:itext('/data/incidence_report/incident_date_time:jr:constraintMsg')"/>
       <bind nodeset="/data/incidence_report/incident_location_type" type="string" required="true()"/>
       <bind nodeset="/data/incidence_report/incident_location_type_label" type="string" calculate="jr:choice-name( /data/incidence_report/incident_location_type , ' /data/incidence_report/incident_location_type ')"/>
       <bind nodeset="/data/incidence_report/incident_location_other" type="string" required="true()" relevant=" /data/incidence_report/incident_location_type  = 'other'"/>
@@ -1390,15 +1444,15 @@
         <input ref="/data/inputs/user/contact_id" appearance="select-contact type-person">
           <label ref="jr:itext('/data/inputs/user/contact_id:label')"/>
         </input>
-        <group ref="/data/inputs/user/parent"/>
+        <group appearance="field-list" ref="/data/inputs/user/parent"/>
       </group>
-      <group ref="/data/inputs/contact">
-        <input ref="/data/inputs/contact/_id" appearance="db-object">
+      <group appearance="field-list" ref="/data/inputs/contact">
+        <input ref="/data/inputs/contact/_id" appearance="select-contact type-person">
           <label ref="jr:itext('/data/inputs/contact/_id:label')"/>
         </input>
-        <group ref="/data/inputs/contact/parent">
-          <group ref="/data/inputs/contact/parent/parent">
-            <group ref="/data/inputs/contact/parent/parent/contact"/>
+        <group appearance="field-list" ref="/data/inputs/contact/parent">
+          <group appearance="field-list" ref="/data/inputs/contact/parent/parent">
+            <group appearance="field-list" ref="/data/inputs/contact/parent/parent/contact"/>
           </group>
         </group>
       </group>
@@ -1407,11 +1461,11 @@
       <label ref="jr:itext('/data/incidence_report:label')"/>
       <input ref="/data/incidence_report/incident_date_time">
         <label ref="jr:itext('/data/incidence_report/incident_date_time:label')"/>
-        <hint>When did the incident occur?</hint>
+        <hint ref="jr:itext('/data/incidence_report/incident_date_time:hint')"/>
       </input>
       <select1 ref="/data/incidence_report/incident_location_type">
         <label ref="jr:itext('/data/incidence_report/incident_location_type:label')"/>
-        <hint>Select the primary setting where the incident took place</hint>
+        <hint ref="jr:itext('/data/incidence_report/incident_location_type:hint')"/>
         <itemset nodeset="instance('incident_location')/root/item">
           <value ref="name"/>
           <label ref="jr:itext(itextId)"/>
@@ -1419,15 +1473,15 @@
       </select1>
       <input ref="/data/incidence_report/incident_location_other">
         <label ref="jr:itext('/data/incidence_report/incident_location_other:label')"/>
-        <hint>Provide details about where the incident occurred</hint>
+        <hint ref="jr:itext('/data/incidence_report/incident_location_other:hint')"/>
       </input>
       <input ref="/data/incidence_report/incident_address_details">
         <label ref="jr:itext('/data/incidence_report/incident_address_details:label')"/>
-        <hint>Include street name, community zone, landmark, or room/facility section</hint>
+        <hint ref="jr:itext('/data/incidence_report/incident_address_details:hint')"/>
       </input>
       <select1 ref="/data/incidence_report/incident_category">
         <label ref="jr:itext('/data/incidence_report/incident_category:label')"/>
-        <hint>Select the primary nature of the incident</hint>
+        <hint ref="jr:itext('/data/incidence_report/incident_category:hint')"/>
         <itemset nodeset="instance('incident_category')/root/item">
           <value ref="name"/>
           <label ref="jr:itext(itextId)"/>
@@ -1435,11 +1489,11 @@
       </select1>
       <input ref="/data/incidence_report/incident_category_other">
         <label ref="jr:itext('/data/incidence_report/incident_category_other:label')"/>
-        <hint>Briefly describe the nature of this incident</hint>
+        <hint ref="jr:itext('/data/incidence_report/incident_category_other:hint')"/>
       </input>
       <select1 ref="/data/incidence_report/clinical_incident_type">
         <label ref="jr:itext('/data/incidence_report/clinical_incident_type:label')"/>
-        <hint>Select the specific clinical issue encountered</hint>
+        <hint ref="jr:itext('/data/incidence_report/clinical_incident_type:hint')"/>
         <itemset nodeset="instance('incident_subcategory_clinical')/root/item">
           <value ref="name"/>
           <label ref="jr:itext(itextId)"/>
@@ -1447,7 +1501,7 @@
       </select1>
       <select1 ref="/data/incidence_report/incident_severity">
         <label ref="jr:itext('/data/incidence_report/incident_severity:label')"/>
-        <hint>Assess the overall severity and immediate operational impact</hint>
+        <hint ref="jr:itext('/data/incidence_report/incident_severity:hint')"/>
         <itemset nodeset="instance('severity_level')/root/item">
           <value ref="name"/>
           <label ref="jr:itext(itextId)"/>
@@ -1455,15 +1509,15 @@
       </select1>
       <input ref="/data/incidence_report/incident_description" appearance="multiline">
         <label ref="jr:itext('/data/incidence_report/incident_description:label')"/>
-        <hint>Describe the events leading up to, during, and immediately following the incident</hint>
+        <hint ref="jr:itext('/data/incidence_report/incident_description:hint')"/>
       </input>
       <input ref="/data/incidence_report/environmental_contributing_factors" appearance="multiline">
         <label ref="jr:itext('/data/incidence_report/environmental_contributing_factors:label')"/>
-        <hint>Note any situational or physical conditions that contributed to the incident</hint>
+        <hint ref="jr:itext('/data/incidence_report/environmental_contributing_factors:hint')"/>
       </input>
       <select ref="/data/incidence_report/persons_involved">
         <label ref="jr:itext('/data/incidence_report/persons_involved:label')"/>
-        <hint>Select all that apply</hint>
+        <hint ref="jr:itext('/data/incidence_report/persons_involved:hint')"/>
         <itemset nodeset="instance('persons_involved')/root/item">
           <value ref="name"/>
           <label ref="jr:itext(itextId)"/>
@@ -1471,15 +1525,15 @@
       </select>
       <input ref="/data/incidence_report/persons_involved_other">
         <label ref="jr:itext('/data/incidence_report/persons_involved_other:label')"/>
-        <hint>Provide names or roles of other persons involved</hint>
+        <hint ref="jr:itext('/data/incidence_report/persons_involved_other:hint')"/>
       </input>
       <input ref="/data/incidence_report/witness_names_contacts" appearance="multiline">
         <label ref="jr:itext('/data/incidence_report/witness_names_contacts:label')"/>
-        <hint>List any staff, patients, or community members who witnessed the incident</hint>
+        <hint ref="jr:itext('/data/incidence_report/witness_names_contacts:hint')"/>
       </input>
       <select1 ref="/data/incidence_report/any_injuries">
         <label ref="jr:itext('/data/incidence_report/any_injuries:label')"/>
-        <hint>Record whether anyone suffered physical harm or injury</hint>
+        <hint ref="jr:itext('/data/incidence_report/any_injuries:hint')"/>
         <itemset nodeset="instance('yes_no')/root/item">
           <value ref="name"/>
           <label ref="jr:itext(itextId)"/>
@@ -1487,11 +1541,11 @@
       </select1>
       <input ref="/data/incidence_report/injury_details" appearance="multiline">
         <label ref="jr:itext('/data/incidence_report/injury_details:label')"/>
-        <hint>Detail who was injured, severity of injury, and first aid or medical care provided</hint>
+        <hint ref="jr:itext('/data/incidence_report/injury_details:hint')"/>
       </input>
       <select1 ref="/data/incidence_report/biohazard_exposure">
         <label ref="jr:itext('/data/incidence_report/biohazard_exposure:label')"/>
-        <hint>Includes needlestick, splash to mucous membranes, or non-intact skin contact</hint>
+        <hint ref="jr:itext('/data/incidence_report/biohazard_exposure:hint')"/>
         <itemset nodeset="instance('yes_no')/root/item">
           <value ref="name"/>
           <label ref="jr:itext(itextId)"/>
@@ -1499,7 +1553,7 @@
       </select1>
       <select1 ref="/data/incidence_report/pep_initiated">
         <label ref="jr:itext('/data/incidence_report/pep_initiated:label')"/>
-        <hint>PEP must be evaluated and initiated within 72 hours for potential HIV/HBV exposure</hint>
+        <hint ref="jr:itext('/data/incidence_report/pep_initiated:hint')"/>
         <itemset nodeset="instance('pep_status')/root/item">
           <value ref="name"/>
           <label ref="jr:itext(itextId)"/>
@@ -1507,15 +1561,15 @@
       </select1>
       <input ref="/data/incidence_report/pep_initiation_time">
         <label ref="jr:itext('/data/incidence_report/pep_initiation_time:label')"/>
-        <hint>Record time of clinical evaluation or PEP medication dispensing</hint>
+        <hint ref="jr:itext('/data/incidence_report/pep_initiation_time:hint')"/>
       </input>
       <input ref="/data/incidence_report/immediate_actions_taken" appearance="multiline">
         <label ref="jr:itext('/data/incidence_report/immediate_actions_taken:label')"/>
-        <hint>Evacuation, de-escalation, calling security, locking doors, securing medication/assets</hint>
+        <hint ref="jr:itext('/data/incidence_report/immediate_actions_taken:hint')"/>
       </input>
       <select1 ref="/data/incidence_report/police_reported">
         <label ref="jr:itext('/data/incidence_report/police_reported:label')"/>
-        <hint>Record whether law enforcement or community authorities were engaged</hint>
+        <hint ref="jr:itext('/data/incidence_report/police_reported:hint')"/>
         <itemset nodeset="instance('yes_no')/root/item">
           <value ref="name"/>
           <label ref="jr:itext(itextId)"/>
@@ -1523,11 +1577,11 @@
       </select1>
       <input ref="/data/incidence_report/police_report_reference">
         <label ref="jr:itext('/data/incidence_report/police_report_reference:label')"/>
-        <hint>Enter report reference number or authority details</hint>
+        <hint ref="jr:itext('/data/incidence_report/police_report_reference:hint')"/>
       </input>
       <select1 ref="/data/incidence_report/supervisor_notified">
         <label ref="jr:itext('/data/incidence_report/supervisor_notified:label')"/>
-        <hint>Immediate supervisor notification is required within 2 hours of incident</hint>
+        <hint ref="jr:itext('/data/incidence_report/supervisor_notified:hint')"/>
         <itemset nodeset="instance('yes_no')/root/item">
           <value ref="name"/>
           <label ref="jr:itext(itextId)"/>
@@ -1535,7 +1589,7 @@
       </select1>
       <select1 ref="/data/incidence_report/supervisor_contact_method">
         <label ref="jr:itext('/data/incidence_report/supervisor_contact_method:label')"/>
-        <hint>Select primary communication channel used</hint>
+        <hint ref="jr:itext('/data/incidence_report/supervisor_contact_method:hint')"/>
         <itemset nodeset="instance('supervisor_contact_method')/root/item">
           <value ref="name"/>
           <label ref="jr:itext(itextId)"/>
@@ -1543,7 +1597,7 @@
       </select1>
       <select ref="/data/incidence_report/support_needed">
         <label ref="jr:itext('/data/incidence_report/support_needed:label')"/>
-        <hint>Select all forms of assistance needed</hint>
+        <hint ref="jr:itext('/data/incidence_report/support_needed:hint')"/>
         <itemset nodeset="instance('support_needed')/root/item">
           <value ref="name"/>
           <label ref="jr:itext(itextId)"/>
@@ -1551,7 +1605,7 @@
       </select>
       <input ref="/data/incidence_report/support_needed_other">
         <label ref="jr:itext('/data/incidence_report/support_needed_other:label')"/>
-        <hint>Describe specific resource, security, or clinical need</hint>
+        <hint ref="jr:itext('/data/incidence_report/support_needed_other:hint')"/>
       </input>
       <input ref="/data/incidence_report/report_submission_note">
         <label ref="jr:itext('/data/incidence_report/report_submission_note:label')"/>

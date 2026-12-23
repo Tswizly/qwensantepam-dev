@@ -13,10 +13,10 @@
       "content": "Fòm konjesyon serebral (AVC)"
     }
   ],
-  "icon": "no_image_selected",
+  "icon": "icon-child-cognition",
   "context": {
     "person": false,
     "place": false,
     "expression": "ageInYears(contact) >= 18"
   }
-}
+}

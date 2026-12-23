@@ -152,24 +152,6 @@
           <text id="/data/results_pass_group/res_pass_counseling:label">
             <value>Patient meets visual acuity thresholds (Distance &gt;= 6/12 in each eye) and no red flags or external abnormalities were observed. Counsel on regular follow-up checks, eye hygiene, and advising immediate consultation if vision changes occur.</value>
           </text>
-          <text id="/data/data/_va_distance_right:jr:constraintMsg">
-            <value>,</value>
-          </text>
-          <text id="/data/data/_va_distance_left:jr:constraintMsg">
-            <value>,</value>
-          </text>
-          <text id="/data/data/_ext_crust_pus:jr:constraintMsg">
-            <value>,</value>
-          </text>
-          <text id="/data/data/_referral_reason_history:jr:constraintMsg">
-            <value>,</value>
-          </text>
-          <text id="/data/data/_referral_reason_va:jr:constraintMsg">
-            <value>,</value>
-          </text>
-          <text id="/data/data/_referral_reason_external:jr:constraintMsg">
-            <value>,</value>
-          </text>
         </translation>
         <translation lang="fr">
           <text id="yes_no-0">
@@ -319,24 +301,6 @@
           <text id="/data/results_pass_group/res_pass_counseling:label">
             <value>Le patient répond aux seuils d'acuité visuelle (Distance &gt;= 6/12 pour chaque œil) et aucun signe d'alerte ni anomalie externe n'a été observé. Conseiller des contrôles de suivi réguliers, l'hygiène oculaire et recommander une consultation immédiate en cas de changement de vision.</value>
           </text>
-          <text id="/data/data/_va_distance_right:jr:constraintMsg">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_va_distance_left:jr:constraintMsg">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_ext_crust_pus:jr:constraintMsg">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_referral_reason_history:jr:constraintMsg">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_referral_reason_va:jr:constraintMsg">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_referral_reason_external:jr:constraintMsg">
-            <value>-</value>
-          </text>
         </translation>
         <translation lang="ht">
           <text id="yes_no-0">
@@ -485,24 +449,6 @@
           </text>
           <text id="/data/results_pass_group/res_pass_counseling:label">
             <value>Pasyan an satisfè papòt akwite vizyèl yo (Distans &gt;= 6/12 nan chak je) epi pa gen okenn siy danje oswa anòmalite ekstèn ki te obsève. Ba li konsèy sou kontwòl regilye, ijyèn je, epi konseye li pou li konsilte touswit si vizyon li chanje.</value>
-          </text>
-          <text id="/data/data/_va_distance_right:jr:constraintMsg">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_va_distance_left:jr:constraintMsg">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_ext_crust_pus:jr:constraintMsg">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_referral_reason_history:jr:constraintMsg">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_referral_reason_va:jr:constraintMsg">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_referral_reason_external:jr:constraintMsg">
-            <value>-</value>
           </text>
         </translation>
       </itext>
@@ -674,7 +620,7 @@
       <bind nodeset="/data/inputs/source_id" type="string"/>
       <bind nodeset="/data/inputs/user/contact_id" type="string"/>
       <bind nodeset="/data/inputs/user/parent/_id" type="string"/>
-      <bind nodeset="/data/inputs/contact/_id" type="db:person"/>
+      <bind nodeset="/data/inputs/contact/_id" type="string"/>
       <bind nodeset="/data/inputs/contact/name" type="string"/>
       <bind nodeset="/data/inputs/contact/short_name" type="string"/>
       <bind nodeset="/data/inputs/contact/patient_id" type="string"/>
@@ -741,12 +687,12 @@
       <bind nodeset="/data/data/_wears_spectacles" type="string" calculate=" /data/case_history_group/wears_spectacles "/>
       <bind nodeset="/data/data/_eye_pain" type="string" calculate=" /data/case_history_group/eye_pain "/>
       <bind nodeset="/data/data/_history_diabetes" type="string" calculate=" /data/case_history_group/history_diabetes "/>
-      <bind nodeset="/data/data/_va_distance_right" type="string" jr:constraintMsg="jr:itext('/data/data/_va_distance_right:jr:constraintMsg')" calculate=" /data/distance_va_group/va_distance_right "/>
-      <bind nodeset="/data/data/_va_distance_left" type="string" jr:constraintMsg="jr:itext('/data/data/_va_distance_left:jr:constraintMsg')" calculate=" /data/distance_va_group/va_distance_left "/>
-      <bind nodeset="/data/data/_ext_crust_pus" type="string" jr:constraintMsg="jr:itext('/data/data/_ext_crust_pus:jr:constraintMsg')" calculate=" /data/external_eye_group/ext_crust_pus "/>
-      <bind nodeset="/data/data/_referral_reason_history" type="string" jr:constraintMsg="jr:itext('/data/data/_referral_reason_history:jr:constraintMsg')" calculate=" /data/calc_refer_history "/>
-      <bind nodeset="/data/data/_referral_reason_va" type="string" jr:constraintMsg="jr:itext('/data/data/_referral_reason_va:jr:constraintMsg')" calculate=" /data/calc_refer_va "/>
-      <bind nodeset="/data/data/_referral_reason_external" type="string" jr:constraintMsg="jr:itext('/data/data/_referral_reason_external:jr:constraintMsg')" calculate=" /data/calc_refer_external "/>
+      <bind nodeset="/data/data/_va_distance_right" type="string" calculate=" /data/distance_va_group/va_distance_right "/>
+      <bind nodeset="/data/data/_va_distance_left" type="string" calculate=" /data/distance_va_group/va_distance_left "/>
+      <bind nodeset="/data/data/_ext_crust_pus" type="string" calculate=" /data/external_eye_group/ext_crust_pus "/>
+      <bind nodeset="/data/data/_referral_reason_history" type="string" calculate=" /data/calc_refer_history "/>
+      <bind nodeset="/data/data/_referral_reason_va" type="string" calculate=" /data/calc_refer_va "/>
+      <bind nodeset="/data/data/_referral_reason_external" type="string" calculate=" /data/calc_refer_external "/>
       <bind nodeset="/data/data/_va_distance_right_label" type="string" calculate="if( /data/distance_va_group/va_distance_right_label  != '',  /data/distance_va_group/va_distance_right_label , '')"/>
       <bind nodeset="/data/data/_va_distance_left_label" type="string" calculate="if( /data/distance_va_group/va_distance_left_label  != '',  /data/distance_va_group/va_distance_left_label , '')"/>
       <bind nodeset="/data/meta/instanceID" type="string" readonly="true()" jr:preload="uid"/>
@@ -759,15 +705,15 @@
         <input ref="/data/inputs/user/contact_id" appearance="select-contact type-person">
           <label ref="jr:itext('/data/inputs/user/contact_id:label')"/>
         </input>
-        <group ref="/data/inputs/user/parent"/>
+        <group appearance="field-list" ref="/data/inputs/user/parent"/>
       </group>
-      <group ref="/data/inputs/contact">
-        <input ref="/data/inputs/contact/_id" appearance="db-object">
+      <group appearance="field-list" ref="/data/inputs/contact">
+        <input ref="/data/inputs/contact/_id" appearance="select-contact type-person">
           <label ref="jr:itext('/data/inputs/contact/_id:label')"/>
         </input>
-        <group ref="/data/inputs/contact/parent">
-          <group ref="/data/inputs/contact/parent/parent">
-            <group ref="/data/inputs/contact/parent/parent/contact"/>
+        <group appearance="field-list" ref="/data/inputs/contact/parent">
+          <group appearance="field-list" ref="/data/inputs/contact/parent/parent">
+            <group appearance="field-list" ref="/data/inputs/contact/parent/parent/contact"/>
           </group>
         </group>
       </group>
@@ -901,6 +847,6 @@
         <label ref="jr:itext('/data/results_pass_group/res_pass_counseling:label')"/>
       </input>
     </group>
-    <group appearance="hidden" ref="/data/data"/>
+    <group appearance="field-list" ref="/data/data"/>
   </h:body>
 </h:html>

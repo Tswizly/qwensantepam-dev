@@ -958,7 +958,7 @@ Pwosedi:
       <bind nodeset="/data/inputs/user/contact_id" type="string"/>
       <bind nodeset="/data/inputs/user/parent/_id" type="string"/>
       <bind nodeset="/data/inputs/user/facility_id" type="string"/>
-      <bind nodeset="/data/inputs/contact/_id" type="db:person"/>
+      <bind nodeset="/data/inputs/contact/_id" type="string"/>
       <bind nodeset="/data/inputs/contact/name" type="string"/>
       <bind nodeset="/data/inputs/contact/short_name" type="string"/>
       <bind nodeset="/data/inputs/contact/patient_id" type="string"/>
@@ -990,7 +990,7 @@ Pwosedi:
       <bind nodeset="/data/register_pregnancy_group/reg_followup_prenatal_clinic_label" type="string" calculate="jr:choice-name( /data/register_pregnancy_group/reg_followup_prenatal_clinic , ' /data/register_pregnancy_group/reg_followup_prenatal_clinic ')"/>
       <bind nodeset="/data/perform_followup_group" relevant=" /data/form_purpose_group/form_purpose  = 'perform_followup'"/>
       <bind nodeset="/data/perform_followup_group/confirm_pregnancy_duration_menstruation" type="date" constraint=". &lt;= today()" jr:constraintMsg="jr:itext('/data/perform_followup_group/confirm_pregnancy_duration_menstruation:jr:constraintMsg')"/>
-      <bind nodeset="/data/perform_followup_group/confirm_pregnancy_duration_approximation" type="int" calculate="floor((decimal-date-time(today()) - decimal-date-time( /data/perform_followup_group/confirm_pregnancy_duration_menstruation )) div 7)"/>
+      <bind nodeset="/data/perform_followup_group/confirm_pregnancy_duration_approximation" type="int" relevant=" /data/perform_followup_group/confirm_pregnancy_duration_menstruation  = ''"/>
       <bind nodeset="/data/perform_followup_group/followup_prenatal_clinic" type="string" required="true()"/>
       <bind nodeset="/data/perform_followup_group/followup_prenatal_clinic_label" type="string" calculate="jr:choice-name( /data/perform_followup_group/followup_prenatal_clinic , ' /data/perform_followup_group/followup_prenatal_clinic ')"/>
       <bind nodeset="/data/health_and_symptoms/bp_note" readonly="true()" type="string"/>
@@ -999,7 +999,7 @@ Pwosedi:
       <bind nodeset="/data/health_and_symptoms/measure_temperature" type="decimal" constraint=". &gt;= 30 and . &lt;= 45" jr:constraintMsg="jr:itext('/data/health_and_symptoms/measure_temperature:jr:constraintMsg')"/>
       <bind nodeset="/data/health_and_symptoms/concerning_pregnancy_symptoms" type="string"/>
       <bind nodeset="/data/health_and_symptoms/concerning_pregnancy_symptoms_label" type="string" calculate="concat(if(selected-at( /data/health_and_symptoms/concerning_pregnancy_symptoms , 0) != '', jr:choice-name(selected-at( /data/health_and_symptoms/concerning_pregnancy_symptoms , 0), ' /data/health_and_symptoms/concerning_pregnancy_symptoms '), ''), if(selected-at( /data/health_and_symptoms/concerning_pregnancy_symptoms , 1) != '', concat(', ', jr:choice-name(selected-at( /data/health_and_symptoms/concerning_pregnancy_symptoms , 1), ' /data/health_and_symptoms/concerning_pregnancy_symptoms ')), ''), if(selected-at( /data/health_and_symptoms/concerning_pregnancy_symptoms , 2) != '', concat(', ', jr:choice-name(selected-at( /data/health_and_symptoms/concerning_pregnancy_symptoms , 2), ' /data/health_and_symptoms/concerning_pregnancy_symptoms ')), ''), if(selected-at( /data/health_and_symptoms/concerning_pregnancy_symptoms , 3) != '', concat(', ', jr:choice-name(selected-at( /data/health_and_symptoms/concerning_pregnancy_symptoms , 3), ' /data/health_and_symptoms/concerning_pregnancy_symptoms ')), ''), if(selected-at( /data/health_and_symptoms/concerning_pregnancy_symptoms , 4) != '', concat(', ', jr:choice-name(selected-at( /data/health_and_symptoms/concerning_pregnancy_symptoms , 4), ' /data/health_and_symptoms/concerning_pregnancy_symptoms ')), ''), if(selected-at( /data/health_and_symptoms/concerning_pregnancy_symptoms , 5) != '', concat(', ', jr:choice-name(selected-at( /data/health_and_symptoms/concerning_pregnancy_symptoms , 5), ' /data/health_and_symptoms/concerning_pregnancy_symptoms ')), ''), if(selected-at( /data/health_and_symptoms/concerning_pregnancy_symptoms , 6) != '', concat(', ', jr:choice-name(selected-at( /data/health_and_symptoms/concerning_pregnancy_symptoms , 6), ' /data/health_and_symptoms/concerning_pregnancy_symptoms ')), ''), if(selected-at( /data/health_and_symptoms/concerning_pregnancy_symptoms , 7) != '', concat(', ', jr:choice-name(selected-at( /data/health_and_symptoms/concerning_pregnancy_symptoms , 7), ' /data/health_and_symptoms/concerning_pregnancy_symptoms ')), ''), if(selected-at( /data/health_and_symptoms/concerning_pregnancy_symptoms , 8) != '', concat(', ', jr:choice-name(selected-at( /data/health_and_symptoms/concerning_pregnancy_symptoms , 8), ' /data/health_and_symptoms/concerning_pregnancy_symptoms ')), ''), if(selected-at( /data/health_and_symptoms/concerning_pregnancy_symptoms , 9) != '', concat(', ', jr:choice-name(selected-at( /data/health_and_symptoms/concerning_pregnancy_symptoms , 9), ' /data/health_and_symptoms/concerning_pregnancy_symptoms ')), ''), if(selected-at( /data/health_and_symptoms/concerning_pregnancy_symptoms , 10) != '', concat(', ', jr:choice-name(selected-at( /data/health_and_symptoms/concerning_pregnancy_symptoms , 10), ' /data/health_and_symptoms/concerning_pregnancy_symptoms ')), ''), if(selected-at( /data/health_and_symptoms/concerning_pregnancy_symptoms , 11) != '', concat(', ', jr:choice-name(selected-at( /data/health_and_symptoms/concerning_pregnancy_symptoms , 11), ' /data/health_and_symptoms/concerning_pregnancy_symptoms ')), ''))"/>
-      <bind nodeset="/data/pregnancy_weeks" type="string" calculate="if( /data/form_purpose_group/form_purpose  = 'register_pregnancy', if( /data/register_pregnancy_group/register_last_menstruation  != '', floor((decimal-date-time(today()) - decimal-date-time( /data/register_pregnancy_group/register_last_menstruation )) div 7), ''),  /data/perform_followup_group/confirm_pregnancy_duration_approximation )"/>
+      <bind nodeset="/data/pregnancy_weeks" type="string" calculate="if( /data/form_purpose_group/form_purpose  = 'register_pregnancy', if( /data/register_pregnancy_group/register_last_menstruation  != '', floor((decimal-date-time(today()) - decimal-date-time( /data/register_pregnancy_group/register_last_menstruation )) div 7), ''), if( /data/perform_followup_group/confirm_pregnancy_duration_menstruation  != '', floor((decimal-date-time(today()) - decimal-date-time( /data/perform_followup_group/confirm_pregnancy_duration_menstruation )) div 7),  /data/perform_followup_group/confirm_pregnancy_duration_approximation ))"/>
       <bind nodeset="/data/fever" type="string" calculate="if( /data/health_and_symptoms/measure_temperature  &gt; 37.5, 'true', 'false')"/>
       <bind nodeset="/data/calc_gestational_hypertension_no_serious" type="string" calculate="if( /data/pregnancy_weeks  &gt;= 20 and ( /data/health_and_symptoms/bp_systolic  &gt;= 140 or  /data/health_and_symptoms/bp_diastolic  &gt;= 90), 'true', 'false')"/>
       <bind nodeset="/data/calc_gestational_hypertension_serious" type="string" calculate="if( /data/pregnancy_weeks  &gt;= 20 and ( /data/health_and_symptoms/bp_systolic  &gt;= 140 or  /data/health_and_symptoms/bp_diastolic  &gt;= 90) and (selected( /data/health_and_symptoms/concerning_pregnancy_symptoms , 'headache') or selected( /data/health_and_symptoms/concerning_pregnancy_symptoms , 'neck_stiffness') or selected( /data/health_and_symptoms/concerning_pregnancy_symptoms , 'blurred_vision') or selected( /data/health_and_symptoms/concerning_pregnancy_symptoms , 'epigastric_pain')), 'true', 'false')"/>
@@ -1027,7 +1027,7 @@ Pwosedi:
       <bind nodeset="/data/data/_register_last_menstruation" type="string" calculate="if( /data/register_pregnancy_group/register_last_menstruation  != '',  /data/register_pregnancy_group/register_last_menstruation , 'false')"/>
       <bind nodeset="/data/data/_pregnancy_test_result" type="string" calculate="if( /data/register_pregnancy_group/pregnancy_test_result  != '',  /data/register_pregnancy_group/pregnancy_test_result , 'false')"/>
       <bind nodeset="/data/data/_confirm_pregnancy_duration_menstruation" type="string" calculate="if( /data/perform_followup_group/confirm_pregnancy_duration_menstruation  != '',  /data/perform_followup_group/confirm_pregnancy_duration_menstruation , 'false')"/>
-      <bind nodeset="/data/data/_confirm_pregnancy_duration_approximation" type="string" calculate="if( /data/perform_followup_group/confirm_pregnancy_duration_approximation  != '',  /data/perform_followup_group/confirm_pregnancy_duration_approximation , -1)"/>
+      <bind nodeset="/data/data/_confirm_pregnancy_duration_approximation" type="string" calculate="if( /data/form_purpose_group/form_purpose  = 'perform_followup' and  /data/pregnancy_weeks  != '',  /data/pregnancy_weeks , -1)"/>
       <bind nodeset="/data/data/_pregnancy_weeks" type="string" calculate="if( /data/pregnancy_weeks  != '',  /data/pregnancy_weeks , -1)"/>
       <bind nodeset="/data/data/_bp_systolic" type="string" calculate="if( /data/health_and_symptoms/bp_systolic  != '',  /data/health_and_symptoms/bp_systolic , -1)"/>
       <bind nodeset="/data/data/_bp_diastolic" type="string" calculate="if( /data/health_and_symptoms/bp_diastolic  != '',  /data/health_and_symptoms/bp_diastolic , -1)"/>
@@ -1049,15 +1049,15 @@ Pwosedi:
         <input ref="/data/inputs/user/contact_id" appearance="select-contact type-person">
           <label ref="jr:itext('/data/inputs/user/contact_id:label')"/>
         </input>
-        <group ref="/data/inputs/user/parent"/>
+        <group appearance="field-list" ref="/data/inputs/user/parent"/>
       </group>
-      <group ref="/data/inputs/contact">
-        <input ref="/data/inputs/contact/_id" appearance="db-object">
+      <group appearance="field-list" ref="/data/inputs/contact">
+        <input ref="/data/inputs/contact/_id" appearance="select-contact type-person">
           <label ref="jr:itext('/data/inputs/contact/_id:label')"/>
         </input>
-        <group ref="/data/inputs/contact/parent">
-          <group ref="/data/inputs/contact/parent/parent">
-            <group ref="/data/inputs/contact/parent/parent/contact"/>
+        <group appearance="field-list" ref="/data/inputs/contact/parent">
+          <group appearance="field-list" ref="/data/inputs/contact/parent/parent">
+            <group appearance="field-list" ref="/data/inputs/contact/parent/parent/contact"/>
           </group>
         </group>
       </group>
@@ -1185,6 +1185,6 @@ Pwosedi:
         <label ref="jr:itext('/data/null_results_group/null_results_note:label')"/>
       </input>
     </group>
-    <group ref="/data/data"/>
+    <group appearance="field-list" ref="/data/data"/>
   </h:body>
 </h:html>

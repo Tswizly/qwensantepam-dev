@@ -1417,6 +1417,15 @@ OR
           <text id="yes_no-1">
             <value>Non</value>
           </text>
+          <text id="/data/inputs/user:label">
+            <value>Utilisateur</value>
+          </text>
+          <text id="/data/inputs/user/contact_id:label">
+            <value>ID du contact</value>
+          </text>
+          <text id="/data/inputs/contact/_id:label">
+            <value>Quel est le nom du patient ?</value>
+          </text>
           <text id="/data/_va_distance_right_label:label">
             <value>Transmis par la tâche</value>
           </text>
@@ -1723,9 +1732,6 @@ OR
           <text id="/data/grp_pre_eclampsia/confirm_nifedipine_20mg_pre_eclampsia:label">
             <value>Avez-vous administré 1 comprimé de nifédipine 20 mg ?</value>
           </text>
-          <text id="/data/grp_pre_eclampsia/_data_nifedipine_20mg_pre_eclampsia_distributed:label">
-            <value>SANS ÉTIQUETTE</value>
-          </text>
           <text id="/data/grp_pre_eclampsia/pre_eclampsia_med_not_confirmed_reason:label">
             <value>Vous avez laissé au moins une confirmation de médicament vide. Si cela est intentionnel, veuillez indiquer pourquoi ci-dessous.</value>
           </text>
@@ -1758,14 +1764,8 @@ OR
           <text id="/data/grp_threatened_miscarriage_gt20/confirm_nifedipine_20mg_gt20:label">
             <value>Avez-vous administré 1 comprimé de nifédipine 20 mg ?</value>
           </text>
-          <text id="/data/grp_threatened_miscarriage_gt20/_data_nifedipine_20mg_gt20_distributed:label">
-            <value>SANS ÉTIQUETTE</value>
-          </text>
           <text id="/data/grp_threatened_miscarriage_gt20/confirm_paracetamol_500mg_gt20:label">
             <value>Avez-vous administré 1 comprimé de paracétamol de 500 mg ?</value>
-          </text>
-          <text id="/data/grp_threatened_miscarriage_gt20/_data_paracetamol_500mg_gt20_distributed:label">
-            <value>SANS ÉTIQUETTE</value>
           </text>
           <text id="/data/grp_threatened_miscarriage_gt20/miscarriage_gt20_med_not_confirmed_reason:label">
             <value>Vous avez laissé au moins une confirmation de médicament vide. Si cela est intentionnel, veuillez indiquer pourquoi ci-dessous.</value>
@@ -1796,9 +1796,6 @@ OR
           </text>
           <text id="/data/grp_threatened_miscarriage_lt20/confirm_paracetamol_500mg_lt20:label">
             <value>Avez-vous administré 1 comprimé de paracétamol de 500 mg ?</value>
-          </text>
-          <text id="/data/grp_threatened_miscarriage_lt20/_data_paracetamol_500mg_lt20_distributed:label">
-            <value>SANS ÉTIQUETTE</value>
           </text>
           <text id="/data/grp_threatened_miscarriage_lt20/miscarriage_lt20_med_not_confirmed_reason:label">
             <value>Vous avez laissé au moins une confirmation de médicament vide. Si cela est intentionnel, veuillez indiquer pourquoi ci-dessous.</value>
@@ -1862,9 +1859,6 @@ OR
           <text id="/data/grp_gestational_htn_mild/confirm_nifedipine_20mg_gest_mild:label">
             <value>Avez-vous distribué 30 comprimés de nifédipine 20 mg ?</value>
           </text>
-          <text id="/data/grp_gestational_htn_mild/_data_nifedipine_20mg_gest_mild_distributed:label">
-            <value>SANS ÉTIQUETTE</value>
-          </text>
           <text id="/data/grp_gestational_htn_mild/gest_htn_mild_med_not_confirmed_reason:label">
             <value>Vous avez laissé au moins une confirmation de médicament vide. Si cela est intentionnel, veuillez indiquer pourquoi ci-dessous.</value>
           </text>
@@ -1892,9 +1886,6 @@ Distribuer 21 comprimés d'amoxicilline 500 mg à prendre 3 fois par jour pendan
           </text>
           <text id="/data/grp_preg_uti/confirm_amoxicillin_500mg_preg:label">
             <value>Avez-vous distribué 21 Amoxicilline 500 mg ?</value>
-          </text>
-          <text id="/data/grp_preg_uti/_data_amoxicillin_500mg_preg_distributed:label">
-            <value>SANS ÉTIQUETTE</value>
           </text>
           <text id="/data/grp_preg_uti/preg_uti_med_not_confirmed_reason:label">
             <value>Vous avez laissé au moins une confirmation de médicament vide. Si cela est intentionnel, veuillez indiquer pourquoi ci-dessous.</value>
@@ -2565,31 +2556,13 @@ OU
           <text id="/data/prescription_summary/fields/stock_out:label">
             <value>Stock &lt;i class="fa fa-cubes"&gt;&lt;/i&gt;</value>
           </text>
-          <text id="/data/inputs:label">
-            <value>-</value>
-          </text>
           <text id="/data/inputs/source:label">
             <value>-</value>
           </text>
           <text id="/data/inputs/source_id:label">
             <value>-</value>
           </text>
-          <text id="/data/inputs/user:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/user/contact_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/user/parent:label">
-            <value>-</value>
-          </text>
           <text id="/data/inputs/user/parent/_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact/_id:label">
             <value>-</value>
           </text>
           <text id="/data/inputs/contact/name:label">
@@ -2607,58 +2580,13 @@ OU
           <text id="/data/inputs/contact/sex:label">
             <value>-</value>
           </text>
-          <text id="/data/inputs/contact/parent:label">
-            <value>-</value>
-          </text>
           <text id="/data/inputs/contact/parent/_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact/parent/parent:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact/parent/parent/contact:label">
             <value>-</value>
           </text>
           <text id="/data/inputs/contact/parent/parent/contact/nurse_name:label">
             <value>-</value>
           </text>
           <text id="/data/inputs/contact/parent/parent/contact/phone:label">
-            <value>-</value>
-          </text>
-          <text id="/data/source:label">
-            <value>-</value>
-          </text>
-          <text id="/data/source_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_uuid:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_name:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_short_name:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_sex:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_date_of_birth:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_age_in_years:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_age_in_months:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_age_in_days:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_age_in_weeks:label">
             <value>-</value>
           </text>
           <text id="/data/patient_weight:label">
@@ -2868,204 +2796,6 @@ OU
           <text id="/data/_result_threatened_miscarriage_greater20:label">
             <value>-</value>
           </text>
-          <text id="/data/_result_urgent_referral:label">
-            <value>-</value>
-          </text>
-          <text id="/data/has_positive_condition:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_triage_emergency/_data_treatment_severe_dehydration_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_triage_emergency/_data_treatment_respiratory_distress_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_triage_emergency/_data_treatment_altered_consciousness_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_triage_emergency/_data_treatment_acute_malnutrition_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_gestational_htn_sev/_data_nifedipine_20mg_gest_sev_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_pneumonia_severe/metamizol_dose_ml:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_pneumonia_severe/_data_metamizol_inj_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_pneumonia/_data_amoxycillin_500mg_pneu_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_pneumonia/paracetamol_pneu_qty:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_pneumonia/_data_paracetamol_pneu_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_flu_like/_data_amoxicillin_flu_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_tonsillitis/_data_amoxicillin_tonsillitis_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_tonsillitis/paracetamol_tonsillitis_qty:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_tonsillitis/_data_paracetamol_tonsillitis_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_gastritis/_data_litacid_gel_gastritis_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_gastritis/_data_ors_gastritis_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_dehydration/_data_ors_dehydration_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_dehydration/_data_zinc_dehydration_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_dysentery/cipro_dysentery_qty:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_dysentery/_data_cipro_dysentery_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_dysentery/_data_ors_dysentery_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_impetigo/cloxacillin_impetigo_qty:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_impetigo/_data_cloxacillin_impetigo_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_impetigo/_data_triple_antibiotic_impetigo_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_ringworm/cloxacillin_ringworm_qty:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_ringworm/_data_antifungal_cream_ringworm_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_ringworm/_data_griseofulvin_ringworm_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_ringworm/_data_cloxacillin_ringworm_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_scabies/cloxacillin_scabies_qty:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_scabies/_data_benzyl_benzoate_scabies_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_scabies/_data_calamine_lotion_scabies_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_scabies/_data_cloxacillin_scabies_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_uti/cotrimoxazole_uti_qty:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_uti/_data_cotrimoxazole_uti_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_glomerulonephritis/_data_furosemide_inj_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_syphilis/_data_benzathine_penicillin_youth_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_other_std/_data_cipro_std_youth_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_other_std/_data_doxycycline_std_youth_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_anemia/_data_iron_folic_acid_youth_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_anemia/_data_albendazole_youth_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_additional_prescriptions/_data_paracetamol_500mg_additional_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_additional_prescriptions/_data_iron_folic_acid_additional_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_amoxycillin_500mg:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_paracetamol_500mg:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_metamizol_inj:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_litacid_gel:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_ors:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_zinc_20mg:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_ciprofloxacin_500mg:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_cloxacillin_500mg:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_triple_antibiotic:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_antifungal_cream:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_griseofulvin_125mg:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_benzyl_benzoate_25:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_calamine_lotion:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_cotrimoxazole_400_80mg:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_furosemide_inj:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_benzathine_penicillin:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_doxycycline_100mg:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_iron_folic_acid:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_albendazole_400mg:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_nifedipine_20mg:label">
-            <value>-</value>
-          </text>
-          <text id="/data/clinic_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/nifedipine_tab_20mg_used_in_YAA_Form009_Summary:label">
-            <value>-</value>
-          </text>
         </translation>
         <translation lang="ht">
           <text id="drug_confirmation-0">
@@ -3094,6 +2824,15 @@ OU
           </text>
           <text id="yes_no-1">
             <value>Non</value>
+          </text>
+          <text id="/data/inputs/user:label">
+            <value>Itilizatè</value>
+          </text>
+          <text id="/data/inputs/user/contact_id:label">
+            <value>ID kontak</value>
+          </text>
+          <text id="/data/inputs/contact/_id:label">
+            <value>Ki non pasyan an?</value>
           </text>
           <text id="/data/_va_distance_right_label:label">
             <value>Pase soti nan travay la</value>
@@ -3398,9 +3137,6 @@ OU
           <text id="/data/grp_pre_eclampsia/confirm_nifedipine_20mg_pre_eclampsia:label">
             <value>Èske ou te administre 1 Nifedipine 20mg?</value>
           </text>
-          <text id="/data/grp_pre_eclampsia/_data_nifedipine_20mg_pre_eclampsia_distributed:label">
-            <value>PA GEN_ETIKÈT</value>
-          </text>
           <text id="/data/grp_pre_eclampsia/pre_eclampsia_med_not_confirmed_reason:label">
             <value>Ou kite omwen yon konfimasyon medikaman vid. Si se espre, ekri poukisa anba a.</value>
           </text>
@@ -3429,14 +3165,8 @@ OU
           <text id="/data/grp_threatened_miscarriage_gt20/confirm_nifedipine_20mg_gt20:label">
             <value>Èske ou te administre 1 Nifedipine 20mg?</value>
           </text>
-          <text id="/data/grp_threatened_miscarriage_gt20/_data_nifedipine_20mg_gt20_distributed:label">
-            <value>PA GEN_ETIKÈT</value>
-          </text>
           <text id="/data/grp_threatened_miscarriage_gt20/confirm_paracetamol_500mg_gt20:label">
             <value>Èske ou te ba ou 1 Parasetamol 500mg?</value>
-          </text>
-          <text id="/data/grp_threatened_miscarriage_gt20/_data_paracetamol_500mg_gt20_distributed:label">
-            <value>PA GEN_ETIKÈT</value>
           </text>
           <text id="/data/grp_threatened_miscarriage_gt20/miscarriage_gt20_med_not_confirmed_reason:label">
             <value>Ou kite omwen yon konfimasyon medikaman vid. Si se espre, ekri poukisa anba a.</value>
@@ -3464,9 +3194,6 @@ OU
           </text>
           <text id="/data/grp_threatened_miscarriage_lt20/confirm_paracetamol_500mg_lt20:label">
             <value>Èske ou te ba ou 1 Parasetamol 500mg?</value>
-          </text>
-          <text id="/data/grp_threatened_miscarriage_lt20/_data_paracetamol_500mg_lt20_distributed:label">
-            <value>PA GEN_ETIKÈT</value>
           </text>
           <text id="/data/grp_threatened_miscarriage_lt20/miscarriage_lt20_med_not_confirmed_reason:label">
             <value>Ou kite omwen yon konfimasyon medikaman vid. Si se espre, ekri poukisa anba a.</value>
@@ -3523,9 +3250,6 @@ OU
           <text id="/data/grp_gestational_htn_mild/confirm_nifedipine_20mg_gest_mild:label">
             <value>Èske ou te distribye 30 Nifedipine 20mg?</value>
           </text>
-          <text id="/data/grp_gestational_htn_mild/_data_nifedipine_20mg_gest_mild_distributed:label">
-            <value>PA GEN_ETIKÈT</value>
-          </text>
           <text id="/data/grp_gestational_htn_mild/gest_htn_mild_med_not_confirmed_reason:label">
             <value>Ou kite omwen yon konfimasyon medikaman vid. Si se espre, ekri poukisa anba a.</value>
           </text>
@@ -3551,9 +3275,6 @@ OU
           </text>
           <text id="/data/grp_preg_uti/confirm_amoxicillin_500mg_preg:label">
             <value>Èske ou te distribye 21 Amoxicillin 500mg?</value>
-          </text>
-          <text id="/data/grp_preg_uti/_data_amoxicillin_500mg_preg_distributed:label">
-            <value>PA GEN_ETIKÈT</value>
           </text>
           <text id="/data/grp_preg_uti/preg_uti_med_not_confirmed_reason:label">
             <value>Ou kite omwen yon konfimasyon medikaman vid. Si se espre, ekri poukisa anba a.</value>
@@ -4220,31 +3941,13 @@ OSWA
           <text id="/data/prescription_summary/fields/stock_out:label">
             <value>Stok &lt;i class="fa fa-cubes"&gt;&lt;/i&gt;</value>
           </text>
-          <text id="/data/inputs:label">
-            <value>-</value>
-          </text>
           <text id="/data/inputs/source:label">
             <value>-</value>
           </text>
           <text id="/data/inputs/source_id:label">
             <value>-</value>
           </text>
-          <text id="/data/inputs/user:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/user/contact_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/user/parent:label">
-            <value>-</value>
-          </text>
           <text id="/data/inputs/user/parent/_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact/_id:label">
             <value>-</value>
           </text>
           <text id="/data/inputs/contact/name:label">
@@ -4262,58 +3965,13 @@ OSWA
           <text id="/data/inputs/contact/sex:label">
             <value>-</value>
           </text>
-          <text id="/data/inputs/contact/parent:label">
-            <value>-</value>
-          </text>
           <text id="/data/inputs/contact/parent/_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact/parent/parent:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact/parent/parent/contact:label">
             <value>-</value>
           </text>
           <text id="/data/inputs/contact/parent/parent/contact/nurse_name:label">
             <value>-</value>
           </text>
           <text id="/data/inputs/contact/parent/parent/contact/phone:label">
-            <value>-</value>
-          </text>
-          <text id="/data/source:label">
-            <value>-</value>
-          </text>
-          <text id="/data/source_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_uuid:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_name:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_short_name:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_sex:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_date_of_birth:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_age_in_years:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_age_in_months:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_age_in_days:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_age_in_weeks:label">
             <value>-</value>
           </text>
           <text id="/data/patient_weight:label">
@@ -4521,204 +4179,6 @@ OSWA
             <value>-</value>
           </text>
           <text id="/data/_result_threatened_miscarriage_greater20:label">
-            <value>-</value>
-          </text>
-          <text id="/data/_result_urgent_referral:label">
-            <value>-</value>
-          </text>
-          <text id="/data/has_positive_condition:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_triage_emergency/_data_treatment_severe_dehydration_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_triage_emergency/_data_treatment_respiratory_distress_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_triage_emergency/_data_treatment_altered_consciousness_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_triage_emergency/_data_treatment_acute_malnutrition_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_gestational_htn_sev/_data_nifedipine_20mg_gest_sev_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_pneumonia_severe/metamizol_dose_ml:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_pneumonia_severe/_data_metamizol_inj_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_pneumonia/_data_amoxycillin_500mg_pneu_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_pneumonia/paracetamol_pneu_qty:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_pneumonia/_data_paracetamol_pneu_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_flu_like/_data_amoxicillin_flu_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_tonsillitis/_data_amoxicillin_tonsillitis_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_tonsillitis/paracetamol_tonsillitis_qty:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_tonsillitis/_data_paracetamol_tonsillitis_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_gastritis/_data_litacid_gel_gastritis_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_gastritis/_data_ors_gastritis_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_dehydration/_data_ors_dehydration_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_dehydration/_data_zinc_dehydration_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_dysentery/cipro_dysentery_qty:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_dysentery/_data_cipro_dysentery_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_dysentery/_data_ors_dysentery_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_impetigo/cloxacillin_impetigo_qty:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_impetigo/_data_cloxacillin_impetigo_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_impetigo/_data_triple_antibiotic_impetigo_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_ringworm/cloxacillin_ringworm_qty:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_ringworm/_data_antifungal_cream_ringworm_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_ringworm/_data_griseofulvin_ringworm_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_ringworm/_data_cloxacillin_ringworm_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_scabies/cloxacillin_scabies_qty:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_scabies/_data_benzyl_benzoate_scabies_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_scabies/_data_calamine_lotion_scabies_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_scabies/_data_cloxacillin_scabies_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_uti/cotrimoxazole_uti_qty:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_uti/_data_cotrimoxazole_uti_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_glomerulonephritis/_data_furosemide_inj_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_syphilis/_data_benzathine_penicillin_youth_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_other_std/_data_cipro_std_youth_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_other_std/_data_doxycycline_std_youth_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_anemia/_data_iron_folic_acid_youth_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_anemia/_data_albendazole_youth_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_additional_prescriptions/_data_paracetamol_500mg_additional_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_additional_prescriptions/_data_iron_folic_acid_additional_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_amoxycillin_500mg:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_paracetamol_500mg:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_metamizol_inj:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_litacid_gel:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_ors:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_zinc_20mg:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_ciprofloxacin_500mg:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_cloxacillin_500mg:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_triple_antibiotic:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_antifungal_cream:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_griseofulvin_125mg:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_benzyl_benzoate_25:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_calamine_lotion:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_cotrimoxazole_400_80mg:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_furosemide_inj:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_benzathine_penicillin:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_doxycycline_100mg:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_iron_folic_acid:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_albendazole_400mg:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_nifedipine_20mg:label">
-            <value>-</value>
-          </text>
-          <text id="/data/clinic_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/nifedipine_tab_20mg_used_in_YAA_Form009_Summary:label">
             <value>-</value>
           </text>
         </translation>
@@ -5399,7 +4859,7 @@ OSWA
       <bind nodeset="/data/inputs/user/contact_id" type="string"/>
       <bind nodeset="/data/inputs/user/parent/_id" type="string"/>
       <bind nodeset="/data/inputs/user/facility_id" type="string"/>
-      <bind nodeset="/data/inputs/contact/_id" type="db:person"/>
+      <bind nodeset="/data/inputs/contact/_id" type="string"/>
       <bind nodeset="/data/inputs/contact/name" type="string"/>
       <bind nodeset="/data/inputs/contact/short_name" type="string"/>
       <bind nodeset="/data/inputs/contact/patient_id" type="string"/>
@@ -5551,8 +5011,8 @@ OSWA
       <bind nodeset="/data/summary_header/res_vision_refer_protocol" readonly="true()" type="string" relevant=" /data/_screening_result  = 'refer'"/>
       <bind nodeset="/data/summary_header/res_wound" readonly="true()" type="string" relevant=" /data/_body_part  != ''"/>
       <bind nodeset="/data/summary_header/res_wound_protocol" readonly="true()" type="string" relevant=" /data/_body_part  != ''"/>
-      <bind nodeset="/data/summary_header/res_preg_htn_mild" readonly="true()" type="string" relevant=" /data/_result_gestational_hypertension_no_serious  = 'true'"/>
-      <bind nodeset="/data/summary_header/res_preg_htn_mild_protocol" readonly="true()" type="string" relevant=" /data/_result_gestational_hypertension_no_serious  = 'true'"/>
+      <bind nodeset="/data/summary_header/res_preg_htn_mild" readonly="true()" type="string" relevant=" /data/_result_gestational_hypertension_no_serious  = 'true' and  /data/_result_gestational_hypertension_serious  != 'true'"/>
+      <bind nodeset="/data/summary_header/res_preg_htn_mild_protocol" readonly="true()" type="string" relevant=" /data/_result_gestational_hypertension_no_serious  = 'true' and  /data/_result_gestational_hypertension_serious  != 'true'"/>
       <bind nodeset="/data/summary_header/res_preg_htn_sev" readonly="true()" type="string" relevant=" /data/_result_gestational_hypertension_serious  = 'true'"/>
       <bind nodeset="/data/summary_header/res_preg_htn_sev_protocol" readonly="true()" type="string" relevant=" /data/_result_gestational_hypertension_serious  = 'true'"/>
       <bind nodeset="/data/summary_header/res_pre_eclamp" readonly="true()" type="string" relevant=" /data/_result_pre_eclampsia  = 'true'"/>
@@ -5634,7 +5094,7 @@ OSWA
       <bind nodeset="/data/grp_gestational_htn_sev/_data_nifedipine_20mg_gest_sev_distributed" type="string" calculate="if(selected( /data/grp_gestational_htn_sev/confirm_nifedipine_20mg_gest_sev , 'confirmation'), 1, 0)"/>
       <bind nodeset="/data/grp_gestational_htn_sev/gest_htn_sev_med_not_confirmed_reason" type="string" required="true()" relevant="not(selected( /data/grp_gestational_htn_sev/confirm_nifedipine_20mg_gest_sev , 'confirmation'))"/>
       <bind nodeset="/data/grp_gestational_htn_sev/gest_htn_sev_notes" type="string"/>
-      <bind nodeset="/data/grp_gestational_htn_mild" relevant=" /data/_result_gestational_hypertension_no_serious  = 'true'"/>
+      <bind nodeset="/data/grp_gestational_htn_mild" relevant=" /data/_result_gestational_hypertension_no_serious  = 'true' and  /data/_result_gestational_hypertension_serious  != 'true'"/>
       <bind nodeset="/data/grp_gestational_htn_mild/gest_htn_mild_notification" readonly="true()" type="string"/>
       <bind nodeset="/data/grp_gestational_htn_mild/gest_htn_mild_protocol" readonly="true()" type="string"/>
       <bind nodeset="/data/grp_gestational_htn_mild/gest_htn_mild_counseling" readonly="true()" type="string"/>
@@ -5953,15 +5413,15 @@ OSWA
         <input ref="/data/inputs/user/contact_id" appearance="select-contact type-person">
           <label ref="jr:itext('/data/inputs/user/contact_id:label')"/>
         </input>
-        <group ref="/data/inputs/user/parent"/>
+        <group appearance="field-list" ref="/data/inputs/user/parent"/>
       </group>
-      <group ref="/data/inputs/contact">
-        <input ref="/data/inputs/contact/_id" appearance="db-object">
+      <group appearance="field-list" ref="/data/inputs/contact">
+        <input ref="/data/inputs/contact/_id" appearance="select-contact type-person">
           <label ref="jr:itext('/data/inputs/contact/_id:label')"/>
         </input>
-        <group ref="/data/inputs/contact/parent">
-          <group ref="/data/inputs/contact/parent/parent">
-            <group ref="/data/inputs/contact/parent/parent/contact"/>
+        <group appearance="field-list" ref="/data/inputs/contact/parent">
+          <group appearance="field-list" ref="/data/inputs/contact/parent/parent">
+            <group appearance="field-list" ref="/data/inputs/contact/parent/parent/contact"/>
           </group>
         </group>
       </group>
@@ -7034,8 +6494,8 @@ OSWA
         <label ref="jr:itext('/data/referrals/referral_location_other:label')"/>
       </input>
     </group>
-    <group appearance="field-list summary" ref="/data/prescription_summary">
-      <group ref="/data/prescription_summary/contact"/>
+    <group appearance="field-list" ref="/data/prescription_summary">
+      <group appearance="field-list" ref="/data/prescription_summary/contact"/>
       <group ref="/data/prescription_summary/fields">
         <label ref="jr:itext('/data/prescription_summary/fields:label')"/>
         <input ref="/data/prescription_summary/fields/stock_out" appearance="hidden">

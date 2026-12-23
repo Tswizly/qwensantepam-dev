@@ -13,10 +13,10 @@
       "content": "Fòm lòt sentòm - Timoun (0-5 an)"
     }
   ],
-  "icon": "no_image_selected",
+  "icon": "icon-form-general",
   "context": {
     "person": false,
     "place": false,
     "expression": "ageInYears(contact) >= 0 && ageInYears(contact) <= 5"
   }
-}
+}

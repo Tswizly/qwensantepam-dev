@@ -115,6 +115,18 @@
           <text id="yes_no-1">
             <value>Non</value>
           </text>
+          <text id="/data/inputs/user:label">
+            <value>Utilisateur</value>
+          </text>
+          <text id="/data/inputs/user/contact_id:label">
+            <value>ID du contact</value>
+          </text>
+          <text id="/data/inputs/contact/_id:label">
+            <value>Quel est le nom du patient ?</value>
+          </text>
+          <text id="/data/profile_update_prompt:label">
+            <value>Mise à jour du profil nécessaire</value>
+          </text>
           <text id="/data/profile_update_prompt/existing_conditions_title:label">
             <value>Affections chroniques existantes</value>
           </text>
@@ -151,31 +163,13 @@
           <text id="/data/profile_update_prompt/notes:label">
             <value>Notes cliniques supplémentaires</value>
           </text>
-          <text id="/data/inputs:label">
-            <value>-</value>
-          </text>
           <text id="/data/inputs/source:label">
             <value>-</value>
           </text>
           <text id="/data/inputs/source_id:label">
             <value>-</value>
           </text>
-          <text id="/data/inputs/user:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/user/contact_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/user/parent:label">
-            <value>-</value>
-          </text>
           <text id="/data/inputs/user/parent/_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact/_id:label">
             <value>-</value>
           </text>
           <text id="/data/inputs/contact/name:label">
@@ -205,16 +199,7 @@
           <text id="/data/inputs/contact/chronic_asthma:label">
             <value>-</value>
           </text>
-          <text id="/data/inputs/contact/parent:label">
-            <value>-</value>
-          </text>
           <text id="/data/inputs/contact/parent/_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact/parent/parent:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact/parent/parent/contact:label">
             <value>-</value>
           </text>
           <text id="/data/inputs/contact/parent/parent/contact/nurse_name:label">
@@ -223,46 +208,7 @@
           <text id="/data/inputs/contact/parent/parent/contact/phone:label">
             <value>-</value>
           </text>
-          <text id="/data/source:label">
-            <value>-</value>
-          </text>
-          <text id="/data/source_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_uuid:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_name:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_short_name:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_sex:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_date_of_birth:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_age_in_years:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_age_in_months:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_age_in_days:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_age_in_weeks:label">
-            <value>-</value>
-          </text>
           <text id="/data/new_conditions_detected:label">
-            <value>-</value>
-          </text>
-          <text id="/data/profile_update_prompt:label">
             <value>-</value>
           </text>
         </translation>
@@ -272,6 +218,18 @@
           </text>
           <text id="yes_no-1">
             <value>Non</value>
+          </text>
+          <text id="/data/inputs/user:label">
+            <value>Itilizatè</value>
+          </text>
+          <text id="/data/inputs/user/contact_id:label">
+            <value>ID kontak</value>
+          </text>
+          <text id="/data/inputs/contact/_id:label">
+            <value>Ki non pasyan an?</value>
+          </text>
+          <text id="/data/profile_update_prompt:label">
+            <value>Pwofil la bezwen mete ajou</value>
           </text>
           <text id="/data/profile_update_prompt/existing_conditions_title:label">
             <value>Maladi kwonik ki egziste deja</value>
@@ -309,31 +267,13 @@
           <text id="/data/profile_update_prompt/notes:label">
             <value>Nòt Klinik Anplis</value>
           </text>
-          <text id="/data/inputs:label">
-            <value>-</value>
-          </text>
           <text id="/data/inputs/source:label">
             <value>-</value>
           </text>
           <text id="/data/inputs/source_id:label">
             <value>-</value>
           </text>
-          <text id="/data/inputs/user:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/user/contact_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/user/parent:label">
-            <value>-</value>
-          </text>
           <text id="/data/inputs/user/parent/_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact/_id:label">
             <value>-</value>
           </text>
           <text id="/data/inputs/contact/name:label">
@@ -363,16 +303,7 @@
           <text id="/data/inputs/contact/chronic_asthma:label">
             <value>-</value>
           </text>
-          <text id="/data/inputs/contact/parent:label">
-            <value>-</value>
-          </text>
           <text id="/data/inputs/contact/parent/_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact/parent/parent:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact/parent/parent/contact:label">
             <value>-</value>
           </text>
           <text id="/data/inputs/contact/parent/parent/contact/nurse_name:label">
@@ -381,46 +312,7 @@
           <text id="/data/inputs/contact/parent/parent/contact/phone:label">
             <value>-</value>
           </text>
-          <text id="/data/source:label">
-            <value>-</value>
-          </text>
-          <text id="/data/source_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_uuid:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_name:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_short_name:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_sex:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_date_of_birth:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_age_in_years:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_age_in_months:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_age_in_days:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_age_in_weeks:label">
-            <value>-</value>
-          </text>
           <text id="/data/new_conditions_detected:label">
-            <value>-</value>
-          </text>
-          <text id="/data/profile_update_prompt:label">
             <value>-</value>
           </text>
         </translation>
@@ -518,7 +410,7 @@
       <bind nodeset="/data/inputs/source_id" type="string"/>
       <bind nodeset="/data/inputs/user/contact_id" type="string"/>
       <bind nodeset="/data/inputs/user/parent/_id" type="string"/>
-      <bind nodeset="/data/inputs/contact/_id" type="db:person"/>
+      <bind nodeset="/data/inputs/contact/_id" type="string"/>
       <bind nodeset="/data/inputs/contact/name" type="string"/>
       <bind nodeset="/data/inputs/contact/short_name" type="string"/>
       <bind nodeset="/data/inputs/contact/patient_id" type="string"/>
@@ -567,15 +459,15 @@
         <input ref="/data/inputs/user/contact_id" appearance="select-contact type-person">
           <label ref="jr:itext('/data/inputs/user/contact_id:label')"/>
         </input>
-        <group ref="/data/inputs/user/parent"/>
+        <group appearance="field-list" ref="/data/inputs/user/parent"/>
       </group>
-      <group ref="/data/inputs/contact">
-        <input ref="/data/inputs/contact/_id" appearance="db-object">
+      <group appearance="field-list" ref="/data/inputs/contact">
+        <input ref="/data/inputs/contact/_id" appearance="select-contact type-person">
           <label ref="jr:itext('/data/inputs/contact/_id:label')"/>
         </input>
-        <group ref="/data/inputs/contact/parent">
-          <group ref="/data/inputs/contact/parent/parent">
-            <group ref="/data/inputs/contact/parent/parent/contact"/>
+        <group appearance="field-list" ref="/data/inputs/contact/parent">
+          <group appearance="field-list" ref="/data/inputs/contact/parent/parent">
+            <group appearance="field-list" ref="/data/inputs/contact/parent/parent/contact"/>
           </group>
         </group>
       </group>

@@ -206,6 +206,12 @@ Procedure:
           <text id="metformin_dosage-3">
             <value>2000 mg/jour : 1000 mg deux fois par jour, au moment des repas</value>
           </text>
+          <text id="/data/inputs/user:label">
+            <value>Utilisateur</value>
+          </text>
+          <text id="/data/inputs/user/contact_id:label">
+            <value>ID du contact</value>
+          </text>
           <text id="/data/inputs/contact/_id:label">
             <value>Quel est le nom du patient ?</value>
           </text>
@@ -312,70 +318,13 @@ Procédure :
           <text id="/data/null_results_group/null_results_group_note:label">
             <value>Aucune condition n'a été remplie. Veuillez soumettre le formulaire et compléter le bilan de santé, puis passer au formulaire récapitulatif des procédures médicales et de consultation.</value>
           </text>
-          <text id="/data/inputs:label">
-            <value>-</value>
-          </text>
           <text id="/data/inputs/source:label">
             <value>-</value>
           </text>
           <text id="/data/inputs/source_id:label">
             <value>-</value>
           </text>
-          <text id="/data/inputs/user:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/user/contact_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/user/parent:label">
-            <value>-</value>
-          </text>
           <text id="/data/inputs/user/parent/_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_metformin_dosage:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_random_glucose_level:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_fasting_glucose_level:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_hereditary_diabetes:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_result_hyperglycemia_mild:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_result_hyperglycemia_moderate:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_result_hyperglycemia_severe:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_tiredness:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_weight_loss:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_frequent_urination:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_frequent_eating:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_frequent_drinking:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_excessive_sweating:label">
             <value>-</value>
           </text>
         </translation>
@@ -418,6 +367,12 @@ Procédure :
           </text>
           <text id="metformin_dosage-3">
             <value>2000mg/jou: 1000mg de fwa pa jou avèk repa yo</value>
+          </text>
+          <text id="/data/inputs/user:label">
+            <value>Itilizatè</value>
+          </text>
+          <text id="/data/inputs/user/contact_id:label">
+            <value>ID kontak</value>
           </text>
           <text id="/data/inputs/contact/_id:label">
             <value>Ki non pasyan an?</value>
@@ -525,70 +480,13 @@ Pwosedi:
           <text id="/data/null_results_group/null_results_group_note:label">
             <value>Pa gen okenn kondisyon ki te ranpli. Soumèt fòm lan epi konplete egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
           </text>
-          <text id="/data/inputs:label">
-            <value>-</value>
-          </text>
           <text id="/data/inputs/source:label">
             <value>-</value>
           </text>
           <text id="/data/inputs/source_id:label">
             <value>-</value>
           </text>
-          <text id="/data/inputs/user:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/user/contact_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/user/parent:label">
-            <value>-</value>
-          </text>
           <text id="/data/inputs/user/parent/_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_metformin_dosage:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_random_glucose_level:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_fasting_glucose_level:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_hereditary_diabetes:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_result_hyperglycemia_mild:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_result_hyperglycemia_moderate:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_result_hyperglycemia_severe:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_tiredness:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_weight_loss:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_frequent_urination:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_frequent_eating:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_frequent_drinking:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_excessive_sweating:label">
             <value>-</value>
           </text>
         </translation>
@@ -774,7 +672,7 @@ Pwosedi:
       <bind nodeset="/data/inputs/user/contact_id" type="string"/>
       <bind nodeset="/data/inputs/user/parent/_id" type="string"/>
       <bind nodeset="/data/inputs/user/facility_id" type="string"/>
-      <bind nodeset="/data/inputs/contact/_id" type="db:person"/>
+      <bind nodeset="/data/inputs/contact/_id" type="string"/>
       <bind nodeset="/data/inputs/contact/name" type="string"/>
       <bind nodeset="/data/inputs/contact/short_name" type="string"/>
       <bind nodeset="/data/inputs/contact/patient_id" type="string"/>
@@ -853,15 +751,15 @@ Pwosedi:
         <input ref="/data/inputs/user/contact_id" appearance="select-contact type-person">
           <label ref="jr:itext('/data/inputs/user/contact_id:label')"/>
         </input>
-        <group ref="/data/inputs/user/parent"/>
+        <group appearance="field-list" ref="/data/inputs/user/parent"/>
       </group>
-      <group ref="/data/inputs/contact">
-        <input ref="/data/inputs/contact/_id" appearance="db-object">
+      <group appearance="field-list" ref="/data/inputs/contact">
+        <input ref="/data/inputs/contact/_id" appearance="select-contact type-person">
           <label ref="jr:itext('/data/inputs/contact/_id:label')"/>
         </input>
-        <group ref="/data/inputs/contact/parent">
-          <group ref="/data/inputs/contact/parent/parent">
-            <group ref="/data/inputs/contact/parent/parent/contact"/>
+        <group appearance="field-list" ref="/data/inputs/contact/parent">
+          <group appearance="field-list" ref="/data/inputs/contact/parent/parent">
+            <group appearance="field-list" ref="/data/inputs/contact/parent/parent/contact"/>
           </group>
         </group>
       </group>
@@ -955,6 +853,6 @@ Pwosedi:
         <label ref="jr:itext('/data/null_results_group/null_results_group_note:label')"/>
       </input>
     </group>
-    <group ref="/data/data"/>
+    <group appearance="field-list" ref="/data/data"/>
   </h:body>
 </h:html>

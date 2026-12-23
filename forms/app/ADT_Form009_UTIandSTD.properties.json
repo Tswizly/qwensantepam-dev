@@ -13,10 +13,10 @@
       "content": "Fòm enfeksyon pipi ak MST - Granmoun"
     }
   ],
-  "icon": "no_image_selected",
+  "icon": "icon-healthcare-shield",
   "context": {
     "person": false,
     "place": false,
     "expression": "ageInYears(contact) >= 18 && ageInYears(contact) <= 64"
   }
-}
+}

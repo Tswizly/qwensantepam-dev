@@ -83,6 +83,15 @@
           <text id="/data/health_center/notes:label">
             <value>Notes</value>
           </text>
+          <text id="/data/init:label">
+            <value>Place</value>
+          </text>
+          <text id="/data/init/place_type:label">
+            <value>Type of place</value>
+          </text>
+          <text id="/data/init/select_generated_name:label">
+            <value>Generated name</value>
+          </text>
         </translation>
         <translation lang="fr">
           <text id="yes_no-0">
@@ -163,6 +172,15 @@
           <text id="/data/health_center/notes:label">
             <value>Notes</value>
           </text>
+          <text id="/data/init:label">
+            <value>Lieu</value>
+          </text>
+          <text id="/data/init/place_type:label">
+            <value>Type de lieu</value>
+          </text>
+          <text id="/data/init/select_generated_name:label">
+            <value>Nom généré</value>
+          </text>
         </translation>
         <translation lang="ht">
           <text id="yes_no-0">
@@ -242,6 +260,15 @@
           </text>
           <text id="/data/health_center/notes:label">
             <value>Nòt</value>
+          </text>
+          <text id="/data/init:label">
+            <value>Kote</value>
+          </text>
+          <text id="/data/init/place_type:label">
+            <value>Kalite kote</value>
+          </text>
+          <text id="/data/init/select_generated_name:label">
+            <value>Non ki jenere</value>
           </text>
         </translation>
       </itext>
@@ -435,16 +462,11 @@
     </model>
   </h:head>
   <h:body>
-    <group ref="/data/inputs">
-      <group ref="/data/inputs/user">
-        <input ref="/data/inputs/user/contact_id"/>
-        <input ref="/data/inputs/user/facility_id"/>
-        <input ref="/data/inputs/user/name"/>
-      </group>
+    <group appearance="field-list" ref="/data/inputs">
+      <group appearance="field-list" ref="/data/inputs/user"/>
     </group>
     <group appearance="field-list" ref="/data/health_center">
-      <group ref="/data/health_center/contact">
-        <input ref="/data/health_center/contact/name" appearance="hidden"/>
+      <group appearance="field-list" ref="/data/health_center/contact">
         <input ref="/data/health_center/contact/_id" appearance="select-contact type-person">
           <label ref="jr:itext('/data/health_center/contact/_id:label')"/>
           <hint ref="jr:itext('/data/health_center/contact/_id:hint')"/>
@@ -466,16 +488,19 @@
       <input ref="/data/health_center/notes" appearance="multiline">
         <label ref="jr:itext('/data/health_center/notes:label')"/>
       </input>
-      <group appearance="hidden" ref="/data/health_center/meta"/>
+      <group appearance="field-list" ref="/data/health_center/meta"/>
     </group>
     <group appearance="field-list hidden" ref="/data/init">
+      <label ref="jr:itext('/data/init:label')"/>
       <select1 ref="/data/init/place_type" appearance="hidden">
+        <label ref="jr:itext('/data/init/place_type:label')"/>
         <itemset nodeset="instance('place_type')/root/item">
           <value ref="name"/>
           <label ref="jr:itext(itextId)"/>
         </itemset>
       </select1>
       <select1 ref="/data/init/select_generated_name" appearance="hidden">
+        <label ref="jr:itext('/data/init/select_generated_name:label')"/>
         <itemset nodeset="instance('generated_name')/root/item">
           <value ref="name"/>
           <label ref="jr:itext(itextId)"/>

@@ -13,10 +13,10 @@
       "content": "Fòm vizyon - Timoun (0-5 an)"
     }
   ],
-  "icon": "no_image_selected",
+  "icon": "Icon-healthcare-generic@2x",
   "context": {
     "person": false,
     "place": false,
     "expression": "ageInYears(contact) >= 0 && ageInYears(contact) <= 5"
   }
-}
+}

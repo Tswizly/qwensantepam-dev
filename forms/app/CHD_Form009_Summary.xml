@@ -1162,6 +1162,9 @@ For the product selected above you will dispense <output value=" /data/grp_amox_
           <text id="/data/prescription_summary:label">
             <value>Prescription Summary</value>
           </text>
+          <text id="/data/prescription_summary/fields/Medicine_out:label">
+            <value>Medicine given</value>
+          </text>
         </translation>
         <translation lang="fr">
           <text id="drug_confirmation-0">
@@ -1190,6 +1193,15 @@ For the product selected above you will dispense <output value=" /data/grp_amox_
           </text>
           <text id="amox_susp_products-1">
             <value>Amoxicilline suspension 125 mg/5 ml</value>
+          </text>
+          <text id="/data/inputs/user:label">
+            <value>Utilisateur</value>
+          </text>
+          <text id="/data/inputs/user/contact_id:label">
+            <value>ID du contact</value>
+          </text>
+          <text id="/data/inputs/contact/_id:label">
+            <value>Quel est le nom du patient ?</value>
           </text>
           <text id="/data/_wheezing:label">
             <value>Transmis par la tâche</value>
@@ -1343,6 +1355,9 @@ For the product selected above you will dispense <output value=" /data/grp_amox_
           </text>
           <text id="/data/summary_header/res_jaundice:label">
             <value>Jaunisse</value>
+          </text>
+          <text id="/data/summary_header/res_jaundice_protocol:label">
+            <value>TODO : Les infirmières doivent partager le protocole</value>
           </text>
           <text id="/data/summary_header/res_sev_malnutrition:label">
             <value>Malnutrition aiguë sévère/modérée avec anémie</value>
@@ -1501,14 +1516,8 @@ Avec le produit choisi ci-dessus, vous distribuerez <output value=" /data/grp_am
           <text id="/data/grp_severe_pneumonia/confirm_amoxicillin_suspension_sev_pneu:label">
             <value> Avez-vous distribué <output value=" /data/grp_amox_susp_product/amox_susp_units "/> ml de <output value=" /data/grp_amox_susp_product/amox_susp_label "/> ?</value>
           </text>
-          <text id="/data/grp_severe_pneumonia/_data_amoxicillin_suspension_sev_pneu_distributed:label">
-            <value>SANS ÉTIQUETTE</value>
-          </text>
           <text id="/data/grp_severe_pneumonia/confirm_paracetamol_syrup_sev_pneu:label">
             <value> Avez-vous administré/distribué <output value=" /data/qty_paracetamol_syrup "/> ml de paracétamol sirop ?</value>
-          </text>
-          <text id="/data/grp_severe_pneumonia/_data_paracetamol_syrup_sev_pneu_distributed:label">
-            <value>SANS ÉTIQUETTE</value>
           </text>
           <text id="/data/grp_severe_pneumonia/sev_pneu_med_not_confirmed_reason:label">
             <value>Vous avez laissé au moins une confirmation de médicament vide. Si cela est intentionnel, veuillez indiquer pourquoi ci-dessous.</value>
@@ -1542,14 +1551,8 @@ Avec le produit choisi ci-dessus, vous distribuerez <output value=" /data/grp_am
           <text id="/data/grp_pneumonia/confirm_amoxicillin_suspension_pneu:label">
             <value> Avez-vous distribué <output value=" /data/grp_amox_susp_product/amox_susp_units "/> ml de <output value=" /data/grp_amox_susp_product/amox_susp_label "/> ?</value>
           </text>
-          <text id="/data/grp_pneumonia/_data_amoxicillin_suspension_pneu_distributed:label">
-            <value>SANS ÉTIQUETTE</value>
-          </text>
           <text id="/data/grp_pneumonia/confirm_salbutamol_syrup_pneu:label">
             <value> Avez-vous distribué <output value=" /data/qty_salbutamol_syrup "/> ml de sirop de salbutamol ?</value>
-          </text>
-          <text id="/data/grp_pneumonia/_data_salbutamol_syrup_pneu_distributed:label">
-            <value>SANS ÉTIQUETTE</value>
           </text>
           <text id="/data/grp_pneumonia/pneu_med_not_confirmed_reason:label">
             <value>Vous avez laissé au moins une confirmation de médicament vide. Si cela est intentionnel, veuillez indiquer pourquoi ci-dessous.</value>
@@ -1580,9 +1583,6 @@ Avec le produit choisi ci-dessus, vous distribuerez <output value=" /data/grp_am
           <text id="/data/grp_cough_or_cold/confirm_paracetamol_syrup_cough_cold:label">
             <value> Avez-vous administré/distribué <output value=" /data/qty_paracetamol_syrup "/> ml de paracétamol sirop ?</value>
           </text>
-          <text id="/data/grp_cough_or_cold/_data_paracetamol_syrup_cough_cold_distributed:label">
-            <value>SANS ÉTIQUETTE</value>
-          </text>
           <text id="/data/grp_cough_or_cold/cough_cold_med_not_confirmed_reason:label">
             <value>Vous avez laissé au moins une confirmation de médicament vide. Si cela est intentionnel, veuillez indiquer pourquoi ci-dessous.</value>
           </text>
@@ -1612,14 +1612,8 @@ Avec le produit choisi ci-dessus, vous distribuerez <output value=" /data/grp_am
           <text id="/data/grp_tonsillitis/confirm_amoxicillin_suspension_tonsillitis:label">
             <value> Avez-vous distribué <output value=" /data/grp_amox_susp_product/amox_susp_units "/> ml de <output value=" /data/grp_amox_susp_product/amox_susp_label "/> ?</value>
           </text>
-          <text id="/data/grp_tonsillitis/_data_amoxicillin_suspension_tonsillitis_distributed:label">
-            <value>SANS ÉTIQUETTE</value>
-          </text>
           <text id="/data/grp_tonsillitis/confirm_paracetamol_syrup_tonsillitis:label">
             <value> Avez-vous administré/distribué <output value=" /data/qty_paracetamol_syrup "/> ml de paracétamol sirop ?</value>
-          </text>
-          <text id="/data/grp_tonsillitis/_data_paracetamol_syrup_tonsillitis_distributed:label">
-            <value>SANS ÉTIQUETTE</value>
           </text>
           <text id="/data/grp_tonsillitis/tonsillitis_med_not_confirmed_reason:label">
             <value>Vous avez laissé au moins une confirmation de médicament vide. Si cela est intentionnel, veuillez indiquer pourquoi ci-dessous.</value>
@@ -1650,9 +1644,6 @@ Avec le produit choisi ci-dessus, vous distribuerez <output value=" /data/grp_am
           <text id="/data/grp_flu_like/confirm_paracetamol_syrup_flu_like:label">
             <value> Avez-vous administré/distribué <output value=" /data/qty_paracetamol_syrup "/> ml de paracétamol sirop ?</value>
           </text>
-          <text id="/data/grp_flu_like/_data_paracetamol_syrup_flu_like_distributed:label">
-            <value>SANS ÉTIQUETTE</value>
-          </text>
           <text id="/data/grp_flu_like/flu_med_not_confirmed_reason:label">
             <value>Vous avez laissé au moins une confirmation de médicament vide. Si cela est intentionnel, veuillez indiquer pourquoi ci-dessous.</value>
           </text>
@@ -1681,9 +1672,6 @@ Avec le produit choisi ci-dessus, vous distribuerez <output value=" /data/grp_am
           </text>
           <text id="/data/grp_severe_dehydration/confirm_ors_sev_dehyd:label">
             <value>Avez-vous distribué des sachets de SRO ?</value>
-          </text>
-          <text id="/data/grp_severe_dehydration/_data_ors_sev_dehyd_distributed:label">
-            <value>SANS ÉTIQUETTE</value>
           </text>
           <text id="/data/grp_severe_dehydration/sev_dehyd_med_not_confirmed_reason:label">
             <value>Vous avez laissé au moins une confirmation de médicament vide. Si cela est intentionnel, veuillez indiquer pourquoi ci-dessous.</value>
@@ -1715,14 +1703,8 @@ Avec le produit choisi ci-dessus, vous distribuerez <output value=" /data/grp_am
           <text id="/data/grp_some_dehydration/confirm_ors_some_dehyd:label">
             <value>Avez-vous distribué des sachets de SRO ?</value>
           </text>
-          <text id="/data/grp_some_dehydration/_data_ors_some_dehyd_distributed:label">
-            <value>SANS ÉTIQUETTE</value>
-          </text>
           <text id="/data/grp_some_dehydration/confirm_zinc_tablets_some_dehyd:label">
             <value>Avez-vous distribué 10 comprimés de zinc 20 mg ?</value>
-          </text>
-          <text id="/data/grp_some_dehydration/_data_zinc_tablets_some_dehyd_distributed:label">
-            <value>SANS ÉTIQUETTE</value>
           </text>
           <text id="/data/grp_some_dehydration/some_dehyd_med_not_confirmed_reason:label">
             <value>Vous avez laissé au moins une confirmation de médicament vide. Si cela est intentionnel, veuillez indiquer pourquoi ci-dessous.</value>
@@ -1754,14 +1736,8 @@ Avec le produit choisi ci-dessus, vous distribuerez <output value=" /data/grp_am
           <text id="/data/grp_no_dehydration/confirm_ors_no_dehyd:label">
             <value>Avez-vous distribué des sachets de SRO ?</value>
           </text>
-          <text id="/data/grp_no_dehydration/_data_ors_no_dehyd_distributed:label">
-            <value>SANS ÉTIQUETTE</value>
-          </text>
           <text id="/data/grp_no_dehydration/confirm_zinc_tablets_no_dehyd:label">
             <value>Avez-vous distribué 10 comprimés de zinc 20 mg ?</value>
-          </text>
-          <text id="/data/grp_no_dehydration/_data_zinc_tablets_no_dehyd_distributed:label">
-            <value>SANS ÉTIQUETTE</value>
           </text>
           <text id="/data/grp_no_dehydration/no_dehyd_med_not_confirmed_reason:label">
             <value>Vous avez laissé au moins une confirmation de médicament vide. Si cela est intentionnel, veuillez indiquer pourquoi ci-dessous.</value>
@@ -1791,9 +1767,6 @@ Avec le produit choisi ci-dessus, vous distribuerez <output value=" /data/grp_am
           <text id="/data/grp_persistent_diarrhea/confirm_ors_pers_diarrhea:label">
             <value>Avez-vous distribué des sachets de SRO ?</value>
           </text>
-          <text id="/data/grp_persistent_diarrhea/_data_ors_pers_diarrhea_distributed:label">
-            <value>SANS ÉTIQUETTE</value>
-          </text>
           <text id="/data/grp_persistent_diarrhea/pers_diarrhea_med_not_confirmed_reason:label">
             <value>Vous avez laissé au moins une confirmation de médicament vide. Si cela est intentionnel, veuillez indiquer pourquoi ci-dessous.</value>
           </text>
@@ -1822,14 +1795,8 @@ Avec le produit choisi ci-dessus, vous distribuerez <output value=" /data/grp_am
           <text id="/data/grp_dysentery/confirm_ciprofloxacin_suspension_dysentery:label">
             <value> Avez-vous distribué <output value=" /data/qty_ciprofloxacin_suspension "/> ml de ciprofloxacine suspension ?</value>
           </text>
-          <text id="/data/grp_dysentery/_data_ciprofloxacin_suspension_dysentery_distributed:label">
-            <value>SANS ÉTIQUETTE</value>
-          </text>
           <text id="/data/grp_dysentery/confirm_ors_dysentery:label">
             <value>Avez-vous distribué des sachets de SRO ?</value>
-          </text>
-          <text id="/data/grp_dysentery/_data_ors_dysentery_distributed:label">
-            <value>SANS ÉTIQUETTE</value>
           </text>
           <text id="/data/grp_dysentery/dysentery_med_not_confirmed_reason:label">
             <value>Vous avez laissé au moins une confirmation de médicament vide. Si cela est intentionnel, veuillez indiquer pourquoi ci-dessous.</value>
@@ -1859,14 +1826,8 @@ Avec le produit choisi ci-dessus, vous distribuerez <output value=" /data/grp_am
           <text id="/data/grp_gastritis/confirm_litacid_gel_gastritis:label">
             <value>Avez-vous distribué 1 flacon de gel Litacid ?</value>
           </text>
-          <text id="/data/grp_gastritis/_data_litacid_gel_gastritis_distributed:label">
-            <value>SANS ÉTIQUETTE</value>
-          </text>
           <text id="/data/grp_gastritis/confirm_ors_gastritis:label">
             <value>Avez-vous distribué des sachets de SRO ?</value>
-          </text>
-          <text id="/data/grp_gastritis/_data_ors_gastritis_distributed:label">
-            <value>SANS ÉTIQUETTE</value>
           </text>
           <text id="/data/grp_gastritis/gastritis_med_not_confirmed_reason:label">
             <value>Vous avez laissé au moins une confirmation de médicament vide. Si cela est intentionnel, veuillez indiquer pourquoi ci-dessous.</value>
@@ -1895,9 +1856,6 @@ Avec le produit choisi ci-dessus, vous distribuerez <output value=" /data/grp_am
           </text>
           <text id="/data/grp_cholera/confirm_ors_cholera:label">
             <value>Avez-vous distribué des sachets de SRO ?</value>
-          </text>
-          <text id="/data/grp_cholera/_data_ors_cholera_distributed:label">
-            <value>SANS ÉTIQUETTE</value>
           </text>
           <text id="/data/grp_cholera/cholera_med_not_confirmed_reason:label">
             <value>Vous avez laissé au moins une confirmation de médicament vide. Si cela est intentionnel, veuillez indiquer pourquoi ci-dessous.</value>
@@ -1928,14 +1886,8 @@ Avec le produit choisi ci-dessus, vous distribuerez <output value=" /data/grp_am
           <text id="/data/grp_impetigo/confirm_triple_antibiotic_impetigo:label">
             <value>Avez-vous appliqué la pommade triple antibiotique ?</value>
           </text>
-          <text id="/data/grp_impetigo/_data_triple_antibiotic_impetigo_distributed:label">
-            <value>SANS ÉTIQUETTE</value>
-          </text>
           <text id="/data/grp_impetigo/confirm_cloxacillin_suspension_impetigo:label">
             <value> Avez-vous distribué <output value=" /data/qty_cloxacillin_suspension "/> ml de cloxacilline solution ?</value>
-          </text>
-          <text id="/data/grp_impetigo/_data_cloxacillin_suspension_impetigo_distributed:label">
-            <value>SANS ÉTIQUETTE</value>
           </text>
           <text id="/data/grp_impetigo/impetigo_med_not_confirmed_reason:label">
             <value>Vous avez laissé au moins une confirmation de médicament vide. Si cela est intentionnel, veuillez indiquer pourquoi ci-dessous.</value>
@@ -1965,14 +1917,8 @@ Avec le produit choisi ci-dessus, vous distribuerez <output value=" /data/grp_am
           <text id="/data/grp_ringworm/confirm_antifungal_cream_ringworm:label">
             <value>Avez-vous distribué 1 tube de crème au kétoconazole ?</value>
           </text>
-          <text id="/data/grp_ringworm/_data_antifungal_cream_ringworm_distributed:label">
-            <value>SANS ÉTIQUETTE</value>
-          </text>
           <text id="/data/grp_ringworm/confirm_griseofulvin_tabs_ringworm:label">
             <value>Avez-vous distribué 84 comprimés de griséofulvine 125 mg ?</value>
-          </text>
-          <text id="/data/grp_ringworm/_data_griseofulvin_tabs_ringworm_distributed:label">
-            <value>SANS ÉTIQUETTE</value>
           </text>
           <text id="/data/grp_ringworm/ringworm_med_not_confirmed_reason:label">
             <value>Vous avez laissé au moins une confirmation de médicament vide. Si cela est intentionnel, veuillez indiquer pourquoi ci-dessous.</value>
@@ -2004,14 +1950,8 @@ Avec le produit choisi ci-dessus, vous distribuerez <output value=" /data/grp_am
           <text id="/data/grp_scabies/confirm_calamine_lotion_scabies:label">
             <value>Avez-vous distribué 1 flacon de lotion à la calamine ?</value>
           </text>
-          <text id="/data/grp_scabies/_data_calamine_lotion_scabies_distributed:label">
-            <value>SANS ÉTIQUETTE</value>
-          </text>
           <text id="/data/grp_scabies/confirm_benzyl_benzoate_scabies:label">
             <value>Avez-vous distribué 1 flacon de lotion benzoate de benzyle 25% ?</value>
-          </text>
-          <text id="/data/grp_scabies/_data_benzyl_benzoate_scabies_distributed:label">
-            <value>SANS ÉTIQUETTE</value>
           </text>
           <text id="/data/grp_scabies/scabies_med_not_confirmed_reason:label">
             <value>Vous avez laissé au moins une confirmation de médicament vide. Si cela est intentionnel, veuillez indiquer pourquoi ci-dessous.</value>
@@ -2027,6 +1967,12 @@ Avec le produit choisi ci-dessus, vous distribuerez <output value=" /data/grp_am
           </text>
           <text id="/data/grp_jaundice/jaundice_notification:label">
             <value>Le nourrisson a la jaunisse</value>
+          </text>
+          <text id="/data/grp_jaundice/jaundice_protocol:label">
+            <value>TODO : Les infirmières doivent partager le protocole</value>
+          </text>
+          <text id="/data/grp_jaundice/jaundice_counseling:label">
+            <value>TODO : Les infirmières doivent partager le protocole</value>
           </text>
           <text id="/data/grp_jaundice/jaundice_notes:label">
             <value>Notes cliniques :</value>
@@ -2077,20 +2023,11 @@ Avec le produit choisi ci-dessus, vous distribuerez <output value=" /data/grp_am
           <text id="/data/grp_moderate_anemia/confirm_iron_folic_acid_malnutrition:label">
             <value>Avez-vous distribué 14 comprimés de fer et acide folique ?</value>
           </text>
-          <text id="/data/grp_moderate_anemia/_data_iron_folic_acid_malnutrition_distributed:label">
-            <value>SANS ÉTIQUETTE</value>
-          </text>
           <text id="/data/grp_moderate_anemia/confirm_albendazole_dewormer_malnutrition:label">
             <value>Avez-vous distribué l'albendazole 400 mg déparasitant ?</value>
           </text>
-          <text id="/data/grp_moderate_anemia/_data_albendazole_malnutrition_distributed:label">
-            <value>SANS ÉTIQUETTE</value>
-          </text>
           <text id="/data/grp_moderate_anemia/confirm_vitamin_a_malnutrition:label">
             <value>Avez-vous administré la capsule de vitamine A ?</value>
-          </text>
-          <text id="/data/grp_moderate_anemia/_data_vitamin_a_malnutrition_distributed:label">
-            <value>SANS ÉTIQUETTE</value>
           </text>
           <text id="/data/grp_moderate_anemia/moderate_anemia_med_not_confirmed_reason:label">
             <value>Vous avez laissé au moins une confirmation de médicament vide. Si cela est intentionnel, veuillez indiquer pourquoi ci-dessous.</value>
@@ -2160,26 +2097,14 @@ Avec le produit choisi ci-dessus, vous distribuerez <output value=" /data/grp_am
           <text id="/data/grp_vit_a_dewormer/confirm_vitamin_a_6_11mo_dewormer:label">
             <value>Avez-vous administré la capsule de vitamine A 100 000 UI (6-11 mois) ?</value>
           </text>
-          <text id="/data/grp_vit_a_dewormer/_data_vitamin_a_6_11mo_dewormer_distributed:label">
-            <value>SANS ÉTIQUETTE</value>
-          </text>
           <text id="/data/grp_vit_a_dewormer/confirm_vitamin_a_12_59mo_dewormer:label">
             <value>Avez-vous administré la capsule de vitamine A 200 000 UI (12-59 mois) ?</value>
-          </text>
-          <text id="/data/grp_vit_a_dewormer/_data_vitamin_a_12_59mo_dewormer_distributed:label">
-            <value>SANS ÉTIQUETTE</value>
           </text>
           <text id="/data/grp_vit_a_dewormer/confirm_albendazole_12_23mo_dewormer:label">
             <value>Avez-vous distribué 1/2 comprimé d'albendazole 400 mg (200 mg) (12-23 mois) ?</value>
           </text>
-          <text id="/data/grp_vit_a_dewormer/_data_albendazole_12_23mo_dewormer_distributed:label">
-            <value>SANS ÉTIQUETTE</value>
-          </text>
           <text id="/data/grp_vit_a_dewormer/confirm_albendazole_24_59mo_dewormer:label">
             <value>Avez-vous distribué 1 comprimé d'albendazole 400 mg (24-59 mois) ?</value>
-          </text>
-          <text id="/data/grp_vit_a_dewormer/_data_albendazole_24_59mo_dewormer_distributed:label">
-            <value>SANS ÉTIQUETTE</value>
           </text>
           <text id="/data/grp_vit_a_dewormer/vit_a_dewormer_med_not_confirmed_reason:label">
             <value>Vous avez laissé au moins une confirmation de médicament vide. Si cela est intentionnel, veuillez indiquer pourquoi ci-dessous.</value>
@@ -2199,8 +2124,11 @@ Avec le produit choisi ci-dessus, vous distribuerez <output value=" /data/grp_am
           <text id="/data/referrals/referral_location_other:label">
             <value>Si autre quel lieu ?</value>
           </text>
-          <text id="/data/inputs:label">
-            <value>-</value>
+          <text id="/data/prescription_summary:label">
+            <value>Résumé des prescriptions</value>
+          </text>
+          <text id="/data/prescription_summary/fields/Medicine_out:label">
+            <value>Médicaments donnés</value>
           </text>
           <text id="/data/inputs/source:label">
             <value>-</value>
@@ -2208,22 +2136,7 @@ Avec le produit choisi ci-dessus, vous distribuerez <output value=" /data/grp_am
           <text id="/data/inputs/source_id:label">
             <value>-</value>
           </text>
-          <text id="/data/inputs/user:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/user/contact_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/user/parent:label">
-            <value>-</value>
-          </text>
           <text id="/data/inputs/user/parent/_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact/_id:label">
             <value>-</value>
           </text>
           <text id="/data/inputs/contact/name:label">
@@ -2241,58 +2154,13 @@ Avec le produit choisi ci-dessus, vous distribuerez <output value=" /data/grp_am
           <text id="/data/inputs/contact/sex:label">
             <value>-</value>
           </text>
-          <text id="/data/inputs/contact/parent:label">
-            <value>-</value>
-          </text>
           <text id="/data/inputs/contact/parent/_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact/parent/parent:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact/parent/parent/contact:label">
             <value>-</value>
           </text>
           <text id="/data/inputs/contact/parent/parent/contact/nurse_name:label">
             <value>-</value>
           </text>
           <text id="/data/inputs/contact/parent/parent/contact/phone:label">
-            <value>-</value>
-          </text>
-          <text id="/data/source:label">
-            <value>-</value>
-          </text>
-          <text id="/data/source_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_uuid:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_name:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_short_name:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_sex:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_date_of_birth:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_age_in_years:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_age_in_months:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_age_in_days:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_age_in_weeks:label">
             <value>-</value>
           </text>
           <text id="/data/_child_weight:label">
@@ -2451,426 +2319,6 @@ Avec le produit choisi ci-dessus, vous distribuerez <output value=" /data/grp_am
           <text id="/data/_chronic_condition_history:label">
             <value>-</value>
           </text>
-          <text id="/data/resp_result_psbi:label">
-            <value>-</value>
-          </text>
-          <text id="/data/resp_result_severe_pneumonia:label">
-            <value>-</value>
-          </text>
-          <text id="/data/resp_result_pneumonia:label">
-            <value>-</value>
-          </text>
-          <text id="/data/resp_result_cough_or_cold:label">
-            <value>-</value>
-          </text>
-          <text id="/data/resp_result_tonsillitis:label">
-            <value>-</value>
-          </text>
-          <text id="/data/resp_result_flu_like_syndrome:label">
-            <value>-</value>
-          </text>
-          <text id="/data/resp_result_local_infection:label">
-            <value>-</value>
-          </text>
-          <text id="/data/resp_fast_breathing:label">
-            <value>-</value>
-          </text>
-          <text id="/data/resp_nebulizer_administered:label">
-            <value>-</value>
-          </text>
-          <text id="/data/digestive_result_severe_dehyd:label">
-            <value>-</value>
-          </text>
-          <text id="/data/digestive_result_some_dehyd:label">
-            <value>-</value>
-          </text>
-          <text id="/data/digestive_result_no_dehyd:label">
-            <value>-</value>
-          </text>
-          <text id="/data/digestive_result_persistent_diarrhea:label">
-            <value>-</value>
-          </text>
-          <text id="/data/digestive_result_dysentery:label">
-            <value>-</value>
-          </text>
-          <text id="/data/digestive_result_gastritis:label">
-            <value>-</value>
-          </text>
-          <text id="/data/digestive_result_cholera:label">
-            <value>-</value>
-          </text>
-          <text id="/data/skin_result_impetigo:label">
-            <value>-</value>
-          </text>
-          <text id="/data/skin_result_ringworm:label">
-            <value>-</value>
-          </text>
-          <text id="/data/skin_result_scabies:label">
-            <value>-</value>
-          </text>
-          <text id="/data/skin_result_jaundice:label">
-            <value>-</value>
-          </text>
-          <text id="/data/nutrition_result_severe_malnutrition:label">
-            <value>-</value>
-          </text>
-          <text id="/data/nutrition_result_severe_anemia:label">
-            <value>-</value>
-          </text>
-          <text id="/data/nutrition_result_moderate_anemia:label">
-            <value>-</value>
-          </text>
-          <text id="/data/wound_referral_needed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/wound_infection_present:label">
-            <value>-</value>
-          </text>
-          <text id="/data/wound_bleeding:label">
-            <value>-</value>
-          </text>
-          <text id="/data/vision_screening_referral:label">
-            <value>-</value>
-          </text>
-          <text id="/data/other_symptom_severity:label">
-            <value>-</value>
-          </text>
-          <text id="/data/_result_urgent_referral:label">
-            <value>-</value>
-          </text>
-          <text id="/data/has_positive_condition:label">
-            <value>-</value>
-          </text>
-          <text id="/data/child_weight_num:label">
-            <value>-</value>
-          </text>
-          <text id="/data/qty_amoxicillin_suspension:label">
-            <value>-</value>
-          </text>
-          <text id="/data/qty_paracetamol_syrup:label">
-            <value>-</value>
-          </text>
-          <text id="/data/qty_salbutamol_syrup:label">
-            <value>-</value>
-          </text>
-          <text id="/data/qty_ciprofloxacin_suspension:label">
-            <value>-</value>
-          </text>
-          <text id="/data/qty_cloxacillin_suspension:label">
-            <value>-</value>
-          </text>
-          <text id="/data/qty_ors:label">
-            <value>-</value>
-          </text>
-          <text id="/data/qty_zinc_tablets:label">
-            <value>-</value>
-          </text>
-          <text id="/data/qty_litacid_gel:label">
-            <value>-</value>
-          </text>
-          <text id="/data/qty_triple_antibiotic:label">
-            <value>-</value>
-          </text>
-          <text id="/data/qty_antifungal_cream:label">
-            <value>-</value>
-          </text>
-          <text id="/data/qty_griseofulvin_tabs:label">
-            <value>-</value>
-          </text>
-          <text id="/data/qty_calamine_lotion:label">
-            <value>-</value>
-          </text>
-          <text id="/data/qty_benzyl_benzoate:label">
-            <value>-</value>
-          </text>
-          <text id="/data/qty_iron_folic_acid:label">
-            <value>-</value>
-          </text>
-          <text id="/data/qty_albendazole:label">
-            <value>-</value>
-          </text>
-          <text id="/data/qty_vitamin_a:label">
-            <value>-</value>
-          </text>
-          <text id="/data/summary_header/res_jaundice_protocol:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_triage_emergency/_data_treatment_severe_dehydration_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_triage_emergency/_data_treatment_respiratory_distress_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_triage_emergency/_data_treatment_altered_consciousness_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_triage_emergency/_data_treatment_acute_malnutrition_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_amox_susp_product/amox_susp_ref_mg_per_ml:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_amox_susp_product/amox_susp_mg_per_ml:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_amox_susp_product/amox_susp_units:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_amox_susp_product/amox_susp_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_jaundice/jaundice_protocol:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_jaundice/jaundice_counseling:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_amoxicillin_suspension:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_paracetamol_syrup:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_salbutamol_syrup:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_ors:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_zinc_tablets:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_ciprofloxacin_suspension:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_litacid_gel:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_cloxacillin_suspension:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_triple_antibiotic:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_antifungal_cream:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_griseofulvin_tabs:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_calamine_lotion:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_benzyl_benzoate:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_iron_folic_acid:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_albendazole:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_vitamin_a:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_treatment_severe_dehydration_levin_tube_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_treatment_severe_dehydration_ORS_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_treatment_respiratory_distress_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_treatment_altered_consciousness_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_treatment_acute_malnutrition_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_amoxicillin_suspension_sev_pneu_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_paracetamol_syrup_sev_pneu_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_amoxicillin_suspension_pneu_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_salbutamol_syrup_pneu_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_paracetamol_syrup_cough_cold_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_amoxicillin_suspension_tonsillitis_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_paracetamol_syrup_tonsillitis_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_paracetamol_syrup_flu_like_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_ors_sev_dehyd_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_ors_some_dehyd_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_zinc_tablets_some_dehyd_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_ors_no_dehyd_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_zinc_tablets_no_dehyd_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_ors_pers_diarrhea_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_ciprofloxacin_suspension_dysentery_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_ors_dysentery_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_litacid_gel_gastritis_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_ors_gastritis_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_ors_cholera_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_triple_antibiotic_impetigo_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_cloxacillin_suspension_impetigo_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_antifungal_cream_ringworm_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_griseofulvin_tabs_ringworm_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_calamine_lotion_scabies_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_benzyl_benzoate_scabies_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_iron_folic_acid_malnutrition_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_albendazole_dewormer_malnutrition_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_vitamin_a_malnutrition_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_vitamin_a_6_11mo_dewormer_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_vitamin_a_12_59mo_dewormer_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_albendazole_12_23mo_dewormer_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_albendazole_24_59mo_dewormer_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/referral_location_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/clinic_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/stock_monitoring_reported_date:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/place_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/type:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/created_from:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/created_from_name:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/content_type:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/form:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/contact/_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/Medicine_out:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/amoxicillin_susp_250mg_5ml_used_in_CHD_Form009_Summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/amoxicillin_susp_125mg_5ml_used_in_CHD_Form009_Summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/paracetamol_syrup_120mg_5ml_used_in_CHD_Form009_Summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/salbutamol_syrup_2mg_5ml_used_in_CHD_Form009_Summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/ors_sachet_used_in_CHD_Form009_Summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/zinc_tab_20mg_used_in_CHD_Form009_Summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/ciprofloxacin_susp_250mg_5ml_used_in_CHD_Form009_Summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/litacid_gel_used_in_CHD_Form009_Summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/cloxacillin_susp_250mg_5ml_used_in_CHD_Form009_Summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/triple_antibiotic_oint_used_in_CHD_Form009_Summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/ketoconazole_cream_used_in_CHD_Form009_Summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/griseofulvin_tab_125mg_used_in_CHD_Form009_Summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/calamine_lotion_used_in_CHD_Form009_Summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/benzyl_benzoate_lotion_25pct_used_in_CHD_Form009_Summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/iron_folic_acid_tab_used_in_CHD_Form009_Summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/albendazole_tab_400mg_used_in_CHD_Form009_Summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/vitamin_a_cap_used_in_CHD_Form009_Summary:label">
-            <value>-</value>
-          </text>
         </translation>
         <translation lang="ht">
           <text id="drug_confirmation-0">
@@ -2899,6 +2347,15 @@ Avec le produit choisi ci-dessus, vous distribuerez <output value=" /data/grp_am
           </text>
           <text id="amox_susp_products-1">
             <value>Amoksisilin sispansyon 125 mg/5 ml</value>
+          </text>
+          <text id="/data/inputs/user:label">
+            <value>Itilizatè</value>
+          </text>
+          <text id="/data/inputs/user/contact_id:label">
+            <value>ID kontak</value>
+          </text>
+          <text id="/data/inputs/contact/_id:label">
+            <value>Ki non pasyan an?</value>
           </text>
           <text id="/data/_wheezing:label">
             <value>Pase soti nan travay la</value>
@@ -3052,6 +2509,9 @@ Avec le produit choisi ci-dessus, vous distribuerez <output value=" /data/grp_am
           </text>
           <text id="/data/summary_header/res_jaundice:label">
             <value>Lajònis</value>
+          </text>
+          <text id="/data/summary_header/res_jaundice_protocol:label">
+            <value>TODO: Enfimyè yo dwe pataje pwotokòl la</value>
           </text>
           <text id="/data/summary_header/res_sev_malnutrition:label">
             <value>Malnitrisyon egi grav/modere ak anemi</value>
@@ -3207,14 +2667,8 @@ Avèk pwodwi ou chwazi anwo a, w ap bay <output value=" /data/grp_amox_susp_prod
           <text id="/data/grp_severe_pneumonia/confirm_amoxicillin_suspension_sev_pneu:label">
             <value> Èske ou te distribye <output value=" /data/grp_amox_susp_product/amox_susp_units "/> ml <output value=" /data/grp_amox_susp_product/amox_susp_label "/> ?</value>
           </text>
-          <text id="/data/grp_severe_pneumonia/_data_amoxicillin_suspension_sev_pneu_distributed:label">
-            <value>PA GEN_ETIKÈT</value>
-          </text>
           <text id="/data/grp_severe_pneumonia/confirm_paracetamol_syrup_sev_pneu:label">
             <value> Èske ou te bay <output value=" /data/qty_paracetamol_syrup "/> ml siwo Parasetamol?</value>
-          </text>
-          <text id="/data/grp_severe_pneumonia/_data_paracetamol_syrup_sev_pneu_distributed:label">
-            <value>PA GEN_ETIKÈT</value>
           </text>
           <text id="/data/grp_severe_pneumonia/sev_pneu_med_not_confirmed_reason:label">
             <value>Ou kite omwen yon konfimasyon medikaman vid. Si se espre, ekri poukisa anba a.</value>
@@ -3248,14 +2702,8 @@ Avèk pwodwi ou chwazi anwo a, w ap bay <output value=" /data/grp_amox_susp_prod
           <text id="/data/grp_pneumonia/confirm_amoxicillin_suspension_pneu:label">
             <value> Èske ou te distribye <output value=" /data/grp_amox_susp_product/amox_susp_units "/> ml <output value=" /data/grp_amox_susp_product/amox_susp_label "/> ?</value>
           </text>
-          <text id="/data/grp_pneumonia/_data_amoxicillin_suspension_pneu_distributed:label">
-            <value>PA GEN_ETIKÈT</value>
-          </text>
           <text id="/data/grp_pneumonia/confirm_salbutamol_syrup_pneu:label">
             <value> Èske ou te distribye <output value=" /data/qty_salbutamol_syrup "/> ml siwo Salbutamol?</value>
-          </text>
-          <text id="/data/grp_pneumonia/_data_salbutamol_syrup_pneu_distributed:label">
-            <value>PA GEN_ETIKÈT</value>
           </text>
           <text id="/data/grp_pneumonia/pneu_med_not_confirmed_reason:label">
             <value>Ou kite omwen yon konfimasyon medikaman vid. Si se espre, ekri poukisa anba a.</value>
@@ -3286,9 +2734,6 @@ Avèk pwodwi ou chwazi anwo a, w ap bay <output value=" /data/grp_amox_susp_prod
           <text id="/data/grp_cough_or_cold/confirm_paracetamol_syrup_cough_cold:label">
             <value> Èske ou te bay <output value=" /data/qty_paracetamol_syrup "/> ml siwo Parasetamol?</value>
           </text>
-          <text id="/data/grp_cough_or_cold/_data_paracetamol_syrup_cough_cold_distributed:label">
-            <value>PA GEN_ETIKÈT</value>
-          </text>
           <text id="/data/grp_cough_or_cold/cough_cold_med_not_confirmed_reason:label">
             <value>Ou kite omwen yon konfimasyon medikaman vid. Si se espre, ekri poukisa anba a.</value>
           </text>
@@ -3318,14 +2763,8 @@ Avèk pwodwi ou chwazi anwo a, w ap bay <output value=" /data/grp_amox_susp_prod
           <text id="/data/grp_tonsillitis/confirm_amoxicillin_suspension_tonsillitis:label">
             <value> Èske ou te distribye <output value=" /data/grp_amox_susp_product/amox_susp_units "/> ml <output value=" /data/grp_amox_susp_product/amox_susp_label "/> ?</value>
           </text>
-          <text id="/data/grp_tonsillitis/_data_amoxicillin_suspension_tonsillitis_distributed:label">
-            <value>PA GEN_ETIKÈT</value>
-          </text>
           <text id="/data/grp_tonsillitis/confirm_paracetamol_syrup_tonsillitis:label">
             <value> Èske ou te bay <output value=" /data/qty_paracetamol_syrup "/> ml siwo Parasetamol?</value>
-          </text>
-          <text id="/data/grp_tonsillitis/_data_paracetamol_syrup_tonsillitis_distributed:label">
-            <value>PA GEN_ETIKÈT</value>
           </text>
           <text id="/data/grp_tonsillitis/tonsillitis_med_not_confirmed_reason:label">
             <value>Ou kite omwen yon konfimasyon medikaman vid. Si se espre, ekri poukisa anba a.</value>
@@ -3356,9 +2795,6 @@ Avèk pwodwi ou chwazi anwo a, w ap bay <output value=" /data/grp_amox_susp_prod
           <text id="/data/grp_flu_like/confirm_paracetamol_syrup_flu_like:label">
             <value> Èske ou te bay <output value=" /data/qty_paracetamol_syrup "/> ml siwo Parasetamol?</value>
           </text>
-          <text id="/data/grp_flu_like/_data_paracetamol_syrup_flu_like_distributed:label">
-            <value>PA GEN_ETIKÈT</value>
-          </text>
           <text id="/data/grp_flu_like/flu_med_not_confirmed_reason:label">
             <value>Ou kite omwen yon konfimasyon medikaman vid. Si se espre, ekri poukisa anba a.</value>
           </text>
@@ -3386,9 +2822,6 @@ Avèk pwodwi ou chwazi anwo a, w ap bay <output value=" /data/grp_amox_susp_prod
           </text>
           <text id="/data/grp_severe_dehydration/confirm_ors_sev_dehyd:label">
             <value>Èske ou te distribye pake SRO?</value>
-          </text>
-          <text id="/data/grp_severe_dehydration/_data_ors_sev_dehyd_distributed:label">
-            <value>PA GEN_ETIKÈT</value>
           </text>
           <text id="/data/grp_severe_dehydration/sev_dehyd_med_not_confirmed_reason:label">
             <value>Ou kite omwen yon konfimasyon medikaman vid. Si se espre, ekri poukisa anba a.</value>
@@ -3420,14 +2853,8 @@ Avèk pwodwi ou chwazi anwo a, w ap bay <output value=" /data/grp_amox_susp_prod
           <text id="/data/grp_some_dehydration/confirm_ors_some_dehyd:label">
             <value>Èske ou te distribye pake SRO?</value>
           </text>
-          <text id="/data/grp_some_dehydration/_data_ors_some_dehyd_distributed:label">
-            <value>PA GEN_ETIKÈT</value>
-          </text>
           <text id="/data/grp_some_dehydration/confirm_zinc_tablets_some_dehyd:label">
             <value>Èske ou te distribye 10 grenn Zenk 20mg?</value>
-          </text>
-          <text id="/data/grp_some_dehydration/_data_zinc_tablets_some_dehyd_distributed:label">
-            <value>PA GEN_ETIKÈT</value>
           </text>
           <text id="/data/grp_some_dehydration/some_dehyd_med_not_confirmed_reason:label">
             <value>Ou kite omwen yon konfimasyon medikaman vid. Si se espre, ekri poukisa anba a.</value>
@@ -3459,14 +2886,8 @@ Avèk pwodwi ou chwazi anwo a, w ap bay <output value=" /data/grp_amox_susp_prod
           <text id="/data/grp_no_dehydration/confirm_ors_no_dehyd:label">
             <value>Èske ou te distribye pake SRO?</value>
           </text>
-          <text id="/data/grp_no_dehydration/_data_ors_no_dehyd_distributed:label">
-            <value>PA GEN_ETIKÈT</value>
-          </text>
           <text id="/data/grp_no_dehydration/confirm_zinc_tablets_no_dehyd:label">
             <value>Èske ou te distribye 10 grenn Zenk 20mg?</value>
-          </text>
-          <text id="/data/grp_no_dehydration/_data_zinc_tablets_no_dehyd_distributed:label">
-            <value>PA GEN_ETIKÈT</value>
           </text>
           <text id="/data/grp_no_dehydration/no_dehyd_med_not_confirmed_reason:label">
             <value>Ou kite omwen yon konfimasyon medikaman vid. Si se espre, ekri poukisa anba a.</value>
@@ -3496,9 +2917,6 @@ Avèk pwodwi ou chwazi anwo a, w ap bay <output value=" /data/grp_amox_susp_prod
           <text id="/data/grp_persistent_diarrhea/confirm_ors_pers_diarrhea:label">
             <value>Èske ou te distribye pake SRO?</value>
           </text>
-          <text id="/data/grp_persistent_diarrhea/_data_ors_pers_diarrhea_distributed:label">
-            <value>PA GEN_ETIKÈT</value>
-          </text>
           <text id="/data/grp_persistent_diarrhea/pers_diarrhea_med_not_confirmed_reason:label">
             <value>Ou kite omwen yon konfimasyon medikaman vid. Si se espre, ekri poukisa anba a.</value>
           </text>
@@ -3527,14 +2945,8 @@ Avèk pwodwi ou chwazi anwo a, w ap bay <output value=" /data/grp_amox_susp_prod
           <text id="/data/grp_dysentery/confirm_ciprofloxacin_suspension_dysentery:label">
             <value> Èske ou te distribye <output value=" /data/qty_ciprofloxacin_suspension "/> ml siwo Siprofloksasin?</value>
           </text>
-          <text id="/data/grp_dysentery/_data_ciprofloxacin_suspension_dysentery_distributed:label">
-            <value>PA GEN_ETIKÈT</value>
-          </text>
           <text id="/data/grp_dysentery/confirm_ors_dysentery:label">
             <value>Èske ou te distribye pake SRO?</value>
-          </text>
-          <text id="/data/grp_dysentery/_data_ors_dysentery_distributed:label">
-            <value>PA GEN_ETIKÈT</value>
           </text>
           <text id="/data/grp_dysentery/dysentery_med_not_confirmed_reason:label">
             <value>Ou kite omwen yon konfimasyon medikaman vid. Si se espre, ekri poukisa anba a.</value>
@@ -3564,14 +2976,8 @@ Avèk pwodwi ou chwazi anwo a, w ap bay <output value=" /data/grp_amox_susp_prod
           <text id="/data/grp_gastritis/confirm_litacid_gel_gastritis:label">
             <value>Èske ou te distribye 1 boutèy jèl Litacid?</value>
           </text>
-          <text id="/data/grp_gastritis/_data_litacid_gel_gastritis_distributed:label">
-            <value>PA GEN_ETIKÈT</value>
-          </text>
           <text id="/data/grp_gastritis/confirm_ors_gastritis:label">
             <value>Èske ou te distribye pake SRO?</value>
-          </text>
-          <text id="/data/grp_gastritis/_data_ors_gastritis_distributed:label">
-            <value>PA GEN_ETIKÈT</value>
           </text>
           <text id="/data/grp_gastritis/gastritis_med_not_confirmed_reason:label">
             <value>Ou kite omwen yon konfimasyon medikaman vid. Si se espre, ekri poukisa anba a.</value>
@@ -3600,9 +3006,6 @@ Avèk pwodwi ou chwazi anwo a, w ap bay <output value=" /data/grp_amox_susp_prod
           </text>
           <text id="/data/grp_cholera/confirm_ors_cholera:label">
             <value>Èske ou te distribye pake SRO?</value>
-          </text>
-          <text id="/data/grp_cholera/_data_ors_cholera_distributed:label">
-            <value>PA GEN_ETIKÈT</value>
           </text>
           <text id="/data/grp_cholera/cholera_med_not_confirmed_reason:label">
             <value>Ou kite omwen yon konfimasyon medikaman vid. Si se espre, ekri poukisa anba a.</value>
@@ -3634,14 +3037,8 @@ Avèk pwodwi ou chwazi anwo a, w ap bay <output value=" /data/grp_amox_susp_prod
           <text id="/data/grp_impetigo/confirm_triple_antibiotic_impetigo:label">
             <value>Èske ou te aplike odè trip antibyotik la?</value>
           </text>
-          <text id="/data/grp_impetigo/_data_triple_antibiotic_impetigo_distributed:label">
-            <value>PA GEN_ETIKÈT</value>
-          </text>
           <text id="/data/grp_impetigo/confirm_cloxacillin_suspension_impetigo:label">
             <value> Èske ou te distribye <output value=" /data/qty_cloxacillin_suspension "/> ml siwo Cloxacillin?</value>
-          </text>
-          <text id="/data/grp_impetigo/_data_cloxacillin_suspension_impetigo_distributed:label">
-            <value>PA GEN_ETIKÈT</value>
           </text>
           <text id="/data/grp_impetigo/impetigo_med_not_confirmed_reason:label">
             <value>Ou kite omwen yon konfimasyon medikaman vid. Si se espre, ekri poukisa anba a.</value>
@@ -3671,14 +3068,8 @@ Avèk pwodwi ou chwazi anwo a, w ap bay <output value=" /data/grp_amox_susp_prod
           <text id="/data/grp_ringworm/confirm_antifungal_cream_ringworm:label">
             <value>Èske ou te distribye 1 tib krèm Ketoconazole?</value>
           </text>
-          <text id="/data/grp_ringworm/_data_antifungal_cream_ringworm_distributed:label">
-            <value>PA GEN_ETIKÈT</value>
-          </text>
           <text id="/data/grp_ringworm/confirm_griseofulvin_tabs_ringworm:label">
             <value>Èske ou te distribye 84 grenn Griseofulvin 125mg?</value>
-          </text>
-          <text id="/data/grp_ringworm/_data_griseofulvin_tabs_ringworm_distributed:label">
-            <value>PA GEN_ETIKÈT</value>
           </text>
           <text id="/data/grp_ringworm/ringworm_med_not_confirmed_reason:label">
             <value>Ou kite omwen yon konfimasyon medikaman vid. Si se espre, ekri poukisa anba a.</value>
@@ -3710,14 +3101,8 @@ Avèk pwodwi ou chwazi anwo a, w ap bay <output value=" /data/grp_amox_susp_prod
           <text id="/data/grp_scabies/confirm_calamine_lotion_scabies:label">
             <value>Èske ou te distribye 1 boutèy losyon Kalamin?</value>
           </text>
-          <text id="/data/grp_scabies/_data_calamine_lotion_scabies_distributed:label">
-            <value>PA GEN_ETIKÈT</value>
-          </text>
           <text id="/data/grp_scabies/confirm_benzyl_benzoate_scabies:label">
             <value>Èske ou te distribye 1 boutèy losyon Benzyl Benzoate 25%?</value>
-          </text>
-          <text id="/data/grp_scabies/_data_benzyl_benzoate_scabies_distributed:label">
-            <value>PA GEN_ETIKÈT</value>
           </text>
           <text id="/data/grp_scabies/scabies_med_not_confirmed_reason:label">
             <value>Ou kite omwen yon konfimasyon medikaman vid. Si se espre, ekri poukisa anba a.</value>
@@ -3733,6 +3118,12 @@ Avèk pwodwi ou chwazi anwo a, w ap bay <output value=" /data/grp_amox_susp_prod
           </text>
           <text id="/data/grp_jaundice/jaundice_notification:label">
             <value>Tibebe a gen lajònis</value>
+          </text>
+          <text id="/data/grp_jaundice/jaundice_protocol:label">
+            <value>TODO: Enfimyè yo dwe pataje pwotokòl la</value>
+          </text>
+          <text id="/data/grp_jaundice/jaundice_counseling:label">
+            <value>TODO: Enfimyè yo dwe pataje pwotokòl la</value>
           </text>
           <text id="/data/grp_jaundice/jaundice_notes:label">
             <value>Nòt klinik:</value>
@@ -3783,20 +3174,11 @@ Avèk pwodwi ou chwazi anwo a, w ap bay <output value=" /data/grp_amox_susp_prod
           <text id="/data/grp_moderate_anemia/confirm_iron_folic_acid_malnutrition:label">
             <value>Èske ou te distribye 14 grenn fè ak asid folik?</value>
           </text>
-          <text id="/data/grp_moderate_anemia/_data_iron_folic_acid_malnutrition_distributed:label">
-            <value>PA GEN_ETIKÈT</value>
-          </text>
           <text id="/data/grp_moderate_anemia/confirm_albendazole_dewormer_malnutrition:label">
             <value>Èske ou te distribye Albendazole 400mg pou vè?</value>
           </text>
-          <text id="/data/grp_moderate_anemia/_data_albendazole_malnutrition_distributed:label">
-            <value>PA GEN_ETIKÈT</value>
-          </text>
           <text id="/data/grp_moderate_anemia/confirm_vitamin_a_malnutrition:label">
             <value>Èske ou te bay kapsil Vitamin A a?</value>
-          </text>
-          <text id="/data/grp_moderate_anemia/_data_vitamin_a_malnutrition_distributed:label">
-            <value>PA GEN_ETIKÈT</value>
           </text>
           <text id="/data/grp_moderate_anemia/moderate_anemia_med_not_confirmed_reason:label">
             <value>Ou kite omwen yon konfimasyon medikaman vid. Si se espre, ekri poukisa anba a.</value>
@@ -3866,26 +3248,14 @@ Avèk pwodwi ou chwazi anwo a, w ap bay <output value=" /data/grp_amox_susp_prod
           <text id="/data/grp_vit_a_dewormer/confirm_vitamin_a_6_11mo_dewormer:label">
             <value>Èske ou te bay kapsil Vitamin A 100,000 UI (6-11 mwa)?</value>
           </text>
-          <text id="/data/grp_vit_a_dewormer/_data_vitamin_a_6_11mo_dewormer_distributed:label">
-            <value>PA GEN_ETIKÈT</value>
-          </text>
           <text id="/data/grp_vit_a_dewormer/confirm_vitamin_a_12_59mo_dewormer:label">
             <value>Èske ou te bay kapsil Vitamin A 200,000 UI (12-59 mwa)?</value>
-          </text>
-          <text id="/data/grp_vit_a_dewormer/_data_vitamin_a_12_59mo_dewormer_distributed:label">
-            <value>PA GEN_ETIKÈT</value>
           </text>
           <text id="/data/grp_vit_a_dewormer/confirm_albendazole_12_23mo_dewormer:label">
             <value>Èske ou te distribye 1/2 grenn Albendazole 400mg (200mg) (12-23 mwa)?</value>
           </text>
-          <text id="/data/grp_vit_a_dewormer/_data_albendazole_12_23mo_dewormer_distributed:label">
-            <value>PA GEN_ETIKÈT</value>
-          </text>
           <text id="/data/grp_vit_a_dewormer/confirm_albendazole_24_59mo_dewormer:label">
             <value>Èske ou te distribye 1 grenn Albendazole 400mg (24-59 mwa)?</value>
-          </text>
-          <text id="/data/grp_vit_a_dewormer/_data_albendazole_24_59mo_dewormer_distributed:label">
-            <value>PA GEN_ETIKÈT</value>
           </text>
           <text id="/data/grp_vit_a_dewormer/vit_a_dewormer_med_not_confirmed_reason:label">
             <value>Ou kite omwen yon konfimasyon medikaman vid. Si se espre, ekri poukisa anba a.</value>
@@ -3905,8 +3275,11 @@ Avèk pwodwi ou chwazi anwo a, w ap bay <output value=" /data/grp_amox_susp_prod
           <text id="/data/referrals/referral_location_other:label">
             <value>Si se yon lòt kote ki kote?</value>
           </text>
-          <text id="/data/inputs:label">
-            <value>-</value>
+          <text id="/data/prescription_summary:label">
+            <value>Rezime preskripsyon</value>
+          </text>
+          <text id="/data/prescription_summary/fields/Medicine_out:label">
+            <value>Medikaman yo bay</value>
           </text>
           <text id="/data/inputs/source:label">
             <value>-</value>
@@ -3914,22 +3287,7 @@ Avèk pwodwi ou chwazi anwo a, w ap bay <output value=" /data/grp_amox_susp_prod
           <text id="/data/inputs/source_id:label">
             <value>-</value>
           </text>
-          <text id="/data/inputs/user:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/user/contact_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/user/parent:label">
-            <value>-</value>
-          </text>
           <text id="/data/inputs/user/parent/_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact/_id:label">
             <value>-</value>
           </text>
           <text id="/data/inputs/contact/name:label">
@@ -3947,58 +3305,13 @@ Avèk pwodwi ou chwazi anwo a, w ap bay <output value=" /data/grp_amox_susp_prod
           <text id="/data/inputs/contact/sex:label">
             <value>-</value>
           </text>
-          <text id="/data/inputs/contact/parent:label">
-            <value>-</value>
-          </text>
           <text id="/data/inputs/contact/parent/_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact/parent/parent:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact/parent/parent/contact:label">
             <value>-</value>
           </text>
           <text id="/data/inputs/contact/parent/parent/contact/nurse_name:label">
             <value>-</value>
           </text>
           <text id="/data/inputs/contact/parent/parent/contact/phone:label">
-            <value>-</value>
-          </text>
-          <text id="/data/source:label">
-            <value>-</value>
-          </text>
-          <text id="/data/source_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_uuid:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_name:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_short_name:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_sex:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_date_of_birth:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_age_in_years:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_age_in_months:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_age_in_days:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_age_in_weeks:label">
             <value>-</value>
           </text>
           <text id="/data/_child_weight:label">
@@ -4155,426 +3468,6 @@ Avèk pwodwi ou chwazi anwo a, w ap bay <output value=" /data/grp_amox_susp_prod
             <value>-</value>
           </text>
           <text id="/data/_chronic_condition_history:label">
-            <value>-</value>
-          </text>
-          <text id="/data/resp_result_psbi:label">
-            <value>-</value>
-          </text>
-          <text id="/data/resp_result_severe_pneumonia:label">
-            <value>-</value>
-          </text>
-          <text id="/data/resp_result_pneumonia:label">
-            <value>-</value>
-          </text>
-          <text id="/data/resp_result_cough_or_cold:label">
-            <value>-</value>
-          </text>
-          <text id="/data/resp_result_tonsillitis:label">
-            <value>-</value>
-          </text>
-          <text id="/data/resp_result_flu_like_syndrome:label">
-            <value>-</value>
-          </text>
-          <text id="/data/resp_result_local_infection:label">
-            <value>-</value>
-          </text>
-          <text id="/data/resp_fast_breathing:label">
-            <value>-</value>
-          </text>
-          <text id="/data/resp_nebulizer_administered:label">
-            <value>-</value>
-          </text>
-          <text id="/data/digestive_result_severe_dehyd:label">
-            <value>-</value>
-          </text>
-          <text id="/data/digestive_result_some_dehyd:label">
-            <value>-</value>
-          </text>
-          <text id="/data/digestive_result_no_dehyd:label">
-            <value>-</value>
-          </text>
-          <text id="/data/digestive_result_persistent_diarrhea:label">
-            <value>-</value>
-          </text>
-          <text id="/data/digestive_result_dysentery:label">
-            <value>-</value>
-          </text>
-          <text id="/data/digestive_result_gastritis:label">
-            <value>-</value>
-          </text>
-          <text id="/data/digestive_result_cholera:label">
-            <value>-</value>
-          </text>
-          <text id="/data/skin_result_impetigo:label">
-            <value>-</value>
-          </text>
-          <text id="/data/skin_result_ringworm:label">
-            <value>-</value>
-          </text>
-          <text id="/data/skin_result_scabies:label">
-            <value>-</value>
-          </text>
-          <text id="/data/skin_result_jaundice:label">
-            <value>-</value>
-          </text>
-          <text id="/data/nutrition_result_severe_malnutrition:label">
-            <value>-</value>
-          </text>
-          <text id="/data/nutrition_result_severe_anemia:label">
-            <value>-</value>
-          </text>
-          <text id="/data/nutrition_result_moderate_anemia:label">
-            <value>-</value>
-          </text>
-          <text id="/data/wound_referral_needed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/wound_infection_present:label">
-            <value>-</value>
-          </text>
-          <text id="/data/wound_bleeding:label">
-            <value>-</value>
-          </text>
-          <text id="/data/vision_screening_referral:label">
-            <value>-</value>
-          </text>
-          <text id="/data/other_symptom_severity:label">
-            <value>-</value>
-          </text>
-          <text id="/data/_result_urgent_referral:label">
-            <value>-</value>
-          </text>
-          <text id="/data/has_positive_condition:label">
-            <value>-</value>
-          </text>
-          <text id="/data/child_weight_num:label">
-            <value>-</value>
-          </text>
-          <text id="/data/qty_amoxicillin_suspension:label">
-            <value>-</value>
-          </text>
-          <text id="/data/qty_paracetamol_syrup:label">
-            <value>-</value>
-          </text>
-          <text id="/data/qty_salbutamol_syrup:label">
-            <value>-</value>
-          </text>
-          <text id="/data/qty_ciprofloxacin_suspension:label">
-            <value>-</value>
-          </text>
-          <text id="/data/qty_cloxacillin_suspension:label">
-            <value>-</value>
-          </text>
-          <text id="/data/qty_ors:label">
-            <value>-</value>
-          </text>
-          <text id="/data/qty_zinc_tablets:label">
-            <value>-</value>
-          </text>
-          <text id="/data/qty_litacid_gel:label">
-            <value>-</value>
-          </text>
-          <text id="/data/qty_triple_antibiotic:label">
-            <value>-</value>
-          </text>
-          <text id="/data/qty_antifungal_cream:label">
-            <value>-</value>
-          </text>
-          <text id="/data/qty_griseofulvin_tabs:label">
-            <value>-</value>
-          </text>
-          <text id="/data/qty_calamine_lotion:label">
-            <value>-</value>
-          </text>
-          <text id="/data/qty_benzyl_benzoate:label">
-            <value>-</value>
-          </text>
-          <text id="/data/qty_iron_folic_acid:label">
-            <value>-</value>
-          </text>
-          <text id="/data/qty_albendazole:label">
-            <value>-</value>
-          </text>
-          <text id="/data/qty_vitamin_a:label">
-            <value>-</value>
-          </text>
-          <text id="/data/summary_header/res_jaundice_protocol:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_triage_emergency/_data_treatment_severe_dehydration_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_triage_emergency/_data_treatment_respiratory_distress_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_triage_emergency/_data_treatment_altered_consciousness_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_triage_emergency/_data_treatment_acute_malnutrition_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_amox_susp_product/amox_susp_ref_mg_per_ml:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_amox_susp_product/amox_susp_mg_per_ml:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_amox_susp_product/amox_susp_units:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_amox_susp_product/amox_susp_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_jaundice/jaundice_protocol:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_jaundice/jaundice_counseling:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_amoxicillin_suspension:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_paracetamol_syrup:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_salbutamol_syrup:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_ors:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_zinc_tablets:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_ciprofloxacin_suspension:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_litacid_gel:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_cloxacillin_suspension:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_triple_antibiotic:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_antifungal_cream:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_griseofulvin_tabs:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_calamine_lotion:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_benzyl_benzoate:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_iron_folic_acid:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_albendazole:label">
-            <value>-</value>
-          </text>
-          <text id="/data/total_vitamin_a:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_treatment_severe_dehydration_levin_tube_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_treatment_severe_dehydration_ORS_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_treatment_respiratory_distress_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_treatment_altered_consciousness_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_treatment_acute_malnutrition_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_amoxicillin_suspension_sev_pneu_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_paracetamol_syrup_sev_pneu_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_amoxicillin_suspension_pneu_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_salbutamol_syrup_pneu_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_paracetamol_syrup_cough_cold_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_amoxicillin_suspension_tonsillitis_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_paracetamol_syrup_tonsillitis_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_paracetamol_syrup_flu_like_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_ors_sev_dehyd_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_ors_some_dehyd_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_zinc_tablets_some_dehyd_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_ors_no_dehyd_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_zinc_tablets_no_dehyd_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_ors_pers_diarrhea_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_ciprofloxacin_suspension_dysentery_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_ors_dysentery_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_litacid_gel_gastritis_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_ors_gastritis_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_ors_cholera_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_triple_antibiotic_impetigo_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_cloxacillin_suspension_impetigo_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_antifungal_cream_ringworm_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_griseofulvin_tabs_ringworm_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_calamine_lotion_scabies_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_benzyl_benzoate_scabies_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_iron_folic_acid_malnutrition_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_albendazole_dewormer_malnutrition_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_vitamin_a_malnutrition_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_vitamin_a_6_11mo_dewormer_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_vitamin_a_12_59mo_dewormer_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_albendazole_12_23mo_dewormer_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/confirm_albendazole_24_59mo_dewormer_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/referral_location_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/clinic_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/stock_monitoring_reported_date:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/place_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/type:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/created_from:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/created_from_name:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/content_type:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/form:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/contact/_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/Medicine_out:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/amoxicillin_susp_250mg_5ml_used_in_CHD_Form009_Summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/amoxicillin_susp_125mg_5ml_used_in_CHD_Form009_Summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/paracetamol_syrup_120mg_5ml_used_in_CHD_Form009_Summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/salbutamol_syrup_2mg_5ml_used_in_CHD_Form009_Summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/ors_sachet_used_in_CHD_Form009_Summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/zinc_tab_20mg_used_in_CHD_Form009_Summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/ciprofloxacin_susp_250mg_5ml_used_in_CHD_Form009_Summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/litacid_gel_used_in_CHD_Form009_Summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/cloxacillin_susp_250mg_5ml_used_in_CHD_Form009_Summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/triple_antibiotic_oint_used_in_CHD_Form009_Summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/ketoconazole_cream_used_in_CHD_Form009_Summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/griseofulvin_tab_125mg_used_in_CHD_Form009_Summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/calamine_lotion_used_in_CHD_Form009_Summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/benzyl_benzoate_lotion_25pct_used_in_CHD_Form009_Summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/iron_folic_acid_tab_used_in_CHD_Form009_Summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/albendazole_tab_400mg_used_in_CHD_Form009_Summary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/prescription_summary/fields/vitamin_a_cap_used_in_CHD_Form009_Summary:label">
             <value>-</value>
           </text>
         </translation>
@@ -5243,7 +4136,7 @@ Avèk pwodwi ou chwazi anwo a, w ap bay <output value=" /data/grp_amox_susp_prod
       <bind nodeset="/data/inputs/user/contact_id" type="string"/>
       <bind nodeset="/data/inputs/user/parent/_id" type="string"/>
       <bind nodeset="/data/inputs/user/facility_id" type="string"/>
-      <bind nodeset="/data/inputs/contact/_id" type="db:person"/>
+      <bind nodeset="/data/inputs/contact/_id" type="string"/>
       <bind nodeset="/data/inputs/contact/name" type="string"/>
       <bind nodeset="/data/inputs/contact/short_name" type="string"/>
       <bind nodeset="/data/inputs/contact/patient_id" type="string"/>
@@ -5785,15 +4678,15 @@ Avèk pwodwi ou chwazi anwo a, w ap bay <output value=" /data/grp_amox_susp_prod
         <input ref="/data/inputs/user/contact_id" appearance="select-contact type-person">
           <label ref="jr:itext('/data/inputs/user/contact_id:label')"/>
         </input>
-        <group ref="/data/inputs/user/parent"/>
+        <group appearance="field-list" ref="/data/inputs/user/parent"/>
       </group>
-      <group ref="/data/inputs/contact">
-        <input ref="/data/inputs/contact/_id" appearance="db-object">
+      <group appearance="field-list" ref="/data/inputs/contact">
+        <input ref="/data/inputs/contact/_id" appearance="select-contact type-person">
           <label ref="jr:itext('/data/inputs/contact/_id:label')"/>
         </input>
-        <group ref="/data/inputs/contact/parent">
-          <group ref="/data/inputs/contact/parent/parent">
-            <group ref="/data/inputs/contact/parent/parent/contact"/>
+        <group appearance="field-list" ref="/data/inputs/contact/parent">
+          <group appearance="field-list" ref="/data/inputs/contact/parent/parent">
+            <group appearance="field-list" ref="/data/inputs/contact/parent/parent/contact"/>
           </group>
         </group>
       </group>
@@ -6691,9 +5584,11 @@ Avèk pwodwi ou chwazi anwo a, w ap bay <output value=" /data/grp_amox_susp_prod
     </group>
     <group appearance="field-list summary" ref="/data/prescription_summary">
       <label ref="jr:itext('/data/prescription_summary:label')"/>
-      <group ref="/data/prescription_summary/contact"/>
-      <group ref="/data/prescription_summary/fields">
-        <input ref="/data/prescription_summary/fields/Medicine_out" appearance="hidden"/>
+      <group appearance="field-list" ref="/data/prescription_summary/contact"/>
+      <group appearance="field-list" ref="/data/prescription_summary/fields">
+        <input ref="/data/prescription_summary/fields/Medicine_out" appearance="hidden">
+          <label ref="jr:itext('/data/prescription_summary/fields/Medicine_out:label')"/>
+        </input>
       </group>
     </group>
   </h:body>

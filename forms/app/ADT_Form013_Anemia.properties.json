@@ -13,10 +13,10 @@
       "content": "Fòm anemi"
     }
   ],
-  "icon": "no_image_selected",
+  "icon": "icon-child-nutrition",
   "context": {
     "person": false,
     "place": false,
     "expression": "ageInYears(contact) >= 18"
   }
-}
+}

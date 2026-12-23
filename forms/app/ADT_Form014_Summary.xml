@@ -2170,6 +2170,9 @@ OR
           <text id="/data/compiled_notes_display:label">
             <value>Clinical Notes</value>
           </text>
+          <text id="/data/prescription_summary/fields/Medicine_out:label">
+            <value>Medicine given</value>
+          </text>
         </translation>
         <translation lang="fr">
           <text id="drug_confirmation-0">
@@ -2198,6 +2201,15 @@ OR
           </text>
           <text id="yes_no-1">
             <value>Non</value>
+          </text>
+          <text id="/data/inputs/user:label">
+            <value>Utilisateur</value>
+          </text>
+          <text id="/data/inputs/user/contact_id:label">
+            <value>ID du contact</value>
+          </text>
+          <text id="/data/inputs/contact/_id:label">
+            <value>Quel est le nom du patient ?</value>
           </text>
           <text id="/data/_result_hypoglycemia:label">
             <value>Transmis par la tâche</value>
@@ -2622,9 +2634,6 @@ OR
           <text id="/data/grp_pre_eclampsia/confirm_nifedipine_20mg_pre_eclampsia:label">
             <value>Avez-vous administré 1 comprimé de nifédipine 20 mg ?</value>
           </text>
-          <text id="/data/grp_pre_eclampsia/_data_nifedipine_20mg_pre_eclampsia_distributed:label">
-            <value>SANS ÉTIQUETTE</value>
-          </text>
           <text id="/data/grp_pre_eclampsia/pre_eclampsia_med_not_confirmed_reason:label">
             <value>Vous avez laissé au moins une confirmation de médicament vide. Si cela est intentionnel, veuillez indiquer pourquoi ci-dessous.</value>
           </text>
@@ -2660,14 +2669,8 @@ OR
           <text id="/data/grp_threatened_miscarriage_gt20/confirm_nifedipine_20mg_gt20:label">
             <value>Avez-vous administré 1 comprimé de nifédipine 20 mg ?</value>
           </text>
-          <text id="/data/grp_threatened_miscarriage_gt20/_data_nifedipine_20mg_gt20_distributed:label">
-            <value>SANS ÉTIQUETTE</value>
-          </text>
           <text id="/data/grp_threatened_miscarriage_gt20/confirm_paracetamol_500mg_gt20:label">
             <value>Avez-vous administré 1 comprimé de paracétamol de 500 mg ?</value>
-          </text>
-          <text id="/data/grp_threatened_miscarriage_gt20/_data_paracetamol_500mg_gt20_distributed:label">
-            <value>SANS ÉTIQUETTE</value>
           </text>
           <text id="/data/grp_threatened_miscarriage_gt20/miscarriage_gt20_med_not_confirmed_reason:label">
             <value>Vous avez laissé au moins une confirmation de médicament vide. Si cela est intentionnel, veuillez indiquer pourquoi ci-dessous.</value>
@@ -2701,9 +2704,6 @@ OR
           </text>
           <text id="/data/grp_threatened_miscarriage_lt20/confirm_paracetamol_500mg_lt20:label">
             <value>Avez-vous administré 1 comprimé de paracétamol de 500 mg ?</value>
-          </text>
-          <text id="/data/grp_threatened_miscarriage_lt20/_data_paracetamol_500mg_lt20_distributed:label">
-            <value>SANS ÉTIQUETTE</value>
           </text>
           <text id="/data/grp_threatened_miscarriage_lt20/miscarriage_lt20_med_not_confirmed_reason:label">
             <value>Vous avez laissé au moins une confirmation de médicament vide. Si cela est intentionnel, veuillez indiquer pourquoi ci-dessous.</value>
@@ -2773,9 +2773,6 @@ OR
           <text id="/data/grp_gestational_htn_mild/confirm_nifedipine_20mg_gest_mild:label">
             <value>Avez-vous distribué 30 comprimés de nifédipine 20 mg ?</value>
           </text>
-          <text id="/data/grp_gestational_htn_mild/_data_nifedipine_20mg_gest_mild_distributed:label">
-            <value>SANS ÉTIQUETTE</value>
-          </text>
           <text id="/data/grp_gestational_htn_mild/gest_htn_mild_med_not_confirmed_reason:label">
             <value>Vous avez laissé au moins une confirmation de médicament vide. Si cela est intentionnel, veuillez indiquer pourquoi ci-dessous.</value>
           </text>
@@ -2806,9 +2803,6 @@ Distribuer 21 comprimés d'amoxicilline 500 mg à prendre 3 fois par jour pendan
           </text>
           <text id="/data/grp_preg_uti/confirm_amoxicillin_500mg_preg:label">
             <value>Avez-vous distribué 21 Amoxicilline 500 mg ?</value>
-          </text>
-          <text id="/data/grp_preg_uti/_data_amoxicillin_500mg_preg_distributed:label">
-            <value>SANS ÉTIQUETTE</value>
           </text>
           <text id="/data/grp_preg_uti/preg_uti_med_not_confirmed_reason:label">
             <value>Vous avez laissé au moins une confirmation de médicament vide. Si cela est intentionnel, veuillez indiquer pourquoi ci-dessous.</value>
@@ -2860,9 +2854,6 @@ Distribuer 21 comprimés d'amoxicilline 500 mg à prendre 3 fois par jour pendan
           </text>
           <text id="/data/grp_htn_urgency/confirm_nifedipine_10mg_urgency:label">
             <value>Avez-vous administré 1 comprimé de nifédipine à libération rapide de 10 mg ?</value>
-          </text>
-          <text id="/data/grp_htn_urgency/_data_nifedipine_10mg_urgency_distributed:label">
-            <value>SANS ÉTIQUETTE</value>
           </text>
           <text id="/data/grp_htn_urgency/htn_urgency_med_not_confirmed_reason:label">
             <value>Vous avez laissé au moins une confirmation de médicament vide. Si cela est intentionnel, veuillez indiquer pourquoi ci-dessous.</value>
@@ -2925,14 +2916,8 @@ Distribuer 21 comprimés d'amoxicilline 500 mg à prendre 3 fois par jour pendan
           <text id="/data/grp_htn_grade_2/confirm_hctz_25mg_g2:label">
             <value>Avez-vous distribué 30 comprimés d'hydrochlorothiazide 25 mg ?</value>
           </text>
-          <text id="/data/grp_htn_grade_2/_data_hctz_25mg_g2_distributed:label">
-            <value>SANS ÉTIQUETTE</value>
-          </text>
           <text id="/data/grp_htn_grade_2/confirm_enalapril_10mg_g2:label">
             <value>Avez-vous distribué 60 comprimés d'énalapril 10 mg ?</value>
-          </text>
-          <text id="/data/grp_htn_grade_2/_data_enalapril_10mg_g2_distributed:label">
-            <value>SANS ÉTIQUETTE</value>
           </text>
           <text id="/data/grp_htn_grade_2/htn_g2_med_not_confirmed_reason:label">
             <value>Vous avez laissé au moins une confirmation de médicament vide. Si cela est intentionnel, veuillez indiquer pourquoi ci-dessous.</value>
@@ -2970,9 +2955,6 @@ Distribuer 21 comprimés d'amoxicilline 500 mg à prendre 3 fois par jour pendan
           </text>
           <text id="/data/grp_htn_grade_1/confirm_hctz_25mg_g1:label">
             <value>Avez-vous distribué 30 comprimés d'hydrochlorothiazide 25 mg ?</value>
-          </text>
-          <text id="/data/grp_htn_grade_1/_data_hctz_25mg_g1_distributed:label">
-            <value>SANS ÉTIQUETTE</value>
           </text>
           <text id="/data/grp_htn_grade_1/htn_g1_med_not_confirmed_reason:label">
             <value>Vous avez laissé au moins une confirmation de médicament vide. Si cela est intentionnel, veuillez indiquer pourquoi ci-dessous.</value>
@@ -3145,6 +3127,11 @@ Distribuer 21 comprimés d'amoxicilline 500 mg à prendre 3 fois par jour pendan
             <value>Protocole :
 
 - Distribuer 60 comprimés de metformine 500 mg à prendre deux fois par jour, au moment des repas.</value>
+          </text>
+          <text id="/data/grp_diabetes_mod/diabetes_mod_protocol2_2:label">
+            <value>Protocole : 
+- Ne distribuez aucun médicament
+- Donnez des conseils</value>
           </text>
           <text id="/data/grp_diabetes_mod/diabetes_mod_protocol3:label">
             <value> Le patient prend actuellement <output value=" /data/_metformin_dosage "/>. Si le contrôle glycémique est insuffisant, il est conseillé d'augmenter la posologie de 500 mg/jour en fonction de la tolérance. Souhaitez-vous augmenter sa posologie ?</value>
@@ -3413,26 +3400,14 @@ Protocole :
           <text id="/data/grp_gastritis_mild/confirm_omeprazole_20mg:label">
             <value>Avez-vous distribué 28 comprimés d'oméprazole 20 mg (traitement pour 14 jours) ?</value>
           </text>
-          <text id="/data/grp_gastritis_mild/_data_omeprazole_20mg_distributed:label">
-            <value>SANS ÉTIQUETTE</value>
-          </text>
           <text id="/data/grp_gastritis_mild/confirm_litacid_gel:label">
             <value>Avez-vous distribué 1 flacon de gel Litacid de 20 cc ?</value>
-          </text>
-          <text id="/data/grp_gastritis_mild/_data_litacid_gel_distributed:label">
-            <value>SANS ÉTIQUETTE</value>
           </text>
           <text id="/data/grp_gastritis_mild/confirm_amoxycilline_500mg:label">
             <value>Avez-vous distribué 42 comprimés d'amoxicilline 500 mg ?</value>
           </text>
-          <text id="/data/grp_gastritis_mild/_data_amoxycilline_500mg_distributed:label">
-            <value>SANS ÉTIQUETTE</value>
-          </text>
           <text id="/data/grp_gastritis_mild/confirm_metronidazole_500mg_gastritis:label">
             <value>Avez-vous distribué 42 comprimés de métronidazole 500 mg ?</value>
-          </text>
-          <text id="/data/grp_gastritis_mild/_data_metronidazole_500mg_distributed_gastritis:label">
-            <value>SANS ÉTIQUETTE</value>
           </text>
           <text id="/data/grp_gastritis_mild/gastritis_mild_med_not_confirmed_reason:label">
             <value>Vous avez laissé au moins une confirmation de médicament vide. Si cela est intentionnel, veuillez indiquer pourquoi ci-dessous.</value>
@@ -3470,14 +3445,8 @@ Protocole :
           <text id="/data/grp_amoeba_giardia/confirm_tinidazole_500mg:label">
             <value>Avez-vous distribué 12 comprimés de Tinidazole 500 mg ?</value>
           </text>
-          <text id="/data/grp_amoeba_giardia/_data_tinidazole_500mg_distributed:label">
-            <value>SANS ÉTIQUETTE</value>
-          </text>
           <text id="/data/grp_amoeba_giardia/confirm_metronidazole_500mg_amoeba_giardia:label">
             <value>Avez-vous distribué 15 comprimés de métronidazole 500 mg ?</value>
-          </text>
-          <text id="/data/grp_amoeba_giardia/_data_metronidazole_500mg_distributed_amoeba_giardia:label">
-            <value>SANS ÉTIQUETTE</value>
           </text>
           <text id="/data/grp_amoeba_giardia/amoeba_med_not_confirmed_reason:label">
             <value>Vous avez laissé au moins une confirmation de médicament vide. Si cela est intentionnel, veuillez indiquer pourquoi ci-dessous.</value>
@@ -3509,9 +3478,6 @@ Protocole :
           </text>
           <text id="/data/grp_acute_diarrhea/confirm_ors_acute_diarrhea:label">
             <value>Avez-vous administré 1 sachet de SRO ?</value>
-          </text>
-          <text id="/data/grp_acute_diarrhea/_data_ors_diarrhea_distributed:label">
-            <value>SANS ÉTIQUETTE</value>
           </text>
           <text id="/data/grp_acute_diarrhea/diarrhea_med_not_confirmed_reason:label">
             <value>Vous avez laissé au moins une confirmation de médicament vide. Si cela est intentionnel, veuillez indiquer pourquoi ci-dessous.</value>
@@ -3598,14 +3564,8 @@ Protocole :
           <text id="/data/grp_asthma/confirm_salbutamol_4mg:label">
             <value>Avez-vous distribué 14 comprimés de salbutamol 4 mg ?</value>
           </text>
-          <text id="/data/grp_asthma/_data_salbutamol_4mg_distributed:label">
-            <value>SANS ÉTIQUETTE</value>
-          </text>
           <text id="/data/grp_asthma/confirm_dexamethasone_8mg:label">
             <value>Avez-vous administré 1 dose de dexaméthasone 8 mg par voie intramusculaire ?</value>
-          </text>
-          <text id="/data/grp_asthma/_data_dexamethasone_8mg_distributed:label">
-            <value>SANS ÉTIQUETTE</value>
           </text>
           <text id="/data/grp_asthma/asthma_med_not_confirmed_reason:label">
             <value>Vous avez laissé au moins une confirmation de médicament vide. Si cela est intentionnel, veuillez indiquer pourquoi ci-dessous.</value>
@@ -3639,9 +3599,6 @@ Distribuer 15 comprimés d'amoxicilline 500 mg à prendre 3 fois par jour pendan
           </text>
           <text id="/data/grp_pneumonia/confirm_amoxicillin_500mg_pneu:label">
             <value>Avez-vous distribué 15 comprimés d'amoxicilline 500 mg ?</value>
-          </text>
-          <text id="/data/grp_pneumonia/_data_amoxicillin_500mg_pneu_distributed:label">
-            <value>SANS ÉTIQUETTE</value>
           </text>
           <text id="/data/grp_pneumonia/pneumonia_med_not_confirmed_reason:label">
             <value>Vous avez laissé au moins une confirmation de médicament vide. Si cela est intentionnel, veuillez indiquer pourquoi ci-dessous.</value>
@@ -3703,9 +3660,6 @@ Distribuer 15 comprimés d'amoxicilline 500 mg à prendre 3 fois par jour pendan
           <text id="/data/grp_malaria_pos/confirm_chloroquine_150mg:label">
             <value>Avez-vous distribué 10 comprimés de chloroquine à 150 mg ?</value>
           </text>
-          <text id="/data/grp_malaria_pos/_data_chloroquine_150mg_distributed:label">
-            <value>SANS ÉTIQUETTE</value>
-          </text>
           <text id="/data/grp_malaria_pos/malaria_pos_med_not_confirmed_reason:label">
             <value>Vous avez laissé au moins une confirmation de médicament vide. Si cela est intentionnel, veuillez indiquer pourquoi ci-dessous.</value>
           </text>
@@ -3747,9 +3701,6 @@ Distribuer 18 comprimés de paracétamol 500 mg, à prendre à raison de 1 à 2 
           <text id="/data/grp_malaria_neg/confirm_paracetamol_500mg_mal_neg:label">
             <value>Avez-vous distribué 18 comprimés de paracétamol 500 mg ?</value>
           </text>
-          <text id="/data/grp_malaria_neg/_data_paracetamol_500mg_mal_neg_distributed:label">
-            <value>SANS ÉTIQUETTE</value>
-          </text>
           <text id="/data/grp_malaria_neg/malaria_neg_med_not_confirmed_reason:label">
             <value>Vous avez laissé au moins une confirmation de médicament vide. Si cela est intentionnel, veuillez indiquer pourquoi ci-dessous.</value>
           </text>
@@ -3783,9 +3734,6 @@ Distribuer 18 comprimés de paracétamol 500 mg, à prendre à raison de 1 à 2 
           </text>
           <text id="/data/grp_std_ulcer/confirm_benzathine_penicillin:label">
             <value>Avez-vous administré 1 Benzathine Penicillin 2,4 MUI IM ?</value>
-          </text>
-          <text id="/data/grp_std_ulcer/_data_benzathine_penicillin_distributed:label">
-            <value>SANS ÉTIQUETTE</value>
           </text>
           <text id="/data/grp_std_ulcer/std_ulcer_med_not_confirmed_reason:label">
             <value>Vous avez laissé au moins une confirmation de médicament vide. Si cela est intentionnel, veuillez indiquer pourquoi ci-dessous.</value>
@@ -3829,14 +3777,8 @@ Distribuer 18 comprimés de paracétamol 500 mg, à prendre à raison de 1 à 2 
           <text id="/data/grp_std_discharge/confirm_ciprofloxacin_500mg_std:label">
             <value>Avez-vous distribué 6 comprimés de ciprofloxacine 500 mg ?</value>
           </text>
-          <text id="/data/grp_std_discharge/_data_ciprofloxacin_500mg_std_distributed:label">
-            <value>SANS ÉTIQUETTE</value>
-          </text>
           <text id="/data/grp_std_discharge/confirm_doxycycline_100mg_std:label">
             <value>Avez-vous distribué 28 comprimés de doxycycline 100 mg ?</value>
-          </text>
-          <text id="/data/grp_std_discharge/_data_doxycycline_100mg_std_distributed:label">
-            <value>SANS ÉTIQUETTE</value>
           </text>
           <text id="/data/grp_std_discharge/std_disc_med_not_confirmed_reason:label">
             <value>Vous avez laissé au moins une confirmation de médicament vide. Si cela est intentionnel, veuillez indiquer pourquoi ci-dessous.</value>
@@ -3883,9 +3825,6 @@ Distribuer 18 comprimés de paracétamol 500 mg, à prendre à raison de 1 à 2 
           <text id="/data/grp_uti/confirm_ciprofloxacin_500mg_uti:label">
             <value>Avez-vous distribué 21 comprimés de ciprofloxacine 500 mg ?</value>
           </text>
-          <text id="/data/grp_uti/_data_ciprofloxacin_500mg_uti_distributed:label">
-            <value>SANS ÉTIQUETTE</value>
-          </text>
           <text id="/data/grp_uti/uti_med_not_confirmed_reason:label">
             <value>Vous avez laissé au moins une confirmation de médicament vide. Si cela est intentionnel, veuillez indiquer pourquoi ci-dessous.</value>
           </text>
@@ -3926,14 +3865,8 @@ Distribuer 18 comprimés de paracétamol 500 mg, à prendre à raison de 1 à 2 
           <text id="/data/grp_impetigo/confirm_cloxacillin_500mg:label">
             <value>Avez-vous distribué 40 comprimés de Cloxacilline 500 mg ?</value>
           </text>
-          <text id="/data/grp_impetigo/_data_cloxacillin_500mg_distributed:label">
-            <value>SANS ÉTIQUETTE</value>
-          </text>
           <text id="/data/grp_impetigo/confirm_triple_antibiotic_ointment:label">
             <value>Avez-vous appliqué la pommade triple antibiotique ?</value>
-          </text>
-          <text id="/data/grp_impetigo/_data_triple_antibiotic_distributed:label">
-            <value>SANS ÉTIQUETTE</value>
           </text>
           <text id="/data/grp_impetigo/impetigo_med_not_confirmed_reason:label">
             <value>Vous avez laissé au moins une confirmation de médicament vide. Si cela est intentionnel, veuillez indiquer pourquoi ci-dessous.</value>
@@ -3972,23 +3905,14 @@ Distribuer 18 comprimés de paracétamol 500 mg, à prendre à raison de 1 à 2 
           <text id="/data/grp_scabies/confirm_benzyl_benzoate_25:label">
             <value>Avez-vous distribué un flacon de lotion à base de benzoate de benzyle à 25 % ?</value>
           </text>
-          <text id="/data/grp_scabies/_data_benzyl_benzoate_distributed:label">
-            <value>SANS ÉTIQUETTE</value>
-          </text>
           <text id="/data/grp_scabies/confirm_calamine_lotion:label">
             <value>Avez-vous appliqué la lotion à la calamine ?</value>
-          </text>
-          <text id="/data/grp_scabies/_data_calamine_lotion_distributed:label">
-            <value>SANS ÉTIQUETTE</value>
           </text>
           <text id="/data/grp_scabies/confirm_cloxaciline_500mg_scabies_yesno:label">
             <value>Allez-vous distribuer 40 comprimés de Cloxacilline 500 mg ?</value>
           </text>
           <text id="/data/grp_scabies/confirm_cloxaciline_500mg_scabies:label">
             <value>Avez-vous distribué 40 comprimés de Cloxacilline 500 mg ?</value>
-          </text>
-          <text id="/data/grp_scabies/_data_cloxacilline_500mg_distributed_scabies:label">
-            <value>SANS ÉTIQUETTE</value>
           </text>
           <text id="/data/grp_scabies/scabies_med_not_confirmed_reason:label">
             <value>Vous avez laissé au moins une confirmation de médicament vide. Si cela est intentionnel, veuillez indiquer pourquoi ci-dessous.</value>
@@ -4027,9 +3951,6 @@ Distribuer 18 comprimés de paracétamol 500 mg, à prendre à raison de 1 à 2 
           <text id="/data/grp_ringworm/confirm_antifungal_cream:label">
             <value>Avez-vous distribué un flacon de crème antifongique au kétoconazole ?</value>
           </text>
-          <text id="/data/grp_ringworm/_data_antifungal_cream_distributed:label">
-            <value>SANS ÉTIQUETTE</value>
-          </text>
           <text id="/data/grp_ringworm/preg_warning_ringworm:label">
             <value>**ATTENTION GROSSESSE : cette patiente est enceinte.** La griséofulvine est déconseillée pendant la grossesse. Parlez à un médecin ou à votre superviseur avant de le donner.</value>
           </text>
@@ -4042,17 +3963,11 @@ Distribuer 18 comprimés de paracétamol 500 mg, à prendre à raison de 1 à 2 
           <text id="/data/grp_ringworm/confirm_griseofulvin_125mg_ringworm:label">
             <value>Avez-vous distribué 84 comprimés de griséofulvine 125 mg ?</value>
           </text>
-          <text id="/data/grp_ringworm/_data_griseofulvin_125mg_distributed_ringworm:label">
-            <value>SANS ÉTIQUETTE</value>
-          </text>
           <text id="/data/grp_ringworm/confirm_cloxaciline_500mg_ringworm_yesno:label">
             <value>Allez-vous distribuer 40 comprimés de Cloxacilline 500 mg ?</value>
           </text>
           <text id="/data/grp_ringworm/confirm_cloxaciline_500mg_ringworm:label">
             <value>Avez-vous distribué 40 comprimés de Cloxacilline 500 mg ?</value>
-          </text>
-          <text id="/data/grp_ringworm/_data_cloxacilline_500mg_distributed_ringworm:label">
-            <value>SANS ÉTIQUETTE</value>
           </text>
           <text id="/data/grp_ringworm/ringworm_med_not_confirmed_reason:label">
             <value>Vous avez laissé au moins une confirmation de médicament vide. Si cela est intentionnel, veuillez indiquer pourquoi ci-dessous.</value>
@@ -4084,9 +3999,6 @@ Distribuer 18 comprimés de paracétamol 500 mg, à prendre à raison de 1 à 2 
           </text>
           <text id="/data/grp_moderate_anemia/confirm_iron_folic_acid:label">
             <value>Avez-vous distribué 14 comprimés de fer et d'acide folique ?</value>
-          </text>
-          <text id="/data/grp_moderate_anemia/_data_iron_folic_acid_distributed:label">
-            <value>SANS ÉTIQUETTE</value>
           </text>
           <text id="/data/grp_moderate_anemia/anemia_med_not_confirmed_reason:label">
             <value>Vous avez laissé au moins une confirmation de médicament vide. Si cela est intentionnel, veuillez indiquer pourquoi ci-dessous.</value>
@@ -4240,14 +4152,8 @@ OU
           <text id="/data/grp_additional_prescriptions/confirm_paracetamol_500mg_additional:label">
             <value>Avez-vous distribué 28 comprimés de paracétamol 500 mg ?</value>
           </text>
-          <text id="/data/grp_additional_prescriptions/_data_paracetamol_500mg_additional_distributed:label">
-            <value>SANS ÉTIQUETTE</value>
-          </text>
           <text id="/data/grp_additional_prescriptions/confirm_iron_folic_acid_additional:label">
             <value>Avez-vous distribué 14 comprimés de fer et d'acide folique ?</value>
-          </text>
-          <text id="/data/grp_additional_prescriptions/_data_iron_folic_acid_additional_distributed:label">
-            <value>SANS ÉTIQUETTE</value>
           </text>
           <text id="/data/grp_additional_prescriptions/additional_med_not_confirmed_reason:label">
             <value>Vous avez laissé au moins une confirmation de médicament vide. Si cela est intentionnel, veuillez indiquer pourquoi ci-dessous.</value>
@@ -4279,8 +4185,8 @@ OU
           <text id="/data/compiled_notes_display:label">
             <value>Notes cliniques</value>
           </text>
-          <text id="/data/inputs:label">
-            <value>-</value>
+          <text id="/data/prescription_summary/fields/Medicine_out:label">
+            <value>Médicaments donnés</value>
           </text>
           <text id="/data/inputs/source:label">
             <value>-</value>
@@ -4288,22 +4194,7 @@ OU
           <text id="/data/inputs/source_id:label">
             <value>-</value>
           </text>
-          <text id="/data/inputs/user:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/user/contact_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/user/parent:label">
-            <value>-</value>
-          </text>
           <text id="/data/inputs/user/parent/_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact/_id:label">
             <value>-</value>
           </text>
           <text id="/data/inputs/contact/name:label">
@@ -4321,58 +4212,13 @@ OU
           <text id="/data/inputs/contact/sex:label">
             <value>-</value>
           </text>
-          <text id="/data/inputs/contact/parent:label">
-            <value>-</value>
-          </text>
           <text id="/data/inputs/contact/parent/_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact/parent/parent:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact/parent/parent/contact:label">
             <value>-</value>
           </text>
           <text id="/data/inputs/contact/parent/parent/contact/nurse_name:label">
             <value>-</value>
           </text>
           <text id="/data/inputs/contact/parent/parent/contact/phone:label">
-            <value>-</value>
-          </text>
-          <text id="/data/source:label">
-            <value>-</value>
-          </text>
-          <text id="/data/source_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_uuid:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_name:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_short_name:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_sex:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_date_of_birth:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_age_in_years:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_age_in_months:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_age_in_days:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_age_in_weeks:label">
             <value>-</value>
           </text>
           <text id="/data/_has_emergency_symptoms:label">
@@ -4642,27 +4488,6 @@ OU
           <text id="/data/_screening_type:label">
             <value>-</value>
           </text>
-          <text id="/data/_result_urgent_referral:label">
-            <value>-</value>
-          </text>
-          <text id="/data/has_positive_condition:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_gestational_htn_sev/_data_nifedipine_20mg_gest_sev_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_diabetes_mod/diabetes_mod_protocol2_2:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_gastritis_serious/_data_litacid_gel_sev_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_gastritis_serious/_data_omeprazole_40mg_sev_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_gastritis_serious/_data_buscopan_20mg_sev_distributed:label">
-            <value>-</value>
-          </text>
         </translation>
         <translation lang="ht">
           <text id="drug_confirmation-0">
@@ -4691,6 +4516,15 @@ OU
           </text>
           <text id="yes_no-1">
             <value>Non</value>
+          </text>
+          <text id="/data/inputs/user:label">
+            <value>Itilizatè</value>
+          </text>
+          <text id="/data/inputs/user/contact_id:label">
+            <value>ID kontak</value>
+          </text>
+          <text id="/data/inputs/contact/_id:label">
+            <value>Ki non pasyan an?</value>
           </text>
           <text id="/data/_result_hypoglycemia:label">
             <value>Pase soti nan travay la</value>
@@ -5046,11 +4880,20 @@ OU
           <text id="/data/summary_header/res_vision_referral:label">
             <value>Referans pou Swen Je</value>
           </text>
+          <text id="/data/summary_header/res_vision_protocol:label">
+            <value>Ou pral bay konsèy selon rezilta yo.</value>
+          </text>
           <text id="/data/summary_header/res_wound_care:label">
             <value>Swen Blesi</value>
           </text>
+          <text id="/data/summary_header/res_wound_protocol:label">
+            <value>Ou pral bay tretman ki apwopriye pou blesi a.</value>
+          </text>
           <text id="/data/summary_header/res_other_symptoms:label">
             <value>Lòt Sentòm</value>
+          </text>
+          <text id="/data/summary_header/res_other_symptoms_protocol:label">
+            <value>Ou pral ekri pwoblèm nan epi trete l jan ou kapab.</value>
           </text>
           <text id="/data/summary_header/res_urgent_ref:label">
             <value>Referans Ijan/Ijans Obligatwa</value>
@@ -5103,9 +4946,6 @@ OU
           <text id="/data/grp_pre_eclampsia/confirm_nifedipine_20mg_pre_eclampsia:label">
             <value>Èske ou te administre 1 Nifedipine 20mg?</value>
           </text>
-          <text id="/data/grp_pre_eclampsia/_data_nifedipine_20mg_pre_eclampsia_distributed:label">
-            <value>PA GEN_ETIKÈT</value>
-          </text>
           <text id="/data/grp_pre_eclampsia/pre_eclampsia_med_not_confirmed_reason:label">
             <value>Ou kite omwen yon konfimasyon medikaman vid. Si se espre, ekri poukisa anba a.</value>
           </text>
@@ -5137,14 +4977,8 @@ OU
           <text id="/data/grp_threatened_miscarriage_gt20/confirm_nifedipine_20mg_gt20:label">
             <value>Èske ou te administre 1 Nifedipine 20mg?</value>
           </text>
-          <text id="/data/grp_threatened_miscarriage_gt20/_data_nifedipine_20mg_gt20_distributed:label">
-            <value>PA GEN_ETIKÈT</value>
-          </text>
           <text id="/data/grp_threatened_miscarriage_gt20/confirm_paracetamol_500mg_gt20:label">
             <value>Èske ou te ba ou 1 Parasetamol 500mg?</value>
-          </text>
-          <text id="/data/grp_threatened_miscarriage_gt20/_data_paracetamol_500mg_gt20_distributed:label">
-            <value>PA GEN_ETIKÈT</value>
           </text>
           <text id="/data/grp_threatened_miscarriage_gt20/miscarriage_gt20_med_not_confirmed_reason:label">
             <value>Ou kite omwen yon konfimasyon medikaman vid. Si se espre, ekri poukisa anba a.</value>
@@ -5175,9 +5009,6 @@ OU
           </text>
           <text id="/data/grp_threatened_miscarriage_lt20/confirm_paracetamol_500mg_lt20:label">
             <value>Èske ou te ba ou 1 Parasetamol 500mg?</value>
-          </text>
-          <text id="/data/grp_threatened_miscarriage_lt20/_data_paracetamol_500mg_lt20_distributed:label">
-            <value>PA GEN_ETIKÈT</value>
           </text>
           <text id="/data/grp_threatened_miscarriage_lt20/miscarriage_lt20_med_not_confirmed_reason:label">
             <value>Ou kite omwen yon konfimasyon medikaman vid. Si se espre, ekri poukisa anba a.</value>
@@ -5240,9 +5071,6 @@ OU
           <text id="/data/grp_gestational_htn_mild/confirm_nifedipine_20mg_gest_mild:label">
             <value>Èske ou te distribye 30 Nifedipine 20mg?</value>
           </text>
-          <text id="/data/grp_gestational_htn_mild/_data_nifedipine_20mg_gest_mild_distributed:label">
-            <value>PA GEN_ETIKÈT</value>
-          </text>
           <text id="/data/grp_gestational_htn_mild/gest_htn_mild_med_not_confirmed_reason:label">
             <value>Ou kite omwen yon konfimasyon medikaman vid. Si se espre, ekri poukisa anba a.</value>
           </text>
@@ -5271,9 +5099,6 @@ OU
           </text>
           <text id="/data/grp_preg_uti/confirm_amoxicillin_500mg_preg:label">
             <value>Èske ou te distribye 21 Amoxicillin 500mg?</value>
-          </text>
-          <text id="/data/grp_preg_uti/_data_amoxicillin_500mg_preg_distributed:label">
-            <value>PA GEN_ETIKÈT</value>
           </text>
           <text id="/data/grp_preg_uti/preg_uti_med_not_confirmed_reason:label">
             <value>Ou kite omwen yon konfimasyon medikaman vid. Si se espre, ekri poukisa anba a.</value>
@@ -5322,9 +5147,6 @@ OU
           </text>
           <text id="/data/grp_htn_urgency/confirm_nifedipine_10mg_urgency:label">
             <value>Èske ou te administre 1 Nifedipine 10mg a liberasyon rapid?</value>
-          </text>
-          <text id="/data/grp_htn_urgency/_data_nifedipine_10mg_urgency_distributed:label">
-            <value>PA GEN_ETIKÈT</value>
           </text>
           <text id="/data/grp_htn_urgency/htn_urgency_med_not_confirmed_reason:label">
             <value>Ou kite omwen yon konfimasyon medikaman vid. Si se espre, ekri poukisa anba a.</value>
@@ -5379,14 +5201,8 @@ OU
           <text id="/data/grp_htn_grade_2/confirm_hctz_25mg_g2:label">
             <value>Èske ou te distribye 30 idroklorotiyazid 25mg?</value>
           </text>
-          <text id="/data/grp_htn_grade_2/_data_hctz_25mg_g2_distributed:label">
-            <value>PA GEN_ETIKÈT</value>
-          </text>
           <text id="/data/grp_htn_grade_2/confirm_enalapril_10mg_g2:label">
             <value>Èske ou te distribye 60 Enalapril 10mg?</value>
-          </text>
-          <text id="/data/grp_htn_grade_2/_data_enalapril_10mg_g2_distributed:label">
-            <value>PA GEN_ETIKÈT</value>
           </text>
           <text id="/data/grp_htn_grade_2/htn_g2_med_not_confirmed_reason:label">
             <value>Ou kite omwen yon konfimasyon medikaman vid. Si se espre, ekri poukisa anba a.</value>
@@ -5419,9 +5235,6 @@ OU
           </text>
           <text id="/data/grp_htn_grade_1/confirm_hctz_25mg_g1:label">
             <value>Èske ou te distribye 30 idroklorotiyazid 25mg?</value>
-          </text>
-          <text id="/data/grp_htn_grade_1/_data_hctz_25mg_g1_distributed:label">
-            <value>PA GEN_ETIKÈT</value>
           </text>
           <text id="/data/grp_htn_grade_1/htn_g1_med_not_confirmed_reason:label">
             <value>Ou kite omwen yon konfimasyon medikaman vid. Si se espre, ekri poukisa anba a.</value>
@@ -5583,6 +5396,11 @@ OU
           <text id="/data/grp_diabetes_mod/diabetes_mod_protocol2_1:label">
             <value>Pwotokòl:
 - Distribye 60 Metformin 500mg pou pran de fwa pa jou avèk repa yo.</value>
+          </text>
+          <text id="/data/grp_diabetes_mod/diabetes_mod_protocol2_2:label">
+            <value>Pwotokòl: 
+- Pa distribye okenn medikaman
+- Bay konsèy</value>
           </text>
           <text id="/data/grp_diabetes_mod/diabetes_mod_protocol3:label">
             <value> Pasyan an ap pran <output value=" /data/_metformin_dosage "/> kounye a. Si kontwòl glisemi a pa ase, li rekòmande pou ogmante dòz la pa 500mg/jou jan li tolere. Èske ou ta renmen ogmante dòz li a?</value>
@@ -5808,26 +5626,14 @@ Pwotokòl:
           <text id="/data/grp_gastritis_mild/confirm_omeprazole_20mg:label">
             <value>Èske ou te distribye 28 Omeprazole 20mg (pou 14 jou)?</value>
           </text>
-          <text id="/data/grp_gastritis_mild/_data_omeprazole_20mg_distributed:label">
-            <value>PA GEN_ETIKÈT</value>
-          </text>
           <text id="/data/grp_gastritis_mild/confirm_litacid_gel:label">
             <value>Èske ou te distribye 1 Litacid Gel 20cc?</value>
-          </text>
-          <text id="/data/grp_gastritis_mild/_data_litacid_gel_distributed:label">
-            <value>PA GEN_ETIKÈT</value>
           </text>
           <text id="/data/grp_gastritis_mild/confirm_amoxycilline_500mg:label">
             <value>Èske ou te distribye 42 Amoksisilin 500mg?</value>
           </text>
-          <text id="/data/grp_gastritis_mild/_data_amoxycilline_500mg_distributed:label">
-            <value>PA GEN_ETIKÈT</value>
-          </text>
           <text id="/data/grp_gastritis_mild/confirm_metronidazole_500mg_gastritis:label">
             <value>Èske ou te distribye 42 Metronidazol 500mg?</value>
-          </text>
-          <text id="/data/grp_gastritis_mild/_data_metronidazole_500mg_distributed_gastritis:label">
-            <value>PA GEN_ETIKÈT</value>
           </text>
           <text id="/data/grp_gastritis_mild/gastritis_mild_med_not_confirmed_reason:label">
             <value>Ou kite omwen yon konfimasyon medikaman vid. Si se espre, ekri poukisa anba a.</value>
@@ -5862,14 +5668,8 @@ Pwotokòl:
           <text id="/data/grp_amoeba_giardia/confirm_tinidazole_500mg:label">
             <value>Èske ou te distribye 12 Tinidazole 500mg?</value>
           </text>
-          <text id="/data/grp_amoeba_giardia/_data_tinidazole_500mg_distributed:label">
-            <value>PA GEN_ETIKÈT</value>
-          </text>
           <text id="/data/grp_amoeba_giardia/confirm_metronidazole_500mg_amoeba_giardia:label">
             <value>Èske ou te distribye 15 Metronidazol 500mg?</value>
-          </text>
-          <text id="/data/grp_amoeba_giardia/_data_metronidazole_500mg_distributed_amoeba_giardia:label">
-            <value>PA GEN_ETIKÈT</value>
           </text>
           <text id="/data/grp_amoeba_giardia/amoeba_med_not_confirmed_reason:label">
             <value>Ou kite omwen yon konfimasyon medikaman vid. Si se espre, ekri poukisa anba a.</value>
@@ -5899,9 +5699,6 @@ Pwotokòl:
           </text>
           <text id="/data/grp_acute_diarrhea/confirm_ors_acute_diarrhea:label">
             <value>Èske ou te administre 1 pake ORS?</value>
-          </text>
-          <text id="/data/grp_acute_diarrhea/_data_ors_diarrhea_distributed:label">
-            <value>PA GEN_ETIKÈT</value>
           </text>
           <text id="/data/grp_acute_diarrhea/diarrhea_med_not_confirmed_reason:label">
             <value>Ou kite omwen yon konfimasyon medikaman vid. Si se espre, ekri poukisa anba a.</value>
@@ -5984,14 +5781,8 @@ Pwotokòl:
           <text id="/data/grp_asthma/confirm_salbutamol_4mg:label">
             <value>Èske ou te distribye 14 grenn Salbutamol 4mg?</value>
           </text>
-          <text id="/data/grp_asthma/_data_salbutamol_4mg_distributed:label">
-            <value>PA GEN_ETIKÈT</value>
-          </text>
           <text id="/data/grp_asthma/confirm_dexamethasone_8mg:label">
             <value>Èske ou te administre 1 Dexamethasone 8mg IM?</value>
-          </text>
-          <text id="/data/grp_asthma/_data_dexamethasone_8mg_distributed:label">
-            <value>PA GEN_ETIKÈT</value>
           </text>
           <text id="/data/grp_asthma/asthma_med_not_confirmed_reason:label">
             <value>Ou kite omwen yon konfimasyon medikaman vid. Si se espre, ekri poukisa anba a.</value>
@@ -6022,9 +5813,6 @@ Pwotokòl:
           </text>
           <text id="/data/grp_pneumonia/confirm_amoxicillin_500mg_pneu:label">
             <value>Èske ou te distribye 15 Amoksisilin 500mg?</value>
-          </text>
-          <text id="/data/grp_pneumonia/_data_amoxicillin_500mg_pneu_distributed:label">
-            <value>PA GEN_ETIKÈT</value>
           </text>
           <text id="/data/grp_pneumonia/pneumonia_med_not_confirmed_reason:label">
             <value>Ou kite omwen yon konfimasyon medikaman vid. Si se espre, ekri poukisa anba a.</value>
@@ -6080,9 +5868,6 @@ Pwotokòl:
           <text id="/data/grp_malaria_pos/confirm_chloroquine_150mg:label">
             <value>Èske ou te distribye 10 grenn klorokin 150mg?</value>
           </text>
-          <text id="/data/grp_malaria_pos/_data_chloroquine_150mg_distributed:label">
-            <value>PA GEN_ETIKÈT</value>
-          </text>
           <text id="/data/grp_malaria_pos/malaria_pos_med_not_confirmed_reason:label">
             <value>Ou kite omwen yon konfimasyon medikaman vid. Si se espre, ekri poukisa anba a.</value>
           </text>
@@ -6120,9 +5905,6 @@ Pwotokòl:
           <text id="/data/grp_malaria_neg/confirm_paracetamol_500mg_mal_neg:label">
             <value>Èske ou te distribye 18 grenn Parasetamol 500mg?</value>
           </text>
-          <text id="/data/grp_malaria_neg/_data_paracetamol_500mg_mal_neg_distributed:label">
-            <value>PA GEN_ETIKÈT</value>
-          </text>
           <text id="/data/grp_malaria_neg/malaria_neg_med_not_confirmed_reason:label">
             <value>Ou kite omwen yon konfimasyon medikaman vid. Si se espre, ekri poukisa anba a.</value>
           </text>
@@ -6153,9 +5935,6 @@ Pwotokòl:
           </text>
           <text id="/data/grp_std_ulcer/confirm_benzathine_penicillin:label">
             <value>Èske ou te administre 1 Benzathine Penisilin 2.4 MUI IM?</value>
-          </text>
-          <text id="/data/grp_std_ulcer/_data_benzathine_penicillin_distributed:label">
-            <value>PA GEN_ETIKÈT</value>
           </text>
           <text id="/data/grp_std_ulcer/std_ulcer_med_not_confirmed_reason:label">
             <value>Ou kite omwen yon konfimasyon medikaman vid. Si se espre, ekri poukisa anba a.</value>
@@ -6195,14 +5974,8 @@ Pwotokòl:
           <text id="/data/grp_std_discharge/confirm_ciprofloxacin_500mg_std:label">
             <value>Èske ou te distribye 6 Ciprofloxacin 500mg?</value>
           </text>
-          <text id="/data/grp_std_discharge/_data_ciprofloxacin_500mg_std_distributed:label">
-            <value>PA GEN_ETIKÈT</value>
-          </text>
           <text id="/data/grp_std_discharge/confirm_doxycycline_100mg_std:label">
             <value>Èske ou te distribye 28 Doxycycline 100mg?</value>
-          </text>
-          <text id="/data/grp_std_discharge/_data_doxycycline_100mg_std_distributed:label">
-            <value>PA GEN_ETIKÈT</value>
           </text>
           <text id="/data/grp_std_discharge/std_disc_med_not_confirmed_reason:label">
             <value>Ou kite omwen yon konfimasyon medikaman vid. Si se espre, ekri poukisa anba a.</value>
@@ -6243,9 +6016,6 @@ Pwotokòl:
           <text id="/data/grp_uti/confirm_ciprofloxacin_500mg_uti:label">
             <value>Èske ou te distribye 21 Ciprofloxacin 500mg?</value>
           </text>
-          <text id="/data/grp_uti/_data_ciprofloxacin_500mg_uti_distributed:label">
-            <value>PA GEN_ETIKÈT</value>
-          </text>
           <text id="/data/grp_uti/uti_med_not_confirmed_reason:label">
             <value>Ou kite omwen yon konfimasyon medikaman vid. Si se espre, ekri poukisa anba a.</value>
           </text>
@@ -6281,14 +6051,8 @@ Pwotokòl:
           <text id="/data/grp_impetigo/confirm_cloxacillin_500mg:label">
             <value>Èske ou te distribye 40 Cloxacillin 500mg?</value>
           </text>
-          <text id="/data/grp_impetigo/_data_cloxacillin_500mg_distributed:label">
-            <value>PA GEN_ETIKÈT</value>
-          </text>
           <text id="/data/grp_impetigo/confirm_triple_antibiotic_ointment:label">
             <value>Èske ou te aplike odè trip antibyotik la?</value>
-          </text>
-          <text id="/data/grp_impetigo/_data_triple_antibiotic_distributed:label">
-            <value>PA GEN_ETIKÈT</value>
           </text>
           <text id="/data/grp_impetigo/impetigo_med_not_confirmed_reason:label">
             <value>Ou kite omwen yon konfimasyon medikaman vid. Si se espre, ekri poukisa anba a.</value>
@@ -6322,23 +6086,14 @@ Pwotokòl:
           <text id="/data/grp_scabies/confirm_benzyl_benzoate_25:label">
             <value>Èske ou te distribye 1 boutèy losyon Benzyl Benzoate 25%?</value>
           </text>
-          <text id="/data/grp_scabies/_data_benzyl_benzoate_distributed:label">
-            <value>PA GEN_ETIKÈT</value>
-          </text>
           <text id="/data/grp_scabies/confirm_calamine_lotion:label">
             <value>Èske ou te aplike losyon kalamin?</value>
-          </text>
-          <text id="/data/grp_scabies/_data_calamine_lotion_distributed:label">
-            <value>PA GEN_ETIKÈT</value>
           </text>
           <text id="/data/grp_scabies/confirm_cloxaciline_500mg_scabies_yesno:label">
             <value>Èske w ap distribye 40 Cloxacillin 500mg?</value>
           </text>
           <text id="/data/grp_scabies/confirm_cloxaciline_500mg_scabies:label">
             <value>Èske ou te distribye 40 Cloxacillin 500mg?</value>
-          </text>
-          <text id="/data/grp_scabies/_data_cloxacilline_500mg_distributed_scabies:label">
-            <value>PA GEN_ETIKÈT</value>
           </text>
           <text id="/data/grp_scabies/scabies_med_not_confirmed_reason:label">
             <value>Ou kite omwen yon konfimasyon medikaman vid. Si se espre, ekri poukisa anba a.</value>
@@ -6372,9 +6127,6 @@ Pwotokòl:
           <text id="/data/grp_ringworm/confirm_antifungal_cream:label">
             <value>Èske ou te distribye 1 boutèy krèm antifonjik Ketoconazole?</value>
           </text>
-          <text id="/data/grp_ringworm/_data_antifungal_cream_distributed:label">
-            <value>PA GEN_ETIKÈT</value>
-          </text>
           <text id="/data/grp_ringworm/preg_warning_ringworm:label">
             <value>**ATANSYON GWOSÈS: pasyan sa a ansent.** Griseofulvin pa rekòmande pandan gwosès. Pale ak yon doktè oswa sipèvizè ou anvan ou bay li.</value>
           </text>
@@ -6387,17 +6139,11 @@ Pwotokòl:
           <text id="/data/grp_ringworm/confirm_griseofulvin_125mg_ringworm:label">
             <value>Èske ou te distribye 84 grenn Griseofulvin 125mg?</value>
           </text>
-          <text id="/data/grp_ringworm/_data_griseofulvin_125mg_distributed_ringworm:label">
-            <value>PA GEN_ETIKÈT</value>
-          </text>
           <text id="/data/grp_ringworm/confirm_cloxaciline_500mg_ringworm_yesno:label">
             <value>Èske w ap distribye 40 Cloxacillin 500mg?</value>
           </text>
           <text id="/data/grp_ringworm/confirm_cloxaciline_500mg_ringworm:label">
             <value>Èske ou te distribye 40 Cloxacillin 500mg?</value>
-          </text>
-          <text id="/data/grp_ringworm/_data_cloxacilline_500mg_distributed_ringworm:label">
-            <value>PA GEN_ETIKÈT</value>
           </text>
           <text id="/data/grp_ringworm/ringworm_med_not_confirmed_reason:label">
             <value>Ou kite omwen yon konfimasyon medikaman vid. Si se espre, ekri poukisa anba a.</value>
@@ -6427,9 +6173,6 @@ Pwotokòl:
           </text>
           <text id="/data/grp_moderate_anemia/confirm_iron_folic_acid:label">
             <value>Èske ou te distribye 14 grenn fè ak asid folik?</value>
-          </text>
-          <text id="/data/grp_moderate_anemia/_data_iron_folic_acid_distributed:label">
-            <value>PA GEN_ETIKÈT</value>
           </text>
           <text id="/data/grp_moderate_anemia/anemia_med_not_confirmed_reason:label">
             <value>Ou kite omwen yon konfimasyon medikaman vid. Si se espre, ekri poukisa anba a.</value>
@@ -6580,14 +6323,8 @@ OSWA
           <text id="/data/grp_additional_prescriptions/confirm_paracetamol_500mg_additional:label">
             <value>Èske ou te distribye 28 Parasetamol 500mg?</value>
           </text>
-          <text id="/data/grp_additional_prescriptions/_data_paracetamol_500mg_additional_distributed:label">
-            <value>PA GEN_ETIKÈT</value>
-          </text>
           <text id="/data/grp_additional_prescriptions/confirm_iron_folic_acid_additional:label">
             <value>Èske ou te distribye 14 grenn fè + asid folik?</value>
-          </text>
-          <text id="/data/grp_additional_prescriptions/_data_iron_folic_acid_additional_distributed:label">
-            <value>PA GEN_ETIKÈT</value>
           </text>
           <text id="/data/grp_additional_prescriptions/additional_med_not_confirmed_reason:label">
             <value>Ou kite omwen yon konfimasyon medikaman vid. Si se espre, ekri poukisa anba a.</value>
@@ -6619,8 +6356,8 @@ OSWA
           <text id="/data/compiled_notes_display:label">
             <value>Nòt klinik</value>
           </text>
-          <text id="/data/inputs:label">
-            <value>-</value>
+          <text id="/data/prescription_summary/fields/Medicine_out:label">
+            <value>Medikaman yo bay</value>
           </text>
           <text id="/data/inputs/source:label">
             <value>-</value>
@@ -6628,22 +6365,7 @@ OSWA
           <text id="/data/inputs/source_id:label">
             <value>-</value>
           </text>
-          <text id="/data/inputs/user:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/user/contact_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/user/parent:label">
-            <value>-</value>
-          </text>
           <text id="/data/inputs/user/parent/_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact/_id:label">
             <value>-</value>
           </text>
           <text id="/data/inputs/contact/name:label">
@@ -6661,58 +6383,13 @@ OSWA
           <text id="/data/inputs/contact/sex:label">
             <value>-</value>
           </text>
-          <text id="/data/inputs/contact/parent:label">
-            <value>-</value>
-          </text>
           <text id="/data/inputs/contact/parent/_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact/parent/parent:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact/parent/parent/contact:label">
             <value>-</value>
           </text>
           <text id="/data/inputs/contact/parent/parent/contact/nurse_name:label">
             <value>-</value>
           </text>
           <text id="/data/inputs/contact/parent/parent/contact/phone:label">
-            <value>-</value>
-          </text>
-          <text id="/data/source:label">
-            <value>-</value>
-          </text>
-          <text id="/data/source_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_uuid:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_name:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_short_name:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_sex:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_date_of_birth:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_age_in_years:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_age_in_months:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_age_in_days:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_age_in_weeks:label">
             <value>-</value>
           </text>
           <text id="/data/_has_emergency_symptoms:label">
@@ -6980,36 +6657,6 @@ OSWA
             <value>-</value>
           </text>
           <text id="/data/_screening_type:label">
-            <value>-</value>
-          </text>
-          <text id="/data/_result_urgent_referral:label">
-            <value>-</value>
-          </text>
-          <text id="/data/has_positive_condition:label">
-            <value>-</value>
-          </text>
-          <text id="/data/summary_header/res_vision_protocol:label">
-            <value>-</value>
-          </text>
-          <text id="/data/summary_header/res_wound_protocol:label">
-            <value>-</value>
-          </text>
-          <text id="/data/summary_header/res_other_symptoms_protocol:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_gestational_htn_sev/_data_nifedipine_20mg_gest_sev_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_diabetes_mod/diabetes_mod_protocol2_2:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_gastritis_serious/_data_litacid_gel_sev_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_gastritis_serious/_data_omeprazole_40mg_sev_distributed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/grp_gastritis_serious/_data_buscopan_20mg_sev_distributed:label">
             <value>-</value>
           </text>
         </translation>
@@ -7989,7 +7636,7 @@ OSWA
       <bind nodeset="/data/inputs/user/contact_id" type="string"/>
       <bind nodeset="/data/inputs/user/parent/_id" type="string"/>
       <bind nodeset="/data/inputs/user/facility_id" type="string"/>
-      <bind nodeset="/data/inputs/contact/_id" type="db:person"/>
+      <bind nodeset="/data/inputs/contact/_id" type="string"/>
       <bind nodeset="/data/inputs/contact/name" type="string"/>
       <bind nodeset="/data/inputs/contact/short_name" type="string"/>
       <bind nodeset="/data/inputs/contact/patient_id" type="string"/>
@@ -8179,8 +7826,8 @@ OSWA
       <bind nodeset="/data/summary_header/res_htn_g2_protocol" readonly="true()" type="string" relevant=" /data/_result_hypertension_grade_2  = 'true'"/>
       <bind nodeset="/data/summary_header/res_htn_g3" readonly="true()" type="string" relevant=" /data/_result_hypertension_grade_3  = 'true'"/>
       <bind nodeset="/data/summary_header/res_htn_g3_protocol" readonly="true()" type="string" relevant=" /data/_result_hypertension_grade_3  = 'true'"/>
-      <bind nodeset="/data/summary_header/res_preg_htn_mild" readonly="true()" type="string" relevant=" /data/_result_gestational_hypertension_no_serious  = 'true'"/>
-      <bind nodeset="/data/summary_header/res_preg_htn_mild_protocol" readonly="true()" type="string" relevant=" /data/_result_gestational_hypertension_no_serious  = 'true'"/>
+      <bind nodeset="/data/summary_header/res_preg_htn_mild" readonly="true()" type="string" relevant=" /data/_result_gestational_hypertension_no_serious  = 'true' and  /data/_result_gestational_hypertension_serious  != 'true'"/>
+      <bind nodeset="/data/summary_header/res_preg_htn_mild_protocol" readonly="true()" type="string" relevant=" /data/_result_gestational_hypertension_no_serious  = 'true' and  /data/_result_gestational_hypertension_serious  != 'true'"/>
       <bind nodeset="/data/summary_header/res_preg_htn_sev" readonly="true()" type="string" relevant=" /data/_result_gestational_hypertension_serious  = 'true'"/>
       <bind nodeset="/data/summary_header/res_preg_htn_sev_protocol" readonly="true()" type="string" relevant=" /data/_result_gestational_hypertension_serious  = 'true'"/>
       <bind nodeset="/data/summary_header/res_pre_eclamp" readonly="true()" type="string" relevant=" /data/_result_pre_eclampsia  = 'true'"/>
@@ -8284,7 +7931,7 @@ OSWA
       <bind nodeset="/data/grp_gestational_htn_sev/_data_nifedipine_20mg_gest_sev_distributed" type="string" calculate="if(selected( /data/grp_gestational_htn_sev/confirm_nifedipine_20mg_gest_sev , 'confirmation'), 1, 0)"/>
       <bind nodeset="/data/grp_gestational_htn_sev/gest_htn_sev_med_not_confirmed_reason" type="string" required="true()" relevant="not(selected( /data/grp_gestational_htn_sev/confirm_nifedipine_20mg_gest_sev , 'confirmation'))"/>
       <bind nodeset="/data/grp_gestational_htn_sev/gest_htn_sev_notes" type="string"/>
-      <bind nodeset="/data/grp_gestational_htn_mild" relevant=" /data/_result_gestational_hypertension_no_serious  = 'true'"/>
+      <bind nodeset="/data/grp_gestational_htn_mild" relevant=" /data/_result_gestational_hypertension_no_serious  = 'true' and  /data/_result_gestational_hypertension_serious  != 'true'"/>
       <bind nodeset="/data/grp_gestational_htn_mild/grp_gestational_htn_mild_indicator" type="string" calculate="'yes'"/>
       <bind nodeset="/data/grp_gestational_htn_mild/grp_gestational_htn_mild_indicator_label" type="string" calculate="jr:choice-name( /data/grp_gestational_htn_mild/grp_gestational_htn_mild_indicator , ' /data/grp_gestational_htn_mild/grp_gestational_htn_mild_indicator ')"/>
       <bind nodeset="/data/grp_gestational_htn_mild/gest_htn_mild_notification" readonly="true()" type="string"/>
@@ -8827,15 +8474,15 @@ OSWA
         <input ref="/data/inputs/user/contact_id" appearance="select-contact type-person">
           <label ref="jr:itext('/data/inputs/user/contact_id:label')"/>
         </input>
-        <group ref="/data/inputs/user/parent"/>
+        <group appearance="field-list" ref="/data/inputs/user/parent"/>
       </group>
-      <group ref="/data/inputs/contact">
-        <input ref="/data/inputs/contact/_id" appearance="db-object">
+      <group appearance="field-list" ref="/data/inputs/contact">
+        <input ref="/data/inputs/contact/_id" appearance="select-contact type-person">
           <label ref="jr:itext('/data/inputs/contact/_id:label')"/>
         </input>
-        <group ref="/data/inputs/contact/parent">
-          <group ref="/data/inputs/contact/parent/parent">
-            <group ref="/data/inputs/contact/parent/parent/contact"/>
+        <group appearance="field-list" ref="/data/inputs/contact/parent">
+          <group appearance="field-list" ref="/data/inputs/contact/parent/parent">
+            <group appearance="field-list" ref="/data/inputs/contact/parent/parent/contact"/>
           </group>
         </group>
       </group>
@@ -10690,10 +10337,12 @@ OSWA
         <label ref="jr:itext('/data/referrals/referral_location_other:label')"/>
       </input>
     </group>
-    <group ref="/data/prescription_summary">
-      <group ref="/data/prescription_summary/contact"/>
-      <group ref="/data/prescription_summary/fields">
-        <input ref="/data/prescription_summary/fields/Medicine_out" appearance="hidden"/>
+    <group appearance="field-list" ref="/data/prescription_summary">
+      <group appearance="field-list" ref="/data/prescription_summary/contact"/>
+      <group appearance="field-list" ref="/data/prescription_summary/fields">
+        <input ref="/data/prescription_summary/fields/Medicine_out" appearance="hidden">
+          <label ref="jr:itext('/data/prescription_summary/fields/Medicine_out:label')"/>
+        </input>
       </group>
     </group>
   </h:body>

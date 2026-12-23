@@ -1,5 +1,5 @@
 <?xml version="1.0"?>
-<h:html xmlns="http://www.w3.org/2002/xforms" xmlns:h="http://www.w3.org/1999/xhtml" xmlns:ev="http://www.w3.org/2001/xml-events" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms" xmlns:odk="http://www.opendatakit.org/xforms">
+<h:html xmlns="http://www.w3.org/2002/xforms" xmlns:h="http://www.w3.org/1999/xhtml" xmlns:ev="http://www.w3.org/2001/xml-events" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms" xmlns:odk="http://www.opendatakit.org/xforms" xmlns:cht="https://communityhealthtoolkit.org">
   <h:head>
     <h:title>New Person</h:title>
     <model odk:xforms-version="1.0.0">
@@ -83,6 +83,12 @@
           <text id="/data/init/parent_id:hint">
             <value><output value=" /data/init/type_label "/></value>
           </text>
+          <text id="/data/init/type_selector:label">
+            <value>Type of place</value>
+          </text>
+          <text id="/data/person:label">
+            <value>New Person</value>
+          </text>
           <text id="/data/person/parent:label">
             <value>Parent ID</value>
           </text>
@@ -100,6 +106,9 @@
           </text>
           <text id="/data/person/short_name:hint">
             <value>Please enter a short name that is preferred by the person.</value>
+          </text>
+          <text id="/data/person/ephemeral_dob:label">
+            <value>Date of birth</value>
           </text>
           <text id="/data/person/ephemeral_dob/dob_calendar:jr:constraintMsg">
             <value>Date must be before today</value>
@@ -124,6 +133,9 @@
           </text>
           <text id="/data/person/ephemeral_dob/age_months:label">
             <value>Months</value>
+          </text>
+          <text id="/data/person/ephemeral_dob/dob_method:label">
+            <value>If the date of birth is not known, tick the box</value>
           </text>
           <text id="/data/person/ephemeral_dob/dob_debug:label">
             <value> DOB Approx: <output value=" /data/person/ephemeral_dob/dob_approx "/>
@@ -243,6 +255,12 @@ DOB ISO: <output value=" /data/person/ephemeral_dob/dob_iso "/></value>
           <text id="/data/init/parent_id:hint">
             <value><output value=" /data/init/type_label "/></value>
           </text>
+          <text id="/data/init/type_selector:label">
+            <value>Type de lieu</value>
+          </text>
+          <text id="/data/person:label">
+            <value>Nouvelle personne</value>
+          </text>
           <text id="/data/person/parent:label">
             <value>identifiant du parent</value>
           </text>
@@ -260,6 +278,9 @@ DOB ISO: <output value=" /data/person/ephemeral_dob/dob_iso "/></value>
           </text>
           <text id="/data/person/short_name:hint">
             <value>Veuillez entrer un nom court préféré par la personne.</value>
+          </text>
+          <text id="/data/person/ephemeral_dob:label">
+            <value>Date de naissance</value>
           </text>
           <text id="/data/person/ephemeral_dob/dob_calendar:jr:constraintMsg">
             <value>La date doit être antérieure à aujourd'hui</value>
@@ -284,6 +305,9 @@ DOB ISO: <output value=" /data/person/ephemeral_dob/dob_iso "/></value>
           </text>
           <text id="/data/person/ephemeral_dob/age_months:label">
             <value>Mois</value>
+          </text>
+          <text id="/data/person/ephemeral_dob/dob_method:label">
+            <value>Si la date de naissance est inconnue, cochez la case</value>
           </text>
           <text id="/data/person/sex:label">
             <value>Sexe</value>
@@ -318,22 +342,7 @@ DOB ISO: <output value=" /data/person/ephemeral_dob/dob_iso "/></value>
           <text id="/data/person/notes:label">
             <value>Notes</value>
           </text>
-          <text id="/data/person/ephemeral_dob/dob_method:label">
-            <value>-</value>
-          </text>
           <text id="/data/person/ephemeral_dob/dob_debug:label">
-            <value>-</value>
-          </text>
-          <text id="/data/person/chronic_hypertension:label">
-            <value>-</value>
-          </text>
-          <text id="/data/person/chronic_diabetes:label">
-            <value>-</value>
-          </text>
-          <text id="/data/person/chronic_stroke:label">
-            <value>-</value>
-          </text>
-          <text id="/data/person/chronic_asthma:label">
             <value>-</value>
           </text>
         </translation>
@@ -416,6 +425,12 @@ DOB ISO: <output value=" /data/person/ephemeral_dob/dob_iso "/></value>
           <text id="/data/init/parent_id:hint">
             <value><output value=" /data/init/type_label "/></value>
           </text>
+          <text id="/data/init/type_selector:label">
+            <value>Kalite kote</value>
+          </text>
+          <text id="/data/person:label">
+            <value>Nouvo moun</value>
+          </text>
           <text id="/data/person/parent:label">
             <value>Idantifyan paran</value>
           </text>
@@ -433,6 +448,9 @@ DOB ISO: <output value=" /data/person/ephemeral_dob/dob_iso "/></value>
           </text>
           <text id="/data/person/short_name:hint">
             <value>Tanpri antre yon ti non moun nan prefere.</value>
+          </text>
+          <text id="/data/person/ephemeral_dob:label">
+            <value>Dat nesans</value>
           </text>
           <text id="/data/person/ephemeral_dob/dob_calendar:jr:constraintMsg">
             <value>Dat la dwe anvan jodi a</value>
@@ -457,6 +475,9 @@ DOB ISO: <output value=" /data/person/ephemeral_dob/dob_iso "/></value>
           </text>
           <text id="/data/person/ephemeral_dob/age_months:label">
             <value>Mwa</value>
+          </text>
+          <text id="/data/person/ephemeral_dob/dob_method:label">
+            <value>Si ou pa konnen dat nesans lan, tcheke kazye a</value>
           </text>
           <text id="/data/person/sex:label">
             <value>Sèks</value>
@@ -491,22 +512,7 @@ DOB ISO: <output value=" /data/person/ephemeral_dob/dob_iso "/></value>
           <text id="/data/person/notes:label">
             <value>Nòt</value>
           </text>
-          <text id="/data/person/ephemeral_dob/dob_method:label">
-            <value>-</value>
-          </text>
           <text id="/data/person/ephemeral_dob/dob_debug:label">
-            <value>-</value>
-          </text>
-          <text id="/data/person/chronic_hypertension:label">
-            <value>-</value>
-          </text>
-          <text id="/data/person/chronic_diabetes:label">
-            <value>-</value>
-          </text>
-          <text id="/data/person/chronic_stroke:label">
-            <value>-</value>
-          </text>
-          <text id="/data/person/chronic_asthma:label">
             <value>-</value>
           </text>
         </translation>
@@ -548,8 +554,8 @@ DOB ISO: <output value=" /data/person/ephemeral_dob/dob_iso "/></value>
               <dob_debug/>
             </ephemeral_dob>
             <sex/>
-            <phone/>
-            <phone_alternate/>
+            <phone cht:unique_tel="true"/>
+            <phone_alternate cht:unique_tel="true"/>
             <role/>
             <role_other/>
             <chronic_conditions/>
@@ -718,8 +724,8 @@ DOB ISO: <output value=" /data/person/ephemeral_dob/dob_iso "/></value>
       <bind nodeset="/data/person/ephemeral_dob/dob_iso" type="string" calculate="format-date-time(../dob_raw,&quot;%Y-%m-%d&quot;)"/>
       <bind nodeset="/data/person/ephemeral_dob/dob_debug" readonly="true()" type="string" relevant="false()"/>
       <bind nodeset="/data/person/sex" type="string" required="true()"/>
-      <bind nodeset="/data/person/phone" type="tel" constraint="true()" jr:constraintMsg="jr:itext('/data/person/phone:jr:constraintMsg')"/>
-      <bind nodeset="/data/person/phone_alternate" type="tel" constraint="true()" jr:constraintMsg="jr:itext('/data/person/phone_alternate:jr:constraintMsg')"/>
+      <bind nodeset="/data/person/phone" type="string" constraint="true()" jr:constraintMsg="jr:itext('/data/person/phone:jr:constraintMsg')"/>
+      <bind nodeset="/data/person/phone_alternate" type="string" constraint="true()" jr:constraintMsg="jr:itext('/data/person/phone_alternate:jr:constraintMsg')"/>
       <bind nodeset="/data/person/role" type="string" constraint="if(selected( /data/inputs/user/roles , 'che'), . = 'patient' or . = 'other', if(selected( /data/inputs/user/roles , 'nurse'), . = 'che' or . = 'patient' or . = 'other', if(selected( /data/inputs/user/roles , 'nurse_supervisor'), . = 'nurse' or . = 'che' or . = 'patient' or . = 'other', true())))"/>
       <bind nodeset="/data/person/role_other" type="string" required="true()" relevant="selected(  /data/person/role ,'other')"/>
       <bind nodeset="/data/person/chronic_conditions" type="string" required="true()"/>
@@ -737,8 +743,8 @@ DOB ISO: <output value=" /data/person/ephemeral_dob/dob_iso "/></value>
     </model>
   </h:head>
   <h:body>
-    <group ref="/data/inputs">
-      <group ref="/data/inputs/user">
+    <group appearance="field-list" ref="/data/inputs">
+      <group appearance="field-list" ref="/data/inputs/user">
         <input ref="/data/inputs/user/contact_id">
           <label ref="jr:itext('/data/inputs/user/contact_id:label')"/>
         </input>
@@ -750,14 +756,13 @@ DOB ISO: <output value=" /data/person/ephemeral_dob/dob_iso "/></value>
         </input>
       </group>
     </group>
-    <group ref="/data/init">
+    <group appearance="field-list" ref="/data/init">
       <input ref="/data/init/parent_id" appearance="select-contact">
         <label ref="jr:itext('/data/init/parent_id:label')"/>
         <hint ref="jr:itext('/data/init/parent_id:hint')"/>
       </input>
-      <input ref="/data/init/name" appearance="hidden"/>
-      <input ref="/data/init/type" appearance="hidden"/>
       <select1 ref="/data/init/type_selector" appearance="hidden">
+        <label ref="jr:itext('/data/init/type_selector:label')"/>
         <itemset nodeset="instance('place_type')/root/item">
           <value ref="name"/>
           <label ref="jr:itext(itextId)"/>
@@ -765,6 +770,7 @@ DOB ISO: <output value=" /data/person/ephemeral_dob/dob_iso "/></value>
       </select1>
     </group>
     <group ref="/data/person">
+      <label ref="jr:itext('/data/person:label')"/>
       <input ref="/data/person/name">
         <label ref="jr:itext('/data/person/name:label')"/>
       </input>
@@ -773,6 +779,7 @@ DOB ISO: <output value=" /data/person/ephemeral_dob/dob_iso "/></value>
         <hint ref="jr:itext('/data/person/short_name:hint')"/>
       </input>
       <group ref="/data/person/ephemeral_dob">
+        <label ref="jr:itext('/data/person/ephemeral_dob:label')"/>
         <input ref="/data/person/ephemeral_dob/dob_calendar">
           <label ref="jr:itext('/data/person/ephemeral_dob/dob_calendar:label')"/>
           <hint ref="jr:itext('/data/person/ephemeral_dob/dob_calendar:hint')"/>
@@ -787,6 +794,7 @@ DOB ISO: <output value=" /data/person/ephemeral_dob/dob_iso "/></value>
           <label ref="jr:itext('/data/person/ephemeral_dob/age_months:label')"/>
         </input>
         <select ref="/data/person/ephemeral_dob/dob_method" appearance="columns">
+          <label ref="jr:itext('/data/person/ephemeral_dob/dob_method:label')"/>
           <itemset nodeset="instance('select_dob_method')/root/item">
             <value ref="name"/>
             <label ref="jr:itext(itextId)"/>
@@ -803,10 +811,10 @@ DOB ISO: <output value=" /data/person/ephemeral_dob/dob_iso "/></value>
           <label ref="jr:itext(itextId)"/>
         </itemset>
       </select1>
-      <input ref="/data/person/phone">
+      <input ref="/data/person/phone" appearance="numbers tel">
         <label ref="jr:itext('/data/person/phone:label')"/>
       </input>
-      <input ref="/data/person/phone_alternate">
+      <input ref="/data/person/phone_alternate" appearance="numbers tel">
         <label ref="jr:itext('/data/person/phone_alternate:label')"/>
       </input>
       <select1 ref="/data/person/role">
@@ -833,8 +841,8 @@ DOB ISO: <output value=" /data/person/ephemeral_dob/dob_iso "/></value>
       <input ref="/data/person/notes" appearance="multiline">
         <label ref="jr:itext('/data/person/notes:label')"/>
       </input>
-      <group ref="/data/person/user_for_contact"/>
-      <group appearance="hidden" ref="/data/person/meta"/>
+      <group appearance="field-list" ref="/data/person/user_for_contact"/>
+      <group appearance="field-list" ref="/data/person/meta"/>
     </group>
   </h:body>
 </h:html>

@@ -529,138 +529,6 @@
           <text id="/data/null_results_group/null_results_note:label">
             <value>Aucune condition n'a été remplie. Veuillez soumettre le formulaire et compléter le bilan de santé, puis passer au formulaire récapitulatif des procédures médicales et de consultation.</value>
           </text>
-          <text id="/data/inputs:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/user/parent:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact/parent:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact/parent/parent:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact/parent/parent/contact:label">
-            <value>-</value>
-          </text>
-          <text id="/data/source:label">
-            <value>-</value>
-          </text>
-          <text id="/data/source_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_uuid:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_name:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_short_name:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_sex:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_date_of_birth:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_age_in_years:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_age_in_months:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_age_in_days:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_age_in_weeks:label">
-            <value>-</value>
-          </text>
-          <text id="/data/calc_fast_breathing:label">
-            <value>-</value>
-          </text>
-          <text id="/data/is_infant_under_7_days:label">
-            <value>-</value>
-          </text>
-          <text id="/data/respiratory_checkup_group/respiratory_danger_signs_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/respiratory_checkup_group/infant_convulsions_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/respiratory_checkup_group/infant_feeding_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/respiratory_checkup_group/infant_movement_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/respiratory_checkup_group/infant_infection_signs_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/respiratory_checkup_group/fever_presence_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/respiratory_checkup_group/extended_fever_duration_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/respiratory_checkup_group/child_coughing_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/respiratory_checkup_group/cough_danger_signs_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/respiratory_checkup_group/has_nebulizer_equipment_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/respiratory_checkup_group/after_nebulising_breathing_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/respiratory_checkup_group/after_nebulising_chest_indrawing_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/respiratory_checkup_group/runny_nose_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/respiratory_checkup_group/poor_appetite_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/respiratory_checkup_group/sore_throat_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/respiratory_checkup_group/throat_appearance_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/calc_severe_pneumonia:label">
-            <value>-</value>
-          </text>
-          <text id="/data/calc_psbi:label">
-            <value>-</value>
-          </text>
-          <text id="/data/calc_infant_pneumonia:label">
-            <value>-</value>
-          </text>
-          <text id="/data/calc_local_infection:label">
-            <value>-</value>
-          </text>
-          <text id="/data/calc_pneumonia:label">
-            <value>-</value>
-          </text>
-          <text id="/data/calc_tonsillitis:label">
-            <value>-</value>
-          </text>
-          <text id="/data/calc_flu_like_syndrome:label">
-            <value>-</value>
-          </text>
-          <text id="/data/calc_cough_or_cold:label">
-            <value>-</value>
-          </text>
           <text id="/data/calc_pneumonia:jr:constraintMsg">
             <value>-</value>
           </text>
@@ -926,138 +794,6 @@
           </text>
           <text id="/data/null_results_group/null_results_note:label">
             <value>Pa gen okenn kondisyon ki te ranpli. Soumèt fòm lan epi konplete egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
-          </text>
-          <text id="/data/inputs:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/user/parent:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact/parent:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact/parent/parent:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact/parent/parent/contact:label">
-            <value>-</value>
-          </text>
-          <text id="/data/source:label">
-            <value>-</value>
-          </text>
-          <text id="/data/source_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_uuid:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_name:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_short_name:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_sex:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_date_of_birth:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_age_in_years:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_age_in_months:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_age_in_days:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_age_in_weeks:label">
-            <value>-</value>
-          </text>
-          <text id="/data/calc_fast_breathing:label">
-            <value>-</value>
-          </text>
-          <text id="/data/is_infant_under_7_days:label">
-            <value>-</value>
-          </text>
-          <text id="/data/respiratory_checkup_group/respiratory_danger_signs_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/respiratory_checkup_group/infant_convulsions_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/respiratory_checkup_group/infant_feeding_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/respiratory_checkup_group/infant_movement_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/respiratory_checkup_group/infant_infection_signs_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/respiratory_checkup_group/fever_presence_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/respiratory_checkup_group/extended_fever_duration_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/respiratory_checkup_group/child_coughing_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/respiratory_checkup_group/cough_danger_signs_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/respiratory_checkup_group/has_nebulizer_equipment_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/respiratory_checkup_group/after_nebulising_breathing_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/respiratory_checkup_group/after_nebulising_chest_indrawing_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/respiratory_checkup_group/runny_nose_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/respiratory_checkup_group/poor_appetite_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/respiratory_checkup_group/sore_throat_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/respiratory_checkup_group/throat_appearance_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/calc_severe_pneumonia:label">
-            <value>-</value>
-          </text>
-          <text id="/data/calc_psbi:label">
-            <value>-</value>
-          </text>
-          <text id="/data/calc_infant_pneumonia:label">
-            <value>-</value>
-          </text>
-          <text id="/data/calc_local_infection:label">
-            <value>-</value>
-          </text>
-          <text id="/data/calc_pneumonia:label">
-            <value>-</value>
-          </text>
-          <text id="/data/calc_tonsillitis:label">
-            <value>-</value>
-          </text>
-          <text id="/data/calc_flu_like_syndrome:label">
-            <value>-</value>
-          </text>
-          <text id="/data/calc_cough_or_cold:label">
-            <value>-</value>
           </text>
           <text id="/data/calc_flu_like_syndrome:jr:constraintMsg">
             <value>-</value>
@@ -1332,7 +1068,7 @@
       <bind nodeset="/data/inputs/user/contact_id" type="string"/>
       <bind nodeset="/data/inputs/user/parent/_id" type="string"/>
       <bind nodeset="/data/inputs/user/facility_id" type="string"/>
-      <bind nodeset="/data/inputs/contact/_id" type="db:person"/>
+      <bind nodeset="/data/inputs/contact/_id" type="string"/>
       <bind nodeset="/data/inputs/contact/name" type="string"/>
       <bind nodeset="/data/inputs/contact/short_name" type="string"/>
       <bind nodeset="/data/inputs/contact/patient_id" type="string"/>
@@ -1459,15 +1195,15 @@
         <input ref="/data/inputs/user/contact_id" appearance="select-contact type-person">
           <label ref="jr:itext('/data/inputs/user/contact_id:label')"/>
         </input>
-        <group ref="/data/inputs/user/parent"/>
+        <group appearance="field-list" ref="/data/inputs/user/parent"/>
       </group>
-      <group ref="/data/inputs/contact">
-        <input ref="/data/inputs/contact/_id" appearance="db-object">
+      <group appearance="field-list" ref="/data/inputs/contact">
+        <input ref="/data/inputs/contact/_id" appearance="select-contact type-person">
           <label ref="jr:itext('/data/inputs/contact/_id:label')"/>
         </input>
-        <group ref="/data/inputs/contact/parent">
-          <group ref="/data/inputs/contact/parent/parent">
-            <group ref="/data/inputs/contact/parent/parent/contact"/>
+        <group appearance="field-list" ref="/data/inputs/contact/parent">
+          <group appearance="field-list" ref="/data/inputs/contact/parent/parent">
+            <group appearance="field-list" ref="/data/inputs/contact/parent/parent/contact"/>
           </group>
         </group>
       </group>
@@ -1662,6 +1398,6 @@
         <label ref="jr:itext('/data/null_results_group/null_results_note:label')"/>
       </input>
     </group>
-    <group ref="/data/data"/>
+    <group appearance="field-list" ref="/data/data"/>
   </h:body>
 </h:html>

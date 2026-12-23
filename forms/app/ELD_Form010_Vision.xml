@@ -265,6 +265,15 @@
           <text id="reading_power-4">
             <value>Aucun / Non toléré</value>
           </text>
+          <text id="/data/inputs/user:label">
+            <value>Utilisateur</value>
+          </text>
+          <text id="/data/inputs/user/contact_id:label">
+            <value>ID du contact</value>
+          </text>
+          <text id="/data/inputs/contact/_id:label">
+            <value>Quel est le nom du patient ?</value>
+          </text>
           <text id="/data/case_history_group:label">
             <value>Histoire clinique</value>
           </text>
@@ -391,31 +400,13 @@
           <text id="/data/results_pass_group/res_pass_presbyopia:label">
             <value>• Presbytie prise en charge : Vision de près restaurée à N6 avec lunettes de lecture. Conseillez le patient sur l'usage et l'entretien des lunettes.</value>
           </text>
-          <text id="/data/inputs:label">
-            <value>-</value>
-          </text>
           <text id="/data/inputs/source:label">
             <value>-</value>
           </text>
           <text id="/data/inputs/source_id:label">
             <value>-</value>
           </text>
-          <text id="/data/inputs/user:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/user/contact_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/user/parent:label">
-            <value>-</value>
-          </text>
           <text id="/data/inputs/user/parent/_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact/_id:label">
             <value>-</value>
           </text>
           <text id="/data/inputs/contact/name:label">
@@ -433,226 +424,13 @@
           <text id="/data/inputs/contact/sex:label">
             <value>-</value>
           </text>
-          <text id="/data/inputs/contact/parent:label">
-            <value>-</value>
-          </text>
           <text id="/data/inputs/contact/parent/_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact/parent/parent:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact/parent/parent/contact:label">
             <value>-</value>
           </text>
           <text id="/data/inputs/contact/parent/parent/contact/nurse_name:label">
             <value>-</value>
           </text>
           <text id="/data/inputs/contact/parent/parent/contact/phone:label">
-            <value>-</value>
-          </text>
-          <text id="/data/source:label">
-            <value>-</value>
-          </text>
-          <text id="/data/source_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_uuid:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_name:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_short_name:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_sex:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_date_of_birth:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_age_in_years:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_age_in_months:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_age_in_days:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_age_in_weeks:label">
-            <value>-</value>
-          </text>
-          <text id="/data/case_history_group/blurred_vision_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/case_history_group/wears_spectacles_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/case_history_group/eye_pain_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/case_history_group/history_diabetes_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/case_history_group/history_hypertension_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/case_history_group/eye_medications_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/screen_visual_acuity_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/distance_va_group/va_distance_right_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/distance_va_group/va_distance_left_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/near_va_group/va_near_both_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/external_eye_group/ext_crust_pus_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/external_eye_group/ext_excessive_watering_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/external_eye_group/ext_inward_eyelashes_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/external_eye_group/ext_abnormal_lid_closure_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/external_eye_group/ext_red_conjunctiva_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/external_eye_group/ext_hazy_cornea_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/reading_spectacles_group/trial_spectacle_power_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/reading_spectacles_group/va_near_with_glasses_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/reading_spectacles_group/reading_glasses_dispensed_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/calc_refer_systemic:label">
-            <value>-</value>
-          </text>
-          <text id="/data/calc_refer_medication:label">
-            <value>-</value>
-          </text>
-          <text id="/data/calc_refer_pain:label">
-            <value>-</value>
-          </text>
-          <text id="/data/calc_refer_distance_va:label">
-            <value>-</value>
-          </text>
-          <text id="/data/calc_refer_near_va:label">
-            <value>-</value>
-          </text>
-          <text id="/data/calc_refer_va:label">
-            <value>-</value>
-          </text>
-          <text id="/data/calc_refer_external:label">
-            <value>-</value>
-          </text>
-          <text id="/data/calc_presbyopia_corrected:label">
-            <value>-</value>
-          </text>
-          <text id="/data/calc_vision_referral:label">
-            <value>-</value>
-          </text>
-          <text id="/data/calc_vision_pass:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_screening_result:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_blurred_vision:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_wears_spectacles:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_eye_pain:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_history_diabetes:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_history_hypertension:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_eye_medications:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_screen_visual_acuity:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_va_distance_right:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_va_distance_left:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_va_near_both:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_ext_crust_pus:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_ext_excessive_watering:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_ext_inward_eyelashes:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_ext_abnormal_lid_closure:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_ext_red_conjunctiva:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_ext_hazy_cornea:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_trial_spectacle_power:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_va_near_with_glasses:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_reading_glasses_dispensed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_presbyopia_corrected:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_referral_reason_systemic:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_referral_reason_pain:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_referral_reason_medication:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_referral_reason_va:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_referral_reason_external:label">
             <value>-</value>
           </text>
         </translation>
@@ -701,6 +479,15 @@
           </text>
           <text id="reading_power-4">
             <value>Okenn / Pa tolere</value>
+          </text>
+          <text id="/data/inputs/user:label">
+            <value>Itilizatè</value>
+          </text>
+          <text id="/data/inputs/user/contact_id:label">
+            <value>ID kontak</value>
+          </text>
+          <text id="/data/inputs/contact/_id:label">
+            <value>Ki non pasyan an?</value>
           </text>
           <text id="/data/case_history_group:label">
             <value>Istwa pasyan an</value>
@@ -828,31 +615,13 @@
           <text id="/data/results_pass_group/res_pass_presbyopia:label">
             <value>• Prezbi jere avèk siksè: Vizyon de pre retabli a N6 avèk linèt lekti. Bay pasyan an konsèy sou kijan pou sèvi ak kenbe linèt li yo.</value>
           </text>
-          <text id="/data/inputs:label">
-            <value>-</value>
-          </text>
           <text id="/data/inputs/source:label">
             <value>-</value>
           </text>
           <text id="/data/inputs/source_id:label">
             <value>-</value>
           </text>
-          <text id="/data/inputs/user:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/user/contact_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/user/parent:label">
-            <value>-</value>
-          </text>
           <text id="/data/inputs/user/parent/_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact/_id:label">
             <value>-</value>
           </text>
           <text id="/data/inputs/contact/name:label">
@@ -870,226 +639,13 @@
           <text id="/data/inputs/contact/sex:label">
             <value>-</value>
           </text>
-          <text id="/data/inputs/contact/parent:label">
-            <value>-</value>
-          </text>
           <text id="/data/inputs/contact/parent/_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact/parent/parent:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact/parent/parent/contact:label">
             <value>-</value>
           </text>
           <text id="/data/inputs/contact/parent/parent/contact/nurse_name:label">
             <value>-</value>
           </text>
           <text id="/data/inputs/contact/parent/parent/contact/phone:label">
-            <value>-</value>
-          </text>
-          <text id="/data/source:label">
-            <value>-</value>
-          </text>
-          <text id="/data/source_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_uuid:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_name:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_short_name:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_sex:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_date_of_birth:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_age_in_years:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_age_in_months:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_age_in_days:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_age_in_weeks:label">
-            <value>-</value>
-          </text>
-          <text id="/data/case_history_group/blurred_vision_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/case_history_group/wears_spectacles_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/case_history_group/eye_pain_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/case_history_group/history_diabetes_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/case_history_group/history_hypertension_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/case_history_group/eye_medications_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/screen_visual_acuity_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/distance_va_group/va_distance_right_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/distance_va_group/va_distance_left_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/near_va_group/va_near_both_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/external_eye_group/ext_crust_pus_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/external_eye_group/ext_excessive_watering_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/external_eye_group/ext_inward_eyelashes_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/external_eye_group/ext_abnormal_lid_closure_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/external_eye_group/ext_red_conjunctiva_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/external_eye_group/ext_hazy_cornea_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/reading_spectacles_group/trial_spectacle_power_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/reading_spectacles_group/va_near_with_glasses_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/reading_spectacles_group/reading_glasses_dispensed_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/calc_refer_systemic:label">
-            <value>-</value>
-          </text>
-          <text id="/data/calc_refer_medication:label">
-            <value>-</value>
-          </text>
-          <text id="/data/calc_refer_pain:label">
-            <value>-</value>
-          </text>
-          <text id="/data/calc_refer_distance_va:label">
-            <value>-</value>
-          </text>
-          <text id="/data/calc_refer_near_va:label">
-            <value>-</value>
-          </text>
-          <text id="/data/calc_refer_va:label">
-            <value>-</value>
-          </text>
-          <text id="/data/calc_refer_external:label">
-            <value>-</value>
-          </text>
-          <text id="/data/calc_presbyopia_corrected:label">
-            <value>-</value>
-          </text>
-          <text id="/data/calc_vision_referral:label">
-            <value>-</value>
-          </text>
-          <text id="/data/calc_vision_pass:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_screening_result:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_blurred_vision:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_wears_spectacles:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_eye_pain:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_history_diabetes:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_history_hypertension:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_eye_medications:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_screen_visual_acuity:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_va_distance_right:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_va_distance_left:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_va_near_both:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_ext_crust_pus:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_ext_excessive_watering:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_ext_inward_eyelashes:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_ext_abnormal_lid_closure:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_ext_red_conjunctiva:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_ext_hazy_cornea:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_trial_spectacle_power:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_va_near_with_glasses:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_reading_glasses_dispensed:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_presbyopia_corrected:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_referral_reason_systemic:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_referral_reason_pain:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_referral_reason_medication:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_referral_reason_va:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_referral_reason_external:label">
             <value>-</value>
           </text>
         </translation>
@@ -1347,7 +903,7 @@
       <bind nodeset="/data/inputs/source_id" type="string"/>
       <bind nodeset="/data/inputs/user/contact_id" type="string" relevant="select-contact type-person"/>
       <bind nodeset="/data/inputs/user/parent/_id" type="string"/>
-      <bind nodeset="/data/inputs/contact/_id" type="db:person"/>
+      <bind nodeset="/data/inputs/contact/_id" type="string"/>
       <bind nodeset="/data/inputs/contact/name" type="string"/>
       <bind nodeset="/data/inputs/contact/short_name" type="string"/>
       <bind nodeset="/data/inputs/contact/patient_id" type="string"/>
@@ -1479,15 +1035,15 @@
         <input ref="/data/inputs/user/contact_id">
           <label ref="jr:itext('/data/inputs/user/contact_id:label')"/>
         </input>
-        <group ref="/data/inputs/user/parent"/>
+        <group appearance="field-list" ref="/data/inputs/user/parent"/>
       </group>
-      <group ref="/data/inputs/contact">
-        <input ref="/data/inputs/contact/_id" appearance="db-object">
+      <group appearance="field-list" ref="/data/inputs/contact">
+        <input ref="/data/inputs/contact/_id" appearance="select-contact type-person">
           <label ref="jr:itext('/data/inputs/contact/_id:label')"/>
         </input>
-        <group ref="/data/inputs/contact/parent">
-          <group ref="/data/inputs/contact/parent/parent">
-            <group ref="/data/inputs/contact/parent/parent/contact"/>
+        <group appearance="field-list" ref="/data/inputs/contact/parent">
+          <group appearance="field-list" ref="/data/inputs/contact/parent/parent">
+            <group appearance="field-list" ref="/data/inputs/contact/parent/parent/contact"/>
           </group>
         </group>
       </group>
@@ -1694,6 +1250,6 @@
         <label ref="jr:itext('/data/results_pass_group/res_pass_presbyopia:label')"/>
       </input>
     </group>
-    <group appearance="hidden" ref="/data/data"/>
+    <group appearance="field-list" ref="/data/data"/>
   </h:body>
 </h:html>

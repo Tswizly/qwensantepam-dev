@@ -105,7 +105,7 @@ module.exports = [
   {
     name: 'update-patient-chronic-conditions',
     title: 'task.update_chronic_conditions.title',
-    icon: 'icon-person-edit',
+    icon: 'icon-people-person-general@2x',
     appliesTo: 'reports',
     appliesToType: SUMMARY_FORM_NAMES,
     appliesIf: function(c, r) {
@@ -217,7 +217,7 @@ module.exports = [
   {
     name: 'triage_final_summary_children',
     title: 'task.triage_final_summary_children.title',
-    icon: 'icon-healthcare',
+    icon: 'icon-healthcare-diagnosis',
     appliesTo: 'reports',
     appliesToType: TRIAGE_FORM_NAMES,
 
@@ -369,7 +369,7 @@ module.exports = [
   {
     name: 'triage_final_summary_youth',
     title: 'task.triage_final_summary_youth.title',
-    icon: 'icon-healthcare',
+    icon: 'icon-healthcare-diagnosis',
     appliesTo: 'reports',
     appliesToType: TRIAGE_FORM_NAMES,
 
@@ -521,7 +521,7 @@ module.exports = [
   {
     name: 'triage_final_summary_adult',
     title: 'task.triage_final_summary_adult.title',
-    icon: 'icon-healthcare',
+    icon: 'icon-healthcare-diagnosis',
     appliesTo: 'reports',
     appliesToType: TRIAGE_FORM_NAMES,
 
@@ -687,7 +687,7 @@ module.exports = [
   {
     name: 'triage_final_summary_elderly',
     title: 'task.triage_final_summary_elderly.title',
-    icon: 'icon-healthcare',
+    icon: 'icon-healthcare-diagnosis',
     appliesTo: 'reports',
     appliesToType: TRIAGE_FORM_NAMES,
 
@@ -852,7 +852,7 @@ module.exports = [
   {
     name: 'children_triage_route_other',
     title: 'task.followup.other.title',
-    icon: 'icon-healthcare',
+    icon: 'icon-form-general',
     appliesTo: 'reports',
     appliesToType: ['TRI_Form001_Triage', 'TRI_Form002_Child_Triage'],
     appliesIf: function(c, r) {
@@ -864,7 +864,7 @@ module.exports = [
   {
     name: 'youth_triage_route_other',
     title: 'task.followup.other.title',
-    icon: 'icon-healthcare',
+    icon: 'icon-form-general',
     appliesTo: 'reports',
     appliesToType: ['TRI_Form001_Triage', 'TRI_Form002_Child_Triage'],
     appliesIf: function(c, r) {
@@ -876,7 +876,7 @@ module.exports = [
   {
     name: 'adult_triage_route_other',
     title: 'task.followup.other.title',
-    icon: 'icon-healthcare',
+    icon: 'icon-form-general',
     appliesTo: 'reports',
     appliesToType: ['TRI_Form001_Triage', 'TRI_Form002_Child_Triage'],
     appliesIf: function(c, r) {
@@ -888,7 +888,7 @@ module.exports = [
   {
     name: 'elderly_triage_route_other',
     title: 'task.followup.other.title',
-    icon: 'icon-healthcare',
+    icon: 'icon-form-general',
     appliesTo: 'reports',
     appliesToType: ['TRI_Form001_Triage', 'TRI_Form002_Child_Triage'],
     appliesIf: function(c, r) {
@@ -904,7 +904,7 @@ module.exports = [
   {
     name: 'children_triage_route_anemia',
     title: 'task.followup.malnutrition_anemia.title',
-    icon: 'icon-healthcare',
+    icon: 'icon-child-nutrition',
     appliesTo: 'reports',
     appliesToType: ['TRI_Form001_Triage', 'TRI_Form002_Child_Triage'],
     appliesIf: function(c, r) {
@@ -919,7 +919,7 @@ module.exports = [
   {
     name: 'youth_triage_route_anemia',
     title: 'task.followup.malnutrition_anemia.title',
-    icon: 'icon-healthcare',
+    icon: 'icon-child-nutrition',
     appliesTo: 'reports',
     appliesToType: ['TRI_Form001_Triage', 'TRI_Form002_Child_Triage'],
     appliesIf: function(c, r) {
@@ -932,7 +932,7 @@ module.exports = [
   {
     name: 'adult_triage_route_anemia',
     title: 'task.followup.anemia.title',
-    icon: 'icon-healthcare',
+    icon: 'icon-child-nutrition',
     appliesTo: 'reports',
     appliesToType: ['TRI_Form001_Triage', 'TRI_Form002_Child_Triage'],
     appliesIf: function(c, r) {
@@ -948,7 +948,7 @@ module.exports = [
   {
     name: 'children_triage_route_digestive',
     title: 'task.followup.digestive.title',
-    icon: 'icon-healthcare',
+    icon: 'icon-condition-diarrhea@2x',
     appliesTo: 'reports',
     appliesToType: ['TRI_Form001_Triage', 'TRI_Form002_Child_Triage'],
     appliesIf: function(c, r) {
@@ -960,7 +960,7 @@ module.exports = [
   {
     name: 'youth_triage_route_digestive',
     title: 'task.followup.digestive.title',
-    icon: 'icon-healthcare',
+    icon: 'icon-condition-diarrhea@2x',
     appliesTo: 'reports',
     appliesToType: ['TRI_Form001_Triage', 'TRI_Form002_Child_Triage'],
     appliesIf: function(c, r) {
@@ -972,7 +972,7 @@ module.exports = [
   {
     name: 'adult_triage_route_digestive',
     title: 'task.followup.digestive.title',
-    icon: 'icon-healthcare',
+    icon: 'icon-condition-diarrhea@2x',
     appliesTo: 'reports',
     appliesToType: ['TRI_Form001_Triage', 'TRI_Form002_Child_Triage'],
     appliesIf: function(c, r) {
@@ -988,7 +988,7 @@ module.exports = [
   {
     name: 'adult_triage_route_fever',
     title: 'task.followup.fever.title',
-    icon: 'icon-healthcare',
+    icon: 'icon-condition-fever@2x',
     appliesTo: 'reports',
     appliesToType: ['TRI_Form001_Triage', 'TRI_Form002_Child_Triage'],
     appliesIf: function(c, r) {
@@ -1004,7 +1004,7 @@ module.exports = [
   {
     name: 'adult_triage_route_hypertension',
     title: 'task.followup.hypertension.title',
-    icon: 'icon-healthcare',
+    icon: 'icon-disease-cardiovascular@2x',
     appliesTo: 'reports',
     appliesToType: ['TRI_Form001_Triage', 'TRI_Form002_Child_Triage'],
     appliesIf: function(c, r) {
@@ -1026,7 +1026,7 @@ module.exports = [
   {
     name: 'adult_triage_route_pregnancy',
     title: 'task.followup.pregnancy.title',
-    icon: 'icon-healthcare',
+    icon: 'icon-people-pregnant-ltf',
     appliesTo: 'reports',
     appliesToType: ['TRI_Form001_Triage', 'TRI_Form002_Child_Triage'],
     appliesIf: function(c, r) {
@@ -1039,7 +1039,7 @@ module.exports = [
   {
     name: 'youth_triage_route_pregnancy',
     title: 'task.followup.pregnancy.title',
-    icon: 'icon-healthcare',
+    icon: 'icon-people-pregnant-ltf',
     appliesTo: 'reports',
     appliesToType: ['TRI_Form001_Triage', 'TRI_Form002_Child_Triage'],
     appliesIf: function(c, r) {
@@ -1055,7 +1055,7 @@ module.exports = [
   {
     name: 'children_triage_route_respiratory',
     title: 'task.followup.respiratory_infections.title',
-    icon: 'icon-healthcare',
+    icon: 'icon-condition-cough@2x',
     appliesTo: 'reports',
     appliesToType: ['TRI_Form001_Triage', 'TRI_Form002_Child_Triage'],
     appliesIf: function(c, r) {
@@ -1067,7 +1067,7 @@ module.exports = [
   {
     name: 'youth_triage_route_respiratory',
     title: 'task.followup.respiratory_conditions.title',
-    icon: 'icon-healthcare',
+    icon: 'icon-condition-cough@2x',
     appliesTo: 'reports',
     appliesToType: ['TRI_Form001_Triage', 'TRI_Form002_Child_Triage'],
     appliesIf: function(c, r) {
@@ -1079,7 +1079,7 @@ module.exports = [
   {
     name: 'adult_triage_route_respiratory',
     title: 'task.followup.respiratory_conditions.title',
-    icon: 'icon-healthcare',
+    icon: 'icon-condition-cough@2x',
     appliesTo: 'reports',
     appliesToType: ['TRI_Form001_Triage', 'TRI_Form002_Child_Triage'],
     appliesIf: function(c, r) {
@@ -1091,7 +1091,7 @@ module.exports = [
   {
     name: 'elderly_triage_route_respiratory',
     title: 'task.followup.respiratory_conditions.title',
-    icon: 'icon-healthcare',
+    icon: 'icon-condition-cough@2x',
     appliesTo: 'reports',
     appliesToType: ['TRI_Form001_Triage', 'TRI_Form002_Child_Triage'],
     appliesIf: function(c, r) {
@@ -1107,7 +1107,7 @@ module.exports = [
   {
     name: 'elderly_triage_route_chronic_pain',
     title: 'task.followup.chronic_pain.title',
-    icon: 'icon-healthcare',
+    icon: 'Icon-healthcare-generic@2x',
     appliesTo: 'reports',
     appliesToType: ['TRI_Form001_Triage', 'TRI_Form002_Child_Triage'],
     appliesIf: function(c, r) {
@@ -1123,7 +1123,7 @@ module.exports = [
   {
     name: 'children_triage_route_skin',
     title: 'task.followup.skin.title',
-    icon: 'icon-healthcare',
+    icon: 'icon-condition-rash',
     appliesTo: 'reports',
     appliesToType: ['TRI_Form001_Triage', 'TRI_Form002_Child_Triage'],
     appliesIf: function(c, r) {
@@ -1135,7 +1135,7 @@ module.exports = [
   {
     name: 'youth_triage_route_skin',
     title: 'task.followup.skin.title',
-    icon: 'icon-healthcare',
+    icon: 'icon-condition-rash',
     appliesTo: 'reports',
     appliesToType: ['TRI_Form001_Triage', 'TRI_Form002_Child_Triage'],
     appliesIf: function(c, r) {
@@ -1147,7 +1147,7 @@ module.exports = [
   {
     name: 'adult_triage_route_skin',
     title: 'task.followup.skin.title',
-    icon: 'icon-healthcare',
+    icon: 'icon-condition-rash',
     appliesTo: 'reports',
     appliesToType: ['TRI_Form001_Triage', 'TRI_Form002_Child_Triage'],
     appliesIf: function(c, r) {
@@ -1163,7 +1163,7 @@ module.exports = [
   {
     name: 'adult_triage_route_stroke',
     title: 'task.followup.stroke.title',
-    icon: 'icon-healthcare',
+    icon: 'icon-child-cognition',
     appliesTo: 'reports',
     appliesToType: ['TRI_Form001_Triage', 'TRI_Form002_Child_Triage'],
     appliesIf: function(c, r) {
@@ -1179,7 +1179,7 @@ module.exports = [
   {
     name: 'youth_triage_route_uti_std',
     title: 'task.followup.uti_std.title',
-    icon: 'icon-healthcare',
+    icon: 'icon-healthcare-shield',
     appliesTo: 'reports',
     appliesToType: ['TRI_Form001_Triage', 'TRI_Form002_Child_Triage'],
     appliesIf: function(c, r) {
@@ -1191,7 +1191,7 @@ module.exports = [
   {
     name: 'adult_triage_route_uti_std',
     title: 'task.followup.uti_std.title',
-    icon: 'icon-healthcare',
+    icon: 'icon-healthcare-shield',
     appliesTo: 'reports',
     appliesToType: ['TRI_Form001_Triage', 'TRI_Form002_Child_Triage'],
     appliesIf: function(c, r) {
@@ -1203,7 +1203,7 @@ module.exports = [
   {
     name: 'elderly_triage_route_uti_std',
     title: 'task.followup.uti_std.title',
-    icon: 'icon-healthcare',
+    icon: 'icon-healthcare-shield',
     appliesTo: 'reports',
     appliesToType: ['TRI_Form001_Triage', 'TRI_Form002_Child_Triage'],
     appliesIf: function(c, r) {
@@ -1219,7 +1219,7 @@ module.exports = [
   {
     name: 'children_triage_route_wound',
     title: 'task.followup.wound.title',
-    icon: 'icon-healthcare',
+    icon: 'icon-healthcare-generic-2',
     appliesTo: 'reports',
     appliesToType: ['TRI_Form001_Triage', 'TRI_Form002_Child_Triage'],
     appliesIf: function(c, r) {
@@ -1231,7 +1231,7 @@ module.exports = [
   {
     name: 'youth_triage_route_wound',
     title: 'task.followup.wound.title',
-    icon: 'icon-healthcare',
+    icon: 'icon-healthcare-generic-2',
     appliesTo: 'reports',
     appliesToType: ['TRI_Form001_Triage', 'TRI_Form002_Child_Triage'],
     appliesIf: function(c, r) {
@@ -1243,7 +1243,7 @@ module.exports = [
   {
     name: 'adult_triage_route_wound',
     title: 'task.followup.wound.title',
-    icon: 'icon-healthcare',
+    icon: 'icon-healthcare-generic-2',
     appliesTo: 'reports',
     appliesToType: ['TRI_Form001_Triage', 'TRI_Form002_Child_Triage'],
     appliesIf: function(c, r) {
@@ -1255,7 +1255,7 @@ module.exports = [
   {
     name: 'elderly_triage_route_wound',
     title: 'task.followup.wound.title',
-    icon: 'icon-healthcare',
+    icon: 'icon-healthcare-generic-2',
     appliesTo: 'reports',
     appliesToType: ['TRI_Form001_Triage', 'TRI_Form002_Child_Triage'],
     appliesIf: function(c, r) {
@@ -1271,7 +1271,7 @@ module.exports = [
   {
     name: 'children_triage_route_vision',
     title: 'task.followup.vision.title',
-    icon: 'icon-healthcare',
+    icon: 'Icon-healthcare-generic@2x',
     appliesTo: 'reports',
     appliesToType: ['TRI_Form001_Triage', 'TRI_Form002_Child_Triage'],
     appliesIf: function(c, r) {
@@ -1283,7 +1283,7 @@ module.exports = [
   {
     name: 'youth_triage_route_vision',
     title: 'task.followup.vision.title',
-    icon: 'icon-healthcare',
+    icon: 'Icon-healthcare-generic@2x',
     appliesTo: 'reports',
     appliesToType: ['TRI_Form001_Triage', 'TRI_Form002_Child_Triage'],
     appliesIf: function(c, r) {
@@ -1295,7 +1295,7 @@ module.exports = [
   {
     name: 'adult_triage_route_vision',
     title: 'task.followup.vision.title',
-    icon: 'icon-healthcare',
+    icon: 'Icon-healthcare-generic@2x',
     appliesTo: 'reports',
     appliesToType: ['TRI_Form001_Triage', 'TRI_Form002_Child_Triage'],
     appliesIf: function(c, r) {
@@ -1307,7 +1307,7 @@ module.exports = [
   {
     name: 'elderly_triage_route_vision',
     title: 'task.followup.vision.title',
-    icon: 'icon-healthcare',
+    icon: 'Icon-healthcare-generic@2x',
     appliesTo: 'reports',
     appliesToType: ['TRI_Form001_Triage', 'TRI_Form002_Child_Triage'],
     appliesIf: function(c, r) {
@@ -1323,7 +1323,7 @@ module.exports = [
   {
     name: 'adult_triage_route_diabetes',
     title: 'task.followup.diabetes.title',
-    icon: 'icon-healthcare',
+    icon: 'icon-disease-diabetes@2x',
     appliesTo: 'reports',
     appliesToType: ['TRI_Form001_Triage', 'TRI_Form002_Child_Triage'],
     appliesIf: function(c, r) {
@@ -1332,4 +1332,4 @@ module.exports = [
     actions: [{ form: 'ADT_Form001_Diabetes' }],
     events: [{ start: 0, days: 0, end: 0 }]
   },
-];
+];

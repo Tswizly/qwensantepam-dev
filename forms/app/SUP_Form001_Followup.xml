@@ -615,7 +615,7 @@
       <bind nodeset="/data/inputs/source_form" type="string"/>
       <bind nodeset="/data/inputs/source_date" type="string"/>
       <bind nodeset="/data/inputs/alert_details" type="string"/>
-      <bind nodeset="/data/inputs/contact/_id" type="db:person"/>
+      <bind nodeset="/data/inputs/contact/_id" type="string"/>
       <bind nodeset="/data/inputs/contact/name" type="string"/>
       <bind nodeset="/data/inputs/contact/patient_id" type="string"/>
       <bind nodeset="/data/inputs/contact/parent/_id" type="string"/>
@@ -648,8 +648,8 @@
   </h:head>
   <h:body class="pages">
     <group appearance="field-list" ref="/data/inputs">
-      <group ref="/data/inputs/contact">
-        <input ref="/data/inputs/contact/_id" appearance="db-object">
+      <group appearance="field-list" ref="/data/inputs/contact">
+        <input ref="/data/inputs/contact/_id" appearance="select-contact type-person">
           <label ref="jr:itext('/data/inputs/contact/_id:label')"/>
         </input>
         <input ref="/data/inputs/contact/name">
@@ -658,7 +658,7 @@
         <input ref="/data/inputs/contact/patient_id">
           <label ref="jr:itext('/data/inputs/contact/patient_id:label')"/>
         </input>
-        <group ref="/data/inputs/contact/parent">
+        <group appearance="field-list" ref="/data/inputs/contact/parent">
           <input ref="/data/inputs/contact/parent/_id">
             <label ref="jr:itext('/data/inputs/contact/parent/_id:label')"/>
           </input>

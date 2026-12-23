@@ -769,6 +769,15 @@
           <text id="pilot_condition_category-8">
             <value>Tableau clinique indifférencié (avis médecin requis)</value>
           </text>
+          <text id="/data/inputs/user:label">
+            <value>Utilisateur</value>
+          </text>
+          <text id="/data/inputs/user/contact_id:label">
+            <value>ID du contact</value>
+          </text>
+          <text id="/data/inputs/contact/_id:label">
+            <value>Quel est le nom du patient ?</value>
+          </text>
           <text id="/data/general_assessment_group:label">
             <value>Évaluation générale et symptômes non classés</value>
           </text>
@@ -907,31 +916,13 @@
           <text id="/data/submission_group/submission_clinical_note:label">
             <value>Notes cliniques :</value>
           </text>
-          <text id="/data/inputs:label">
-            <value>-</value>
-          </text>
           <text id="/data/inputs/source:label">
             <value>-</value>
           </text>
           <text id="/data/inputs/source_id:label">
             <value>-</value>
           </text>
-          <text id="/data/inputs/user:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/user/contact_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/user/parent:label">
-            <value>-</value>
-          </text>
           <text id="/data/inputs/user/parent/_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact/_id:label">
             <value>-</value>
           </text>
           <text id="/data/inputs/contact/name:label">
@@ -949,124 +940,13 @@
           <text id="/data/inputs/contact/sex:label">
             <value>-</value>
           </text>
-          <text id="/data/inputs/contact/parent:label">
-            <value>-</value>
-          </text>
           <text id="/data/inputs/contact/parent/_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact/parent/parent:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact/parent/parent/contact:label">
             <value>-</value>
           </text>
           <text id="/data/inputs/contact/parent/parent/contact/nurse_name:label">
             <value>-</value>
           </text>
           <text id="/data/inputs/contact/parent/parent/contact/phone:label">
-            <value>-</value>
-          </text>
-          <text id="/data/source:label">
-            <value>-</value>
-          </text>
-          <text id="/data/source_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_uuid:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_name:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_short_name:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_sex:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_date_of_birth:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_age_in_years:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_age_in_months:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_age_in_days:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_age_in_weeks:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_primary_body_system:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_other_symptom_duration:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_symptom_severity:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_prior_similar_episodes:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_current_medications_taken:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_medication_details:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_chronic_condition_history:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_chronic_condition_details:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_other_symptom_description:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_symptoms_cardiovascular:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_symptoms_respiratory:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_symptoms_gastrointestinal:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_symptoms_neurological:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_symptoms_musculoskeletal:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_symptoms_dermatological:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_symptoms_genitourinary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_symptoms_ent_dental:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_symptoms_ophthalmologic:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_symptoms_mental_health:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_symptoms_constitutional:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_screening_type:label">
             <value>-</value>
           </text>
         </translation>
@@ -1362,6 +1242,15 @@
           <text id="pilot_condition_category-8">
             <value>Sentòm ki pa klè (bezwen doktè revize l)</value>
           </text>
+          <text id="/data/inputs/user:label">
+            <value>Itilizatè</value>
+          </text>
+          <text id="/data/inputs/user/contact_id:label">
+            <value>ID kontak</value>
+          </text>
+          <text id="/data/inputs/contact/_id:label">
+            <value>Ki non pasyan an?</value>
+          </text>
           <text id="/data/general_assessment_group:label">
             <value>Evalyasyon jeneral ak sentòm ki pa nan lis la</value>
           </text>
@@ -1500,31 +1389,13 @@
           <text id="/data/submission_group/submission_clinical_note:label">
             <value>Nòt Klinik:</value>
           </text>
-          <text id="/data/inputs:label">
-            <value>-</value>
-          </text>
           <text id="/data/inputs/source:label">
             <value>-</value>
           </text>
           <text id="/data/inputs/source_id:label">
             <value>-</value>
           </text>
-          <text id="/data/inputs/user:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/user/contact_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/user/parent:label">
-            <value>-</value>
-          </text>
           <text id="/data/inputs/user/parent/_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact/_id:label">
             <value>-</value>
           </text>
           <text id="/data/inputs/contact/name:label">
@@ -1542,124 +1413,13 @@
           <text id="/data/inputs/contact/sex:label">
             <value>-</value>
           </text>
-          <text id="/data/inputs/contact/parent:label">
-            <value>-</value>
-          </text>
           <text id="/data/inputs/contact/parent/_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact/parent/parent:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact/parent/parent/contact:label">
             <value>-</value>
           </text>
           <text id="/data/inputs/contact/parent/parent/contact/nurse_name:label">
             <value>-</value>
           </text>
           <text id="/data/inputs/contact/parent/parent/contact/phone:label">
-            <value>-</value>
-          </text>
-          <text id="/data/source:label">
-            <value>-</value>
-          </text>
-          <text id="/data/source_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_uuid:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_name:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_short_name:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_sex:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_date_of_birth:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_age_in_years:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_age_in_months:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_age_in_days:label">
-            <value>-</value>
-          </text>
-          <text id="/data/patient_age_in_weeks:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_primary_body_system:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_other_symptom_duration:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_symptom_severity:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_prior_similar_episodes:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_current_medications_taken:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_medication_details:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_chronic_condition_history:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_chronic_condition_details:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_other_symptom_description:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_symptoms_cardiovascular:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_symptoms_respiratory:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_symptoms_gastrointestinal:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_symptoms_neurological:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_symptoms_musculoskeletal:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_symptoms_dermatological:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_symptoms_genitourinary:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_symptoms_ent_dental:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_symptoms_ophthalmologic:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_symptoms_mental_health:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_symptoms_constitutional:label">
-            <value>-</value>
-          </text>
-          <text id="/data/data/_screening_type:label">
             <value>-</value>
           </text>
         </translation>
@@ -2262,7 +2022,7 @@
       <bind nodeset="/data/inputs/user/contact_id" type="string"/>
       <bind nodeset="/data/inputs/user/parent/_id" type="string"/>
       <bind nodeset="/data/inputs/user/facility_id" type="string"/>
-      <bind nodeset="/data/inputs/contact/_id" type="db:person"/>
+      <bind nodeset="/data/inputs/contact/_id" type="string"/>
       <bind nodeset="/data/inputs/contact/name" type="string"/>
       <bind nodeset="/data/inputs/contact/short_name" type="string"/>
       <bind nodeset="/data/inputs/contact/patient_id" type="string"/>
@@ -2362,15 +2122,15 @@
         <input ref="/data/inputs/user/contact_id" appearance="select-contact type-person">
           <label ref="jr:itext('/data/inputs/user/contact_id:label')"/>
         </input>
-        <group ref="/data/inputs/user/parent"/>
+        <group appearance="field-list" ref="/data/inputs/user/parent"/>
       </group>
-      <group ref="/data/inputs/contact">
-        <input ref="/data/inputs/contact/_id" appearance="db-object">
+      <group appearance="field-list" ref="/data/inputs/contact">
+        <input ref="/data/inputs/contact/_id" appearance="select-contact type-person">
           <label ref="jr:itext('/data/inputs/contact/_id:label')"/>
         </input>
-        <group ref="/data/inputs/contact/parent">
-          <group ref="/data/inputs/contact/parent/parent">
-            <group ref="/data/inputs/contact/parent/parent/contact"/>
+        <group appearance="field-list" ref="/data/inputs/contact/parent">
+          <group appearance="field-list" ref="/data/inputs/contact/parent/parent">
+            <group appearance="field-list" ref="/data/inputs/contact/parent/parent/contact"/>
           </group>
         </group>
       </group>
@@ -2541,6 +2301,6 @@
         <label ref="jr:itext('/data/submission_group/submission_clinical_note:label')"/>
       </input>
     </group>
-    <group ref="/data/data"/>
+    <group appearance="field-list" ref="/data/data"/>
   </h:body>
 </h:html>
