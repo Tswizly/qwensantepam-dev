@@ -1,5 +1,18 @@
 {
-  "title": "form.tri.adult_triage.title",
+  "title": [
+    {
+      "locale": "en",
+      "content": "Triage Form - Adult (18+)"
+    },
+    {
+      "locale": "fr",
+      "content": "Formulaire de triage - Adulte (18+)"
+    },
+    {
+      "locale": "ht",
+      "content": "Fòm triyaj - Granmoun (18+)"
+    }
+  ],
   "icon": "no_image_selected",
   "context": {
     "person": true,
@@ -7,4 +20,4 @@
     "expression": "ageInYears(contact) >= 18",
     "permission": "can_conduct_assessment_forms"
   }
-}
+}

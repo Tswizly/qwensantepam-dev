@@ -920,6 +920,19 @@
             <_referral_reason_medication tag="hidden"/>
             <_referral_reason_va tag="hidden"/>
             <_referral_reason_external tag="hidden"/>
+            <_blurred_vision_label tag="hidden"/>
+            <_wears_spectacles_label tag="hidden"/>
+            <_eye_pain_label tag="hidden"/>
+            <_eye_medications_label tag="hidden"/>
+            <_va_distance_right_label tag="hidden"/>
+            <_va_distance_left_label tag="hidden"/>
+            <_va_near_both_label tag="hidden"/>
+            <_ext_crust_pus_label tag="hidden"/>
+            <_ext_excessive_watering_label tag="hidden"/>
+            <_ext_inward_eyelashes_label tag="hidden"/>
+            <_ext_abnormal_lid_closure_label tag="hidden"/>
+            <_ext_red_conjunctiva_label tag="hidden"/>
+            <_ext_hazy_cornea_label tag="hidden"/>
           </data>
           <meta tag="hidden">
             <instanceID/>
@@ -1012,42 +1025,42 @@
       <bind nodeset="/data/patient_age_in_days" type="string" calculate="floor( decimal-date-time(today()) - decimal-date-time( /data/patient_date_of_birth ) )"/>
       <bind nodeset="/data/patient_age_in_weeks" type="string" calculate="floor((decimal-date-time(today()) - decimal-date-time( /data/patient_date_of_birth )) div 7)"/>
       <bind nodeset="/data/case_history_group/blurred_vision" type="string" required="true()"/>
-      <bind nodeset="/data/case_history_group/blurred_vision_label" type="string" calculate="jr:choice-name( /data/case_history_group/blurred_vision , 'blurred_vision')"/>
+      <bind nodeset="/data/case_history_group/blurred_vision_label" type="string" calculate="jr:choice-name( /data/case_history_group/blurred_vision , ' /data/case_history_group/blurred_vision ')"/>
       <bind nodeset="/data/case_history_group/wears_spectacles" type="string" required="true()"/>
-      <bind nodeset="/data/case_history_group/wears_spectacles_label" type="string" calculate="jr:choice-name( /data/case_history_group/wears_spectacles , 'wears_spectacles')"/>
+      <bind nodeset="/data/case_history_group/wears_spectacles_label" type="string" calculate="jr:choice-name( /data/case_history_group/wears_spectacles , ' /data/case_history_group/wears_spectacles ')"/>
       <bind nodeset="/data/case_history_group/eye_pain" type="string" required="true()"/>
-      <bind nodeset="/data/case_history_group/eye_pain_label" type="string" calculate="jr:choice-name( /data/case_history_group/eye_pain , 'eye_pain')"/>
+      <bind nodeset="/data/case_history_group/eye_pain_label" type="string" calculate="jr:choice-name( /data/case_history_group/eye_pain , ' /data/case_history_group/eye_pain ')"/>
       <bind nodeset="/data/case_history_group/history_diabetes" type="string" required="true()"/>
-      <bind nodeset="/data/case_history_group/history_diabetes_label" type="string" calculate="jr:choice-name( /data/case_history_group/history_diabetes , 'history_diabetes')"/>
+      <bind nodeset="/data/case_history_group/history_diabetes_label" type="string" calculate="jr:choice-name( /data/case_history_group/history_diabetes , ' /data/case_history_group/history_diabetes ')"/>
       <bind nodeset="/data/case_history_group/history_hypertension" type="string" required="true()"/>
-      <bind nodeset="/data/case_history_group/history_hypertension_label" type="string" calculate="jr:choice-name( /data/case_history_group/history_hypertension , 'history_hypertension')"/>
+      <bind nodeset="/data/case_history_group/history_hypertension_label" type="string" calculate="jr:choice-name( /data/case_history_group/history_hypertension , ' /data/case_history_group/history_hypertension ')"/>
       <bind nodeset="/data/case_history_group/eye_medications" type="string" required="true()"/>
-      <bind nodeset="/data/case_history_group/eye_medications_label" type="string" calculate="jr:choice-name( /data/case_history_group/eye_medications , 'eye_medications')"/>
+      <bind nodeset="/data/case_history_group/eye_medications_label" type="string" calculate="jr:choice-name( /data/case_history_group/eye_medications , ' /data/case_history_group/eye_medications ')"/>
       <bind nodeset="/data/screen_visual_acuity" type="string" required="true()"/>
-      <bind nodeset="/data/screen_visual_acuity_label" type="string" calculate="jr:choice-name( /data/screen_visual_acuity , 'screen_visual_acuity')"/>
+      <bind nodeset="/data/screen_visual_acuity_label" type="string" calculate="jr:choice-name( /data/screen_visual_acuity , ' /data/screen_visual_acuity ')"/>
       <bind nodeset="/data/distance_va_group" relevant=" /data/screen_visual_acuity  = 'yes'"/>
       <bind nodeset="/data/distance_va_group/distance_va_note" readonly="true()" type="string"/>
       <bind nodeset="/data/distance_va_group/va_distance_right" type="string" required="true()"/>
-      <bind nodeset="/data/distance_va_group/va_distance_right_label" type="string" calculate="jr:choice-name( /data/distance_va_group/va_distance_right , 'va_distance_right')"/>
+      <bind nodeset="/data/distance_va_group/va_distance_right_label" type="string" calculate="jr:choice-name( /data/distance_va_group/va_distance_right , ' /data/distance_va_group/va_distance_right ')"/>
       <bind nodeset="/data/distance_va_group/va_distance_left" type="string" required="true()"/>
-      <bind nodeset="/data/distance_va_group/va_distance_left_label" type="string" calculate="jr:choice-name( /data/distance_va_group/va_distance_left , 'va_distance_left')"/>
+      <bind nodeset="/data/distance_va_group/va_distance_left_label" type="string" calculate="jr:choice-name( /data/distance_va_group/va_distance_left , ' /data/distance_va_group/va_distance_left ')"/>
       <bind nodeset="/data/near_va_group" relevant=" /data/screen_visual_acuity  = 'yes'"/>
       <bind nodeset="/data/near_va_group/near_va_note" readonly="true()" type="string"/>
       <bind nodeset="/data/near_va_group/va_near_both" type="string" required="true()"/>
-      <bind nodeset="/data/near_va_group/va_near_both_label" type="string" calculate="jr:choice-name( /data/near_va_group/va_near_both , 'va_near_both')"/>
+      <bind nodeset="/data/near_va_group/va_near_both_label" type="string" calculate="jr:choice-name( /data/near_va_group/va_near_both , ' /data/near_va_group/va_near_both ')"/>
       <bind nodeset="/data/external_eye_group/external_eye_note" readonly="true()" type="string"/>
       <bind nodeset="/data/external_eye_group/ext_crust_pus" type="string" required="true()"/>
-      <bind nodeset="/data/external_eye_group/ext_crust_pus_label" type="string" calculate="jr:choice-name( /data/external_eye_group/ext_crust_pus , 'ext_crust_pus')"/>
+      <bind nodeset="/data/external_eye_group/ext_crust_pus_label" type="string" calculate="jr:choice-name( /data/external_eye_group/ext_crust_pus , ' /data/external_eye_group/ext_crust_pus ')"/>
       <bind nodeset="/data/external_eye_group/ext_excessive_watering" type="string" required="true()"/>
-      <bind nodeset="/data/external_eye_group/ext_excessive_watering_label" type="string" calculate="jr:choice-name( /data/external_eye_group/ext_excessive_watering , 'ext_excessive_watering')"/>
+      <bind nodeset="/data/external_eye_group/ext_excessive_watering_label" type="string" calculate="jr:choice-name( /data/external_eye_group/ext_excessive_watering , ' /data/external_eye_group/ext_excessive_watering ')"/>
       <bind nodeset="/data/external_eye_group/ext_inward_eyelashes" type="string" required="true()"/>
-      <bind nodeset="/data/external_eye_group/ext_inward_eyelashes_label" type="string" calculate="jr:choice-name( /data/external_eye_group/ext_inward_eyelashes , 'ext_inward_eyelashes')"/>
+      <bind nodeset="/data/external_eye_group/ext_inward_eyelashes_label" type="string" calculate="jr:choice-name( /data/external_eye_group/ext_inward_eyelashes , ' /data/external_eye_group/ext_inward_eyelashes ')"/>
       <bind nodeset="/data/external_eye_group/ext_abnormal_lid_closure" type="string" required="true()"/>
-      <bind nodeset="/data/external_eye_group/ext_abnormal_lid_closure_label" type="string" calculate="jr:choice-name( /data/external_eye_group/ext_abnormal_lid_closure , 'ext_abnormal_lid_closure')"/>
+      <bind nodeset="/data/external_eye_group/ext_abnormal_lid_closure_label" type="string" calculate="jr:choice-name( /data/external_eye_group/ext_abnormal_lid_closure , ' /data/external_eye_group/ext_abnormal_lid_closure ')"/>
       <bind nodeset="/data/external_eye_group/ext_red_conjunctiva" type="string" required="true()"/>
-      <bind nodeset="/data/external_eye_group/ext_red_conjunctiva_label" type="string" calculate="jr:choice-name( /data/external_eye_group/ext_red_conjunctiva , 'ext_red_conjunctiva')"/>
+      <bind nodeset="/data/external_eye_group/ext_red_conjunctiva_label" type="string" calculate="jr:choice-name( /data/external_eye_group/ext_red_conjunctiva , ' /data/external_eye_group/ext_red_conjunctiva ')"/>
       <bind nodeset="/data/external_eye_group/ext_hazy_cornea" type="string" required="true()"/>
-      <bind nodeset="/data/external_eye_group/ext_hazy_cornea_label" type="string" calculate="jr:choice-name( /data/external_eye_group/ext_hazy_cornea , 'ext_hazy_cornea')"/>
+      <bind nodeset="/data/external_eye_group/ext_hazy_cornea_label" type="string" calculate="jr:choice-name( /data/external_eye_group/ext_hazy_cornea , ' /data/external_eye_group/ext_hazy_cornea ')"/>
       <bind nodeset="/data/calc_refer_systemic" type="string" calculate="if( /data/case_history_group/history_diabetes  = 'yes' or  /data/case_history_group/history_hypertension  = 'yes', 'true', 'false')"/>
       <bind nodeset="/data/calc_refer_medication" type="string" calculate="if( /data/case_history_group/eye_medications  = 'yes', 'true', 'false')"/>
       <bind nodeset="/data/calc_refer_pain" type="string" calculate="if( /data/case_history_group/eye_pain  = 'yes', 'true', 'false')"/>
@@ -1090,6 +1103,19 @@
       <bind nodeset="/data/data/_referral_reason_medication" type="string" calculate=" /data/calc_refer_medication "/>
       <bind nodeset="/data/data/_referral_reason_va" type="string" calculate=" /data/calc_refer_va "/>
       <bind nodeset="/data/data/_referral_reason_external" type="string" calculate=" /data/calc_refer_external "/>
+      <bind nodeset="/data/data/_blurred_vision_label" type="string" calculate="if( /data/case_history_group/blurred_vision_label  != '',  /data/case_history_group/blurred_vision_label , '')"/>
+      <bind nodeset="/data/data/_wears_spectacles_label" type="string" calculate="if( /data/case_history_group/wears_spectacles_label  != '',  /data/case_history_group/wears_spectacles_label , '')"/>
+      <bind nodeset="/data/data/_eye_pain_label" type="string" calculate="if( /data/case_history_group/eye_pain_label  != '',  /data/case_history_group/eye_pain_label , '')"/>
+      <bind nodeset="/data/data/_eye_medications_label" type="string" calculate="if( /data/case_history_group/eye_medications_label  != '',  /data/case_history_group/eye_medications_label , '')"/>
+      <bind nodeset="/data/data/_va_distance_right_label" type="string" calculate="if( /data/distance_va_group/va_distance_right_label  != '',  /data/distance_va_group/va_distance_right_label , '')"/>
+      <bind nodeset="/data/data/_va_distance_left_label" type="string" calculate="if( /data/distance_va_group/va_distance_left_label  != '',  /data/distance_va_group/va_distance_left_label , '')"/>
+      <bind nodeset="/data/data/_va_near_both_label" type="string" calculate="if( /data/near_va_group/va_near_both_label  != '',  /data/near_va_group/va_near_both_label , '')"/>
+      <bind nodeset="/data/data/_ext_crust_pus_label" type="string" calculate="if( /data/external_eye_group/ext_crust_pus_label  != '',  /data/external_eye_group/ext_crust_pus_label , '')"/>
+      <bind nodeset="/data/data/_ext_excessive_watering_label" type="string" calculate="if( /data/external_eye_group/ext_excessive_watering_label  != '',  /data/external_eye_group/ext_excessive_watering_label , '')"/>
+      <bind nodeset="/data/data/_ext_inward_eyelashes_label" type="string" calculate="if( /data/external_eye_group/ext_inward_eyelashes_label  != '',  /data/external_eye_group/ext_inward_eyelashes_label , '')"/>
+      <bind nodeset="/data/data/_ext_abnormal_lid_closure_label" type="string" calculate="if( /data/external_eye_group/ext_abnormal_lid_closure_label  != '',  /data/external_eye_group/ext_abnormal_lid_closure_label , '')"/>
+      <bind nodeset="/data/data/_ext_red_conjunctiva_label" type="string" calculate="if( /data/external_eye_group/ext_red_conjunctiva_label  != '',  /data/external_eye_group/ext_red_conjunctiva_label , '')"/>
+      <bind nodeset="/data/data/_ext_hazy_cornea_label" type="string" calculate="if( /data/external_eye_group/ext_hazy_cornea_label  != '',  /data/external_eye_group/ext_hazy_cornea_label , '')"/>
       <bind nodeset="/data/meta/instanceID" type="string" readonly="true()" jr:preload="uid"/>
     </model>
   </h:head>

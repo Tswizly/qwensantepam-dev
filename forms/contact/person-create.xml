@@ -93,7 +93,7 @@
             <value>Full name</value>
           </text>
           <text id="/data/person/short_name:jr:constraintMsg">
-            <value>Short name can not be more than 10 characters long.</value>
+            <value>Short name cannot be more than 10 characters long.</value>
           </text>
           <text id="/data/person/short_name:label">
             <value>Short name</value>
@@ -120,7 +120,7 @@
             <value>Years</value>
           </text>
           <text id="/data/person/ephemeral_dob/age_months:jr:constraintMsg">
-            <value>Months must between 0 and 11</value>
+            <value>Months must be between 0 and 11</value>
           </text>
           <text id="/data/person/ephemeral_dob/age_months:label">
             <value>Months</value>

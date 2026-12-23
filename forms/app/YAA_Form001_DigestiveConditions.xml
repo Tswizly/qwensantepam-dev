@@ -144,13 +144,13 @@
             <value>The youth is dehydrated. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/results_group/res_dysentery:label">
-            <value>Bacterial or parasitic dysenteria</value>
+            <value>Bacterial or parasitic dysentery</value>
           </text>
           <text id="/data/results_group/res_dysentery_action:label">
             <value>The youth has dysentery. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/null_results_group:label">
-            <value>Results</value>
+            <value>No Results</value>
           </text>
           <text id="/data/null_results_group/null_results_note:label">
             <value>No conditions were met. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
@@ -302,7 +302,7 @@
             <value>Le jeune homme souffre de dysenterie. Veuillez remplir le formulaire et compléter l'examen médical, puis passer au formulaire récapitulatif des procédures de traitement et de consultation.</value>
           </text>
           <text id="/data/null_results_group:label">
-            <value>Résultats</value>
+            <value>Aucun résultat</value>
           </text>
           <text id="/data/null_results_group/null_results_note:label">
             <value>Aucune condition n'a été remplie. Veuillez soumettre le formulaire et compléter le bilan de santé, puis passer au formulaire récapitulatif des procédures médicales et de consultation.</value>
@@ -454,7 +454,7 @@
             <value>Jèn nan gen disantri. Soumèt fòm lan epi ranpli egzamen an, answit ale nan fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
           </text>
           <text id="/data/null_results_group:label">
-            <value>Rezilta</value>
+            <value>Pa gen rezilta</value>
           </text>
           <text id="/data/null_results_group/null_results_note:label">
             <value>Pa gen okenn kondisyon ki te ranpli. Soumèt fòm lan epi konplete egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
@@ -696,7 +696,7 @@
       <bind nodeset="/data/digestive_assessment_group/sunken_eyes" type="string" required="true()"/>
       <bind nodeset="/data/digestive_assessment_group/sunken_eyes_label" type="string" calculate="jr:choice-name( /data/digestive_assessment_group/sunken_eyes , ' /data/digestive_assessment_group/sunken_eyes ')"/>
       <bind nodeset="/data/calc_gastritis" type="string" calculate="if( /data/digestive_assessment_group/vomiting_repeatedly  = 'yes', 'true', 'false')"/>
-      <bind nodeset="/data/calc_dehydration" type="string" calculate="if( /data/digestive_assessment_group/diarrhea  = 'yes' and  /data/digestive_assessment_group/diarrhea_blood  = 'no' and (selected( /data/digestive_assessment_group/physical_demeanor , 'lethargic_or_unconscious') or selected( /data/digestive_assessment_group/physical_demeanor , 'restless_or_irritable') or selected( /data/digestive_assessment_group/physical_demeanor , 'drinking_difficulty') or selected( /data/digestive_assessment_group/physical_demeanor , 'drinking_eagerly') or  /data/digestive_assessment_group/sunken_eyes  = 'yes' or  /data/digestive_assessment_group/skin_pinch  = 'very_slowly' or  /data/digestive_assessment_group/skin_pinch  = 'slowly'), 'true', 'false')"/>
+      <bind nodeset="/data/calc_dehydration" type="string" calculate="if( /data/digestive_assessment_group/diarrhea  = 'yes' and (selected( /data/digestive_assessment_group/physical_demeanor , 'lethargic_or_unconscious') or selected( /data/digestive_assessment_group/physical_demeanor , 'restless_or_irritable') or selected( /data/digestive_assessment_group/physical_demeanor , 'drinking_difficulty') or selected( /data/digestive_assessment_group/physical_demeanor , 'drinking_eagerly') or  /data/digestive_assessment_group/sunken_eyes  = 'yes' or  /data/digestive_assessment_group/skin_pinch  = 'very_slowly' or  /data/digestive_assessment_group/skin_pinch  = 'slowly'), 'true', 'false')"/>
       <bind nodeset="/data/calc_dysentery" type="string" calculate="if( /data/digestive_assessment_group/diarrhea  = 'yes' and  /data/digestive_assessment_group/diarrhea_blood  = 'yes', 'true', 'false')"/>
       <bind nodeset="/data/results_group" relevant=" /data/calc_gastritis  = 'true' or  /data/calc_dehydration  = 'true' or  /data/calc_dysentery  = 'true'"/>
       <bind nodeset="/data/results_group/res_gastritis" readonly="true()" type="string" relevant=" /data/calc_gastritis  = 'true'"/>

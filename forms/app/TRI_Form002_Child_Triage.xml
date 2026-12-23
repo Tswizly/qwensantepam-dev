@@ -176,11 +176,17 @@
           <text id="/data/emergency_triage_group/emergency_symptoms:label">
             <value>Which emergency symptoms are present?</value>
           </text>
+          <text id="/data/emergency_triage_group/bp_systolic:jr:constraintMsg">
+            <value>Must be between 40 and 300 mmHg</value>
+          </text>
           <text id="/data/emergency_triage_group/bp_systolic:label">
             <value>Systolic blood pressure</value>
           </text>
           <text id="/data/emergency_triage_group/bp_systolic:hint">
             <value>Only necessary if there are signs of a renal condition such as bloating and stopped urinating</value>
+          </text>
+          <text id="/data/emergency_triage_group/bp_diastolic:jr:constraintMsg">
+            <value>Must be between 40 and 300 mmHg</value>
           </text>
           <text id="/data/emergency_triage_group/bp_diastolic:label">
             <value>Diastolic blood pressure</value>
@@ -221,8 +227,14 @@
           <text id="/data/vitals_general_group/height:label">
             <value>Patient height (cm)</value>
           </text>
+          <text id="/data/vitals_general_group/temperature:jr:constraintMsg">
+            <value>Must be between 30 and 45 °C</value>
+          </text>
           <text id="/data/vitals_general_group/temperature:label">
-            <value>Temperature</value>
+            <value>Temperature (°C)</value>
+          </text>
+          <text id="/data/vitals_general_group/pulse_ox:jr:constraintMsg">
+            <value>Must be between 50 and 100 %</value>
           </text>
           <text id="/data/vitals_general_group/pulse_ox:label">
             <value>Oxygen saturation (SpO2)</value>
@@ -275,11 +287,8 @@
           <text id="/data/next_steps_group/note_digestive:label">
             <value>- Digestive Conditions Form</value>
           </text>
-          <text id="/data/next_steps_group/note_fever:label">
-            <value>- Fever Form</value>
-          </text>
           <text id="/data/next_steps_group/note_fever_exception:label">
-            <value>There is currently no Fever or Malaria form for children. Please fill ou the manual form select for Respiratory Conditions, Digestive Conditions, or Other, depending on what fits the child's other symptoms best.</value>
+            <value>There is currently no Fever or Malaria form for children. Please use the manual form selection to fill out Respiratory Conditions, Digestive Conditions, or Other, depending on what fits the child's other symptoms best.</value>
           </text>
           <text id="/data/next_steps_group/note_hypertension:label">
             <value>- Hypertension Form</value>
@@ -490,11 +499,17 @@
           <text id="/data/emergency_triage_group/emergency_symptoms:label">
             <value>Quels symptômes d'urgence sont présents ?</value>
           </text>
+          <text id="/data/emergency_triage_group/bp_systolic:jr:constraintMsg">
+            <value>Doit être compris entre 40 et 300 mmHg</value>
+          </text>
           <text id="/data/emergency_triage_group/bp_systolic:label">
             <value>Pression artérielle systolique</value>
           </text>
           <text id="/data/emergency_triage_group/bp_systolic:hint">
             <value>Uniquement nécessaire en cas de signes d'affection rénale tels que ballonnements et arrêt de la miction.</value>
+          </text>
+          <text id="/data/emergency_triage_group/bp_diastolic:jr:constraintMsg">
+            <value>Doit être compris entre 40 et 300 mmHg</value>
           </text>
           <text id="/data/emergency_triage_group/bp_diastolic:label">
             <value>Pression artérielle diastolique</value>
@@ -535,8 +550,14 @@
           <text id="/data/vitals_general_group/height:label">
             <value>Taille du patient (cm)</value>
           </text>
+          <text id="/data/vitals_general_group/temperature:jr:constraintMsg">
+            <value>Doit être compris entre 30 et 45 °C</value>
+          </text>
           <text id="/data/vitals_general_group/temperature:label">
-            <value>Température</value>
+            <value>Température (°C)</value>
+          </text>
+          <text id="/data/vitals_general_group/pulse_ox:jr:constraintMsg">
+            <value>Doit être compris entre 50 et 100 %</value>
           </text>
           <text id="/data/vitals_general_group/pulse_ox:label">
             <value>Saturation en oxygène (SpO2)</value>
@@ -588,9 +609,6 @@
           </text>
           <text id="/data/next_steps_group/note_digestive:label">
             <value>- Formulaire Affections digestives</value>
-          </text>
-          <text id="/data/next_steps_group/note_fever:label">
-            <value>- Formulaire Fièvre et paludisme</value>
           </text>
           <text id="/data/next_steps_group/note_fever_exception:label">
             <value>Il n'existe actuellement aucun formulaire spécifique pour la fièvre ou le paludisme chez l'enfant. Veuillez remplir le formulaire manuel et sélectionner « Affections respiratoires », « Affections digestives » ou « Autre », selon ce qui correspond le mieux aux autres symptômes de l'enfant.</value>
@@ -804,11 +822,17 @@
           <text id="/data/emergency_triage_group/emergency_symptoms:label">
             <value>Ki sentòm ijans ki prezan ?</value>
           </text>
+          <text id="/data/emergency_triage_group/bp_systolic:jr:constraintMsg">
+            <value>Dwe ant 40 ak 300 mmHg</value>
+          </text>
           <text id="/data/emergency_triage_group/bp_systolic:label">
             <value>Tansyon sistolik</value>
           </text>
           <text id="/data/emergency_triage_group/bp_systolic:hint">
             <value>Se sèlman nesesè si gen siy yon pwoblèm ren tankou gonfleman ak sispann pipi.</value>
+          </text>
+          <text id="/data/emergency_triage_group/bp_diastolic:jr:constraintMsg">
+            <value>Dwe ant 40 ak 300 mmHg</value>
           </text>
           <text id="/data/emergency_triage_group/bp_diastolic:label">
             <value>Tansyon dyastolik</value>
@@ -849,8 +873,14 @@
           <text id="/data/vitals_general_group/height:label">
             <value>Wotè pasyan an (cm)</value>
           </text>
+          <text id="/data/vitals_general_group/temperature:jr:constraintMsg">
+            <value>Dwe ant 30 ak 45 °C</value>
+          </text>
           <text id="/data/vitals_general_group/temperature:label">
-            <value>Tanperati</value>
+            <value>Tanperati (°C)</value>
+          </text>
+          <text id="/data/vitals_general_group/pulse_ox:jr:constraintMsg">
+            <value>Dwe ant 50 ak 100 %</value>
           </text>
           <text id="/data/vitals_general_group/pulse_ox:label">
             <value>Sitiyasyon oksijèn (SpO2)</value>
@@ -902,9 +932,6 @@
           </text>
           <text id="/data/next_steps_group/note_digestive:label">
             <value>- Fòmilè Pwoblèm Dijestif</value>
-          </text>
-          <text id="/data/next_steps_group/note_fever:label">
-            <value>- Fòmilè Lafyèv ak Malarya</value>
           </text>
           <text id="/data/next_steps_group/note_fever_exception:label">
             <value>Kounye a pa gen okenn fòm pou lafyèv oswa malarya pou timoun. Tanpri ranpli fòm manyèl la epi chwazi pou Kondisyon Respiratwa, Kondisyon Dijestif, oswa Lòt, selon sa ki pi byen adapte ak lòt sentòm timoun nan.</value>
@@ -1069,7 +1096,6 @@
           <next_steps_group tag="hidden">
             <note_diabetes/>
             <note_digestive/>
-            <note_fever/>
             <note_fever_exception/>
             <note_hypertension/>
             <note_pregnancy/>
@@ -1307,8 +1333,8 @@
       <bind nodeset="/data/emergency_triage_group/has_emergency_symptoms_label" type="string" calculate="jr:choice-name( /data/emergency_triage_group/has_emergency_symptoms , ' /data/emergency_triage_group/has_emergency_symptoms ')"/>
       <bind nodeset="/data/emergency_triage_group/emergency_symptoms" type="string" required="true()" relevant=" /data/emergency_triage_group/has_emergency_symptoms  != 'no'"/>
       <bind nodeset="/data/emergency_triage_group/emergency_symptoms_label" type="string" calculate="concat(if(selected-at( /data/emergency_triage_group/emergency_symptoms , 0) != '', jr:choice-name(selected-at( /data/emergency_triage_group/emergency_symptoms , 0), ' /data/emergency_triage_group/emergency_symptoms '), ''), if(selected-at( /data/emergency_triage_group/emergency_symptoms , 1) != '', concat(', ', jr:choice-name(selected-at( /data/emergency_triage_group/emergency_symptoms , 1), ' /data/emergency_triage_group/emergency_symptoms ')), ''), if(selected-at( /data/emergency_triage_group/emergency_symptoms , 2) != '', concat(', ', jr:choice-name(selected-at( /data/emergency_triage_group/emergency_symptoms , 2), ' /data/emergency_triage_group/emergency_symptoms ')), ''), if(selected-at( /data/emergency_triage_group/emergency_symptoms , 3) != '', concat(', ', jr:choice-name(selected-at( /data/emergency_triage_group/emergency_symptoms , 3), ' /data/emergency_triage_group/emergency_symptoms ')), ''), if(selected-at( /data/emergency_triage_group/emergency_symptoms , 4) != '', concat(', ', jr:choice-name(selected-at( /data/emergency_triage_group/emergency_symptoms , 4), ' /data/emergency_triage_group/emergency_symptoms ')), ''))"/>
-      <bind nodeset="/data/emergency_triage_group/bp_systolic" type="int" relevant="selected( /data/emergency_triage_group/emergency_symptoms , 'bloated_inflamed_extremities_anuria')"/>
-      <bind nodeset="/data/emergency_triage_group/bp_diastolic" type="int" relevant="selected( /data/emergency_triage_group/emergency_symptoms , 'bloated_inflamed_extremities_anuria')"/>
+      <bind nodeset="/data/emergency_triage_group/bp_systolic" type="int" relevant="selected( /data/emergency_triage_group/emergency_symptoms , 'bloated_inflamed_extremities_anuria')" constraint=". &gt;= 40 and . &lt;= 300" jr:constraintMsg="jr:itext('/data/emergency_triage_group/bp_systolic:jr:constraintMsg')"/>
+      <bind nodeset="/data/emergency_triage_group/bp_diastolic" type="int" relevant="selected( /data/emergency_triage_group/emergency_symptoms , 'bloated_inflamed_extremities_anuria')" constraint=". &gt;= 40 and . &lt;= 300" jr:constraintMsg="jr:itext('/data/emergency_triage_group/bp_diastolic:jr:constraintMsg')"/>
       <bind nodeset="/data/emergency_triage_summary" relevant=" /data/intake_mode  = 'triage' and  /data/emergency_triage_group/has_emergency_symptoms  = 'yes'"/>
       <bind nodeset="/data/emergency_triage_summary/emergency_header" readonly="true()" type="string" relevant=" /data/emergency_triage_group/has_emergency_symptoms  = 'yes'"/>
       <bind nodeset="/data/emergency_triage_summary/emergency_subheader" readonly="true()" type="string" relevant=" /data/emergency_triage_group/has_emergency_symptoms  = 'yes'"/>
@@ -1320,8 +1346,8 @@
       <bind nodeset="/data/vitals_general_group" relevant=" /data/intake_mode  = 'triage' and  /data/emergency_triage_group/has_emergency_symptoms  != 'yes'"/>
       <bind nodeset="/data/vitals_general_group/weight" type="decimal" required=" /data/emergency_triage_group/has_emergency_symptoms  != 'yes'"/>
       <bind nodeset="/data/vitals_general_group/height" type="int" required=" /data/emergency_triage_group/has_emergency_symptoms  != 'yes'"/>
-      <bind nodeset="/data/vitals_general_group/temperature" type="decimal" required=" /data/emergency_triage_group/has_emergency_symptoms  != 'yes'"/>
-      <bind nodeset="/data/vitals_general_group/pulse_ox" type="int" required=" /data/emergency_triage_group/has_emergency_symptoms  != 'yes'"/>
+      <bind nodeset="/data/vitals_general_group/temperature" type="decimal" required=" /data/emergency_triage_group/has_emergency_symptoms  != 'yes'" constraint=". &gt;= 30 and . &lt;= 45" jr:constraintMsg="jr:itext('/data/vitals_general_group/temperature:jr:constraintMsg')"/>
+      <bind nodeset="/data/vitals_general_group/pulse_ox" type="int" required=" /data/emergency_triage_group/has_emergency_symptoms  != 'yes'" constraint=". &gt;= 50 and . &lt;= 100" jr:constraintMsg="jr:itext('/data/vitals_general_group/pulse_ox:jr:constraintMsg')"/>
       <bind nodeset="/data/vitals_general_group/respiratory_rate" type="int" required=" /data/emergency_triage_group/has_emergency_symptoms  != 'yes'"/>
       <bind nodeset="/data/vitals_general_group/heart_rate" type="int" required=" /data/emergency_triage_group/has_emergency_symptoms  != 'yes'"/>
       <bind nodeset="/data/vitals_general_group/pregnancy_status" type="string" required=" /data/emergency_triage_group/has_emergency_symptoms  != 'yes'" relevant=" /data/patient_age_in_years  &gt; 10 and  /data/patient_sex  = 'female'"/>
@@ -1369,7 +1395,6 @@
       <bind nodeset="/data/next_steps_group" relevant="( /data/intake_mode  = 'triage' and  /data/emergency_triage_group/has_emergency_symptoms  = 'no') or  /data/intake_mode  = 'manual_select'"/>
       <bind nodeset="/data/next_steps_group/note_diabetes" readonly="true()" type="string" relevant=" /data/route_diabetes  = 'true'"/>
       <bind nodeset="/data/next_steps_group/note_digestive" readonly="true()" type="string" relevant=" /data/route_digestive  = 'true'"/>
-      <bind nodeset="/data/next_steps_group/note_fever" readonly="true()" type="string" relevant=" /data/route_fever  = 'true'"/>
       <bind nodeset="/data/next_steps_group/note_fever_exception" readonly="true()" type="string" relevant=" /data/route_fever  = 'true'"/>
       <bind nodeset="/data/next_steps_group/note_hypertension" readonly="true()" type="string" relevant=" /data/route_hypertension  = 'true'"/>
       <bind nodeset="/data/next_steps_group/note_pregnancy" readonly="true()" type="string" relevant=" /data/route_pregnancy  = 'true'"/>
@@ -1559,9 +1584,6 @@
       </input>
       <input ref="/data/next_steps_group/note_digestive">
         <label ref="jr:itext('/data/next_steps_group/note_digestive:label')"/>
-      </input>
-      <input ref="/data/next_steps_group/note_fever">
-        <label ref="jr:itext('/data/next_steps_group/note_fever:label')"/>
       </input>
       <input ref="/data/next_steps_group/note_fever_exception">
         <label ref="jr:itext('/data/next_steps_group/note_fever_exception:label')"/>

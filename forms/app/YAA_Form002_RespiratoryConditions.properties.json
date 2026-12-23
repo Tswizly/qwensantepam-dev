@@ -1,9 +1,22 @@
 {
-  "title": "form.yaa.respiratory_conditions.title",
+  "title": [
+    {
+      "locale": "en",
+      "content": "Respiratory Conditions Form - Youth (6-17)"
+    },
+    {
+      "locale": "fr",
+      "content": "Formulaire affections respiratoires - Jeune (6-17 ans)"
+    },
+    {
+      "locale": "ht",
+      "content": "Fòm pwoblèm respiratwa - Jèn (6-17 an)"
+    }
+  ],
   "icon": "icon-condition-cough@2x",
   "context": {
     "person": false,
     "place": false,
     "expression": "ageInYears(contact) >= 6 && ageInYears(contact) <= 17"
   }
-}
+}

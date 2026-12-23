@@ -1,9 +1,22 @@
 {
-  "title": "form.eld.vision.title",
+  "title": [
+    {
+      "locale": "en",
+      "content": "Vision Form - Elderly (65+)"
+    },
+    {
+      "locale": "fr",
+      "content": "Formulaire vision - Personne âgée (65+)"
+    },
+    {
+      "locale": "ht",
+      "content": "Fòm vizyon - Granmoun aje (65+)"
+    }
+  ],
   "icon": "no_image_selected",
   "context": {
     "person": false,
     "place": false,
     "expression": "ageInYears(contact) >= 65"
   }
-}
+}

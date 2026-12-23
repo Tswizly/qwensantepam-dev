@@ -1,8 +1,21 @@
 {
-  "title": "form.gen.edit_person_prompt.title",
+  "title": [
+    {
+      "locale": "en",
+      "content": "Edit Person Form"
+    },
+    {
+      "locale": "fr",
+      "content": "Formulaire de modification de la personne"
+    },
+    {
+      "locale": "ht",
+      "content": "Fòm pou modifye moun nan"
+    }
+  ],
   "icon": "no_image_selected",
   "context": {
     "person": false,
     "place": false
   }
-}
+}

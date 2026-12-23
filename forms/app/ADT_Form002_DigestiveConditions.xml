@@ -147,10 +147,10 @@
             <value>Digestive Conditions</value>
           </text>
           <text id="/data/digestive_conditions_group/stool_consistency:label">
-            <value>What is the adults stool consistency?</value>
+            <value>What is the adult's stool consistency?</value>
           </text>
           <text id="/data/digestive_conditions_group/stool_color:label">
-            <value>What is the adults stool color?</value>
+            <value>What is the adult's stool color?</value>
           </text>
           <text id="/data/digestive_conditions_group/suspect_blood:label">
             <value>Does it appear that blood is in their stool?</value>
@@ -159,7 +159,7 @@
             <value>Is there mucus in the stool?</value>
           </text>
           <text id="/data/digestive_conditions_group/stool_frequency:label">
-            <value>What frequency is the adult pooping?</value>
+            <value>How often is the adult passing stool?</value>
           </text>
           <text id="/data/digestive_conditions_group/time_of_last_stool:jr:constraintMsg">
             <value>The date and time cannot be in the future.</value>
@@ -189,13 +189,16 @@
             <value>Is the adult experiencing epigastric pain?</value>
           </text>
           <text id="/data/digestive_conditions_group/pain_qualifiers:label">
-            <value>Which of the following describes the patients pain?</value>
+            <value>Which of the following describes the patient's pain?</value>
           </text>
           <text id="/data/digestive_conditions_group/fever:label">
             <value>Does the adult have a fever?</value>
           </text>
+          <text id="/data/digestive_conditions_group/temperature:jr:constraintMsg">
+            <value>Must be between 30 and 45</value>
+          </text>
           <text id="/data/digestive_conditions_group/temperature:label">
-            <value>What is the adults temperature?</value>
+            <value>What is the adult's temperature?</value>
           </text>
           <text id="/data/digestive_conditions_group/fever_duration:label">
             <value>How long has the adult had this fever?</value>
@@ -207,7 +210,7 @@
             <value>Is the adult experiencing reflux/pyrosis?</value>
           </text>
           <text id="/data/digestive_conditions_group/reflux_frequency:label">
-            <value>Does the adult often experience reflux / do they have GERDS?</value>
+            <value>Does the adult often experience reflux / do they have GERD?</value>
           </text>
           <text id="/data/digestive_conditions_group/weight_loss:label">
             <value>Has the adult experienced weight loss?</value>
@@ -234,10 +237,10 @@
             <value>Is this diagnosis or set of symptoms recurrent?</value>
           </text>
           <text id="/data/results_group/res_gastritis_not_serious_hpylori_possible:label">
-            <value>Are you able to administer a H. Pylori rapid test?</value>
+            <value>Are you able to administer an H. pylori rapid test?</value>
           </text>
           <text id="/data/results_group/res_gastritis_not_serious_hpylori_result:label">
-            <value>Record the results of the H. Pylori Rapid Test.</value>
+            <value>Record the results of the H. pylori Rapid Test.</value>
           </text>
           <text id="/data/results_group/res_gastritis_not_serious_second_declaration:label">
             <value>Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
@@ -254,6 +257,12 @@
           <text id="/data/results_group/res_acute_diarrhea_declaration:label">
             <value>The patient has acute diarrhea. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
+          <text id="/data/results_group/res_bloody_diarrhea:label">
+            <value>Bloody Diarrhea (Possible Dysentery)</value>
+          </text>
+          <text id="/data/results_group/res_bloody_diarrhea_declaration:label">
+            <value>The patient has bloody diarrhea and may have dysentery. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
+          </text>
           <text id="/data/results_group/res_amoeba_giardia:label">
             <value>Possible Amoeba or Giardia Infection</value>
           </text>
@@ -269,6 +278,9 @@
           <text id="/data/results_group/res_appendicitis_cholecystitis_protocol:label">
             <value>Protocol:
 - Urgent referral</value>
+          </text>
+          <text id="/data/null_results_group:label">
+            <value>No Results</value>
           </text>
           <text id="/data/null_results_group/res_no_conditions:label">
             <value>No conditions were met. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
@@ -464,6 +476,9 @@
           <text id="/data/digestive_conditions_group/fever:label">
             <value>L'adulte a-t-il de la fièvre ?</value>
           </text>
+          <text id="/data/digestive_conditions_group/temperature:jr:constraintMsg">
+            <value>Doit être compris entre 30 et 45</value>
+          </text>
           <text id="/data/digestive_conditions_group/temperature:label">
             <value>Quelle est la température de l'adulte ?</value>
           </text>
@@ -524,6 +539,12 @@
           <text id="/data/results_group/res_acute_diarrhea_declaration:label">
             <value>Le patient présente une diarrhée aiguë. Veuillez soumettre le formulaire et compléter l'examen, puis passer au formulaire récapitulatif des médicaments et des conseils.</value>
           </text>
+          <text id="/data/results_group/res_bloody_diarrhea:label">
+            <value>Diarrhée sanglante (dysenterie possible)</value>
+          </text>
+          <text id="/data/results_group/res_bloody_diarrhea_declaration:label">
+            <value>Le patient a une diarrhée sanglante et pourrait avoir une dysenterie. Veuillez soumettre le formulaire et terminer le bilan, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
+          </text>
           <text id="/data/results_group/res_amoeba_giardia:label">
             <value>Infection Possible à Amibe ou Giardia</value>
           </text>
@@ -539,6 +560,9 @@
           <text id="/data/results_group/res_appendicitis_cholecystitis_protocol:label">
             <value>Protocole :
 - Référence urgente</value>
+          </text>
+          <text id="/data/null_results_group:label">
+            <value>Aucun résultat</value>
           </text>
           <text id="/data/null_results_group/res_no_conditions:label">
             <value>Aucune condition n'a été remplie. Veuillez soumettre le formulaire et compléter le bilan de santé, puis passer au formulaire récapitulatif des procédures médicales et de consultation.</value>
@@ -740,6 +764,9 @@
           <text id="/data/digestive_conditions_group/fever:label">
             <value>Èske granmoun nan gen lafyèv?</value>
           </text>
+          <text id="/data/digestive_conditions_group/temperature:jr:constraintMsg">
+            <value>Dwe ant 30 ak 45</value>
+          </text>
           <text id="/data/digestive_conditions_group/temperature:label">
             <value>Ki tanperati granmoun nan?</value>
           </text>
@@ -800,6 +827,12 @@
           <text id="/data/results_group/res_acute_diarrhea_declaration:label">
             <value>Pasyan an gen dyare egi. Soumèt fòm lan epi konplete egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
           </text>
+          <text id="/data/results_group/res_bloody_diarrhea:label">
+            <value>Dyare ak san (posib disantri)</value>
+          </text>
+          <text id="/data/results_group/res_bloody_diarrhea_declaration:label">
+            <value>Pasyan an gen dyare ak san epi li ka gen disantri. Soumèt fòm nan epi fini egzamen an, answit kontinye ak fòm rezime a pou medikaman ak konsèy yo.</value>
+          </text>
           <text id="/data/results_group/res_amoeba_giardia:label">
             <value>Enfeksyon Amib oswa Giardia Posib</value>
           </text>
@@ -815,6 +848,9 @@
           <text id="/data/results_group/res_appendicitis_cholecystitis_protocol:label">
             <value>Pwotokòl:
 - Voye l nan sant sante ijan</value>
+          </text>
+          <text id="/data/null_results_group:label">
+            <value>Pa gen rezilta</value>
           </text>
           <text id="/data/null_results_group/res_no_conditions:label">
             <value>Pa gen okenn kondisyon ki te ranpli. Soumèt fòm lan epi konplete egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
@@ -909,6 +945,7 @@
           <calc_gastritis_not_serious tag="hidden"/>
           <calc_risk_of_cholera tag="hidden"/>
           <calc_acute_diarrhea tag="hidden"/>
+          <calc_bloody_diarrhea tag="hidden"/>
           <calc_amoeba_giardia tag="hidden"/>
           <calc_risk_appendicitis_cholecystitis tag="hidden"/>
           <results_group tag="hidden">
@@ -924,6 +961,8 @@
             <res_risk_of_cholera_declaration/>
             <res_acute_diarrhea/>
             <res_acute_diarrhea_declaration/>
+            <res_bloody_diarrhea tag="hidden"/>
+            <res_bloody_diarrhea_declaration tag="hidden"/>
             <res_amoeba_giardia/>
             <res_amoeba_giardia_declaration/>
             <res_appendicitis_cholecystitis/>
@@ -940,6 +979,7 @@
             <_result_gastritis_not_serious/>
             <_result_risk_of_cholera/>
             <_result_acute_diarrhea/>
+            <_result_bloody_diarrhea tag="hidden"/>
             <_result_amoeba_giardia/>
             <_result_appendicitis_cholecystitis/>
             <_suspect_blood/>
@@ -1180,7 +1220,7 @@
       <bind nodeset="/data/digestive_conditions_group/pain_qualifiers_label" type="string" calculate="concat(if(selected-at( /data/digestive_conditions_group/pain_qualifiers , 0) != '', jr:choice-name(selected-at( /data/digestive_conditions_group/pain_qualifiers , 0), ' /data/digestive_conditions_group/pain_qualifiers '), ''), if(selected-at( /data/digestive_conditions_group/pain_qualifiers , 1) != '', concat(', ', jr:choice-name(selected-at( /data/digestive_conditions_group/pain_qualifiers , 1), ' /data/digestive_conditions_group/pain_qualifiers ')), ''), if(selected-at( /data/digestive_conditions_group/pain_qualifiers , 2) != '', concat(', ', jr:choice-name(selected-at( /data/digestive_conditions_group/pain_qualifiers , 2), ' /data/digestive_conditions_group/pain_qualifiers ')), ''), if(selected-at( /data/digestive_conditions_group/pain_qualifiers , 3) != '', concat(', ', jr:choice-name(selected-at( /data/digestive_conditions_group/pain_qualifiers , 3), ' /data/digestive_conditions_group/pain_qualifiers ')), ''), if(selected-at( /data/digestive_conditions_group/pain_qualifiers , 4) != '', concat(', ', jr:choice-name(selected-at( /data/digestive_conditions_group/pain_qualifiers , 4), ' /data/digestive_conditions_group/pain_qualifiers ')), ''), if(selected-at( /data/digestive_conditions_group/pain_qualifiers , 5) != '', concat(', ', jr:choice-name(selected-at( /data/digestive_conditions_group/pain_qualifiers , 5), ' /data/digestive_conditions_group/pain_qualifiers ')), ''))"/>
       <bind nodeset="/data/digestive_conditions_group/fever" type="string" required="true()"/>
       <bind nodeset="/data/digestive_conditions_group/fever_label" type="string" calculate="jr:choice-name( /data/digestive_conditions_group/fever , ' /data/digestive_conditions_group/fever ')"/>
-      <bind nodeset="/data/digestive_conditions_group/temperature" type="decimal" required="true()" relevant=" /data/digestive_conditions_group/fever  = 'yes'"/>
+      <bind nodeset="/data/digestive_conditions_group/temperature" type="decimal" required="true()" relevant=" /data/digestive_conditions_group/fever  = 'yes'" constraint=". &gt;= 30 and . &lt;= 45" jr:constraintMsg="jr:itext('/data/digestive_conditions_group/temperature:jr:constraintMsg')"/>
       <bind nodeset="/data/digestive_conditions_group/fever_duration" type="int" required="true()" relevant=" /data/digestive_conditions_group/fever  = 'yes'"/>
       <bind nodeset="/data/digestive_conditions_group/reflux" type="string" required="true()"/>
       <bind nodeset="/data/digestive_conditions_group/reflux_label" type="string" calculate="jr:choice-name( /data/digestive_conditions_group/reflux , ' /data/digestive_conditions_group/reflux ')"/>
@@ -1193,10 +1233,11 @@
       <bind nodeset="/data/calc_gastritis_serious" type="string" calculate="if( ( /data/digestive_conditions_group/epigastric_pain  = 'yes' or selected( /data/digestive_conditions_group/pain_qualifiers , 'worse_at_night') or selected( /data/digestive_conditions_group/pain_qualifiers , 'better_after_eating') or  /data/digestive_conditions_group/reflux  = 'yes' or  /data/digestive_conditions_group/weight_loss  = 'yes') and ( /data/digestive_conditions_group/suspect_blood  = 'yes' or selected( /data/digestive_conditions_group/stool_color , 'red')), 'true', 'false')"/>
       <bind nodeset="/data/calc_gastritis_not_serious" type="string" calculate="if( ( /data/digestive_conditions_group/epigastric_pain  = 'yes' or selected( /data/digestive_conditions_group/pain_qualifiers , 'worse_at_night') or selected( /data/digestive_conditions_group/pain_qualifiers , 'better_after_eating') or  /data/digestive_conditions_group/reflux  = 'yes') and  /data/digestive_conditions_group/suspect_blood  = 'no' and not(selected( /data/digestive_conditions_group/stool_color , 'red')), 'true', 'false')"/>
       <bind nodeset="/data/calc_risk_of_cholera" type="string" calculate="if( selected( /data/digestive_conditions_group/stool_color , 'gray_or_white') and (selected( /data/digestive_conditions_group/stool_consistency , 'watery') or selected( /data/digestive_conditions_group/stool_frequency , 'very_frequent') or selected( /data/digestive_conditions_group/stool_frequency , 'regular_frequent')), 'true', 'false')"/>
-      <bind nodeset="/data/calc_acute_diarrhea" type="string" calculate="if(  /data/digestive_conditions_group/stool_symptom_duration  &lt;= 7 and (selected( /data/digestive_conditions_group/stool_frequency , 'very_frequent') or selected( /data/digestive_conditions_group/stool_frequency , 'regular_frequent')) and selected( /data/digestive_conditions_group/stool_consistency , 'watery') and  /data/digestive_conditions_group/suspect_blood  = 'no' and  /data/digestive_conditions_group/mucus_in_stool  = 'no', 'true', 'false')"/>
+      <bind nodeset="/data/calc_acute_diarrhea" type="string" calculate="if(  /data/digestive_conditions_group/stool_symptom_duration  &lt;= 7 and (selected( /data/digestive_conditions_group/stool_frequency , 'very_frequent') or selected( /data/digestive_conditions_group/stool_frequency , 'regular_frequent')) and selected( /data/digestive_conditions_group/stool_consistency , 'watery') and  /data/digestive_conditions_group/suspect_blood  = 'no' and not(selected( /data/digestive_conditions_group/stool_color , 'red')) and  /data/digestive_conditions_group/mucus_in_stool  = 'no', 'true', 'false')"/>
+      <bind nodeset="/data/calc_bloody_diarrhea" type="string" calculate="if(  /data/digestive_conditions_group/stool_symptom_duration  &lt;= 7 and (selected( /data/digestive_conditions_group/stool_frequency , 'very_frequent') or selected( /data/digestive_conditions_group/stool_frequency , 'regular_frequent')) and selected( /data/digestive_conditions_group/stool_consistency , 'watery') and ( /data/digestive_conditions_group/suspect_blood  = 'yes' or selected( /data/digestive_conditions_group/stool_color , 'red')), 'true', 'false')"/>
       <bind nodeset="/data/calc_amoeba_giardia" type="string" calculate="if(  /data/digestive_conditions_group/stool_symptom_duration  &gt; 7 and (selected( /data/digestive_conditions_group/stool_frequency , 'very_frequent') or selected( /data/digestive_conditions_group/stool_frequency , 'regular_frequent')) and selected( /data/digestive_conditions_group/stool_consistency , 'watery') and ( /data/digestive_conditions_group/epigastric_pain  = 'yes' or selected( /data/digestive_conditions_group/pain_qualifiers , 'cramping_pains') or  /data/digestive_conditions_group/tenesmus  = 'yes' or  /data/digestive_conditions_group/suspect_blood  = 'yes' or  /data/digestive_conditions_group/mucus_in_stool  = 'yes'), 'true', 'false')"/>
-      <bind nodeset="/data/calc_risk_appendicitis_cholecystitis" type="string" calculate="if( decimal-date-time(today()) - decimal-date-time( /data/digestive_conditions_group/time_of_last_stool ) &gt; 1 or  /data/digestive_conditions_group/vomiting  = 'yes' or selected( /data/digestive_conditions_group/abdomin_descriptors , 'hard') or selected( /data/digestive_conditions_group/abdomin_descriptors , 'painful_to_touch') or selected( /data/digestive_conditions_group/abdomin_descriptors , 'distended'), 'true', 'false')"/>
-      <bind nodeset="/data/results_group" relevant=" /data/calc_gastritis_serious  = 'true' or  /data/calc_gastritis_not_serious  = 'true' or  /data/calc_risk_of_cholera  = 'true' or  /data/calc_acute_diarrhea  = 'true' or  /data/calc_amoeba_giardia  = 'true' or  /data/calc_risk_appendicitis_cholecystitis  = 'true'"/>
+      <bind nodeset="/data/calc_risk_appendicitis_cholecystitis" type="string" calculate="if( selected( /data/digestive_conditions_group/abdomin_descriptors , 'hard') or selected( /data/digestive_conditions_group/abdomin_descriptors , 'painful_to_touch') or ( /data/digestive_conditions_group/epigastric_pain  = 'yes' and (decimal-date-time(today()) - decimal-date-time( /data/digestive_conditions_group/time_of_last_stool ) &gt; 1 or  /data/digestive_conditions_group/vomiting  = 'yes' or selected( /data/digestive_conditions_group/abdomin_descriptors , 'distended'))), 'true', 'false')"/>
+      <bind nodeset="/data/results_group" relevant=" /data/calc_gastritis_serious  = 'true' or  /data/calc_gastritis_not_serious  = 'true' or  /data/calc_risk_of_cholera  = 'true' or  /data/calc_acute_diarrhea  = 'true' or  /data/calc_amoeba_giardia  = 'true' or  /data/calc_risk_appendicitis_cholecystitis  = 'true' or  /data/calc_bloody_diarrhea  = 'true'"/>
       <bind nodeset="/data/results_group/res_gastritis_serious" readonly="true()" type="string" relevant=" /data/calc_gastritis_serious  = 'true'"/>
       <bind nodeset="/data/results_group/res_gastritis_serious_declaration" readonly="true()" type="string" relevant=" /data/calc_gastritis_serious  = 'true'"/>
       <bind nodeset="/data/results_group/res_gastritis_not_serious" readonly="true()" type="string" relevant=" /data/calc_gastritis_not_serious  = 'true'"/>
@@ -1209,12 +1250,14 @@
       <bind nodeset="/data/results_group/res_risk_of_cholera_declaration" readonly="true()" type="string" relevant=" /data/calc_risk_of_cholera  = 'true'"/>
       <bind nodeset="/data/results_group/res_acute_diarrhea" readonly="true()" type="string" relevant=" /data/calc_acute_diarrhea  = 'true'"/>
       <bind nodeset="/data/results_group/res_acute_diarrhea_declaration" readonly="true()" type="string" relevant=" /data/calc_acute_diarrhea  = 'true'"/>
+      <bind nodeset="/data/results_group/res_bloody_diarrhea" readonly="true()" type="string" relevant=" /data/calc_bloody_diarrhea  = 'true'"/>
+      <bind nodeset="/data/results_group/res_bloody_diarrhea_declaration" readonly="true()" type="string" relevant=" /data/calc_bloody_diarrhea  = 'true'"/>
       <bind nodeset="/data/results_group/res_amoeba_giardia" readonly="true()" type="string" relevant=" /data/calc_amoeba_giardia  = 'true'"/>
       <bind nodeset="/data/results_group/res_amoeba_giardia_declaration" readonly="true()" type="string" relevant=" /data/calc_amoeba_giardia  = 'true'"/>
       <bind nodeset="/data/results_group/res_appendicitis_cholecystitis" readonly="true()" type="string" relevant=" /data/calc_risk_appendicitis_cholecystitis  = 'true'"/>
       <bind nodeset="/data/results_group/res_appendicitis_cholecystitis_declaration" readonly="true()" type="string" relevant=" /data/calc_risk_appendicitis_cholecystitis  = 'true'"/>
       <bind nodeset="/data/results_group/res_appendicitis_cholecystitis_protocol" readonly="true()" type="string" relevant=" /data/calc_risk_appendicitis_cholecystitis  = 'true'"/>
-      <bind nodeset="/data/null_results_group" relevant=" /data/calc_gastritis_serious  = 'false' and  /data/calc_gastritis_not_serious  = 'false' and  /data/calc_risk_of_cholera  = 'false' and  /data/calc_acute_diarrhea  = 'false' and  /data/calc_amoeba_giardia  = 'false' and  /data/calc_risk_appendicitis_cholecystitis  = 'false'"/>
+      <bind nodeset="/data/null_results_group" relevant=" /data/calc_gastritis_serious  = 'false' and  /data/calc_gastritis_not_serious  = 'false' and  /data/calc_risk_of_cholera  = 'false' and  /data/calc_acute_diarrhea  = 'false' and  /data/calc_amoeba_giardia  = 'false' and  /data/calc_risk_appendicitis_cholecystitis  = 'false' and  /data/calc_bloody_diarrhea  = 'false'"/>
       <bind nodeset="/data/null_results_group/res_no_conditions" readonly="true()" type="string"/>
       <bind nodeset="/data/data/_stool_consistency" type="string" calculate="if( /data/digestive_conditions_group/stool_consistency  != '',  /data/digestive_conditions_group/stool_consistency , 'false')"/>
       <bind nodeset="/data/data/_stool_color" type="string" calculate="if( /data/digestive_conditions_group/stool_color  != '',  /data/digestive_conditions_group/stool_color , 'false')"/>
@@ -1222,6 +1265,7 @@
       <bind nodeset="/data/data/_result_gastritis_not_serious" type="string" calculate="if( /data/calc_gastritis_not_serious ='true', 'true', 'false')"/>
       <bind nodeset="/data/data/_result_risk_of_cholera" type="string" calculate="if( /data/calc_risk_of_cholera ='true', 'true', 'false')"/>
       <bind nodeset="/data/data/_result_acute_diarrhea" type="string" calculate="if( /data/calc_acute_diarrhea ='true', 'true', 'false')"/>
+      <bind nodeset="/data/data/_result_bloody_diarrhea" type="string" calculate="if( /data/calc_bloody_diarrhea ='true', 'true', 'false')"/>
       <bind nodeset="/data/data/_result_amoeba_giardia" type="string" calculate="if( /data/calc_amoeba_giardia ='true', 'true', 'false')"/>
       <bind nodeset="/data/data/_result_appendicitis_cholecystitis" type="string" calculate="if( /data/calc_risk_appendicitis_cholecystitis ='true', 'true', 'false')"/>
       <bind nodeset="/data/data/_suspect_blood" type="string" calculate="if( /data/digestive_conditions_group/suspect_blood  = 'yes', 'true', 'false')"/>
@@ -1439,6 +1483,12 @@
       <input ref="/data/results_group/res_acute_diarrhea_declaration">
         <label ref="jr:itext('/data/results_group/res_acute_diarrhea_declaration:label')"/>
       </input>
+      <input ref="/data/results_group/res_bloody_diarrhea" appearance="h1 red">
+        <label ref="jr:itext('/data/results_group/res_bloody_diarrhea:label')"/>
+      </input>
+      <input ref="/data/results_group/res_bloody_diarrhea_declaration">
+        <label ref="jr:itext('/data/results_group/res_bloody_diarrhea_declaration:label')"/>
+      </input>
       <input ref="/data/results_group/res_amoeba_giardia" appearance="h1 yellow">
         <label ref="jr:itext('/data/results_group/res_amoeba_giardia:label')"/>
       </input>
@@ -1456,6 +1506,7 @@
       </input>
     </group>
     <group appearance="field-list summary" ref="/data/null_results_group">
+      <label ref="jr:itext('/data/null_results_group:label')"/>
       <input ref="/data/null_results_group/res_no_conditions" appearance="h1 green">
         <label ref="jr:itext('/data/null_results_group/res_no_conditions:label')"/>
       </input>

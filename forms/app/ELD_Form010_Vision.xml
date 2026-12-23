@@ -1248,6 +1248,12 @@
             <_referral_reason_medication/>
             <_referral_reason_va/>
             <_referral_reason_external/>
+            <_va_distance_right_label tag="hidden"/>
+            <_va_distance_left_label tag="hidden"/>
+            <_va_near_both_label tag="hidden"/>
+            <_trial_spectacle_power_label tag="hidden"/>
+            <_va_near_with_glasses_label tag="hidden"/>
+            <_reading_glasses_dispensed_label tag="hidden"/>
           </data>
           <meta tag="hidden">
             <instanceID/>
@@ -1457,6 +1463,12 @@
       <bind nodeset="/data/data/_referral_reason_medication" type="string" calculate=" /data/calc_refer_medication "/>
       <bind nodeset="/data/data/_referral_reason_va" type="string" calculate=" /data/calc_refer_va "/>
       <bind nodeset="/data/data/_referral_reason_external" type="string" calculate=" /data/calc_refer_external "/>
+      <bind nodeset="/data/data/_va_distance_right_label" type="string" calculate="if( /data/distance_va_group/va_distance_right_label  != '',  /data/distance_va_group/va_distance_right_label , '')"/>
+      <bind nodeset="/data/data/_va_distance_left_label" type="string" calculate="if( /data/distance_va_group/va_distance_left_label  != '',  /data/distance_va_group/va_distance_left_label , '')"/>
+      <bind nodeset="/data/data/_va_near_both_label" type="string" calculate="if( /data/near_va_group/va_near_both_label  != '',  /data/near_va_group/va_near_both_label , '')"/>
+      <bind nodeset="/data/data/_trial_spectacle_power_label" type="string" calculate="if( /data/reading_spectacles_group/trial_spectacle_power_label  != '',  /data/reading_spectacles_group/trial_spectacle_power_label , '')"/>
+      <bind nodeset="/data/data/_va_near_with_glasses_label" type="string" calculate="if( /data/reading_spectacles_group/va_near_with_glasses_label  != '',  /data/reading_spectacles_group/va_near_with_glasses_label , '')"/>
+      <bind nodeset="/data/data/_reading_glasses_dispensed_label" type="string" calculate="if( /data/reading_spectacles_group/reading_glasses_dispensed_label  != '',  /data/reading_spectacles_group/reading_glasses_dispensed_label , '')"/>
       <bind nodeset="/data/meta/instanceID" type="string" readonly="true()" jr:preload="uid"/>
     </model>
   </h:head>

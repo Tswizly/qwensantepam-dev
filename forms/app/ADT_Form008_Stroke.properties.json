@@ -1,9 +1,22 @@
 {
-  "title": "form.adt.stroke.title",
+  "title": [
+    {
+      "locale": "en",
+      "content": "Stroke Form"
+    },
+    {
+      "locale": "fr",
+      "content": "Formulaire AVC"
+    },
+    {
+      "locale": "ht",
+      "content": "Fòm konjesyon serebral (AVC)"
+    }
+  ],
   "icon": "no_image_selected",
   "context": {
     "person": false,
     "place": false,
     "expression": "ageInYears(contact) >= 18"
   }
-}
+}

@@ -21,13 +21,13 @@
             <value>Skin has red, tender, warm crusts or small lesions</value>
           </text>
           <text id="skin_symptoms-3">
-            <value>Itchy circular lesion with a raised edge and fine scaly area in the center with loss of hair .</value>
+            <value>Itchy circular lesion with a raised edge and fine scaly area in the center with loss of hair</value>
           </text>
           <text id="skin_symptoms-4">
-            <value>Rash and excoriations on turoso</value>
+            <value>Rash and excoriations on torso</value>
           </text>
           <text id="skin_symptoms-5">
-            <value>Rash burrows in web space and wrists</value>
+            <value>Rash with burrows in web space and wrists</value>
           </text>
           <text id="skin_symptoms-6">
             <value>Rash on body but not face</value>
@@ -36,7 +36,7 @@
             <value>Impetigo or Folliculitis</value>
           </text>
           <text id="followed_up_conditions-1">
-            <value>Ring Worm</value>
+            <value>Ringworm</value>
           </text>
           <text id="followed_up_conditions-2">
             <value>Scabies</value>
@@ -99,13 +99,13 @@
             <value>Impetigo or Folliculitis</value>
           </text>
           <text id="/data/results_group/res_impetigo_folliculitis_action:label">
-            <value>The patient may have impmetigo or folliculutis. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
+            <value>The patient may have impetigo or folliculitis. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/results_group/res_ring_worm:label">
-            <value>Ring Worm</value>
+            <value>Ringworm</value>
           </text>
           <text id="/data/results_group/res_ring_worm_action:label">
-            <value>The patient may have ring worm. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
+            <value>The patient may have ringworm. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/results_group/res_scabies:label">
             <value>Scabies</value>

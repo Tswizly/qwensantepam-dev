@@ -1,9 +1,22 @@
 {
-  "title": "form.adt.uti_and_std.title",
+  "title": [
+    {
+      "locale": "en",
+      "content": "UTI and STD Form - Adult"
+    },
+    {
+      "locale": "fr",
+      "content": "Formulaire infections urinaires et IST - Adulte"
+    },
+    {
+      "locale": "ht",
+      "content": "Fòm enfeksyon pipi ak MST - Granmoun"
+    }
+  ],
   "icon": "no_image_selected",
   "context": {
     "person": false,
     "place": false,
     "expression": "ageInYears(contact) >= 18 && ageInYears(contact) <= 64"
   }
-}
+}

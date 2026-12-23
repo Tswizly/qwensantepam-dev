@@ -36,7 +36,7 @@
             <value>500mg/day: 500mg at breakfast</value>
           </text>
           <text id="metformin_dosage-1">
-            <value>1000mg/day : 500mg twice daily with meals</value>
+            <value>1000mg/day: 500mg twice daily with meals</value>
           </text>
           <text id="metformin_dosage-2">
             <value>1500mg/day: 750mg twice daily with meals</value>
@@ -119,6 +119,18 @@
           <text id="/data/results_group:label">
             <value>Results</value>
           </text>
+          <text id="/data/results_group/res_hypoglycemia:label">
+            <value>Critically Low Blood Sugar</value>
+          </text>
+          <text id="/data/results_group/res_hypoglycemia_action:label">
+            <value> The patient's blood sugar is critically low (under <output value=" /data/low_blood_sugar_limit "/> mg/dL).
+
+Procedure:
+- Give the patient some sugar now</value>
+          </text>
+          <text id="/data/results_group/res_hypoglycemia_submit:label">
+            <value>Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
+          </text>
           <text id="/data/results_group/res_hyperglycemia_mild:label">
             <value>Hyperglycemia</value>
           </text>
@@ -148,7 +160,7 @@
  Refer to the appropriate institution</value>
           </text>
           <text id="/data/null_results_group:label">
-            <value>Null Results Group</value>
+            <value>No Results</value>
           </text>
           <text id="/data/null_results_group/null_results_group_note:label">
             <value>No conditions were met. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
@@ -254,6 +266,18 @@
           <text id="/data/results_group:label">
             <value>Résultats</value>
           </text>
+          <text id="/data/results_group/res_hypoglycemia:label">
+            <value>Glycémie dangereusement basse</value>
+          </text>
+          <text id="/data/results_group/res_hypoglycemia_action:label">
+            <value> La glycémie du patient est dangereusement basse (moins de <output value=" /data/low_blood_sugar_limit "/> mg/dL).
+
+Procédure :
+- Donner du sucre au patient immédiatement</value>
+          </text>
+          <text id="/data/results_group/res_hypoglycemia_submit:label">
+            <value>Veuillez soumettre le formulaire et terminer le bilan, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
+          </text>
           <text id="/data/results_group/res_hyperglycemia_mild:label">
             <value>Hyperglycémie</value>
           </text>
@@ -283,7 +307,7 @@
  Référer à l'institution appropriée</value>
           </text>
           <text id="/data/null_results_group:label">
-            <value>Groupe de résultats nuls</value>
+            <value>Aucun résultat</value>
           </text>
           <text id="/data/null_results_group/null_results_group_note:label">
             <value>Aucune condition n'a été remplie. Veuillez soumettre le formulaire et compléter le bilan de santé, puis passer au formulaire récapitulatif des procédures médicales et de consultation.</value>
@@ -455,6 +479,18 @@
           <text id="/data/results_group:label">
             <value>Rezilta</value>
           </text>
+          <text id="/data/results_group/res_hypoglycemia:label">
+            <value>Sik nan san an twò ba anpil</value>
+          </text>
+          <text id="/data/results_group/res_hypoglycemia_action:label">
+            <value> Sik nan san pasyan an twò ba anpil (mwens pase <output value=" /data/low_blood_sugar_limit "/> mg/dL).
+
+Pwosedi:
+- Bay pasyan an sik touswit</value>
+          </text>
+          <text id="/data/results_group/res_hypoglycemia_submit:label">
+            <value>Soumèt fòm nan epi fini egzamen an, answit kontinye ak fòm rezime a pou medikaman ak konsèy yo.</value>
+          </text>
           <text id="/data/results_group/res_hyperglycemia_mild:label">
             <value>Iperglisemi</value>
           </text>
@@ -484,7 +520,7 @@
  Voye l nan enstitisyon ki apwopriye a</value>
           </text>
           <text id="/data/null_results_group:label">
-            <value>Gwoup Rezilta Nil</value>
+            <value>Pa gen rezilta</value>
           </text>
           <text id="/data/null_results_group/null_results_group_note:label">
             <value>Pa gen okenn kondisyon ki te ranpli. Soumèt fòm lan epi konplete egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
@@ -612,6 +648,8 @@
           <calc_hyperglycemia_moderate tag="hidden"/>
           <calc_hyperglycemia_severe tag="hidden"/>
           <fasting_glucose tag="hidden"/>
+          <low_blood_sugar_limit tag="hidden"/>
+          <calc_hypoglycemia tag="hidden"/>
           <diabetes_checkup_group>
             <has_diabetes_warning tag="hidden"/>
             <diabetes_symptoms tag="hidden"/>
@@ -627,6 +665,9 @@
             <metformin_dose_label/>
           </diabetes_checkup_group>
           <results_group tag="hidden">
+            <res_hypoglycemia tag="hidden"/>
+            <res_hypoglycemia_action tag="hidden"/>
+            <res_hypoglycemia_submit tag="hidden"/>
             <res_hyperglycemia_mild tag="hidden"/>
             <res_hyperglycemia_mild_declaration tag="hidden"/>
             <res_hyperglycemia_moderate tag="hidden"/>
@@ -648,6 +689,7 @@
             <_result_hyperglycemia_mild tag="hidden"/>
             <_result_hyperglycemia_moderate tag="hidden"/>
             <_result_hyperglycemia_severe tag="hidden"/>
+            <_result_hypoglycemia tag="hidden"/>
             <_tiredness tag="hidden"/>
             <_weight_loss tag="hidden"/>
             <_frequent_urination tag="hidden"/>
@@ -758,6 +800,8 @@
       <bind nodeset="/data/calc_hyperglycemia_moderate" type="string" calculate="if( /data/diabetes_checkup_group/blood_glucose  &gt; 200 and  /data/diabetes_checkup_group/blood_glucose  &lt;= 400, 'true', 'false')"/>
       <bind nodeset="/data/calc_hyperglycemia_severe" type="string" calculate="if( /data/diabetes_checkup_group/blood_glucose  &gt; 400, 'true', 'false')"/>
       <bind nodeset="/data/fasting_glucose" type="string" calculate="if( /data/diabetes_checkup_group/time_of_last_meal  = 'yes', 'false', 'true')"/>
+      <bind nodeset="/data/low_blood_sugar_limit" type="string" calculate="54"/>
+      <bind nodeset="/data/calc_hypoglycemia" type="string" calculate="if( /data/diabetes_checkup_group/blood_glucose  != '' and  /data/diabetes_checkup_group/blood_glucose  &lt;  /data/low_blood_sugar_limit , 'true', 'false')"/>
       <bind nodeset="/data/diabetes_checkup_group/has_diabetes_warning" readonly="true()" type="string" relevant=" /data/inputs/contact/chronic_diabetes  = 'true'"/>
       <bind nodeset="/data/diabetes_checkup_group/diabetes_symptoms" type="string" relevant=" /data/inputs/contact/chronic_diabetes  != 'true'"/>
       <bind nodeset="/data/diabetes_checkup_group/diabetes_symptoms_label" type="string" calculate="concat(if(selected-at( /data/diabetes_checkup_group/diabetes_symptoms , 0) != '', jr:choice-name(selected-at( /data/diabetes_checkup_group/diabetes_symptoms , 0), ' /data/diabetes_checkup_group/diabetes_symptoms '), ''), if(selected-at( /data/diabetes_checkup_group/diabetes_symptoms , 1) != '', concat(', ', jr:choice-name(selected-at( /data/diabetes_checkup_group/diabetes_symptoms , 1), ' /data/diabetes_checkup_group/diabetes_symptoms ')), ''), if(selected-at( /data/diabetes_checkup_group/diabetes_symptoms , 2) != '', concat(', ', jr:choice-name(selected-at( /data/diabetes_checkup_group/diabetes_symptoms , 2), ' /data/diabetes_checkup_group/diabetes_symptoms ')), ''), if(selected-at( /data/diabetes_checkup_group/diabetes_symptoms , 3) != '', concat(', ', jr:choice-name(selected-at( /data/diabetes_checkup_group/diabetes_symptoms , 3), ' /data/diabetes_checkup_group/diabetes_symptoms ')), ''), if(selected-at( /data/diabetes_checkup_group/diabetes_symptoms , 4) != '', concat(', ', jr:choice-name(selected-at( /data/diabetes_checkup_group/diabetes_symptoms , 4), ' /data/diabetes_checkup_group/diabetes_symptoms ')), ''), if(selected-at( /data/diabetes_checkup_group/diabetes_symptoms , 5) != '', concat(', ', jr:choice-name(selected-at( /data/diabetes_checkup_group/diabetes_symptoms , 5), ' /data/diabetes_checkup_group/diabetes_symptoms ')), ''), if(selected-at( /data/diabetes_checkup_group/diabetes_symptoms , 6) != '', concat(', ', jr:choice-name(selected-at( /data/diabetes_checkup_group/diabetes_symptoms , 6), ' /data/diabetes_checkup_group/diabetes_symptoms ')), ''))"/>
@@ -770,7 +814,10 @@
       <bind nodeset="/data/diabetes_checkup_group/patient_takes_medicine_label" type="string" calculate="jr:choice-name( /data/diabetes_checkup_group/patient_takes_medicine , ' /data/diabetes_checkup_group/patient_takes_medicine ')"/>
       <bind nodeset="/data/diabetes_checkup_group/metformin_dose" type="string" relevant=" /data/diabetes_checkup_group/patient_takes_medicine  = 'yes'"/>
       <bind nodeset="/data/diabetes_checkup_group/metformin_dose_label" type="string" calculate="jr:choice-name( /data/diabetes_checkup_group/metformin_dose , ' /data/diabetes_checkup_group/metformin_dose ')"/>
-      <bind nodeset="/data/results_group" relevant=" /data/calc_hyperglycemia_mild ='true' or  /data/calc_hyperglycemia_moderate ='true' or  /data/calc_hyperglycemia_severe ='true'"/>
+      <bind nodeset="/data/results_group" relevant=" /data/calc_hypoglycemia ='true' or  /data/calc_hyperglycemia_mild ='true' or  /data/calc_hyperglycemia_moderate ='true' or  /data/calc_hyperglycemia_severe ='true'"/>
+      <bind nodeset="/data/results_group/res_hypoglycemia" readonly="true()" type="string" relevant=" /data/calc_hypoglycemia  = 'true'"/>
+      <bind nodeset="/data/results_group/res_hypoglycemia_action" readonly="true()" type="string" relevant=" /data/calc_hypoglycemia  = 'true'"/>
+      <bind nodeset="/data/results_group/res_hypoglycemia_submit" readonly="true()" type="string" relevant=" /data/calc_hypoglycemia  = 'true'"/>
       <bind nodeset="/data/results_group/res_hyperglycemia_mild" readonly="true()" type="string" relevant=" /data/calc_hyperglycemia_mild  = 'true'"/>
       <bind nodeset="/data/results_group/res_hyperglycemia_mild_declaration" readonly="true()" type="string" relevant=" /data/calc_hyperglycemia_mild  = 'true'"/>
       <bind nodeset="/data/results_group/res_hyperglycemia_moderate" readonly="true()" type="string" relevant=" /data/calc_hyperglycemia_moderate  = 'true'"/>
@@ -780,7 +827,7 @@
       <bind nodeset="/data/results_group/res_hyperglycemia_severe_declaration" readonly="true()" type="string" relevant=" /data/calc_hyperglycemia_severe  = 'true' and  /data/inputs/contact/chronic_diabetes  != 'true'"/>
       <bind nodeset="/data/results_group/res_hyperglycemia_severe_declaration_diabetic" readonly="true()" type="string" relevant=" /data/calc_hyperglycemia_severe  = 'true' and  /data/inputs/contact/chronic_diabetes  = 'true'"/>
       <bind nodeset="/data/results_group/res_hyperglycemia_severe_protocol" readonly="true()" type="string" relevant=" /data/calc_hyperglycemia_severe  = 'true'"/>
-      <bind nodeset="/data/null_results_group" relevant=" /data/calc_hyperglycemia_mild ='false' and  /data/calc_hyperglycemia_moderate ='false' and  /data/calc_hyperglycemia_severe ='false'"/>
+      <bind nodeset="/data/null_results_group" relevant=" /data/calc_hyperglycemia_mild ='false' and  /data/calc_hyperglycemia_moderate ='false' and  /data/calc_hyperglycemia_severe ='false' and  /data/calc_hypoglycemia ='false'"/>
       <bind nodeset="/data/null_results_group/null_results_group_note" readonly="true()" type="string"/>
       <bind nodeset="/data/data/_metformin_dosage" type="string" calculate="if( /data/diabetes_checkup_group/metformin_dose  = 'low', '1000mg/day', if( /data/diabetes_checkup_group/metformin_dose  = 'medium', '1500mg/day', if( /data/diabetes_checkup_group/metformin_dose  = 'high', '2000mg/day',&#10;if( /data/diabetes_checkup_group/metformin_dose  = 'new', '500mg/day', ''))))"/>
       <bind nodeset="/data/data/_random_glucose_level" type="string" calculate="if( /data/fasting_glucose  = 'false',  /data/diabetes_checkup_group/blood_glucose , -1)"/>
@@ -789,6 +836,7 @@
       <bind nodeset="/data/data/_result_hyperglycemia_mild" type="string" calculate="if( /data/calc_hyperglycemia_mild ='true', 'true', 'false')"/>
       <bind nodeset="/data/data/_result_hyperglycemia_moderate" type="string" calculate="if( /data/calc_hyperglycemia_moderate ='true', 'true', 'false')"/>
       <bind nodeset="/data/data/_result_hyperglycemia_severe" type="string" calculate="if( /data/calc_hyperglycemia_severe ='true', 'true', 'false')"/>
+      <bind nodeset="/data/data/_result_hypoglycemia" type="string" calculate="if( /data/calc_hypoglycemia ='true', 'true', 'false')"/>
       <bind nodeset="/data/data/_tiredness" type="string" calculate="if(selected( /data/diabetes_checkup_group/diabetes_symptoms , 'tiredness'), 'true', 'false')"/>
       <bind nodeset="/data/data/_weight_loss" type="string" calculate="if(selected( /data/diabetes_checkup_group/diabetes_symptoms , 'weight_loss'), 'true', 'false')"/>
       <bind nodeset="/data/data/_frequent_urination" type="string" calculate="if(selected( /data/diabetes_checkup_group/diabetes_symptoms , 'frequent_urination'), 'true', 'false')"/>
@@ -864,6 +912,15 @@
     </group>
     <group appearance="field-list summary" ref="/data/results_group">
       <label ref="jr:itext('/data/results_group:label')"/>
+      <input ref="/data/results_group/res_hypoglycemia" appearance="h1 red">
+        <label ref="jr:itext('/data/results_group/res_hypoglycemia:label')"/>
+      </input>
+      <input ref="/data/results_group/res_hypoglycemia_action">
+        <label ref="jr:itext('/data/results_group/res_hypoglycemia_action:label')"/>
+      </input>
+      <input ref="/data/results_group/res_hypoglycemia_submit">
+        <label ref="jr:itext('/data/results_group/res_hypoglycemia_submit:label')"/>
+      </input>
       <input ref="/data/results_group/res_hyperglycemia_mild" appearance="h1 yellow">
         <label ref="jr:itext('/data/results_group/res_hyperglycemia_mild:label')"/>
       </input>

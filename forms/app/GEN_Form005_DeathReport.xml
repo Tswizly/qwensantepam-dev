@@ -105,6 +105,21 @@ Date of Death: <output value=" /data/death_details/date_of_death "/>&lt;/div&gt;
           </text>
         </translation>
         <translation lang="fr">
+          <text id="yes_no-0">
+            <value>Oui</value>
+          </text>
+          <text id="yes_no-1">
+            <value>Non</value>
+          </text>
+          <text id="places_of_death-0">
+            <value>Établissement de santé</value>
+          </text>
+          <text id="places_of_death-1">
+            <value>Domicile</value>
+          </text>
+          <text id="places_of_death-2">
+            <value>Autre</value>
+          </text>
           <text id="/data/inputs/source:label">
             <value>Source</value>
           </text>
@@ -194,21 +209,6 @@ Date de décès : <output value=" /data/death_details/date_of_death "/>&lt;/div&
           <text id="/data/group_review/r_undo:label">
             <value>Vous pourrez annuler ce signalement de décès ultérieurement, si nécessaire.</value>
           </text>
-          <text id="yes_no-0">
-            <value>-</value>
-          </text>
-          <text id="yes_no-1">
-            <value>-</value>
-          </text>
-          <text id="places_of_death-0">
-            <value>-</value>
-          </text>
-          <text id="places_of_death-1">
-            <value>-</value>
-          </text>
-          <text id="places_of_death-2">
-            <value>-</value>
-          </text>
           <text id="/data/group_review:label">
             <value>-</value>
           </text>
@@ -247,6 +247,21 @@ Date de décès : <output value=" /data/death_details/date_of_death "/>&lt;/div&
           </text>
         </translation>
         <translation lang="ht">
+          <text id="yes_no-0">
+            <value>Wi</value>
+          </text>
+          <text id="yes_no-1">
+            <value>Non</value>
+          </text>
+          <text id="places_of_death-0">
+            <value>Etablisman sante</value>
+          </text>
+          <text id="places_of_death-1">
+            <value>Lakay</value>
+          </text>
+          <text id="places_of_death-2">
+            <value>Lòt</value>
+          </text>
           <text id="/data/inputs/source:label">
             <value>Sous</value>
           </text>
@@ -335,21 +350,6 @@ Dat Lanmò: <output value=" /data/death_details/date_of_death "/>&lt;/div&gt;</v
           </text>
           <text id="/data/group_review/r_undo:label">
             <value>Ou ap kapab anile rapò lanmò sa a pita, si sa nesesè.</value>
-          </text>
-          <text id="yes_no-0">
-            <value>-</value>
-          </text>
-          <text id="yes_no-1">
-            <value>-</value>
-          </text>
-          <text id="places_of_death-0">
-            <value>-</value>
-          </text>
-          <text id="places_of_death-1">
-            <value>-</value>
-          </text>
-          <text id="places_of_death-2">
-            <value>-</value>
           </text>
           <text id="/data/group_review:label">
             <value>-</value>

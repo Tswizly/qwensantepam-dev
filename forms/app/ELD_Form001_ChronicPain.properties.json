@@ -1,9 +1,22 @@
 {
-  "title": "form.eld.chronic_pain.title",
+  "title": [
+    {
+      "locale": "en",
+      "content": "Chronic Pain Form"
+    },
+    {
+      "locale": "fr",
+      "content": "Formulaire douleur chronique"
+    },
+    {
+      "locale": "ht",
+      "content": "Fòm doulè kwonik"
+    }
+  ],
   "icon": "no_image_selected",
   "context": {
     "person": false,
     "place": false,
     "expression": "ageInYears(contact) >= 65"
   }
-}
+}

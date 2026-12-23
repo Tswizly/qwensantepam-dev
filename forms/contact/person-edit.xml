@@ -96,7 +96,7 @@
             <value>Search for place by</value>
           </text>
           <text id="/data/init/id_district_hospital:label">
-            <value>Select Health Facillity</value>
+            <value>Select Health Facility</value>
           </text>
           <text id="/data/init/id_health_center:label">
             <value>Select Area</value>
@@ -352,7 +352,7 @@ DOB ISO: <output value=" /data/person/ephemeral_dob/dob_iso "/></value>
             <value>-</value>
           </text>
         </translation>
-        <translation lang="cr">
+        <translation lang="ht">
           <text id="yes_no-0">
             <value>Wi</value>
           </text>
@@ -416,167 +416,6 @@ DOB ISO: <output value=" /data/person/ephemeral_dob/dob_iso "/></value>
           <text id="chronic_conditions-4">
             <value>Okenn nan sa ki anwo yo</value>
           </text>
-          <text id="/data/inputs:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/user:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/user/contact_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/user/facility_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/user/name:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/user/roles:label">
-            <value>-</value>
-          </text>
-          <text id="/data/from_task/data_from_task:label">
-            <value>-</value>
-          </text>
-          <text id="/data/task_update_chronic_conditions:label">
-            <value>-</value>
-          </text>
-          <text id="/data/task_update_chronic_conditions/chronic_conditions_task:label">
-            <value>-</value>
-          </text>
-          <text id="/data/init:label">
-            <value>-</value>
-          </text>
-          <text id="/data/init/person_parent:label">
-            <value>-</value>
-          </text>
-          <text id="/data/init/type:label">
-            <value>-</value>
-          </text>
-          <text id="/data/init/name:label">
-            <value>-</value>
-          </text>
-          <text id="/data/init/note_place:label">
-            <value>-</value>
-          </text>
-          <text id="/data/init/change_parent:label">
-            <value>-</value>
-          </text>
-          <text id="/data/init/edited_place_type:label">
-            <value>-</value>
-          </text>
-          <text id="/data/init/id_district_hospital:label">
-            <value>-</value>
-          </text>
-          <text id="/data/init/id_health_center:label">
-            <value>-</value>
-          </text>
-          <text id="/data/init/id_clinic:label">
-            <value>-</value>
-          </text>
-          <text id="/data/person:label">
-            <value>-</value>
-          </text>
-          <text id="/data/person/_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/person/type:label">
-            <value>-</value>
-          </text>
-          <text id="/data/person/name:label">
-            <value>-</value>
-          </text>
-          <text id="/data/person/short_name:label">
-            <value>-</value>
-          </text>
-          <text id="/data/person/short_name:hint">
-            <value>-</value>
-          </text>
-          <text id="/data/person/date_of_birth:label">
-            <value>-</value>
-          </text>
-          <text id="/data/person/date_of_birth_method:label">
-            <value>-</value>
-          </text>
-          <text id="/data/person/ephemeral_dob:label">
-            <value>-</value>
-          </text>
-          <text id="/data/person/ephemeral_dob/dob_calendar:label">
-            <value>-</value>
-          </text>
-          <text id="/data/person/ephemeral_dob/dob_calendar:hint">
-            <value>-</value>
-          </text>
-          <text id="/data/person/ephemeral_dob/age_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/person/ephemeral_dob/age_years:label">
-            <value>-</value>
-          </text>
-          <text id="/data/person/ephemeral_dob/age_months:label">
-            <value>-</value>
-          </text>
-          <text id="/data/person/ephemeral_dob/dob_method:label">
-            <value>-</value>
-          </text>
-          <text id="/data/person/ephemeral_dob/dob_debug:label">
-            <value>-</value>
-          </text>
-          <text id="/data/person/phone:label">
-            <value>-</value>
-          </text>
-          <text id="/data/person/phone_alternate:label">
-            <value>-</value>
-          </text>
-          <text id="/data/person/sex:label">
-            <value>-</value>
-          </text>
-          <text id="/data/person/role:label">
-            <value>-</value>
-          </text>
-          <text id="/data/person/role_other:label">
-            <value>-</value>
-          </text>
-          <text id="/data/person/chronic_conditions:label">
-            <value>-</value>
-          </text>
-          <text id="/data/person/external_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/person/notes:label">
-            <value>-</value>
-          </text>
-          <text id="/data/person/meta:label">
-            <value>-</value>
-          </text>
-          <text id="/data/person/meta/created_by:label">
-            <value>-</value>
-          </text>
-          <text id="/data/person/meta/created_by_person_uuid:label">
-            <value>-</value>
-          </text>
-          <text id="/data/person/meta/created_by_place_uuid:label">
-            <value>-</value>
-          </text>
-          <text id="/data/chronic_hypertension:label">
-            <value>-</value>
-          </text>
-          <text id="/data/chronic_diabetes:label">
-            <value>-</value>
-          </text>
-          <text id="/data/chronic_stroke:label">
-            <value>-</value>
-          </text>
-          <text id="/data/chronic_asthma:label">
-            <value>-</value>
-          </text>
-          <text id="/data/person/phone:jr:constraintMsg">
-            <value>-</value>
-          </text>
-          <text id="/data/person/phone_alternate:jr:constraintMsg">
-            <value>-</value>
-          </text>
-        </translation>
-        <translation lang="ht">
           <text id="/data/inputs/user/contact_id:label">
             <value>Idantifyan itilizatè a</value>
           </text>
@@ -672,69 +511,6 @@ DOB ISO: <output value=" /data/person/ephemeral_dob/dob_iso "/></value>
           </text>
           <text id="/data/person/notes:label">
             <value>Nòt</value>
-          </text>
-          <text id="yes_no-0">
-            <value>-</value>
-          </text>
-          <text id="yes_no-1">
-            <value>-</value>
-          </text>
-          <text id="male_female-0">
-            <value>-</value>
-          </text>
-          <text id="male_female-1">
-            <value>-</value>
-          </text>
-          <text id="boy_girl-0">
-            <value>-</value>
-          </text>
-          <text id="boy_girl-1">
-            <value>-</value>
-          </text>
-          <text id="select_dob_method-0">
-            <value>-</value>
-          </text>
-          <text id="roles-0">
-            <value>-</value>
-          </text>
-          <text id="roles-1">
-            <value>-</value>
-          </text>
-          <text id="roles-2">
-            <value>-</value>
-          </text>
-          <text id="roles-3">
-            <value>-</value>
-          </text>
-          <text id="roles-4">
-            <value>-</value>
-          </text>
-          <text id="roles-5">
-            <value>-</value>
-          </text>
-          <text id="place_type-0">
-            <value>-</value>
-          </text>
-          <text id="place_type-1">
-            <value>-</value>
-          </text>
-          <text id="place_type-2">
-            <value>-</value>
-          </text>
-          <text id="chronic_conditions-0">
-            <value>-</value>
-          </text>
-          <text id="chronic_conditions-1">
-            <value>-</value>
-          </text>
-          <text id="chronic_conditions-2">
-            <value>-</value>
-          </text>
-          <text id="chronic_conditions-3">
-            <value>-</value>
-          </text>
-          <text id="chronic_conditions-4">
-            <value>-</value>
           </text>
           <text id="/data/task_update_chronic_conditions:label">
             <value>-</value>

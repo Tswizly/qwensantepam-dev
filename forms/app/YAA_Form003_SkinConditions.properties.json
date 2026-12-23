@@ -1,9 +1,22 @@
 {
-  "title": "form.yaa.skin_conditions.title",
+  "title": [
+    {
+      "locale": "en",
+      "content": "Skin Conditions Form - Youth (6-17)"
+    },
+    {
+      "locale": "fr",
+      "content": "Formulaire affections cutanées - Jeune (6-17 ans)"
+    },
+    {
+      "locale": "ht",
+      "content": "Fòm pwoblèm po - Jèn (6-17 an)"
+    }
+  ],
   "icon": "icon-condition-rash",
   "context": {
     "person": false,
     "place": false,
     "expression": "ageInYears(contact) >= 6 && ageInYears(contact) <= 17"
   }
-}
+}

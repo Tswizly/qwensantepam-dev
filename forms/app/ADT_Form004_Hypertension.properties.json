@@ -1,9 +1,22 @@
 {
-  "title": "form.adt.hypertension.title",
+  "title": [
+    {
+      "locale": "en",
+      "content": "Hypertension Form"
+    },
+    {
+      "locale": "fr",
+      "content": "Formulaire hypertension"
+    },
+    {
+      "locale": "ht",
+      "content": "Fòm tansyon wo"
+    }
+  ],
   "icon": "icon-disease-cardiovascular@2x",
   "context": {
     "person": false,
     "place": false,
     "expression": "ageInYears(contact) >= 18"
   }
-}
+}

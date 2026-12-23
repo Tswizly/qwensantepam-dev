@@ -1,9 +1,22 @@
 {
-  "title": "form.chd.skin_conditions.title",
+  "title": [
+    {
+      "locale": "en",
+      "content": "Skin Conditions Form - Child (0-5)"
+    },
+    {
+      "locale": "fr",
+      "content": "Formulaire affections cutanées - Enfant (0-5 ans)"
+    },
+    {
+      "locale": "ht",
+      "content": "Fòm pwoblèm po - Timoun (0-5 an)"
+    }
+  ],
   "icon": "icon-condition-rash",
   "context": {
     "person": false,
     "place": false,
     "expression": "ageInYears(contact) >= 0 && ageInYears(contact) <= 5"
   }
-}
+}

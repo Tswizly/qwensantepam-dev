@@ -114,7 +114,7 @@
             <value>Does the patient take hypertension medication?</value>
           </text>
           <text id="/data/stroke_assessment_group/seen_clinician_previously:label">
-            <value>Has the patient gone to doctor or the clinic to seek treatment for this before?</value>
+            <value>Has the patient gone to a doctor or the clinic to seek treatment for this before?</value>
           </text>
           <text id="/data/results_group:label">
             <value>Results</value>
@@ -143,7 +143,7 @@ Protocol:
             <value>The patient has had a stroke at some point. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/null_results_group:label">
-            <value>Null Results</value>
+            <value>No Results</value>
           </text>
           <text id="/data/null_results_group/res_null:label">
             <value>No conditions were met. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
@@ -285,7 +285,7 @@ Protocole :
             <value>Le patient a déjà subi un AVC. Veuillez soumettre le formulaire et compléter l'examen médical, puis passer au formulaire récapitulatif des traitements médicamenteux et des consultations.</value>
           </text>
           <text id="/data/null_results_group:label">
-            <value>Résultats nuls</value>
+            <value>Aucun résultat</value>
           </text>
           <text id="/data/null_results_group/res_null:label">
             <value>Aucune condition n'a été remplie. Veuillez soumettre le formulaire et compléter le bilan de santé, puis passer au formulaire récapitulatif des procédures médicales et de consultation.</value>
@@ -430,7 +430,7 @@ Pwotokòl:
             <value>Pasyan an te fè yon konjesyon serebral nan yon moman. Soumèt fòm lan epi ranpli egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy.</value>
           </text>
           <text id="/data/null_results_group:label">
-            <value>Rezilta nil</value>
+            <value>Pa gen rezilta</value>
           </text>
           <text id="/data/null_results_group/res_null:label">
             <value>Pa gen okenn kondisyon ki te ranpli. Soumèt fòm lan epi konplete egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
@@ -524,7 +524,7 @@ Pwotokòl:
           </null_results_group>
           <data tag="hidden">
             <_stroke_danger_signs tag="hidden"/>
-            <_symptom_duration tag="hidden"/>
+            <_stroke_symptom_duration tag="hidden"/>
             <_hypertensive tag="hidden"/>
             <_hypertension_treatment tag="hidden"/>
             <_seen_clinician_previously tag="hidden"/>
@@ -660,7 +660,7 @@ Pwotokòl:
       <bind nodeset="/data/null_results_group" relevant=" /data/calc_transient_ischemic_attack  = 'false' and  /data/calc_stroke  = 'false' and  /data/calc_old_stroke  = 'false'"/>
       <bind nodeset="/data/null_results_group/res_null" readonly="true()" type="string"/>
       <bind nodeset="/data/data/_stroke_danger_signs" type="string" calculate="if( /data/stroke_assessment_group/stroke_danger_signs  != '',  /data/stroke_assessment_group/stroke_danger_signs , 'false')"/>
-      <bind nodeset="/data/data/_symptom_duration" type="string" calculate="if( /data/stroke_assessment_group/symptom_duration  != '',  /data/stroke_assessment_group/symptom_duration , -1)"/>
+      <bind nodeset="/data/data/_stroke_symptom_duration" type="string" calculate="if( /data/stroke_assessment_group/symptom_duration  != '',  /data/stroke_assessment_group/symptom_duration , -1)"/>
       <bind nodeset="/data/data/_hypertensive" type="string" calculate="if( /data/stroke_assessment_group/hypertensive  = 'yes', 'true', 'false')"/>
       <bind nodeset="/data/data/_hypertension_treatment" type="string" calculate="if( /data/stroke_assessment_group/hypertension_treatment  = 'yes', 'true', 'false')"/>
       <bind nodeset="/data/data/_seen_clinician_previously" type="string" calculate="if( /data/stroke_assessment_group/seen_clinician_previously  = 'yes', 'true', 'false')"/>

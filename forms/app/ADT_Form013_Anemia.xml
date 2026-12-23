@@ -69,7 +69,7 @@
             <value>Is the patient experiencing tiredness or shortness of breath?</value>
           </text>
           <text id="/data/anemia_group/cold_hands_feet:label">
-            <value>Is the patient experiencing cold hands or feel?</value>
+            <value>Is the patient experiencing cold hands or feet?</value>
           </text>
           <text id="/data/results_group:label">
             <value>Results</value>

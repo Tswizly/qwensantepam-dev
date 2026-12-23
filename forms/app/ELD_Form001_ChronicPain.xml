@@ -84,7 +84,7 @@
             <value>The patient may have Arthroses / Arthritis. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/null_results_group:label">
-            <value>Null Results</value>
+            <value>No Results</value>
           </text>
           <text id="/data/null_results_group/null_results_note:label">
             <value>No conditions were met. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
@@ -170,7 +170,7 @@
             <value>Le patient peut souffrir d'arthrose/d'arthrite. Veuillez soumettre le formulaire et compléter l'examen, puis passer au formulaire récapitulatif des traitements médicamenteux et des consultations.</value>
           </text>
           <text id="/data/null_results_group:label">
-            <value>Résultats Nuls</value>
+            <value>Aucun résultat</value>
           </text>
           <text id="/data/null_results_group/null_results_note:label">
             <value>Aucune condition n'a été remplie. Veuillez soumettre le formulaire et compléter le bilan de santé, puis passer au formulaire récapitulatif des procédures médicales et de consultation.</value>
@@ -256,7 +256,7 @@
             <value>Pasyan an ka gen artroz/atrit. Soumèt fòm lan epi ranpli egzamen medikal la, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
           </text>
           <text id="/data/null_results_group:label">
-            <value>Rezilta Nil</value>
+            <value>Pa gen rezilta</value>
           </text>
           <text id="/data/null_results_group/null_results_note:label">
             <value>Pa gen okenn kondisyon ki te ranpli. Soumèt fòm lan epi konplete egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>

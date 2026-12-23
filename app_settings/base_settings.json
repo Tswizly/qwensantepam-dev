@@ -293,6 +293,9 @@
       "program_officer"
     ],
     "can_write_wealth_quintiles": [],
+    "can_receive_supervisor_alerts": [
+      "nurse_supervisor"
+    ],
     "can_aggregate_targets": [
       "nurse_supervisor",
       "program_officer"
@@ -396,4 +399,4 @@
     "create_user_for_contacts": false
   },
   "purge": {}
-}
+}

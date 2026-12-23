@@ -1,9 +1,22 @@
 {
-  "title": "form.gen.undo_death_report.title",
+  "title": [
+    {
+      "locale": "en",
+      "content": "Undo Death Report"
+    },
+    {
+      "locale": "fr",
+      "content": "Annuler la déclaration de décès"
+    },
+    {
+      "locale": "ht",
+      "content": "Anile rapò lanmò a"
+    }
+  ],
   "icon": "icon-death-general",
   "context": {
     "person": true,
     "place": false,
     "expression": "!summary.alive"
   }
-}
+}

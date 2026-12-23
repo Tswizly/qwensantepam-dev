@@ -29,6 +29,30 @@
           <text id="positive_negative-2">
             <value>Unclear</value>
           </text>
+          <text id="malaria_danger_signs-0">
+            <value>Confused, very sleepy or unconscious</value>
+          </text>
+          <text id="malaria_danger_signs-1">
+            <value>Convulsions (fits)</value>
+          </text>
+          <text id="malaria_danger_signs-2">
+            <value>Too weak to sit or stand</value>
+          </text>
+          <text id="malaria_danger_signs-3">
+            <value>Cannot drink, or vomits everything</value>
+          </text>
+          <text id="malaria_danger_signs-4">
+            <value>Difficulty breathing</value>
+          </text>
+          <text id="malaria_danger_signs-5">
+            <value>Yellow eyes or skin</value>
+          </text>
+          <text id="malaria_danger_signs-6">
+            <value>Very dark urine, or very little urine</value>
+          </text>
+          <text id="malaria_danger_signs-7">
+            <value>Unusual bleeding</value>
+          </text>
           <text id="/data/inputs/source:label">
             <value>Source</value>
           </text>
@@ -77,14 +101,20 @@
           <text id="/data/fever_malaria_group/fever_presence:label">
             <value>Does the patient have a fever?</value>
           </text>
+          <text id="/data/fever_malaria_group/temperature:jr:constraintMsg">
+            <value>Must be between 30 and 45</value>
+          </text>
           <text id="/data/fever_malaria_group/temperature:label">
             <value>What is their temperature (C)?</value>
+          </text>
+          <text id="/data/fever_malaria_group/temperature_not_fever:label">
+            <value>This temperature is not a fever. Check the measurement, or answer "No" to the fever question above.</value>
           </text>
           <text id="/data/fever_malaria_group/fever_duration:label">
             <value>How long have they had the fever, in days?</value>
           </text>
           <text id="/data/fever_malaria_group/previous_fever:label">
-            <value>If the patient does not have a fever but reports previously having a fever, or fever like symptoms, select yes to screen for symptoms.</value>
+            <value>If the patient does not have a fever but reports previously having a fever, or fever-like symptoms, select yes to screen for symptoms.</value>
           </text>
           <text id="/data/fever_malaria_group/fever_recurrance:label">
             <value>Is the fever intermittent or recurring? When does the fever come up?</value>
@@ -99,10 +129,27 @@
             <value>The patient exhibits some signs of malaria. If you are in an area where the patient could have malaria, it is up to your discretion to administer a rapid test. Will you be administering a rapid test?</value>
           </text>
           <text id="/data/rapid_test_group/rapid_test_result:label">
-            <value>Give the rapid test. What is rapid test result?</value>
+            <value>Give the rapid test. What is the rapid test result?</value>
+          </text>
+          <text id="/data/rapid_test_group/malaria_danger_signs:label">
+            <value>Does the patient have any of these danger signs?</value>
+          </text>
+          <text id="/data/rapid_test_group/malaria_danger_signs:hint">
+            <value>Leave blank if there are none.</value>
           </text>
           <text id="/data/results_group:label">
             <value>Results</value>
+          </text>
+          <text id="/data/results_group/res_malaria_severe:label">
+            <value>Malaria with Danger Signs</value>
+          </text>
+          <text id="/data/results_group/res_malaria_severe_action:label">
+            <value>The patient has tested positive for malaria and has a danger sign.
+
+Procedure:
+- Urgent referral
+
+Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/results_group/res_malaria_positive:label">
             <value>Malaria</value>
@@ -117,10 +164,19 @@
             <value>The patient has tested negative for Malaria. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/results_group/res_malaria_unclear:label">
-            <value>Unclear for Malaria</value>
+            <value>Unclear Malaria Test</value>
           </text>
           <text id="/data/results_group/res_malaria_unclear_action:label">
-            <value>The patient exhibits malaria symptoms but is assumed to be negative. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
+            <value>The malaria test result is unclear, so malaria is not confirmed. Repeat the test with a new kit if you can. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
+          </text>
+          <text id="/data/results_group/res_malaria_not_tested:label">
+            <value>Malaria Not Tested</value>
+          </text>
+          <text id="/data/results_group/res_malaria_not_tested_action:label">
+            <value>The patient has symptoms of malaria but was not tested, so malaria is not confirmed. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
+          </text>
+          <text id="/data/null_results_group:label">
+            <value>No Results</value>
           </text>
           <text id="/data/null_results_group/null_results_group_note:label">
             <value>No conditions were met. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
@@ -159,6 +215,30 @@
           </text>
           <text id="positive_negative-2">
             <value>Peu clair</value>
+          </text>
+          <text id="malaria_danger_signs-0">
+            <value>Confus, très somnolent ou inconscient</value>
+          </text>
+          <text id="malaria_danger_signs-1">
+            <value>Convulsions</value>
+          </text>
+          <text id="malaria_danger_signs-2">
+            <value>Trop faible pour s'asseoir ou se tenir debout</value>
+          </text>
+          <text id="malaria_danger_signs-3">
+            <value>Ne peut pas boire, ou vomit tout</value>
+          </text>
+          <text id="malaria_danger_signs-4">
+            <value>Difficulté à respirer</value>
+          </text>
+          <text id="malaria_danger_signs-5">
+            <value>Yeux ou peau jaunes</value>
+          </text>
+          <text id="malaria_danger_signs-6">
+            <value>Urines très foncées ou très peu abondantes</value>
+          </text>
+          <text id="malaria_danger_signs-7">
+            <value>Saignement anormal</value>
           </text>
           <text id="/data/inputs/source:label">
             <value>Source</value>
@@ -208,8 +288,14 @@
           <text id="/data/fever_malaria_group/fever_presence:label">
             <value>Le patient a-t-il de la fièvre ?</value>
           </text>
+          <text id="/data/fever_malaria_group/temperature:jr:constraintMsg">
+            <value>Doit être compris entre 30 et 45</value>
+          </text>
           <text id="/data/fever_malaria_group/temperature:label">
             <value>Quelle est sa température (C)?</value>
+          </text>
+          <text id="/data/fever_malaria_group/temperature_not_fever:label">
+            <value>Cette température n'est pas une fièvre. Vérifiez la mesure, ou répondez « Non » à la question sur la fièvre ci-dessus.</value>
           </text>
           <text id="/data/fever_malaria_group/fever_duration:label">
             <value>Depuis combien de jours a-t-il la fièvre ?</value>
@@ -232,8 +318,25 @@
           <text id="/data/rapid_test_group/rapid_test_result:label">
             <value>Effectuez le test rapide. Quel est le résultat du test rapide ?</value>
           </text>
+          <text id="/data/rapid_test_group/malaria_danger_signs:label">
+            <value>Le patient présente-t-il l'un de ces signes de danger ?</value>
+          </text>
+          <text id="/data/rapid_test_group/malaria_danger_signs:hint">
+            <value>Laissez vide s'il n'y en a pas.</value>
+          </text>
           <text id="/data/results_group:label">
             <value>Résultats</value>
+          </text>
+          <text id="/data/results_group/res_malaria_severe:label">
+            <value>Paludisme avec signes de danger</value>
+          </text>
+          <text id="/data/results_group/res_malaria_severe_action:label">
+            <value>Le patient a été testé positif au paludisme et présente un signe de danger.
+
+Procédure :
+- Référence urgente
+
+Veuillez soumettre le formulaire et terminer le bilan, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
           </text>
           <text id="/data/results_group/res_malaria_positive:label">
             <value>Paludisme</value>
@@ -248,10 +351,19 @@
             <value>Le patient a été testé négatif au paludisme. Veuillez soumettre le formulaire et compléter l'examen médical, puis passer au formulaire récapitulatif des traitements médicamenteux et des consultations.</value>
           </text>
           <text id="/data/results_group/res_malaria_unclear:label">
-            <value>Incertain pour le paludisme</value>
+            <value>Test de paludisme non concluant</value>
           </text>
           <text id="/data/results_group/res_malaria_unclear_action:label">
-            <value>Le patient présente des symptômes du paludisme, mais le test est considéré comme négatif. Veuillez soumettre le formulaire et compléter l'examen, puis passer au formulaire récapitulatif des médicaments et des consultations.</value>
+            <value>Le résultat du test de paludisme n'est pas clair : le paludisme n'est pas confirmé. Refaites le test avec un nouveau kit si possible. Veuillez soumettre le formulaire et terminer le bilan, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
+          </text>
+          <text id="/data/results_group/res_malaria_not_tested:label">
+            <value>Paludisme non testé</value>
+          </text>
+          <text id="/data/results_group/res_malaria_not_tested_action:label">
+            <value>Le patient présente des symptômes de paludisme mais n'a pas été testé : le paludisme n'est pas confirmé. Veuillez soumettre le formulaire et terminer le bilan, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
+          </text>
+          <text id="/data/null_results_group:label">
+            <value>Aucun résultat</value>
           </text>
           <text id="/data/null_results_group/null_results_group_note:label">
             <value>Aucune condition n'a été remplie. Veuillez soumettre le formulaire et compléter le bilan de santé, puis passer au formulaire récapitulatif des procédures médicales et de consultation.</value>
@@ -290,6 +402,30 @@
           </text>
           <text id="positive_negative-2">
             <value>Pa klè</value>
+          </text>
+          <text id="malaria_danger_signs-0">
+            <value>Konfizyon, dòmi anpil oswa san konesans</value>
+          </text>
+          <text id="malaria_danger_signs-1">
+            <value>Kriz konvilsyon</value>
+          </text>
+          <text id="malaria_danger_signs-2">
+            <value>Twò fèb pou l chita oswa kanpe</value>
+          </text>
+          <text id="malaria_danger_signs-3">
+            <value>Pa ka bwè, oswa vomi tout bagay</value>
+          </text>
+          <text id="malaria_danger_signs-4">
+            <value>Difikilte pou respire</value>
+          </text>
+          <text id="malaria_danger_signs-5">
+            <value>Je oswa po jòn</value>
+          </text>
+          <text id="malaria_danger_signs-6">
+            <value>Pipi trè fonse, oswa trè piti pipi</value>
+          </text>
+          <text id="malaria_danger_signs-7">
+            <value>Senyen ki pa nòmal</value>
           </text>
           <text id="/data/inputs/source:label">
             <value>Sous</value>
@@ -339,8 +475,14 @@
           <text id="/data/fever_malaria_group/fever_presence:label">
             <value>Èske pasyan an gen lafyèv?</value>
           </text>
+          <text id="/data/fever_malaria_group/temperature:jr:constraintMsg">
+            <value>Dwe ant 30 ak 45</value>
+          </text>
           <text id="/data/fever_malaria_group/temperature:label">
             <value>Ki tanperati li (C)?</value>
+          </text>
+          <text id="/data/fever_malaria_group/temperature_not_fever:label">
+            <value>Tanperati sa a pa yon lafyèv. Verifye mezi a, oswa reponn "Non" nan kesyon sou lafyèv la anwo a.</value>
           </text>
           <text id="/data/fever_malaria_group/fever_duration:label">
             <value>Depi konbyen jou li gen lafyèv la?</value>
@@ -363,8 +505,25 @@
           <text id="/data/rapid_test_group/rapid_test_result:label">
             <value>Bay tès rapid la. Ki rezilta tès rapid la ye?</value>
           </text>
+          <text id="/data/rapid_test_group/malaria_danger_signs:label">
+            <value>Èske pasyan an gen youn nan siy danje sa yo?</value>
+          </text>
+          <text id="/data/rapid_test_group/malaria_danger_signs:hint">
+            <value>Kite l vid si pa gen okenn.</value>
+          </text>
           <text id="/data/results_group:label">
             <value>Rezilta</value>
+          </text>
+          <text id="/data/results_group/res_malaria_severe:label">
+            <value>Malarya ak siy danje</value>
+          </text>
+          <text id="/data/results_group/res_malaria_severe_action:label">
+            <value>Tès malarya pasyan an pozitif epi li gen yon siy danje.
+
+Pwosedi:
+- Referans ijan
+
+Soumèt fòm nan epi fini egzamen an, answit kontinye ak fòm rezime a pou medikaman ak konsèy yo.</value>
           </text>
           <text id="/data/results_group/res_malaria_positive:label">
             <value>Malarya</value>
@@ -379,10 +538,19 @@
             <value>Pasyan an fè tès negatif pou malarya. Soumèt fòm lan epi ranpli egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
           </text>
           <text id="/data/results_group/res_malaria_unclear:label">
-            <value>Pa klè pou malarya</value>
+            <value>Tès malarya pa klè</value>
           </text>
           <text id="/data/results_group/res_malaria_unclear_action:label">
-            <value>Pasyan an prezante sentòm malarya men yo sipoze rezilta a negatif. Soumèt fòm lan epi konplete egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
+            <value>Rezilta tès malarya a pa klè, kidonk malarya pa konfime. Refè tès la ak yon nouvo kit si ou kapab. Soumèt fòm nan epi fini egzamen an, answit kontinye ak fòm rezime a pou medikaman ak konsèy yo.</value>
+          </text>
+          <text id="/data/results_group/res_malaria_not_tested:label">
+            <value>Malarya pa teste</value>
+          </text>
+          <text id="/data/results_group/res_malaria_not_tested_action:label">
+            <value>Pasyan an gen sentòm malarya men li pa t teste, kidonk malarya pa konfime. Soumèt fòm nan epi fini egzamen an, answit kontinye ak fòm rezime a pou medikaman ak konsèy yo.</value>
+          </text>
+          <text id="/data/null_results_group:label">
+            <value>Pa gen rezilta</value>
           </text>
           <text id="/data/null_results_group/null_results_group_note:label">
             <value>Pa gen okenn kondisyon ki te ranpli. Soumèt fòm lan epi konplete egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
@@ -451,7 +619,8 @@
           <fever_malaria_group>
             <fever_presence tag="hidden"/>
             <fever_presence_label/>
-            <temperature>37</temperature>
+            <temperature/>
+            <temperature_not_fever tag="hidden"/>
             <fever_duration>0</fever_duration>
             <previous_fever tag="hidden"/>
             <fever_recurrance tag="hidden"/>
@@ -464,17 +633,24 @@
             <rapid_test tag="hidden"/>
             <rapid_test_result tag="hidden"/>
             <rapid_test_result_label/>
+            <malaria_danger_signs tag="hidden"/>
           </rapid_test_group>
           <calc_malaria_positive tag="hidden"/>
           <calc_malaria_negative tag="hidden"/>
           <calc_malaria_unclear tag="hidden"/>
+          <calc_malaria_not_tested tag="hidden"/>
+          <calc_malaria_severe tag="hidden"/>
           <results_group tag="hidden">
+            <res_malaria_severe tag="hidden"/>
+            <res_malaria_severe_action tag="hidden"/>
             <res_malaria_positive tag="hidden"/>
             <res_malaria_positive_action tag="hidden"/>
             <res_malaria_negative tag="hidden"/>
             <res_malaria_negative_action tag="hidden"/>
             <res_malaria_unclear tag="hidden"/>
             <res_malaria_unclear_action tag="hidden"/>
+            <res_malaria_not_tested tag="hidden"/>
+            <res_malaria_not_tested_action tag="hidden"/>
           </results_group>
           <null_results_group tag="hidden">
             <null_results_group_note tag="hidden"/>
@@ -495,6 +671,9 @@
             <_result_risk_malaria tag="hidden"/>
             <_result_malaria_positive tag="hidden"/>
             <_result_malaria_negative tag="hidden"/>
+            <_result_malaria_unclear tag="hidden"/>
+            <_malaria_not_tested tag="hidden"/>
+            <_malaria_danger_signs tag="hidden"/>
             <_malaria_rapid_test tag="hidden"/>
           </data>
           <meta tag="hidden">
@@ -548,6 +727,42 @@
           </item>
         </root>
       </instance>
+      <instance id="malaria_danger_signs">
+        <root>
+          <item>
+            <itextId>malaria_danger_signs-0</itextId>
+            <name>confused_or_unconscious</name>
+          </item>
+          <item>
+            <itextId>malaria_danger_signs-1</itextId>
+            <name>convulsions</name>
+          </item>
+          <item>
+            <itextId>malaria_danger_signs-2</itextId>
+            <name>too_weak_to_sit_or_stand</name>
+          </item>
+          <item>
+            <itextId>malaria_danger_signs-3</itextId>
+            <name>cannot_drink_or_vomits_everything</name>
+          </item>
+          <item>
+            <itextId>malaria_danger_signs-4</itextId>
+            <name>difficulty_breathing</name>
+          </item>
+          <item>
+            <itextId>malaria_danger_signs-5</itextId>
+            <name>yellow_eyes</name>
+          </item>
+          <item>
+            <itextId>malaria_danger_signs-6</itextId>
+            <name>dark_urine</name>
+          </item>
+          <item>
+            <itextId>malaria_danger_signs-7</itextId>
+            <name>abnormal_bleeding</name>
+          </item>
+        </root>
+      </instance>
       <bind nodeset="/data/inputs" relevant="./source = 'user'"/>
       <bind nodeset="/data/inputs/source" type="string"/>
       <bind nodeset="/data/inputs/source_id" type="string"/>
@@ -577,9 +792,10 @@
       <bind nodeset="/data/patient_age_in_weeks" type="string" calculate="floor((decimal-date-time(today()) - decimal-date-time( /data/patient_date_of_birth )) div 7)"/>
       <bind nodeset="/data/fever_malaria_group/fever_presence" type="string" required="true()"/>
       <bind nodeset="/data/fever_malaria_group/fever_presence_label" type="string" calculate="jr:choice-name( /data/fever_malaria_group/fever_presence , ' /data/fever_malaria_group/fever_presence ')"/>
-      <bind nodeset="/data/fever_malaria_group/temperature" type="int" relevant=" /data/fever_malaria_group/fever_presence  = 'yes'"/>
+      <bind nodeset="/data/fever_malaria_group/temperature" type="decimal" relevant=" /data/fever_malaria_group/fever_presence  = 'yes'" constraint=". &gt;= 30 and . &lt;= 45" jr:constraintMsg="jr:itext('/data/fever_malaria_group/temperature:jr:constraintMsg')"/>
+      <bind nodeset="/data/fever_malaria_group/temperature_not_fever" readonly="true()" type="string" relevant=" /data/fever_malaria_group/fever_presence  = 'yes' and  /data/fever_malaria_group/temperature  != '' and  /data/fever_malaria_group/temperature  &lt;= 37.5"/>
       <bind nodeset="/data/fever_malaria_group/fever_duration" type="int" relevant=" /data/fever_malaria_group/fever_presence  = 'yes'"/>
-      <bind nodeset="/data/fever_malaria_group/previous_fever" type="string" required="true()" relevant=" /data/fever_malaria_group/fever_presence  != 'no'"/>
+      <bind nodeset="/data/fever_malaria_group/previous_fever" type="string" required="true()" relevant=" /data/fever_malaria_group/fever_presence  = 'no'"/>
       <bind nodeset="/data/fever_malaria_group/fever_recurrance" type="string" required="true()" relevant=" /data/fever_malaria_group/fever_presence  = 'yes' or  /data/fever_malaria_group/previous_fever  = 'yes'"/>
       <bind nodeset="/data/fever_malaria_group/fever_recurrance_label" type="string" calculate="jr:choice-name( /data/fever_malaria_group/fever_recurrance , ' /data/fever_malaria_group/fever_recurrance ')"/>
       <bind nodeset="/data/fever_malaria_group/malaria_symptoms" type="string" relevant=" /data/fever_malaria_group/fever_presence  = 'yes' or  /data/fever_malaria_group/previous_fever  = 'yes'"/>
@@ -589,16 +805,23 @@
       <bind nodeset="/data/rapid_test_group/rapid_test" type="string" required="true()"/>
       <bind nodeset="/data/rapid_test_group/rapid_test_result" type="string" required="true()" relevant=" /data/rapid_test_group/rapid_test  = 'yes'"/>
       <bind nodeset="/data/rapid_test_group/rapid_test_result_label" type="string" calculate="jr:choice-name( /data/rapid_test_group/rapid_test_result , ' /data/rapid_test_group/rapid_test_result ')"/>
+      <bind nodeset="/data/rapid_test_group/malaria_danger_signs" type="string" relevant=" /data/rapid_test_group/rapid_test_result  = 'positive'"/>
       <bind nodeset="/data/calc_malaria_positive" type="string" calculate="if( /data/rapid_test_group/rapid_test_result  = 'positive', 'true', 'false')"/>
       <bind nodeset="/data/calc_malaria_negative" type="string" calculate="if( /data/rapid_test_group/rapid_test_result  = 'negative', 'true', 'false')"/>
       <bind nodeset="/data/calc_malaria_unclear" type="string" calculate="if( /data/rapid_test_group/rapid_test_result  = 'unclear','true','false')"/>
+      <bind nodeset="/data/calc_malaria_not_tested" type="string" calculate="if( /data/calc_risk_malaria  = 'true' and  /data/rapid_test_group/rapid_test  = 'no', 'true', 'false')"/>
+      <bind nodeset="/data/calc_malaria_severe" type="string" calculate="if( /data/calc_malaria_positive  = 'true' and count-selected( /data/rapid_test_group/malaria_danger_signs ) &gt; 0, 'true', 'false')"/>
       <bind nodeset="/data/results_group" relevant=" /data/calc_risk_malaria  = 'true'"/>
-      <bind nodeset="/data/results_group/res_malaria_positive" readonly="true()" type="string" relevant=" /data/calc_malaria_positive  = 'true'"/>
-      <bind nodeset="/data/results_group/res_malaria_positive_action" readonly="true()" type="string" relevant=" /data/calc_malaria_positive  = 'true'"/>
+      <bind nodeset="/data/results_group/res_malaria_severe" readonly="true()" type="string" relevant=" /data/calc_malaria_severe  = 'true'"/>
+      <bind nodeset="/data/results_group/res_malaria_severe_action" readonly="true()" type="string" relevant=" /data/calc_malaria_severe  = 'true'"/>
+      <bind nodeset="/data/results_group/res_malaria_positive" readonly="true()" type="string" relevant=" /data/calc_malaria_positive  = 'true' and  /data/calc_malaria_severe  != 'true'"/>
+      <bind nodeset="/data/results_group/res_malaria_positive_action" readonly="true()" type="string" relevant=" /data/calc_malaria_positive  = 'true' and  /data/calc_malaria_severe  != 'true'"/>
       <bind nodeset="/data/results_group/res_malaria_negative" readonly="true()" type="string" relevant=" /data/calc_malaria_negative  = 'true'"/>
       <bind nodeset="/data/results_group/res_malaria_negative_action" readonly="true()" type="string" relevant=" /data/calc_malaria_negative  = 'true'"/>
-      <bind nodeset="/data/results_group/res_malaria_unclear" readonly="true()" type="string" relevant=" /data/calc_malaria_negative  = 'unclear' or  /data/rapid_test_group/rapid_test  = 'no'"/>
-      <bind nodeset="/data/results_group/res_malaria_unclear_action" readonly="true()" type="string" relevant=" /data/calc_malaria_negative  = 'unclear' or  /data/rapid_test_group/rapid_test  = 'no'"/>
+      <bind nodeset="/data/results_group/res_malaria_unclear" readonly="true()" type="string" relevant=" /data/calc_malaria_unclear  = 'true'"/>
+      <bind nodeset="/data/results_group/res_malaria_unclear_action" readonly="true()" type="string" relevant=" /data/calc_malaria_unclear  = 'true'"/>
+      <bind nodeset="/data/results_group/res_malaria_not_tested" readonly="true()" type="string" relevant=" /data/calc_malaria_not_tested  = 'true'"/>
+      <bind nodeset="/data/results_group/res_malaria_not_tested_action" readonly="true()" type="string" relevant=" /data/calc_malaria_not_tested  = 'true'"/>
       <bind nodeset="/data/null_results_group" relevant=" /data/calc_risk_malaria  = 'false'"/>
       <bind nodeset="/data/null_results_group/null_results_group_note" readonly="true()" type="string"/>
       <bind nodeset="/data/actions_confirmation" relevant=" /data/calc_risk_malaria  = 'true'"/>
@@ -615,6 +838,9 @@
       <bind nodeset="/data/data/_result_risk_malaria" type="string" calculate="if( /data/calc_risk_malaria ='true', 'true', 'false')"/>
       <bind nodeset="/data/data/_result_malaria_positive" type="string" calculate="if( /data/calc_malaria_positive ='true', 'true', 'false')"/>
       <bind nodeset="/data/data/_result_malaria_negative" type="string" calculate="if( /data/calc_malaria_negative ='true', 'true', 'false')"/>
+      <bind nodeset="/data/data/_result_malaria_unclear" type="string" calculate="if( /data/calc_malaria_unclear ='true', 'true', 'false')"/>
+      <bind nodeset="/data/data/_malaria_not_tested" type="string" calculate="if( /data/calc_malaria_not_tested ='true', 'true', 'false')"/>
+      <bind nodeset="/data/data/_malaria_danger_signs" type="string" calculate="if( /data/calc_malaria_severe ='true', 'true', 'false')"/>
       <bind nodeset="/data/data/_malaria_rapid_test" type="string" calculate="if( /data/actions_confirmation/malaria_rapid_test  = 'yes', 1,  /data/actions_confirmation/malaria_rapid_test_other )"/>
       <bind nodeset="/data/meta/instanceID" type="string" readonly="true()" jr:preload="uid"/>
     </model>
@@ -650,6 +876,9 @@
       </select1>
       <input ref="/data/fever_malaria_group/temperature">
         <label ref="jr:itext('/data/fever_malaria_group/temperature:label')"/>
+      </input>
+      <input ref="/data/fever_malaria_group/temperature_not_fever" appearance="yellow">
+        <label ref="jr:itext('/data/fever_malaria_group/temperature_not_fever:label')"/>
       </input>
       <input ref="/data/fever_malaria_group/fever_duration">
         <label ref="jr:itext('/data/fever_malaria_group/fever_duration:label')"/>
@@ -692,30 +921,51 @@
           <label ref="jr:itext(itextId)"/>
         </itemset>
       </select1>
+      <select ref="/data/rapid_test_group/malaria_danger_signs">
+        <label ref="jr:itext('/data/rapid_test_group/malaria_danger_signs:label')"/>
+        <hint ref="jr:itext('/data/rapid_test_group/malaria_danger_signs:hint')"/>
+        <itemset nodeset="instance('malaria_danger_signs')/root/item">
+          <value ref="name"/>
+          <label ref="jr:itext(itextId)"/>
+        </itemset>
+      </select>
     </group>
     <group appearance="field-list summary" ref="/data/results_group">
       <label ref="jr:itext('/data/results_group:label')"/>
-      <input ref="/data/results_group/res_malaria_positive" appearance="h1 red">
+      <input ref="/data/results_group/res_malaria_severe" appearance="h1 red">
+        <label ref="jr:itext('/data/results_group/res_malaria_severe:label')"/>
+      </input>
+      <input ref="/data/results_group/res_malaria_severe_action">
+        <label ref="jr:itext('/data/results_group/res_malaria_severe_action:label')"/>
+      </input>
+      <input ref="/data/results_group/res_malaria_positive" appearance="h1 yellow">
         <label ref="jr:itext('/data/results_group/res_malaria_positive:label')"/>
       </input>
       <input ref="/data/results_group/res_malaria_positive_action">
         <label ref="jr:itext('/data/results_group/res_malaria_positive_action:label')"/>
       </input>
-      <input ref="/data/results_group/res_malaria_negative" appearance="h1 yellow">
+      <input ref="/data/results_group/res_malaria_negative" appearance="h1 green">
         <label ref="jr:itext('/data/results_group/res_malaria_negative:label')"/>
       </input>
       <input ref="/data/results_group/res_malaria_negative_action">
         <label ref="jr:itext('/data/results_group/res_malaria_negative_action:label')"/>
       </input>
-      <input ref="/data/results_group/res_malaria_unclear">
+      <input ref="/data/results_group/res_malaria_unclear" appearance="h1 yellow">
         <label ref="jr:itext('/data/results_group/res_malaria_unclear:label')"/>
       </input>
       <input ref="/data/results_group/res_malaria_unclear_action">
         <label ref="jr:itext('/data/results_group/res_malaria_unclear_action:label')"/>
       </input>
+      <input ref="/data/results_group/res_malaria_not_tested" appearance="h1 yellow">
+        <label ref="jr:itext('/data/results_group/res_malaria_not_tested:label')"/>
+      </input>
+      <input ref="/data/results_group/res_malaria_not_tested_action">
+        <label ref="jr:itext('/data/results_group/res_malaria_not_tested_action:label')"/>
+      </input>
     </group>
     <group appearance="field-list summary" ref="/data/null_results_group">
-      <input ref="/data/null_results_group/null_results_group_note" appearance="h1green">
+      <label ref="jr:itext('/data/null_results_group:label')"/>
+      <input ref="/data/null_results_group/null_results_group_note" appearance="h1 green">
         <label ref="jr:itext('/data/null_results_group/null_results_group_note:label')"/>
       </input>
     </group>

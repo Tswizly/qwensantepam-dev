@@ -90,10 +90,10 @@
             <value>The youth may have impetigo or folliculitis. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/results_group/res_ring_worm:label">
-            <value>Ring Worm (Tinea)</value>
+            <value>Ringworm (Tinea)</value>
           </text>
           <text id="/data/results_group/res_ring_worm_action:label">
-            <value>The youth may have ring worm. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
+            <value>The youth may have ringworm. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/results_group/res_scabies:label">
             <value>Scabies</value>
@@ -580,8 +580,8 @@
       <bind nodeset="/data/skin_conditions_group/skin_symptoms" type="string"/>
       <bind nodeset="/data/skin_conditions_group/skin_symptoms_label" type="string" calculate="concat(if(selected-at( /data/skin_conditions_group/skin_symptoms , 0) != '', jr:choice-name(selected-at( /data/skin_conditions_group/skin_symptoms , 0), ' /data/skin_conditions_group/skin_symptoms '), ''), if(selected-at( /data/skin_conditions_group/skin_symptoms , 1) != '', concat(', ', jr:choice-name(selected-at( /data/skin_conditions_group/skin_symptoms , 1), ' /data/skin_conditions_group/skin_symptoms ')), ''), if(selected-at( /data/skin_conditions_group/skin_symptoms , 2) != '', concat(', ', jr:choice-name(selected-at( /data/skin_conditions_group/skin_symptoms , 2), ' /data/skin_conditions_group/skin_symptoms ')), ''), if(selected-at( /data/skin_conditions_group/skin_symptoms , 3) != '', concat(', ', jr:choice-name(selected-at( /data/skin_conditions_group/skin_symptoms , 3), ' /data/skin_conditions_group/skin_symptoms ')), ''), if(selected-at( /data/skin_conditions_group/skin_symptoms , 4) != '', concat(', ', jr:choice-name(selected-at( /data/skin_conditions_group/skin_symptoms , 4), ' /data/skin_conditions_group/skin_symptoms ')), ''), if(selected-at( /data/skin_conditions_group/skin_symptoms , 5) != '', concat(', ', jr:choice-name(selected-at( /data/skin_conditions_group/skin_symptoms , 5), ' /data/skin_conditions_group/skin_symptoms ')), ''), if(selected-at( /data/skin_conditions_group/skin_symptoms , 6) != '', concat(', ', jr:choice-name(selected-at( /data/skin_conditions_group/skin_symptoms , 6), ' /data/skin_conditions_group/skin_symptoms ')), ''))"/>
       <bind nodeset="/data/calc_impetigo" type="string" calculate="if(selected( /data/skin_conditions_group/skin_symptoms , 'crusts_lesions') or selected( /data/skin_conditions_group/skin_symptoms , 'blisters_sores'), 'true', 'false')"/>
-      <bind nodeset="/data/calc_ring_worm" type="string" calculate="if(selected( /data/skin_conditions_group/skin_symptoms , 'itchy_circular'), 'true', 'false')"/>
-      <bind nodeset="/data/calc_scabies" type="string" calculate="if(selected( /data/skin_conditions_group/skin_symptoms , 'rash_torso') and selected( /data/skin_conditions_group/skin_symptoms , 'rash_web') and selected( /data/skin_conditions_group/skin_symptoms , 'face_spared'), 'true', 'false')"/>
+      <bind nodeset="/data/calc_ring_worm" type="string" calculate="if(selected( /data/skin_conditions_group/skin_symptoms , 'itching') or selected( /data/skin_conditions_group/skin_symptoms , 'itchy_circular'), 'true', 'false')"/>
+      <bind nodeset="/data/calc_scabies" type="string" calculate="if(selected( /data/skin_conditions_group/skin_symptoms , 'rash_torso') or selected( /data/skin_conditions_group/skin_symptoms , 'rash_web') or selected( /data/skin_conditions_group/skin_symptoms , 'face_spared'), 'true', 'false')"/>
       <bind nodeset="/data/results_group" relevant=" /data/calc_impetigo  = 'true' or  /data/calc_ring_worm  = 'true' or  /data/calc_scabies  = 'true'"/>
       <bind nodeset="/data/results_group/res_impetigo" readonly="true()" type="string" relevant=" /data/calc_impetigo  = 'true'"/>
       <bind nodeset="/data/results_group/res_impetigo_action" readonly="true()" type="string" relevant=" /data/calc_impetigo  = 'true'"/>

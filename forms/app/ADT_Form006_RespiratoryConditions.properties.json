@@ -1,9 +1,22 @@
 {
-  "title": "form.adt.respiratory_conditions.title",
+  "title": [
+    {
+      "locale": "en",
+      "content": "Respiratory Conditions Form - Adult"
+    },
+    {
+      "locale": "fr",
+      "content": "Formulaire affections respiratoires - Adulte"
+    },
+    {
+      "locale": "ht",
+      "content": "Fòm pwoblèm respiratwa - Granmoun"
+    }
+  ],
   "icon": "icon-condition-cough@2x",
   "context": {
     "person": false,
     "place": false,
     "expression": "ageInYears(contact) >= 18 && ageInYears(contact) <= 64"
   }
-}
+}

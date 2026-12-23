@@ -1,9 +1,22 @@
 {
-  "title": "form.adt.fever.title",
+  "title": [
+    {
+      "locale": "en",
+      "content": "Fever Form"
+    },
+    {
+      "locale": "fr",
+      "content": "Formulaire fièvre"
+    },
+    {
+      "locale": "ht",
+      "content": "Fòm lafyèv"
+    }
+  ],
   "icon": "icon-condition-fever@2x",
   "context": {
     "person": false,
     "place": false,
     "expression": "ageInYears(contact) >= 18"
   }
-}
+}

@@ -1,9 +1,22 @@
 {
-  "title": "form.adt.skin_conditions.title",
+  "title": [
+    {
+      "locale": "en",
+      "content": "Skin Conditions Form - Adult"
+    },
+    {
+      "locale": "fr",
+      "content": "Formulaire affections cutanées - Adulte"
+    },
+    {
+      "locale": "ht",
+      "content": "Fòm pwoblèm po - Granmoun"
+    }
+  ],
   "icon": "icon-condition-rash",
   "context": {
     "person": false,
     "place": false,
     "expression": "ageInYears(contact) >= 18"
   }
-}
+}

@@ -1,9 +1,22 @@
 {
-  "title": "form.chd.summary.title",
+  "title": [
+    {
+      "locale": "en",
+      "content": "Summary Form - Child (0-5)"
+    },
+    {
+      "locale": "fr",
+      "content": "Formulaire récapitulatif - Enfant (0-5 ans)"
+    },
+    {
+      "locale": "ht",
+      "content": "Fòm rezime - Timoun (0-5 an)"
+    }
+  ],
   "icon": "no_image_selected",
   "context": {
     "person": false,
     "place": false,
     "expression": "ageInYears(contact) >= 0 && ageInYears(contact) <= 5"
   }
-}
+}

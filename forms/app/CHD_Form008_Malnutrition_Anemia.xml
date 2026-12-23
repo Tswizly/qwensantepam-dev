@@ -9,7 +9,7 @@
             <value>Lethargy</value>
           </text>
           <text id="anemia_symptoms-1">
-            <value>Oedema</value>
+            <value>Edema</value>
           </text>
           <text id="anemia_symptoms-2">
             <value>Respiratory distress</value>
@@ -18,7 +18,7 @@
             <value>Pale complexion</value>
           </text>
           <text id="anemia_symptoms-4">
-            <value>Sclera / light sclera</value>
+            <value>Pale / light sclera</value>
           </text>
           <text id="muac_result-0">
             <value>MUAC yellow/red</value>
@@ -72,7 +72,7 @@
             <value>Malnutrition and Anemia Checkup</value>
           </text>
           <text id="/data/malnutrition_anemia_checkup_group/anemia_symptoms:label">
-            <value>Looks at the color of the conjunctiva and skin, as well as other anemia symptoms. Which of the following symptoms does the child exhibit?</value>
+            <value>Look at the color of the conjunctiva and skin, as well as other anemia symptoms. Which of the following symptoms does the child exhibit?</value>
           </text>
           <text id="/data/malnutrition_anemia_checkup_group/muac_result:label">
             <value>Use MUAC band and record result.</value>
@@ -99,7 +99,7 @@
             <value>The child may have moderate anemia. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/null_results_group:label">
-            <value>Null Results Group</value>
+            <value>No Results</value>
           </text>
           <text id="/data/null_results_group/res_null_results:label">
             <value>No conditions were met. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
@@ -200,7 +200,7 @@
             <value>L'enfant présente peut-être une anémie modérée. Veuillez soumettre le formulaire et compléter l'examen médical, puis passer au formulaire récapitulatif des traitements médicamenteux et des consultations.</value>
           </text>
           <text id="/data/null_results_group:label">
-            <value>Groupe de résultats nuls</value>
+            <value>Aucun résultat</value>
           </text>
           <text id="/data/null_results_group/res_null_results:label">
             <value>Aucune condition n'a été remplie. Veuillez soumettre le formulaire et compléter le bilan de santé, puis passer au formulaire récapitulatif des procédures médicales et de consultation.</value>
@@ -337,7 +337,7 @@
             <value>Timoun nan ka gen anemi modere. Soumèt fòm lan epi ranpli egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
           </text>
           <text id="/data/null_results_group:label">
-            <value>Gwoup rezilta nil</value>
+            <value>Pa gen rezilta</value>
           </text>
           <text id="/data/null_results_group/res_null_results:label">
             <value>Pa gen okenn kondisyon ki te ranpli. Soumèt fòm lan epi konplete egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>

@@ -1,9 +1,22 @@
 {
-  "title": "form.chd.digestive_conditions.title",
+  "title": [
+    {
+      "locale": "en",
+      "content": "Digestive Conditions Form - Child (0-5)"
+    },
+    {
+      "locale": "fr",
+      "content": "Formulaire troubles digestifs - Enfant (0-5 ans)"
+    },
+    {
+      "locale": "ht",
+      "content": "Fòm pwoblèm dijestif - Timoun (0-5 an)"
+    }
+  ],
   "icon": "icon-condition-diarrhea@2x",
   "context": {
     "person": false,
     "place": false,
     "expression": "ageInYears(contact) >= 0 && ageInYears(contact) <= 5"
   }
-}
+}

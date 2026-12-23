@@ -1,9 +1,22 @@
 {
-  "title": "form.yaa.digestive_conditions.title",
+  "title": [
+    {
+      "locale": "en",
+      "content": "Digestive Conditions Form - Youth (6-17)"
+    },
+    {
+      "locale": "fr",
+      "content": "Formulaire troubles digestifs - Jeune (6-17 ans)"
+    },
+    {
+      "locale": "ht",
+      "content": "Fòm pwoblèm dijestif - Jèn (6-17 an)"
+    }
+  ],
   "icon": "icon-condition-diarrhea@2x",
   "context": {
     "person": false,
     "place": false,
     "expression": "ageInYears(contact) >= 6 && ageInYears(contact) <= 17"
   }
-}
+}

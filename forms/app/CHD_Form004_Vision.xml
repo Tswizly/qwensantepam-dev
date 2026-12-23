@@ -583,6 +583,8 @@
             <_va_distance_left/>
             <_has_parent_concerns/>
             <_has_birth_defects/>
+            <_va_distance_right_label tag="hidden"/>
+            <_va_distance_left_label tag="hidden"/>
           </data>
           <meta tag="hidden">
             <instanceID/>
@@ -700,6 +702,8 @@
       <bind nodeset="/data/data/_va_distance_left" type="string" calculate=" /data/distance_va_group/va_distance_left "/>
       <bind nodeset="/data/data/_has_parent_concerns" type="string" calculate=" /data/case_history_group/history_parent_concerns "/>
       <bind nodeset="/data/data/_has_birth_defects" type="string" calculate=" /data/case_history_group/history_birth_defects "/>
+      <bind nodeset="/data/data/_va_distance_right_label" type="string" calculate="if( /data/distance_va_group/va_distance_right_label  != '',  /data/distance_va_group/va_distance_right_label , '')"/>
+      <bind nodeset="/data/data/_va_distance_left_label" type="string" calculate="if( /data/distance_va_group/va_distance_left_label  != '',  /data/distance_va_group/va_distance_left_label , '')"/>
       <bind nodeset="/data/meta/instanceID" type="string" readonly="true()" jr:preload="uid"/>
     </model>
   </h:head>

@@ -615,6 +615,8 @@
             <_referral_reason_history/>
             <_referral_reason_va/>
             <_referral_reason_external/>
+            <_va_distance_right_label tag="hidden"/>
+            <_va_distance_left_label tag="hidden"/>
           </data>
           <meta tag="hidden">
             <instanceID/>
@@ -745,6 +747,8 @@
       <bind nodeset="/data/data/_referral_reason_history" type="string" jr:constraintMsg="jr:itext('/data/data/_referral_reason_history:jr:constraintMsg')" calculate=" /data/calc_refer_history "/>
       <bind nodeset="/data/data/_referral_reason_va" type="string" jr:constraintMsg="jr:itext('/data/data/_referral_reason_va:jr:constraintMsg')" calculate=" /data/calc_refer_va "/>
       <bind nodeset="/data/data/_referral_reason_external" type="string" jr:constraintMsg="jr:itext('/data/data/_referral_reason_external:jr:constraintMsg')" calculate=" /data/calc_refer_external "/>
+      <bind nodeset="/data/data/_va_distance_right_label" type="string" calculate="if( /data/distance_va_group/va_distance_right_label  != '',  /data/distance_va_group/va_distance_right_label , '')"/>
+      <bind nodeset="/data/data/_va_distance_left_label" type="string" calculate="if( /data/distance_va_group/va_distance_left_label  != '',  /data/distance_va_group/va_distance_left_label , '')"/>
       <bind nodeset="/data/meta/instanceID" type="string" readonly="true()" jr:preload="uid"/>
     </model>
   </h:head>

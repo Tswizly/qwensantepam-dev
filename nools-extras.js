@@ -4,8 +4,15 @@ const getField = (report, fieldPath) => ['fields', ...(fieldPath || '').split('.
     return prev[fieldName];
   }, report);
 
+// A person is deceased when the server has set date_of_death, or when the newest death report
+// on this device has not been undone (covers the time before the death report has synced).
 function isAlive(contact) {
-  return contact && contact.contact && !contact.contact.date_of_death;
+  if (!contact || !contact.contact || contact.contact.date_of_death) return false;
+  const newest = formName => (contact.reports || [])
+    .filter(report => report.form === formName)
+    .reduce((latest, report) => Math.max(latest, report.reported_date), 0);
+  const lastDeathReport = newest('GEN_Form005_DeathReport');
+  return lastDeathReport === 0 || newest('GEN_Form006_UndoDeathReport') > lastDeathReport;
 }
 
 const TRIAGE_FORM_NAMES = ['TRI_Form001_Triage', 'TRI_Form002_Child_Triage'];
@@ -70,4 +77,4 @@ module.exports = {
   isLatestTriageEncounter,
   getEncounterFieldValue,
   hasConditionOnContact
-};
+};

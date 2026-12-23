@@ -1,9 +1,22 @@
 {
-  "title": "form.adt.anemia.title",
+  "title": [
+    {
+      "locale": "en",
+      "content": "Anemia Form"
+    },
+    {
+      "locale": "fr",
+      "content": "Formulaire anémie"
+    },
+    {
+      "locale": "ht",
+      "content": "Fòm anemi"
+    }
+  ],
   "icon": "no_image_selected",
   "context": {
     "person": false,
     "place": false,
     "expression": "ageInYears(contact) >= 18"
   }
-}
+}

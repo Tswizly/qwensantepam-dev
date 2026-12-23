@@ -1,4 +1,0 @@
-{
-  "expression": "user.role === 'program_officer'",
-  "permission": "can_create_places"
-}

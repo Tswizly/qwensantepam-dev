@@ -15,7 +15,7 @@
             <value>Register condition</value>
           </text>
           <text id="Form_purpose-1">
-            <value>Perform followup</value>
+            <value>Perform follow-up</value>
           </text>
           <text id="uti_std_symptoms-0">
             <value>Fever above 38</value>
@@ -42,7 +42,7 @@
             <value>Ulcer of genital parts</value>
           </text>
           <text id="uti_std_symptoms-8">
-            <value>Oedema</value>
+            <value>Edema</value>
           </text>
           <text id="uti_std_symptoms-9">
             <value>High blood pressure</value>
@@ -99,10 +99,13 @@
             <value>Nurse phone</value>
           </text>
           <text id="/data/perform_followup_group:label">
-            <value>Perform followup</value>
+            <value>UTI and STD Checkup</value>
           </text>
           <text id="/data/perform_followup_group/uti_std_symptoms:label">
             <value>Does the youth exhibit any of the following UTI or STD symptoms?</value>
+          </text>
+          <text id="/data/perform_followup_group/temperature:jr:constraintMsg">
+            <value>Must be between 30 and 45</value>
           </text>
           <text id="/data/perform_followup_group/temperature:label">
             <value>What is the youth's temperature?</value>
@@ -138,7 +141,7 @@
             <value>Risk of other STD</value>
           </text>
           <text id="/data/results_group/res_other_std_action:label">
-            <value>The youth is at risk of other STD. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
+            <value>The youth is at risk of another STD. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/null_results_group:label">
             <value>Null results</value>
@@ -242,10 +245,13 @@
             <value>Téléphone de l'infirmière</value>
           </text>
           <text id="/data/perform_followup_group:label">
-            <value>Effectuer un suivi</value>
+            <value>Bilan infections urinaires et IST</value>
           </text>
           <text id="/data/perform_followup_group/uti_std_symptoms:label">
             <value>Le jeune présente-t-il l'un des symptômes suivants d'infection urinaire ou d'IST ?</value>
+          </text>
+          <text id="/data/perform_followup_group/temperature:jr:constraintMsg">
+            <value>Doit être compris entre 30 et 45</value>
           </text>
           <text id="/data/perform_followup_group/temperature:label">
             <value>Quelle est la température des jeunes ?</value>
@@ -385,10 +391,13 @@
             <value>Telefòn enfimyè</value>
           </text>
           <text id="/data/perform_followup_group:label">
-            <value>Fè swivi</value>
+            <value>Tcheke enfeksyon pipi ak MST</value>
           </text>
           <text id="/data/perform_followup_group/uti_std_symptoms:label">
             <value>Èske jèn nan prezante nenpòt nan sentòm enfeksyon urin oswa maladi transmisib sa yo?</value>
+          </text>
+          <text id="/data/perform_followup_group/temperature:jr:constraintMsg">
+            <value>Dwe ant 30 ak 45</value>
           </text>
           <text id="/data/perform_followup_group/temperature:label">
             <value>Ki tanperati jèn gason an?</value>
@@ -641,7 +650,7 @@
       <bind nodeset="/data/patient_age_in_weeks" type="string" calculate="floor((decimal-date-time(today()) - decimal-date-time( /data/patient_date_of_birth )) div 7)"/>
       <bind nodeset="/data/perform_followup_group/uti_std_symptoms" type="string"/>
       <bind nodeset="/data/perform_followup_group/uti_std_symptoms_label" type="string" calculate="concat(if(selected-at( /data/perform_followup_group/uti_std_symptoms , 0) != '', jr:choice-name(selected-at( /data/perform_followup_group/uti_std_symptoms , 0), ' /data/perform_followup_group/uti_std_symptoms '), ''), if(selected-at( /data/perform_followup_group/uti_std_symptoms , 1) != '', concat(', ', jr:choice-name(selected-at( /data/perform_followup_group/uti_std_symptoms , 1), ' /data/perform_followup_group/uti_std_symptoms ')), ''), if(selected-at( /data/perform_followup_group/uti_std_symptoms , 2) != '', concat(', ', jr:choice-name(selected-at( /data/perform_followup_group/uti_std_symptoms , 2), ' /data/perform_followup_group/uti_std_symptoms ')), ''), if(selected-at( /data/perform_followup_group/uti_std_symptoms , 3) != '', concat(', ', jr:choice-name(selected-at( /data/perform_followup_group/uti_std_symptoms , 3), ' /data/perform_followup_group/uti_std_symptoms ')), ''), if(selected-at( /data/perform_followup_group/uti_std_symptoms , 4) != '', concat(', ', jr:choice-name(selected-at( /data/perform_followup_group/uti_std_symptoms , 4), ' /data/perform_followup_group/uti_std_symptoms ')), ''), if(selected-at( /data/perform_followup_group/uti_std_symptoms , 5) != '', concat(', ', jr:choice-name(selected-at( /data/perform_followup_group/uti_std_symptoms , 5), ' /data/perform_followup_group/uti_std_symptoms ')), ''), if(selected-at( /data/perform_followup_group/uti_std_symptoms , 6) != '', concat(', ', jr:choice-name(selected-at( /data/perform_followup_group/uti_std_symptoms , 6), ' /data/perform_followup_group/uti_std_symptoms ')), ''), if(selected-at( /data/perform_followup_group/uti_std_symptoms , 7) != '', concat(', ', jr:choice-name(selected-at( /data/perform_followup_group/uti_std_symptoms , 7), ' /data/perform_followup_group/uti_std_symptoms ')), ''), if(selected-at( /data/perform_followup_group/uti_std_symptoms , 8) != '', concat(', ', jr:choice-name(selected-at( /data/perform_followup_group/uti_std_symptoms , 8), ' /data/perform_followup_group/uti_std_symptoms ')), ''), if(selected-at( /data/perform_followup_group/uti_std_symptoms , 9) != '', concat(', ', jr:choice-name(selected-at( /data/perform_followup_group/uti_std_symptoms , 9), ' /data/perform_followup_group/uti_std_symptoms ')), ''))"/>
-      <bind nodeset="/data/perform_followup_group/temperature" type="decimal" required="true()" relevant="selected( /data/perform_followup_group/uti_std_symptoms , 'fever_above_38')"/>
+      <bind nodeset="/data/perform_followup_group/temperature" type="decimal" required="true()" relevant="selected( /data/perform_followup_group/uti_std_symptoms , 'fever_above_38')" constraint=". &gt;= 30 and . &lt;= 45" jr:constraintMsg="jr:itext('/data/perform_followup_group/temperature:jr:constraintMsg')"/>
       <bind nodeset="/data/perform_followup_group/urinary_strip_feasibility" type="string" required="true()"/>
       <bind nodeset="/data/perform_followup_group/urinary_strip_feasibility_label" type="string" calculate="jr:choice-name( /data/perform_followup_group/urinary_strip_feasibility , ' /data/perform_followup_group/urinary_strip_feasibility ')"/>
       <bind nodeset="/data/perform_followup_group/urinary_strip_result" type="string" required="true()" relevant=" /data/perform_followup_group/urinary_strip_feasibility  = 'yes'"/>

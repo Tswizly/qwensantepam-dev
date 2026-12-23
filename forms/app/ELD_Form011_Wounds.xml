@@ -872,6 +872,13 @@
             <_bleeding tag="hidden"/>
             <_infection_symptoms tag="hidden"/>
             <_referral_needed tag="hidden"/>
+            <_severity_level_label tag="hidden"/>
+            <_wound_duration_label tag="hidden"/>
+            <_bleeding_label tag="hidden"/>
+            <_infection_symptoms_label tag="hidden"/>
+            <_referral_needed_label tag="hidden"/>
+            <_wound_types_label tag="hidden"/>
+            <_body_part_label tag="hidden"/>
           </data>
           <meta tag="hidden">
             <instanceID/>
@@ -1116,6 +1123,13 @@
       <bind nodeset="/data/data/_bleeding" type="string" calculate=" /data/wound_assessment_group/bleeding "/>
       <bind nodeset="/data/data/_infection_symptoms" type="string" calculate=" /data/wound_assessment_group/infection_symptoms "/>
       <bind nodeset="/data/data/_referral_needed" type="string" calculate=" /data/wound_assessment_group/referral_needed "/>
+      <bind nodeset="/data/data/_severity_level_label" type="string" calculate="if( /data/wound_assessment_group/severity_level_label  != '',  /data/wound_assessment_group/severity_level_label , '')"/>
+      <bind nodeset="/data/data/_wound_duration_label" type="string" calculate="if( /data/wound_assessment_group/wound_duration_label  != '',  /data/wound_assessment_group/wound_duration_label , '')"/>
+      <bind nodeset="/data/data/_bleeding_label" type="string" calculate="if( /data/wound_assessment_group/bleeding_label  != '',  /data/wound_assessment_group/bleeding_label , '')"/>
+      <bind nodeset="/data/data/_infection_symptoms_label" type="string" calculate="if( /data/wound_assessment_group/infection_symptoms_label  != '',  /data/wound_assessment_group/infection_symptoms_label , '')"/>
+      <bind nodeset="/data/data/_referral_needed_label" type="string" calculate="if( /data/wound_assessment_group/referral_needed_label  != '',  /data/wound_assessment_group/referral_needed_label , '')"/>
+      <bind nodeset="/data/data/_wound_types_label" type="string" calculate="concat( /data/wound_assessment_group/wound_types_label , if( /data/wound_assessment_group/wound_type_other  != '', concat(' (',  /data/wound_assessment_group/wound_type_other , ')'), ''))"/>
+      <bind nodeset="/data/data/_body_part_label" type="string" calculate="concat( /data/wound_assessment_group/body_part_label , if( /data/wound_assessment_group/body_part_other  != '', concat(' (',  /data/wound_assessment_group/body_part_other , ')'), ''))"/>
       <bind nodeset="/data/meta/instanceID" type="string" readonly="true()" jr:preload="uid"/>
     </model>
   </h:head>

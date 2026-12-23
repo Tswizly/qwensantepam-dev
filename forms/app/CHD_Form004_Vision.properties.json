@@ -1,9 +1,22 @@
 {
-  "title": "form.chd.vision.title",
+  "title": [
+    {
+      "locale": "en",
+      "content": "Vision Form - Child (0-5)"
+    },
+    {
+      "locale": "fr",
+      "content": "Formulaire vision - Enfant (0-5 ans)"
+    },
+    {
+      "locale": "ht",
+      "content": "Fòm vizyon - Timoun (0-5 an)"
+    }
+  ],
   "icon": "no_image_selected",
   "context": {
     "person": false,
     "place": false,
     "expression": "ageInYears(contact) >= 0 && ageInYears(contact) <= 5"
   }
-}
+}

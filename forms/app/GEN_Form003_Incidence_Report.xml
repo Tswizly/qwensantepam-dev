@@ -192,7 +192,7 @@
             <value>Nurse phone</value>
           </text>
           <text id="/data/incidence_report:label">
-            <value>Incidence Report</value>
+            <value>Incident Report</value>
           </text>
           <text id="/data/incidence_report/incident_date_time:label">
             <value>When did the incident occur?</value>
@@ -270,7 +270,7 @@
             <value>Specify other support needed</value>
           </text>
           <text id="/data/incidence_report/report_submission_note:label">
-            <value>Thank you for completing this incidence report. Your supervisor will review this report immediately. If you are in immediate danger, contact your emergency coordinator or local security contact now.</value>
+            <value>Thank you for completing this incident report. Your supervisor will review this report immediately. If you are in immediate danger, contact your emergency coordinator or local security contact now.</value>
           </text>
         </translation>
         <translation lang="fr">
@@ -418,6 +418,84 @@
           <text id="support_needed-6">
             <value>Autre soutien</value>
           </text>
+          <text id="/data/incidence_report/incident_date_time:label">
+            <value>Date et heure de l'incident</value>
+          </text>
+          <text id="/data/incidence_report/incident_location_type:label">
+            <value>Où l'incident s'est-il produit ?</value>
+          </text>
+          <text id="/data/incidence_report/incident_location_other:label">
+            <value>Précisez l'autre lieu</value>
+          </text>
+          <text id="/data/incidence_report/incident_address_details:label">
+            <value>Adresse du lieu ou description du point de repère</value>
+          </text>
+          <text id="/data/incidence_report/incident_category:label">
+            <value>Classification principale de l'incident</value>
+          </text>
+          <text id="/data/incidence_report/incident_category_other:label">
+            <value>Précisez l'autre type d'incident</value>
+          </text>
+          <text id="/data/incidence_report/clinical_incident_type:label">
+            <value>Détails de l'incident clinique ou de sécurité</value>
+          </text>
+          <text id="/data/incidence_report/incident_severity:label">
+            <value>Niveau de gravité de l'incident</value>
+          </text>
+          <text id="/data/incidence_report/incident_description:label">
+            <value>Description détaillée des faits</value>
+          </text>
+          <text id="/data/incidence_report/environmental_contributing_factors:label">
+            <value>Facteurs contributifs (météo, foule, éclairage, panne de matériel)</value>
+          </text>
+          <text id="/data/incidence_report/persons_involved:label">
+            <value>Qui a été directement impliqué ou affecté ?</value>
+          </text>
+          <text id="/data/incidence_report/persons_involved_other:label">
+            <value>Précisez les autres personnes impliquées</value>
+          </text>
+          <text id="/data/incidence_report/witness_names_contacts:label">
+            <value>Noms et coordonnées des témoins</value>
+          </text>
+          <text id="/data/incidence_report/any_injuries:label">
+            <value>Y a-t-il eu des blessures corporelles ?</value>
+          </text>
+          <text id="/data/incidence_report/injury_details:label">
+            <value>Décrivez les blessures et les premiers secours administrés</value>
+          </text>
+          <text id="/data/incidence_report/biohazard_exposure:label">
+            <value>Y a-t-il eu piqûre d'aiguille ou exposition au sang/liquides biologiques ?</value>
+          </text>
+          <text id="/data/incidence_report/pep_initiated:label">
+            <value>Statut de la prophylaxie post-exposition (PEP)</value>
+          </text>
+          <text id="/data/incidence_report/pep_initiation_time:label">
+            <value>Date et heure du début de la PEP ou de la consultation médicale</value>
+          </text>
+          <text id="/data/incidence_report/immediate_actions_taken:label">
+            <value>Mesures immédiates prises pour assurer la sécurité</value>
+          </text>
+          <text id="/data/incidence_report/police_reported:label">
+            <value>L'incident a-t-il été signalé à la police ou aux autorités locales ?</value>
+          </text>
+          <text id="/data/incidence_report/police_report_reference:label">
+            <value>Commissariat de police, numéro de dossier ou nom de l'agent</value>
+          </text>
+          <text id="/data/incidence_report/supervisor_notified:label">
+            <value>Votre superviseur / coordinateur de franchise a-t-il été informé ?</value>
+          </text>
+          <text id="/data/incidence_report/supervisor_contact_method:label">
+            <value>Comment le superviseur a-t-il été informé ?</value>
+          </text>
+          <text id="/data/incidence_report/support_needed:label">
+            <value>Soutien ou suivi demandé à la direction de la franchise</value>
+          </text>
+          <text id="/data/incidence_report/support_needed_other:label">
+            <value>Précisez l'autre soutien nécessaire</value>
+          </text>
+          <text id="/data/incidence_report/report_submission_note:label">
+            <value>Merci d'avoir rempli ce rapport d'incident. Votre superviseur l'examinera immédiatement. Si vous êtes en danger immédiat, contactez dès maintenant votre coordinateur d'urgence ou la sécurité locale.</value>
+          </text>
           <text id="/data/inputs:label">
             <value>-</value>
           </text>
@@ -517,118 +595,40 @@
           <text id="/data/incidence_report:label">
             <value>-</value>
           </text>
-          <text id="/data/incidence_report/incident_date_time:label">
-            <value>-</value>
-          </text>
-          <text id="/data/incidence_report/incident_location_type:label">
-            <value>-</value>
-          </text>
           <text id="/data/incidence_report/incident_location_type_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/incidence_report/incident_location_other:label">
-            <value>-</value>
-          </text>
-          <text id="/data/incidence_report/incident_address_details:label">
-            <value>-</value>
-          </text>
-          <text id="/data/incidence_report/incident_category:label">
             <value>-</value>
           </text>
           <text id="/data/incidence_report/incident_category_label:label">
             <value>-</value>
           </text>
-          <text id="/data/incidence_report/incident_category_other:label">
-            <value>-</value>
-          </text>
-          <text id="/data/incidence_report/clinical_incident_type:label">
-            <value>-</value>
-          </text>
           <text id="/data/incidence_report/clinical_incident_type_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/incidence_report/incident_severity:label">
             <value>-</value>
           </text>
           <text id="/data/incidence_report/incident_severity_label:label">
             <value>-</value>
           </text>
-          <text id="/data/incidence_report/incident_description:label">
-            <value>-</value>
-          </text>
-          <text id="/data/incidence_report/environmental_contributing_factors:label">
-            <value>-</value>
-          </text>
-          <text id="/data/incidence_report/persons_involved:label">
-            <value>-</value>
-          </text>
           <text id="/data/incidence_report/persons_involved_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/incidence_report/persons_involved_other:label">
-            <value>-</value>
-          </text>
-          <text id="/data/incidence_report/witness_names_contacts:label">
-            <value>-</value>
-          </text>
-          <text id="/data/incidence_report/any_injuries:label">
             <value>-</value>
           </text>
           <text id="/data/incidence_report/any_injuries_label:label">
             <value>-</value>
           </text>
-          <text id="/data/incidence_report/injury_details:label">
-            <value>-</value>
-          </text>
-          <text id="/data/incidence_report/biohazard_exposure:label">
-            <value>-</value>
-          </text>
           <text id="/data/incidence_report/biohazard_exposure_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/incidence_report/pep_initiated:label">
             <value>-</value>
           </text>
           <text id="/data/incidence_report/pep_initiated_label:label">
             <value>-</value>
           </text>
-          <text id="/data/incidence_report/pep_initiation_time:label">
-            <value>-</value>
-          </text>
-          <text id="/data/incidence_report/immediate_actions_taken:label">
-            <value>-</value>
-          </text>
-          <text id="/data/incidence_report/police_reported:label">
-            <value>-</value>
-          </text>
           <text id="/data/incidence_report/police_reported_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/incidence_report/police_report_reference:label">
-            <value>-</value>
-          </text>
-          <text id="/data/incidence_report/supervisor_notified:label">
             <value>-</value>
           </text>
           <text id="/data/incidence_report/supervisor_notified_label:label">
             <value>-</value>
           </text>
-          <text id="/data/incidence_report/supervisor_contact_method:label">
-            <value>-</value>
-          </text>
           <text id="/data/incidence_report/supervisor_contact_method_label:label">
             <value>-</value>
           </text>
-          <text id="/data/incidence_report/support_needed:label">
-            <value>-</value>
-          </text>
           <text id="/data/incidence_report/support_needed_label:label">
-            <value>-</value>
-          </text>
-          <text id="/data/incidence_report/support_needed_other:label">
-            <value>-</value>
-          </text>
-          <text id="/data/incidence_report/report_submission_note:label">
             <value>-</value>
           </text>
         </translation>

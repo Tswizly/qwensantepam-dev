@@ -1,8 +1,21 @@
 {
-  "title": "form.gen.incidence_report.title",
+  "title": [
+    {
+      "locale": "en",
+      "content": "Incident Report"
+    },
+    {
+      "locale": "fr",
+      "content": "Rapport d'incident"
+    },
+    {
+      "locale": "ht",
+      "content": "Rapò ensidan"
+    }
+  ],
   "icon": "no_image_selected",
   "context": {
     "person": false,
     "place": true
   }
-}
+}

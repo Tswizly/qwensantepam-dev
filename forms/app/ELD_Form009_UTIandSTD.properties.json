@@ -1,9 +1,22 @@
 {
-  "title": "form.eld.uti_and_std.title",
+  "title": [
+    {
+      "locale": "en",
+      "content": "UTI and STD Form - Elderly (65+)"
+    },
+    {
+      "locale": "fr",
+      "content": "Formulaire infections urinaires et IST - Personne âgée (65+)"
+    },
+    {
+      "locale": "ht",
+      "content": "Fòm enfeksyon pipi ak MST - Granmoun aje (65+)"
+    }
+  ],
   "icon": "no_image_selected",
   "context": {
     "person": false,
     "place": false,
     "expression": "ageInYears(contact) >= 65"
   }
-}
+}

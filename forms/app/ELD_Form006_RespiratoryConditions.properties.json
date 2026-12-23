@@ -1,9 +1,22 @@
 {
-  "title": "form.eld.respiratory_conditions.title",
+  "title": [
+    {
+      "locale": "en",
+      "content": "Respiratory Conditions Form - Elderly (65+)"
+    },
+    {
+      "locale": "fr",
+      "content": "Formulaire affections respiratoires - Personne âgée (65+)"
+    },
+    {
+      "locale": "ht",
+      "content": "Fòm pwoblèm respiratwa - Granmoun aje (65+)"
+    }
+  ],
   "icon": "icon-condition-cough@2x",
   "context": {
     "person": false,
     "place": false,
     "expression": "ageInYears(contact) >= 65"
   }
-}
+}

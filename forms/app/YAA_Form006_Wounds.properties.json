@@ -1,9 +1,22 @@
 {
-  "title": "form.yaa.wounds.title",
+  "title": [
+    {
+      "locale": "en",
+      "content": "Wounds Form - Youth (6-17)"
+    },
+    {
+      "locale": "fr",
+      "content": "Formulaire plaies - Jeune (6-17 ans)"
+    },
+    {
+      "locale": "ht",
+      "content": "Fòm blesi - Jèn (6-17 an)"
+    }
+  ],
   "icon": "no_image_selected",
   "context": {
     "person": false,
     "place": false,
     "expression": "ageInYears(contact) >= 6 && ageInYears(contact) <= 17"
   }
-}
+}

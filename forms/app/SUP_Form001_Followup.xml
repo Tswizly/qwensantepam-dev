@@ -1,0 +1,745 @@
+<?xml version="1.0"?>
+<h:html xmlns="http://www.w3.org/2002/xforms" xmlns:h="http://www.w3.org/1999/xhtml" xmlns:ev="http://www.w3.org/2001/xml-events" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms" xmlns:odk="http://www.opendatakit.org/xforms">
+  <h:head>
+    <h:title>Supervisor follow-up</h:title>
+    <model odk:xforms-version="1.0.0">
+      <itext>
+        <translation lang="en">
+          <text id="yes_no-0">
+            <value>Yes</value>
+          </text>
+          <text id="yes_no-1">
+            <value>No</value>
+          </text>
+          <text id="contact_method-0">
+            <value>Phone call</value>
+          </text>
+          <text id="contact_method-1">
+            <value>Text or WhatsApp message</value>
+          </text>
+          <text id="contact_method-2">
+            <value>In person</value>
+          </text>
+          <text id="referral_outcome-0">
+            <value>Yes, reached the facility</value>
+          </text>
+          <text id="referral_outcome-1">
+            <value>No, did not go</value>
+          </text>
+          <text id="referral_outcome-2">
+            <value>Refused referral</value>
+          </text>
+          <text id="referral_outcome-3">
+            <value>Died</value>
+          </text>
+          <text id="referral_outcome-4">
+            <value>Unknown</value>
+          </text>
+          <text id="actions_taken-0">
+            <value>Reviewed the report</value>
+          </text>
+          <text id="actions_taken-1">
+            <value>Visited the nurse or site</value>
+          </text>
+          <text id="actions_taken-2">
+            <value>Arranged support (security, medical, counseling)</value>
+          </text>
+          <text id="actions_taken-3">
+            <value>Contacted the patient or family</value>
+          </text>
+          <text id="actions_taken-4">
+            <value>Notified health authorities</value>
+          </text>
+          <text id="actions_taken-5">
+            <value>Corrected the record in the app</value>
+          </text>
+          <text id="actions_taken-6">
+            <value>Escalated to program officer</value>
+          </text>
+          <text id="actions_taken-7">
+            <value>Other</value>
+          </text>
+          <text id="followup_status-0">
+            <value>Resolved</value>
+          </text>
+          <text id="followup_status-1">
+            <value>Still being handled</value>
+          </text>
+          <text id="followup_status-2">
+            <value>Escalated</value>
+          </text>
+          <text id="/data/inputs/source:label">
+            <value>Source</value>
+          </text>
+          <text id="/data/inputs/source_id:label">
+            <value>Source ID</value>
+          </text>
+          <text id="/data/inputs/alert_type:label">
+            <value>Alert type</value>
+          </text>
+          <text id="/data/inputs/source_report_id:label">
+            <value>Source report</value>
+          </text>
+          <text id="/data/inputs/source_form:label">
+            <value>Source form</value>
+          </text>
+          <text id="/data/inputs/source_date:label">
+            <value>Source date</value>
+          </text>
+          <text id="/data/inputs/alert_details:label">
+            <value>Details</value>
+          </text>
+          <text id="/data/inputs/contact/_id:label">
+            <value>Patient</value>
+          </text>
+          <text id="/data/inputs/contact/name:label">
+            <value>Name</value>
+          </text>
+          <text id="/data/inputs/contact/patient_id:label">
+            <value>Patient ID</value>
+          </text>
+          <text id="/data/inputs/contact/parent/_id:label">
+            <value>Place ID</value>
+          </text>
+          <text id="/data/followup:label">
+            <value>Supervisor follow-up</value>
+          </text>
+          <text id="/data/followup/n_alert_incident:label">
+            <value> **Incident report**: <output value=" /data/patient_name "/> (<output value=" /data/followup_source_date "/>) <output value=" /data/followup_alert_details "/></value>
+          </text>
+          <text id="/data/followup/n_alert_death:label">
+            <value> **Death report**: <output value=" /data/patient_name "/> (<output value=" /data/followup_source_date "/>) <output value=" /data/followup_alert_details "/></value>
+          </text>
+          <text id="/data/followup/n_alert_undo_death:label">
+            <value> **Death report undone**: <output value=" /data/patient_name "/> (<output value=" /data/followup_source_date "/>) <output value=" /data/followup_alert_details "/></value>
+          </text>
+          <text id="/data/followup/n_alert_urgent_referral:label">
+            <value> **Urgent referral or emergency signs**: <output value=" /data/patient_name "/> (<output value=" /data/followup_source_date "/>) <output value=" /data/followup_alert_details "/></value>
+          </text>
+          <text id="/data/followup/n_alert_notifiable_disease:label">
+            <value> **Suspected notifiable disease**: <output value=" /data/patient_name "/> (<output value=" /data/followup_source_date "/>) <output value=" /data/followup_alert_details "/></value>
+          </text>
+          <text id="/data/followup/n_alert_open_visit:label">
+            <value> **Visit not finished (no summary after 3 days)**: <output value=" /data/patient_name "/> (<output value=" /data/followup_source_date "/>) <output value=" /data/followup_alert_details "/></value>
+          </text>
+          <text id="/data/followup/spoke_with_nurse:label">
+            <value>Have you spoken with the nurse about this?</value>
+          </text>
+          <text id="/data/followup/contact_method:label">
+            <value>How?</value>
+          </text>
+          <text id="/data/followup/referral_outcome:label">
+            <value>Did the patient reach the health facility?</value>
+          </text>
+          <text id="/data/followup/authority_notified:label">
+            <value>Have you notified the health authorities?</value>
+          </text>
+          <text id="/data/followup/death_confirmed:label">
+            <value>Have you confirmed the death with the family or the nurse?</value>
+          </text>
+          <text id="/data/followup/actions_taken:label">
+            <value>What did you do?</value>
+          </text>
+          <text id="/data/followup/actions_other:label">
+            <value>Describe the other action</value>
+          </text>
+          <text id="/data/followup/status:label">
+            <value>Status of this alert</value>
+          </text>
+          <text id="/data/followup/notes:label">
+            <value>Notes (optional)</value>
+          </text>
+        </translation>
+        <translation lang="fr">
+          <text id="yes_no-0">
+            <value>Oui</value>
+          </text>
+          <text id="yes_no-1">
+            <value>Non</value>
+          </text>
+          <text id="contact_method-0">
+            <value>Appel téléphonique</value>
+          </text>
+          <text id="contact_method-1">
+            <value>SMS ou message WhatsApp</value>
+          </text>
+          <text id="contact_method-2">
+            <value>En personne</value>
+          </text>
+          <text id="referral_outcome-0">
+            <value>Oui, arrivé à l'établissement</value>
+          </text>
+          <text id="referral_outcome-1">
+            <value>Non, n'y est pas allé</value>
+          </text>
+          <text id="referral_outcome-2">
+            <value>A refusé la référence</value>
+          </text>
+          <text id="referral_outcome-3">
+            <value>Décédé</value>
+          </text>
+          <text id="referral_outcome-4">
+            <value>Inconnu</value>
+          </text>
+          <text id="actions_taken-0">
+            <value>Examiné le rapport</value>
+          </text>
+          <text id="actions_taken-1">
+            <value>Rendu visite à l'infirmière ou au site</value>
+          </text>
+          <text id="actions_taken-2">
+            <value>Organisé un soutien (sécurité, médical, psychologique)</value>
+          </text>
+          <text id="actions_taken-3">
+            <value>Contacté le patient ou la famille</value>
+          </text>
+          <text id="actions_taken-4">
+            <value>Informé les autorités sanitaires</value>
+          </text>
+          <text id="actions_taken-5">
+            <value>Corrigé le dossier dans l'application</value>
+          </text>
+          <text id="actions_taken-6">
+            <value>Transmis au responsable de programme</value>
+          </text>
+          <text id="actions_taken-7">
+            <value>Autre</value>
+          </text>
+          <text id="followup_status-0">
+            <value>Résolu</value>
+          </text>
+          <text id="followup_status-1">
+            <value>En cours</value>
+          </text>
+          <text id="followup_status-2">
+            <value>Transmis</value>
+          </text>
+          <text id="/data/inputs/source:label">
+            <value>Source</value>
+          </text>
+          <text id="/data/inputs/source_id:label">
+            <value>Source ID</value>
+          </text>
+          <text id="/data/inputs/alert_type:label">
+            <value>Alert type</value>
+          </text>
+          <text id="/data/inputs/source_report_id:label">
+            <value>Source report</value>
+          </text>
+          <text id="/data/inputs/source_form:label">
+            <value>Source form</value>
+          </text>
+          <text id="/data/inputs/source_date:label">
+            <value>Source date</value>
+          </text>
+          <text id="/data/inputs/alert_details:label">
+            <value>Details</value>
+          </text>
+          <text id="/data/inputs/contact/_id:label">
+            <value>Patient</value>
+          </text>
+          <text id="/data/inputs/contact/name:label">
+            <value>Nom</value>
+          </text>
+          <text id="/data/inputs/contact/patient_id:label">
+            <value>ID patient</value>
+          </text>
+          <text id="/data/inputs/contact/parent/_id:label">
+            <value>ID lieu</value>
+          </text>
+          <text id="/data/followup:label">
+            <value>Suivi du superviseur</value>
+          </text>
+          <text id="/data/followup/n_alert_incident:label">
+            <value> **Rapport d'incident** : <output value=" /data/patient_name "/> (<output value=" /data/followup_source_date "/>) <output value=" /data/followup_alert_details "/></value>
+          </text>
+          <text id="/data/followup/n_alert_death:label">
+            <value> **Déclaration de décès** : <output value=" /data/patient_name "/> (<output value=" /data/followup_source_date "/>) <output value=" /data/followup_alert_details "/></value>
+          </text>
+          <text id="/data/followup/n_alert_undo_death:label">
+            <value> **Déclaration de décès annulée** : <output value=" /data/patient_name "/> (<output value=" /data/followup_source_date "/>) <output value=" /data/followup_alert_details "/></value>
+          </text>
+          <text id="/data/followup/n_alert_urgent_referral:label">
+            <value> **Référence urgente ou signes d'urgence** : <output value=" /data/patient_name "/> (<output value=" /data/followup_source_date "/>) <output value=" /data/followup_alert_details "/></value>
+          </text>
+          <text id="/data/followup/n_alert_notifiable_disease:label">
+            <value> **Maladie à déclaration obligatoire suspectée** : <output value=" /data/patient_name "/> (<output value=" /data/followup_source_date "/>) <output value=" /data/followup_alert_details "/></value>
+          </text>
+          <text id="/data/followup/n_alert_open_visit:label">
+            <value> **Visite non terminée (pas de résumé après 3 jours)** : <output value=" /data/patient_name "/> (<output value=" /data/followup_source_date "/>) <output value=" /data/followup_alert_details "/></value>
+          </text>
+          <text id="/data/followup/spoke_with_nurse:label">
+            <value>Avez-vous parlé à l'infirmière de cette situation ?</value>
+          </text>
+          <text id="/data/followup/contact_method:label">
+            <value>Comment ?</value>
+          </text>
+          <text id="/data/followup/referral_outcome:label">
+            <value>Le patient est-il arrivé à l'établissement de santé ?</value>
+          </text>
+          <text id="/data/followup/authority_notified:label">
+            <value>Avez-vous informé les autorités sanitaires ?</value>
+          </text>
+          <text id="/data/followup/death_confirmed:label">
+            <value>Avez-vous confirmé le décès avec la famille ou l'infirmière ?</value>
+          </text>
+          <text id="/data/followup/actions_taken:label">
+            <value>Qu'avez-vous fait ?</value>
+          </text>
+          <text id="/data/followup/actions_other:label">
+            <value>Décrivez l'autre action</value>
+          </text>
+          <text id="/data/followup/status:label">
+            <value>Statut de cette alerte</value>
+          </text>
+          <text id="/data/followup/notes:label">
+            <value>Notes (facultatif)</value>
+          </text>
+        </translation>
+        <translation lang="ht">
+          <text id="yes_no-0">
+            <value>Wi</value>
+          </text>
+          <text id="yes_no-1">
+            <value>Non</value>
+          </text>
+          <text id="contact_method-0">
+            <value>Apèl telefòn</value>
+          </text>
+          <text id="contact_method-1">
+            <value>Mesaj tèks oswa WhatsApp</value>
+          </text>
+          <text id="contact_method-2">
+            <value>An pèsòn</value>
+          </text>
+          <text id="referral_outcome-0">
+            <value>Wi, li rive</value>
+          </text>
+          <text id="referral_outcome-1">
+            <value>Non, li pa t ale</value>
+          </text>
+          <text id="referral_outcome-2">
+            <value>Li refize referans lan</value>
+          </text>
+          <text id="referral_outcome-3">
+            <value>Li mouri</value>
+          </text>
+          <text id="referral_outcome-4">
+            <value>Pa konnen</value>
+          </text>
+          <text id="actions_taken-0">
+            <value>Revize rapò a</value>
+          </text>
+          <text id="actions_taken-1">
+            <value>Vizite enfimyè a oswa kote a</value>
+          </text>
+          <text id="actions_taken-2">
+            <value>Òganize sipò (sekirite, medikal, konsèy)</value>
+          </text>
+          <text id="actions_taken-3">
+            <value>Kontakte pasyan an oswa fanmi an</value>
+          </text>
+          <text id="actions_taken-4">
+            <value>Avèti otorite sante yo</value>
+          </text>
+          <text id="actions_taken-5">
+            <value>Korije dosye a nan aplikasyon an</value>
+          </text>
+          <text id="actions_taken-6">
+            <value>Voye bay responsab pwogram nan</value>
+          </text>
+          <text id="actions_taken-7">
+            <value>Lòt</value>
+          </text>
+          <text id="followup_status-0">
+            <value>Rezoud</value>
+          </text>
+          <text id="followup_status-1">
+            <value>Toujou ap regle</value>
+          </text>
+          <text id="followup_status-2">
+            <value>Voye pi wo</value>
+          </text>
+          <text id="/data/inputs/source:label">
+            <value>Sous</value>
+          </text>
+          <text id="/data/inputs/source_id:label">
+            <value>Source ID</value>
+          </text>
+          <text id="/data/inputs/alert_type:label">
+            <value>Alert type</value>
+          </text>
+          <text id="/data/inputs/source_report_id:label">
+            <value>Source report</value>
+          </text>
+          <text id="/data/inputs/source_form:label">
+            <value>Source form</value>
+          </text>
+          <text id="/data/inputs/source_date:label">
+            <value>Source date</value>
+          </text>
+          <text id="/data/inputs/alert_details:label">
+            <value>Details</value>
+          </text>
+          <text id="/data/inputs/contact/_id:label">
+            <value>Pasyan</value>
+          </text>
+          <text id="/data/inputs/contact/name:label">
+            <value>Non</value>
+          </text>
+          <text id="/data/inputs/contact/patient_id:label">
+            <value>ID pasyan</value>
+          </text>
+          <text id="/data/inputs/contact/parent/_id:label">
+            <value>ID kote</value>
+          </text>
+          <text id="/data/followup:label">
+            <value>Swivi sipèvizè</value>
+          </text>
+          <text id="/data/followup/n_alert_incident:label">
+            <value> **Rapò ensidan**: <output value=" /data/patient_name "/> (<output value=" /data/followup_source_date "/>) <output value=" /data/followup_alert_details "/></value>
+          </text>
+          <text id="/data/followup/n_alert_death:label">
+            <value> **Rapò lanmò**: <output value=" /data/patient_name "/> (<output value=" /data/followup_source_date "/>) <output value=" /data/followup_alert_details "/></value>
+          </text>
+          <text id="/data/followup/n_alert_undo_death:label">
+            <value> **Rapò lanmò anile**: <output value=" /data/patient_name "/> (<output value=" /data/followup_source_date "/>) <output value=" /data/followup_alert_details "/></value>
+          </text>
+          <text id="/data/followup/n_alert_urgent_referral:label">
+            <value> **Referans ijan oswa siy ijans**: <output value=" /data/patient_name "/> (<output value=" /data/followup_source_date "/>) <output value=" /data/followup_alert_details "/></value>
+          </text>
+          <text id="/data/followup/n_alert_notifiable_disease:label">
+            <value> **Maladi pou deklare sispèk**: <output value=" /data/patient_name "/> (<output value=" /data/followup_source_date "/>) <output value=" /data/followup_alert_details "/></value>
+          </text>
+          <text id="/data/followup/n_alert_open_visit:label">
+            <value> **Vizit pa fini (pa gen rezime apre 3 jou)**: <output value=" /data/patient_name "/> (<output value=" /data/followup_source_date "/>) <output value=" /data/followup_alert_details "/></value>
+          </text>
+          <text id="/data/followup/spoke_with_nurse:label">
+            <value>Èske ou te pale ak enfimyè a sou sa?</value>
+          </text>
+          <text id="/data/followup/contact_method:label">
+            <value>Kijan?</value>
+          </text>
+          <text id="/data/followup/referral_outcome:label">
+            <value>Èske pasyan an rive nan etablisman sante a?</value>
+          </text>
+          <text id="/data/followup/authority_notified:label">
+            <value>Èske ou avèti otorite sante yo?</value>
+          </text>
+          <text id="/data/followup/death_confirmed:label">
+            <value>Èske ou konfime lanmò a ak fanmi an oswa enfimyè a?</value>
+          </text>
+          <text id="/data/followup/actions_taken:label">
+            <value>Kisa ou te fè?</value>
+          </text>
+          <text id="/data/followup/actions_other:label">
+            <value>Dekri lòt aksyon an</value>
+          </text>
+          <text id="/data/followup/status:label">
+            <value>Estati alèt sa a</value>
+          </text>
+          <text id="/data/followup/notes:label">
+            <value>Nòt (si ou vle)</value>
+          </text>
+        </translation>
+      </itext>
+      <instance>
+        <data id="SUP_Form001_Followup" version="2026122001" prefix="J1!SUP_Form001_Followup!" delimiter="#">
+          <inputs>
+            <meta>
+              <location>
+                <lat/>
+                <long/>
+                <error/>
+                <message/>
+              </location>
+            </meta>
+            <source>user</source>
+            <source_id/>
+            <alert_type/>
+            <source_report_id/>
+            <source_form/>
+            <source_date/>
+            <alert_details/>
+            <contact>
+              <_id/>
+              <name/>
+              <patient_id/>
+              <parent>
+                <_id/>
+              </parent>
+            </contact>
+          </inputs>
+          <patient_uuid/>
+          <patient_id/>
+          <patient_name/>
+          <place_id/>
+          <followup_alert_type/>
+          <followup_source_report_id/>
+          <followup_source_form/>
+          <followup_source_date/>
+          <followup_alert_details/>
+          <followup>
+            <n_alert_incident/>
+            <n_alert_death/>
+            <n_alert_undo_death/>
+            <n_alert_urgent_referral/>
+            <n_alert_notifiable_disease/>
+            <n_alert_open_visit/>
+            <spoke_with_nurse/>
+            <contact_method/>
+            <referral_outcome/>
+            <authority_notified/>
+            <death_confirmed/>
+            <actions_taken/>
+            <actions_other/>
+            <status/>
+            <notes/>
+          </followup>
+          <meta tag="hidden">
+            <instanceID/>
+          </meta>
+        </data>
+      </instance>
+      <instance id="contact-summary"/>
+      <instance id="user-contact-summary"/>
+      <instance id="yes_no">
+        <root>
+          <item>
+            <itextId>yes_no-0</itextId>
+            <name>yes</name>
+          </item>
+          <item>
+            <itextId>yes_no-1</itextId>
+            <name>no</name>
+          </item>
+        </root>
+      </instance>
+      <instance id="contact_method">
+        <root>
+          <item>
+            <itextId>contact_method-0</itextId>
+            <name>phone</name>
+          </item>
+          <item>
+            <itextId>contact_method-1</itextId>
+            <name>message</name>
+          </item>
+          <item>
+            <itextId>contact_method-2</itextId>
+            <name>in_person</name>
+          </item>
+        </root>
+      </instance>
+      <instance id="referral_outcome">
+        <root>
+          <item>
+            <itextId>referral_outcome-0</itextId>
+            <name>reached</name>
+          </item>
+          <item>
+            <itextId>referral_outcome-1</itextId>
+            <name>not_reached</name>
+          </item>
+          <item>
+            <itextId>referral_outcome-2</itextId>
+            <name>refused</name>
+          </item>
+          <item>
+            <itextId>referral_outcome-3</itextId>
+            <name>died</name>
+          </item>
+          <item>
+            <itextId>referral_outcome-4</itextId>
+            <name>unknown</name>
+          </item>
+        </root>
+      </instance>
+      <instance id="actions_taken">
+        <root>
+          <item>
+            <itextId>actions_taken-0</itextId>
+            <name>reviewed</name>
+          </item>
+          <item>
+            <itextId>actions_taken-1</itextId>
+            <name>visited</name>
+          </item>
+          <item>
+            <itextId>actions_taken-2</itextId>
+            <name>support</name>
+          </item>
+          <item>
+            <itextId>actions_taken-3</itextId>
+            <name>contacted_patient</name>
+          </item>
+          <item>
+            <itextId>actions_taken-4</itextId>
+            <name>notified_authority</name>
+          </item>
+          <item>
+            <itextId>actions_taken-5</itextId>
+            <name>corrected_record</name>
+          </item>
+          <item>
+            <itextId>actions_taken-6</itextId>
+            <name>escalated</name>
+          </item>
+          <item>
+            <itextId>actions_taken-7</itextId>
+            <name>other</name>
+          </item>
+        </root>
+      </instance>
+      <instance id="followup_status">
+        <root>
+          <item>
+            <itextId>followup_status-0</itextId>
+            <name>resolved</name>
+          </item>
+          <item>
+            <itextId>followup_status-1</itextId>
+            <name>ongoing</name>
+          </item>
+          <item>
+            <itextId>followup_status-2</itextId>
+            <name>escalated</name>
+          </item>
+        </root>
+      </instance>
+      <bind nodeset="/data/inputs" relevant="./source = 'user'"/>
+      <bind nodeset="/data/inputs/source" type="string"/>
+      <bind nodeset="/data/inputs/source_id" type="string"/>
+      <bind nodeset="/data/inputs/alert_type" type="string"/>
+      <bind nodeset="/data/inputs/source_report_id" type="string"/>
+      <bind nodeset="/data/inputs/source_form" type="string"/>
+      <bind nodeset="/data/inputs/source_date" type="string"/>
+      <bind nodeset="/data/inputs/alert_details" type="string"/>
+      <bind nodeset="/data/inputs/contact/_id" type="db:person"/>
+      <bind nodeset="/data/inputs/contact/name" type="string"/>
+      <bind nodeset="/data/inputs/contact/patient_id" type="string"/>
+      <bind nodeset="/data/inputs/contact/parent/_id" type="string"/>
+      <bind nodeset="/data/patient_uuid" type="string" calculate="../inputs/contact/_id"/>
+      <bind nodeset="/data/patient_id" type="string" calculate="../inputs/contact/_id"/>
+      <bind nodeset="/data/patient_name" type="string" calculate="../inputs/contact/name"/>
+      <bind nodeset="/data/place_id" type="string" calculate="../inputs/contact/parent/_id"/>
+      <bind nodeset="/data/followup_alert_type" type="string" calculate="../inputs/alert_type"/>
+      <bind nodeset="/data/followup_source_report_id" type="string" calculate="../inputs/source_report_id"/>
+      <bind nodeset="/data/followup_source_form" type="string" calculate="../inputs/source_form"/>
+      <bind nodeset="/data/followup_source_date" type="string" calculate="../inputs/source_date"/>
+      <bind nodeset="/data/followup_alert_details" type="string" calculate="../inputs/alert_details"/>
+      <bind nodeset="/data/followup/n_alert_incident" readonly="true()" type="string" relevant=" /data/followup_alert_type  = 'incident'"/>
+      <bind nodeset="/data/followup/n_alert_death" readonly="true()" type="string" relevant=" /data/followup_alert_type  = 'death'"/>
+      <bind nodeset="/data/followup/n_alert_undo_death" readonly="true()" type="string" relevant=" /data/followup_alert_type  = 'undo_death'"/>
+      <bind nodeset="/data/followup/n_alert_urgent_referral" readonly="true()" type="string" relevant=" /data/followup_alert_type  = 'urgent_referral'"/>
+      <bind nodeset="/data/followup/n_alert_notifiable_disease" readonly="true()" type="string" relevant=" /data/followup_alert_type  = 'notifiable_disease'"/>
+      <bind nodeset="/data/followup/n_alert_open_visit" readonly="true()" type="string" relevant=" /data/followup_alert_type  = 'open_visit'"/>
+      <bind nodeset="/data/followup/spoke_with_nurse" type="string" required="true()"/>
+      <bind nodeset="/data/followup/contact_method" type="string" required="true()" relevant=" /data/followup/spoke_with_nurse  = 'yes'"/>
+      <bind nodeset="/data/followup/referral_outcome" type="string" required="true()" relevant=" /data/followup_alert_type  = 'urgent_referral'"/>
+      <bind nodeset="/data/followup/authority_notified" type="string" required="true()" relevant=" /data/followup_alert_type  = 'notifiable_disease'"/>
+      <bind nodeset="/data/followup/death_confirmed" type="string" required="true()" relevant=" /data/followup_alert_type  = 'death' or  /data/followup_alert_type  = 'undo_death'"/>
+      <bind nodeset="/data/followup/actions_taken" type="string" required="true()"/>
+      <bind nodeset="/data/followup/actions_other" type="string" required="true()" relevant="selected( /data/followup/actions_taken , 'other')"/>
+      <bind nodeset="/data/followup/status" type="string" required="true()"/>
+      <bind nodeset="/data/followup/notes" type="string"/>
+      <bind nodeset="/data/meta/instanceID" type="string" readonly="true()" jr:preload="uid"/>
+    </model>
+  </h:head>
+  <h:body class="pages">
+    <group appearance="field-list" ref="/data/inputs">
+      <group ref="/data/inputs/contact">
+        <input ref="/data/inputs/contact/_id" appearance="db-object">
+          <label ref="jr:itext('/data/inputs/contact/_id:label')"/>
+        </input>
+        <input ref="/data/inputs/contact/name">
+          <label ref="jr:itext('/data/inputs/contact/name:label')"/>
+        </input>
+        <input ref="/data/inputs/contact/patient_id">
+          <label ref="jr:itext('/data/inputs/contact/patient_id:label')"/>
+        </input>
+        <group ref="/data/inputs/contact/parent">
+          <input ref="/data/inputs/contact/parent/_id">
+            <label ref="jr:itext('/data/inputs/contact/parent/_id:label')"/>
+          </input>
+        </group>
+      </group>
+    </group>
+    <group appearance="field-list" ref="/data/followup">
+      <label ref="jr:itext('/data/followup:label')"/>
+      <input ref="/data/followup/n_alert_incident">
+        <label ref="jr:itext('/data/followup/n_alert_incident:label')"/>
+      </input>
+      <input ref="/data/followup/n_alert_death">
+        <label ref="jr:itext('/data/followup/n_alert_death:label')"/>
+      </input>
+      <input ref="/data/followup/n_alert_undo_death">
+        <label ref="jr:itext('/data/followup/n_alert_undo_death:label')"/>
+      </input>
+      <input ref="/data/followup/n_alert_urgent_referral">
+        <label ref="jr:itext('/data/followup/n_alert_urgent_referral:label')"/>
+      </input>
+      <input ref="/data/followup/n_alert_notifiable_disease">
+        <label ref="jr:itext('/data/followup/n_alert_notifiable_disease:label')"/>
+      </input>
+      <input ref="/data/followup/n_alert_open_visit">
+        <label ref="jr:itext('/data/followup/n_alert_open_visit:label')"/>
+      </input>
+      <select1 ref="/data/followup/spoke_with_nurse">
+        <label ref="jr:itext('/data/followup/spoke_with_nurse:label')"/>
+        <itemset nodeset="instance('yes_no')/root/item">
+          <value ref="name"/>
+          <label ref="jr:itext(itextId)"/>
+        </itemset>
+      </select1>
+      <select1 ref="/data/followup/contact_method">
+        <label ref="jr:itext('/data/followup/contact_method:label')"/>
+        <itemset nodeset="instance('contact_method')/root/item">
+          <value ref="name"/>
+          <label ref="jr:itext(itextId)"/>
+        </itemset>
+      </select1>
+      <select1 ref="/data/followup/referral_outcome">
+        <label ref="jr:itext('/data/followup/referral_outcome:label')"/>
+        <itemset nodeset="instance('referral_outcome')/root/item">
+          <value ref="name"/>
+          <label ref="jr:itext(itextId)"/>
+        </itemset>
+      </select1>
+      <select1 ref="/data/followup/authority_notified">
+        <label ref="jr:itext('/data/followup/authority_notified:label')"/>
+        <itemset nodeset="instance('yes_no')/root/item">
+          <value ref="name"/>
+          <label ref="jr:itext(itextId)"/>
+        </itemset>
+      </select1>
+      <select1 ref="/data/followup/death_confirmed">
+        <label ref="jr:itext('/data/followup/death_confirmed:label')"/>
+        <itemset nodeset="instance('yes_no')/root/item">
+          <value ref="name"/>
+          <label ref="jr:itext(itextId)"/>
+        </itemset>
+      </select1>
+      <select ref="/data/followup/actions_taken">
+        <label ref="jr:itext('/data/followup/actions_taken:label')"/>
+        <itemset nodeset="instance('actions_taken')/root/item">
+          <value ref="name"/>
+          <label ref="jr:itext(itextId)"/>
+        </itemset>
+      </select>
+      <input ref="/data/followup/actions_other">
+        <label ref="jr:itext('/data/followup/actions_other:label')"/>
+      </input>
+      <select1 ref="/data/followup/status">
+        <label ref="jr:itext('/data/followup/status:label')"/>
+        <itemset nodeset="instance('followup_status')/root/item">
+          <value ref="name"/>
+          <label ref="jr:itext(itextId)"/>
+        </itemset>
+      </select1>
+      <input ref="/data/followup/notes">
+        <label ref="jr:itext('/data/followup/notes:label')"/>
+      </input>
+    </group>
+  </h:body>
+</h:html>

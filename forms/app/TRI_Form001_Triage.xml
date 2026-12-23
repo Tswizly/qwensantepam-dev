@@ -251,14 +251,26 @@
           <text id="/data/vitals_general_group:label">
             <value>Vitals and General Assessment</value>
           </text>
+          <text id="/data/vitals_general_group/bp_systolic:jr:constraintMsg">
+            <value>Must be between 40 and 300 mmHg</value>
+          </text>
           <text id="/data/vitals_general_group/bp_systolic:label">
             <value>Systolic blood pressure</value>
+          </text>
+          <text id="/data/vitals_general_group/bp_diastolic:jr:constraintMsg">
+            <value>Must be between 40 and 300 mmHg</value>
           </text>
           <text id="/data/vitals_general_group/bp_diastolic:label">
             <value>Diastolic blood pressure</value>
           </text>
+          <text id="/data/vitals_general_group/temperature:jr:constraintMsg">
+            <value>Must be between 30 and 45 °C</value>
+          </text>
           <text id="/data/vitals_general_group/temperature:label">
-            <value>Temperature</value>
+            <value>Temperature (°C)</value>
+          </text>
+          <text id="/data/vitals_general_group/pulse_ox:jr:constraintMsg">
+            <value>Must be between 50 and 100 %</value>
           </text>
           <text id="/data/vitals_general_group/pulse_ox:label">
             <value>Oxygen saturation (SpO2)</value>
@@ -279,10 +291,10 @@
             <value>Is the patient pregnant?</value>
           </text>
           <text id="/data/vitals_general_group/general_symptoms_elderly:label">
-            <value>What symptoms are the patient experiencing?</value>
+            <value>What symptoms is the patient experiencing?</value>
           </text>
           <text id="/data/vitals_general_group/general_symptoms_adults:label">
-            <value>What symptoms are the patient experiencing?</value>
+            <value>What symptoms is the patient experiencing?</value>
           </text>
           <text id="/data/select_form:label">
             <value>Select Forms</value>
@@ -592,14 +604,26 @@
           <text id="/data/vitals_general_group:label">
             <value>Signes vitaux et évaluation générale</value>
           </text>
+          <text id="/data/vitals_general_group/bp_systolic:jr:constraintMsg">
+            <value>Doit être compris entre 40 et 300 mmHg</value>
+          </text>
           <text id="/data/vitals_general_group/bp_systolic:label">
             <value>Pression artérielle systolique</value>
+          </text>
+          <text id="/data/vitals_general_group/bp_diastolic:jr:constraintMsg">
+            <value>Doit être compris entre 40 et 300 mmHg</value>
           </text>
           <text id="/data/vitals_general_group/bp_diastolic:label">
             <value>Pression artérielle diastolique</value>
           </text>
+          <text id="/data/vitals_general_group/temperature:jr:constraintMsg">
+            <value>Doit être compris entre 30 et 45 °C</value>
+          </text>
           <text id="/data/vitals_general_group/temperature:label">
-            <value>Température</value>
+            <value>Température (°C)</value>
+          </text>
+          <text id="/data/vitals_general_group/pulse_ox:jr:constraintMsg">
+            <value>Doit être compris entre 50 et 100 %</value>
           </text>
           <text id="/data/vitals_general_group/pulse_ox:label">
             <value>Saturation en oxygène (SpO2)</value>
@@ -933,14 +957,26 @@
           <text id="/data/vitals_general_group:label">
             <value>Siy Vital ak Evalyasyon Jeneral</value>
           </text>
+          <text id="/data/vitals_general_group/bp_systolic:jr:constraintMsg">
+            <value>Dwe ant 40 ak 300 mmHg</value>
+          </text>
           <text id="/data/vitals_general_group/bp_systolic:label">
             <value>Tansyon sistolik</value>
+          </text>
+          <text id="/data/vitals_general_group/bp_diastolic:jr:constraintMsg">
+            <value>Dwe ant 40 ak 300 mmHg</value>
           </text>
           <text id="/data/vitals_general_group/bp_diastolic:label">
             <value>Tansyon dyastolik</value>
           </text>
+          <text id="/data/vitals_general_group/temperature:jr:constraintMsg">
+            <value>Dwe ant 30 ak 45 °C</value>
+          </text>
           <text id="/data/vitals_general_group/temperature:label">
-            <value>Tanperati</value>
+            <value>Tanperati (°C)</value>
+          </text>
+          <text id="/data/vitals_general_group/pulse_ox:jr:constraintMsg">
+            <value>Dwe ant 50 ak 100 %</value>
           </text>
           <text id="/data/vitals_general_group/pulse_ox:label">
             <value>Sitiyasyon oksijèn (SpO2)</value>
@@ -1454,10 +1490,10 @@
       <bind nodeset="/data/emergency_triage_summary/emergency_action_note" readonly="true()" type="string" relevant=" /data/emergency_triage_group/has_emergency_symptoms  = 'yes'"/>
       <bind nodeset="/data/emergency_triage_summary/emergency_action" readonly="true()" type="string" relevant=" /data/emergency_triage_group/has_emergency_symptoms  = 'yes'"/>
       <bind nodeset="/data/vitals_general_group" relevant=" /data/intake_mode  = 'triage' and  /data/emergency_triage_group/has_emergency_symptoms  != 'yes'"/>
-      <bind nodeset="/data/vitals_general_group/bp_systolic" type="int" required=" /data/emergency_triage_group/has_emergency_symptoms  != 'yes'"/>
-      <bind nodeset="/data/vitals_general_group/bp_diastolic" type="int" required=" /data/emergency_triage_group/has_emergency_symptoms  != 'yes'"/>
-      <bind nodeset="/data/vitals_general_group/temperature" type="decimal" required=" /data/emergency_triage_group/has_emergency_symptoms  != 'yes'"/>
-      <bind nodeset="/data/vitals_general_group/pulse_ox" type="int" required=" /data/emergency_triage_group/has_emergency_symptoms  != 'yes'"/>
+      <bind nodeset="/data/vitals_general_group/bp_systolic" type="int" required=" /data/emergency_triage_group/has_emergency_symptoms  != 'yes'" constraint=". &gt;= 40 and . &lt;= 300" jr:constraintMsg="jr:itext('/data/vitals_general_group/bp_systolic:jr:constraintMsg')"/>
+      <bind nodeset="/data/vitals_general_group/bp_diastolic" type="int" required=" /data/emergency_triage_group/has_emergency_symptoms  != 'yes'" constraint=". &gt;= 40 and . &lt;= 300" jr:constraintMsg="jr:itext('/data/vitals_general_group/bp_diastolic:jr:constraintMsg')"/>
+      <bind nodeset="/data/vitals_general_group/temperature" type="decimal" required=" /data/emergency_triage_group/has_emergency_symptoms  != 'yes'" constraint=". &gt;= 30 and . &lt;= 45" jr:constraintMsg="jr:itext('/data/vitals_general_group/temperature:jr:constraintMsg')"/>
+      <bind nodeset="/data/vitals_general_group/pulse_ox" type="int" required=" /data/emergency_triage_group/has_emergency_symptoms  != 'yes'" constraint=". &gt;= 50 and . &lt;= 100" jr:constraintMsg="jr:itext('/data/vitals_general_group/pulse_ox:jr:constraintMsg')"/>
       <bind nodeset="/data/vitals_general_group/respiratory_rate" type="int" required=" /data/emergency_triage_group/has_emergency_symptoms  != 'yes'"/>
       <bind nodeset="/data/vitals_general_group/heart_rate" type="int" required=" /data/emergency_triage_group/has_emergency_symptoms  != 'yes'"/>
       <bind nodeset="/data/vitals_general_group/weight" type="int" required=" /data/emergency_triage_group/has_emergency_symptoms  != 'yes'"/>

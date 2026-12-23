@@ -1,9 +1,22 @@
 {
-  "title": "form.eld.other.title",
+  "title": [
+    {
+      "locale": "en",
+      "content": "Other Symptoms Form - Elderly (65+)"
+    },
+    {
+      "locale": "fr",
+      "content": "Formulaire autres symptômes - Personne âgée (65+)"
+    },
+    {
+      "locale": "ht",
+      "content": "Fòm lòt sentòm - Granmoun aje (65+)"
+    }
+  ],
   "icon": "no_image_selected",
   "context": {
     "person": false,
     "place": false,
     "expression": "ageInYears(contact) >= 65"
   }
-}
+}

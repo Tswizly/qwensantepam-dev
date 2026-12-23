@@ -10,12 +10,14 @@ function getDailyPersonId(contact, report) {
     (contact && contact._id) ||
     'unknown_person';
 
-  // Format reported_date (epoch ms or ISO string) as YYYY-MM-DD
+  // Format reported_date (epoch ms or ISO string) as YYYY-MM-DD in the device's local time.
+  // (toISOString() would cut the day at midnight UTC, which is 7 or 8 PM in Haiti.)
   const rawDate = report && report.reported_date;
+  const pad = n => (n < 10 ? `0${n}` : `${n}`);
   const dateObj = rawDate ? new Date(rawDate) : new Date();
   const dayKey = Number.isNaN(dateObj.getTime())
     ? 'unknown_date'
-    : dateObj.toISOString().slice(0, 10);
+    : `${dateObj.getFullYear()}-${pad(dateObj.getMonth() + 1)}-${pad(dateObj.getDate())}`;
 
   return `${personId}~${dayKey}`;
 }
@@ -105,4 +107,4 @@ module.exports = [
       return report.fields && report.fields.patient_sex === 'male';
     }
   }
-];
+];

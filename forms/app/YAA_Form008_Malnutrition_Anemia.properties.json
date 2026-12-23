@@ -1,9 +1,22 @@
 {
-  "title": "form.yaa.malnutrition_anemia.title",
+  "title": [
+    {
+      "locale": "en",
+      "content": "Malnutrition & Anemia Form - Youth (6-17)"
+    },
+    {
+      "locale": "fr",
+      "content": "Formulaire malnutrition et anémie - Jeune (6-17 ans)"
+    },
+    {
+      "locale": "ht",
+      "content": "Fòm malnitrisyon ak anemi - Jèn (6-17 an)"
+    }
+  ],
   "icon": "no_image_selected",
   "context": {
     "person": false,
     "place": false,
     "expression": "ageInYears(contact) >= 6 && ageInYears(contact) <= 17"
   }
-}
+}

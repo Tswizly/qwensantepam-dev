@@ -1,9 +1,22 @@
 {
-  "title": "form.chd.malnutrition_anemia.title",
+  "title": [
+    {
+      "locale": "en",
+      "content": "Malnutrition & Anemia Form - Child (0-5)"
+    },
+    {
+      "locale": "fr",
+      "content": "Formulaire malnutrition et anémie - Enfant (0-5 ans)"
+    },
+    {
+      "locale": "ht",
+      "content": "Fòm malnitrisyon ak anemi - Timoun (0-5 an)"
+    }
+  ],
   "icon": "no_image_selected",
   "context": {
     "person": false,
     "place": false,
     "expression": "ageInYears(contact) >= 0 && ageInYears(contact) <= 5"
   }
-}
+}

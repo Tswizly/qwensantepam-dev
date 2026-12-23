@@ -1,0 +1,21 @@
+{
+  "title": [
+    {
+      "locale": "en",
+      "content": "Supervisor Follow-up"
+    },
+    {
+      "locale": "fr",
+      "content": "Suivi du superviseur"
+    },
+    {
+      "locale": "ht",
+      "content": "Swivi sipèvizè"
+    }
+  ],
+  "icon": "icon-follow-up",
+  "context": {
+    "person": false,
+    "place": false
+  }
+}

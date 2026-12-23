@@ -54,7 +54,7 @@
             <value>Nurse phone</value>
           </text>
           <text id="/data/skin_conditions_group:label">
-            <value>Skin conditions</value>
+            <value>Malnutrition and Anemia Checkup</value>
           </text>
           <text id="/data/skin_conditions_group/skin_appearance_pale:label">
             <value>Does the skin appear pale or light?</value>
@@ -66,7 +66,7 @@
             <value>Is the patient experiencing tiredness or shortness of breath?</value>
           </text>
           <text id="/data/skin_conditions_group/cold_hands_feet:label">
-            <value>Is the patient experiencing cold hands or feel?</value>
+            <value>Is the patient experiencing cold hands or feet?</value>
           </text>
           <text id="/data/results_group:label">
             <value>Results</value>
@@ -134,7 +134,7 @@
             <value>Téléphone de l'infirmière</value>
           </text>
           <text id="/data/skin_conditions_group:label">
-            <value>Affections cutanées</value>
+            <value>Bilan de malnutrition et d'anémie</value>
           </text>
           <text id="/data/skin_conditions_group/skin_appearance_pale:label">
             <value>La peau semble-t-elle pâle ou claire ?</value>
@@ -268,7 +268,7 @@
             <value>Telefòn enfimyè</value>
           </text>
           <text id="/data/skin_conditions_group:label">
-            <value>Kondisyon po</value>
+            <value>Egzamen malnitrisyon ak anemi</value>
           </text>
           <text id="/data/skin_conditions_group/skin_appearance_pale:label">
             <value>Èske po a parèt pal oswa klè?</value>

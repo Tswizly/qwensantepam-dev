@@ -15,7 +15,7 @@
             <value>Register pregnancy</value>
           </text>
           <text id="Form_purpose-1">
-            <value>Perform followup</value>
+            <value>Perform follow-up</value>
           </text>
           <text id="concerning_pregnancy_symptoms-0">
             <value>Burning urination</value>
@@ -27,7 +27,7 @@
             <value>Vaginal discharge</value>
           </text>
           <text id="concerning_pregnancy_symptoms-3">
-            <value>Positive white bloodcell strip in urine</value>
+            <value>Positive white blood cell strip in urine</value>
           </text>
           <text id="concerning_pregnancy_symptoms-4">
             <value>Headache</value>
@@ -42,7 +42,7 @@
             <value>Epigastric pain</value>
           </text>
           <text id="concerning_pregnancy_symptoms-8">
-            <value>Pain general</value>
+            <value>General pain</value>
           </text>
           <text id="concerning_pregnancy_symptoms-9">
             <value>Edema</value>
@@ -117,7 +117,7 @@
             <value>The date and time cannot be in the future.</value>
           </text>
           <text id="/data/register_pregnancy_group/register_last_menstruation:label">
-            <value>When was the woman's last menstruation</value>
+            <value>When was the woman's last menstruation?</value>
           </text>
           <text id="/data/register_pregnancy_group/pregnancy_test_viability:label">
             <value>Will you administer a pregnancy test?</value>
@@ -126,16 +126,16 @@
             <value>Administer the pregnancy test and document the result.</value>
           </text>
           <text id="/data/register_pregnancy_group/reg_followup_prenatal_clinic:label">
-            <value>Is the woman is being followed in a prenatal clinic.</value>
+            <value>Is the woman being followed in a prenatal clinic?</value>
           </text>
           <text id="/data/perform_followup_group:label">
-            <value>Perform followup</value>
+            <value>Follow-up visit</value>
           </text>
           <text id="/data/perform_followup_group/confirm_pregnancy_duration_menstruation:jr:constraintMsg">
             <value>The date and time cannot be in the future.</value>
           </text>
           <text id="/data/perform_followup_group/confirm_pregnancy_duration_menstruation:label">
-            <value>When was the woman's last day of their last menstruation? If unsure, leave blank, or guess to their best ability.</value>
+            <value>When was the last day of the woman's last menstruation? If unsure, leave blank, or guess to their best ability.</value>
           </text>
           <text id="/data/perform_followup_group/confirm_pregnancy_duration_menstruation:hint">
             <value>If unsure, input approximate duration in the next question.</value>
@@ -144,7 +144,7 @@
             <value>Pregnancy duration approximation:</value>
           </text>
           <text id="/data/perform_followup_group/followup_prenatal_clinic:label">
-            <value>Is the woman is being followed in a prenatal clinic.</value>
+            <value>Is the woman being followed in a prenatal clinic?</value>
           </text>
           <text id="/data/health_and_symptoms:label">
             <value>Symptoms</value>
@@ -152,17 +152,26 @@
           <text id="/data/health_and_symptoms/bp_note:label">
             <value>Measure the woman's blood pressure.</value>
           </text>
+          <text id="/data/health_and_symptoms/bp_systolic:jr:constraintMsg">
+            <value>Must be between 40 and 300</value>
+          </text>
           <text id="/data/health_and_symptoms/bp_systolic:label">
             <value>Systolic blood pressure:</value>
           </text>
           <text id="/data/health_and_symptoms/bp_systolic:hint">
             <value>If greater than 140, remeasure in 15 minutes, and input the lowest value.</value>
           </text>
+          <text id="/data/health_and_symptoms/bp_diastolic:jr:constraintMsg">
+            <value>Must be between 40 and 300</value>
+          </text>
           <text id="/data/health_and_symptoms/bp_diastolic:label">
             <value>Diastolic blood pressure:</value>
           </text>
           <text id="/data/health_and_symptoms/bp_diastolic:hint">
             <value>If greater than 90, remeasure in 15 minutes, and input the lowest value.</value>
+          </text>
+          <text id="/data/health_and_symptoms/measure_temperature:jr:constraintMsg">
+            <value>Must be between 30 and 45</value>
           </text>
           <text id="/data/health_and_symptoms/measure_temperature:label">
             <value>Record the woman's temperature in C.</value>
@@ -186,7 +195,7 @@
             <value>The woman has gestational hypertension with a severe warning sign. 
  
 Procedure:
-- 20 mg Nifedipine co one given on the spot
+- Nifedipine 20 mg, one tablet given on the spot
 - Refer immediately to hospital</value>
           </text>
           <text id="/data/results_group/res_pre_eclampsia:label">
@@ -213,7 +222,7 @@ Procedure:
             <value>Threatened Miscarriage</value>
           </text>
           <text id="/data/results_group/res_threatened_miscarriage_less20_action:label">
-            <value>The woman is threatening miscarriage.
+            <value>The woman may be having a threatened miscarriage.
 
 Procedure:
 - Paracetamol 500 mg on the spot 
@@ -223,7 +232,7 @@ Procedure:
             <value>Threatened Miscarriage</value>
           </text>
           <text id="/data/results_group/res_threatened_miscarriage_greater20_action:label">
-            <value>The woman is threatening miscarriage. 
+            <value>The woman may be having a threatened miscarriage. 
 
 Procedure: 
 - Nifedipine 20mg
@@ -361,6 +370,9 @@ Procedure:
           <text id="/data/register_pregnancy_group/reg_followup_prenatal_clinic:label">
             <value>La femme est-elle suivie dans une clinique prénatale ?</value>
           </text>
+          <text id="/data/perform_followup_group:label">
+            <value>Visite de suivi</value>
+          </text>
           <text id="/data/perform_followup_group/confirm_pregnancy_duration_menstruation:jr:constraintMsg">
             <value>La date et l'heure ne peuvent pas être dans le futur.</value>
           </text>
@@ -377,10 +389,13 @@ Procedure:
             <value>La femme est-elle suivie dans une clinique prénatale ?</value>
           </text>
           <text id="/data/health_and_symptoms:label">
-            <value>Effectuer le suivi</value>
+            <value>Symptômes</value>
           </text>
           <text id="/data/health_and_symptoms/bp_note:label">
             <value>Mesurer la tension artérielle de la femme.</value>
+          </text>
+          <text id="/data/health_and_symptoms/bp_systolic:jr:constraintMsg">
+            <value>Doit être compris entre 40 et 300</value>
           </text>
           <text id="/data/health_and_symptoms/bp_systolic:label">
             <value>Tension artérielle systolique:</value>
@@ -388,11 +403,17 @@ Procedure:
           <text id="/data/health_and_symptoms/bp_systolic:hint">
             <value>Si supérieure à 140, remesurez dans 15 minutes et entrez la valeur la plus basse.</value>
           </text>
+          <text id="/data/health_and_symptoms/bp_diastolic:jr:constraintMsg">
+            <value>Doit être compris entre 40 et 300</value>
+          </text>
           <text id="/data/health_and_symptoms/bp_diastolic:label">
             <value>Pression artérielle diastolique :</value>
           </text>
           <text id="/data/health_and_symptoms/bp_diastolic:hint">
             <value>Si supérieure à 90, remesurez dans 15 minutes et entrez la valeur la plus basse.</value>
+          </text>
+          <text id="/data/health_and_symptoms/measure_temperature:jr:constraintMsg">
+            <value>Doit être compris entre 30 et 45</value>
           </text>
           <text id="/data/health_and_symptoms/measure_temperature:label">
             <value>Notez la température de la femme en degrés Celsius.</value>
@@ -475,9 +496,6 @@ Procédure :
           </text>
           <text id="/data/null_results_group/null_results_note:label">
             <value>Aucune condition n'a été remplie. Veuillez soumettre le formulaire et compléter le bilan de santé, puis passer au formulaire récapitulatif des procédures médicales et de consultation.</value>
-          </text>
-          <text id="/data/perform_followup_group:label">
-            <value>-</value>
           </text>
         </translation>
         <translation lang="ht">
@@ -604,6 +622,9 @@ Procédure :
           <text id="/data/register_pregnancy_group/reg_followup_prenatal_clinic:label">
             <value>Èske fanm nan ap swiv nan yon klinik prenatal.</value>
           </text>
+          <text id="/data/perform_followup_group:label">
+            <value>Vizit swivi</value>
+          </text>
           <text id="/data/perform_followup_group/confirm_pregnancy_duration_menstruation:jr:constraintMsg">
             <value>Dat ak lè a pa kapab nan lavni.</value>
           </text>
@@ -620,10 +641,13 @@ Procédure :
             <value>Èske fanm nan ap swiv nan yon klinik prenatal.</value>
           </text>
           <text id="/data/health_and_symptoms:label">
-            <value>Fè swivi</value>
+            <value>Sentòm</value>
           </text>
           <text id="/data/health_and_symptoms/bp_note:label">
             <value>Mezire tansyon fanm nan.</value>
+          </text>
+          <text id="/data/health_and_symptoms/bp_systolic:jr:constraintMsg">
+            <value>Dwe ant 40 ak 300</value>
           </text>
           <text id="/data/health_and_symptoms/bp_systolic:label">
             <value>Tansyon sistolik:</value>
@@ -631,11 +655,17 @@ Procédure :
           <text id="/data/health_and_symptoms/bp_systolic:hint">
             <value>Si l pi wo pase 140, repran l nan 15 minit, epi mete valè ki pi ba a.</value>
           </text>
+          <text id="/data/health_and_symptoms/bp_diastolic:jr:constraintMsg">
+            <value>Dwe ant 40 ak 300</value>
+          </text>
           <text id="/data/health_and_symptoms/bp_diastolic:label">
             <value>Tansyon dyastolik:</value>
           </text>
           <text id="/data/health_and_symptoms/bp_diastolic:hint">
             <value>Si l pi wo pase 90, repran l nan 15 minit, epi mete valè ki pi ba a.</value>
+          </text>
+          <text id="/data/health_and_symptoms/measure_temperature:jr:constraintMsg">
+            <value>Dwe ant 30 ak 45</value>
           </text>
           <text id="/data/health_and_symptoms/measure_temperature:label">
             <value>Anrejistre tanperati fanm nan an degre Sèlsiyis.</value>
@@ -709,9 +739,6 @@ Pwosedi:
           <text id="/data/null_results_group/null_results_note:label">
             <value>Pa gen okenn kondisyon ki te ranpli. Soumèt fòm lan epi konplete egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
           </text>
-          <text id="/data/perform_followup_group:label">
-            <value>-</value>
-          </text>
         </translation>
       </itext>
       <instance>
@@ -782,6 +809,7 @@ Pwosedi:
             <concerning_pregnancy_symptoms tag="hidden"/>
             <concerning_pregnancy_symptoms_label/>
           </health_and_symptoms>
+          <pregnancy_weeks tag="hidden"/>
           <fever tag="hidden"/>
           <calc_gestational_hypertension_no_serious tag="hidden"/>
           <calc_gestational_hypertension_serious tag="hidden"/>
@@ -813,6 +841,7 @@ Pwosedi:
             <_pregnancy_test_result tag="hidden"/>
             <_confirm_pregnancy_duration_menstruation tag="hidden"/>
             <_confirm_pregnancy_duration_approximation tag="hidden"/>
+            <_pregnancy_weeks tag="hidden"/>
             <_bp_systolic tag="hidden"/>
             <_bp_diastolic tag="hidden"/>
             <_concerning_pregnancy_symptoms tag="hidden"/>
@@ -965,18 +994,19 @@ Pwosedi:
       <bind nodeset="/data/perform_followup_group/followup_prenatal_clinic" type="string" required="true()"/>
       <bind nodeset="/data/perform_followup_group/followup_prenatal_clinic_label" type="string" calculate="jr:choice-name( /data/perform_followup_group/followup_prenatal_clinic , ' /data/perform_followup_group/followup_prenatal_clinic ')"/>
       <bind nodeset="/data/health_and_symptoms/bp_note" readonly="true()" type="string"/>
-      <bind nodeset="/data/health_and_symptoms/bp_systolic" type="int" required="true()" constraint=". &lt;= 999"/>
-      <bind nodeset="/data/health_and_symptoms/bp_diastolic" type="int" required="true()" constraint=". &lt;= 999"/>
-      <bind nodeset="/data/health_and_symptoms/measure_temperature" type="decimal"/>
+      <bind nodeset="/data/health_and_symptoms/bp_systolic" type="int" required="true()" constraint=". &gt;= 40 and . &lt;= 300" jr:constraintMsg="jr:itext('/data/health_and_symptoms/bp_systolic:jr:constraintMsg')"/>
+      <bind nodeset="/data/health_and_symptoms/bp_diastolic" type="int" required="true()" constraint=". &gt;= 40 and . &lt;= 300" jr:constraintMsg="jr:itext('/data/health_and_symptoms/bp_diastolic:jr:constraintMsg')"/>
+      <bind nodeset="/data/health_and_symptoms/measure_temperature" type="decimal" constraint=". &gt;= 30 and . &lt;= 45" jr:constraintMsg="jr:itext('/data/health_and_symptoms/measure_temperature:jr:constraintMsg')"/>
       <bind nodeset="/data/health_and_symptoms/concerning_pregnancy_symptoms" type="string"/>
       <bind nodeset="/data/health_and_symptoms/concerning_pregnancy_symptoms_label" type="string" calculate="concat(if(selected-at( /data/health_and_symptoms/concerning_pregnancy_symptoms , 0) != '', jr:choice-name(selected-at( /data/health_and_symptoms/concerning_pregnancy_symptoms , 0), ' /data/health_and_symptoms/concerning_pregnancy_symptoms '), ''), if(selected-at( /data/health_and_symptoms/concerning_pregnancy_symptoms , 1) != '', concat(', ', jr:choice-name(selected-at( /data/health_and_symptoms/concerning_pregnancy_symptoms , 1), ' /data/health_and_symptoms/concerning_pregnancy_symptoms ')), ''), if(selected-at( /data/health_and_symptoms/concerning_pregnancy_symptoms , 2) != '', concat(', ', jr:choice-name(selected-at( /data/health_and_symptoms/concerning_pregnancy_symptoms , 2), ' /data/health_and_symptoms/concerning_pregnancy_symptoms ')), ''), if(selected-at( /data/health_and_symptoms/concerning_pregnancy_symptoms , 3) != '', concat(', ', jr:choice-name(selected-at( /data/health_and_symptoms/concerning_pregnancy_symptoms , 3), ' /data/health_and_symptoms/concerning_pregnancy_symptoms ')), ''), if(selected-at( /data/health_and_symptoms/concerning_pregnancy_symptoms , 4) != '', concat(', ', jr:choice-name(selected-at( /data/health_and_symptoms/concerning_pregnancy_symptoms , 4), ' /data/health_and_symptoms/concerning_pregnancy_symptoms ')), ''), if(selected-at( /data/health_and_symptoms/concerning_pregnancy_symptoms , 5) != '', concat(', ', jr:choice-name(selected-at( /data/health_and_symptoms/concerning_pregnancy_symptoms , 5), ' /data/health_and_symptoms/concerning_pregnancy_symptoms ')), ''), if(selected-at( /data/health_and_symptoms/concerning_pregnancy_symptoms , 6) != '', concat(', ', jr:choice-name(selected-at( /data/health_and_symptoms/concerning_pregnancy_symptoms , 6), ' /data/health_and_symptoms/concerning_pregnancy_symptoms ')), ''), if(selected-at( /data/health_and_symptoms/concerning_pregnancy_symptoms , 7) != '', concat(', ', jr:choice-name(selected-at( /data/health_and_symptoms/concerning_pregnancy_symptoms , 7), ' /data/health_and_symptoms/concerning_pregnancy_symptoms ')), ''), if(selected-at( /data/health_and_symptoms/concerning_pregnancy_symptoms , 8) != '', concat(', ', jr:choice-name(selected-at( /data/health_and_symptoms/concerning_pregnancy_symptoms , 8), ' /data/health_and_symptoms/concerning_pregnancy_symptoms ')), ''), if(selected-at( /data/health_and_symptoms/concerning_pregnancy_symptoms , 9) != '', concat(', ', jr:choice-name(selected-at( /data/health_and_symptoms/concerning_pregnancy_symptoms , 9), ' /data/health_and_symptoms/concerning_pregnancy_symptoms ')), ''), if(selected-at( /data/health_and_symptoms/concerning_pregnancy_symptoms , 10) != '', concat(', ', jr:choice-name(selected-at( /data/health_and_symptoms/concerning_pregnancy_symptoms , 10), ' /data/health_and_symptoms/concerning_pregnancy_symptoms ')), ''), if(selected-at( /data/health_and_symptoms/concerning_pregnancy_symptoms , 11) != '', concat(', ', jr:choice-name(selected-at( /data/health_and_symptoms/concerning_pregnancy_symptoms , 11), ' /data/health_and_symptoms/concerning_pregnancy_symptoms ')), ''))"/>
+      <bind nodeset="/data/pregnancy_weeks" type="string" calculate="if( /data/form_purpose_group/form_purpose  = 'register_pregnancy', if( /data/register_pregnancy_group/register_last_menstruation  != '', floor((decimal-date-time(today()) - decimal-date-time( /data/register_pregnancy_group/register_last_menstruation )) div 7), ''),  /data/perform_followup_group/confirm_pregnancy_duration_approximation )"/>
       <bind nodeset="/data/fever" type="string" calculate="if( /data/health_and_symptoms/measure_temperature  &gt; 37.5, 'true', 'false')"/>
-      <bind nodeset="/data/calc_gestational_hypertension_no_serious" type="string" calculate="if( /data/perform_followup_group/confirm_pregnancy_duration_approximation  &gt; 20 and  /data/health_and_symptoms/bp_systolic  &gt;= 140 and  /data/health_and_symptoms/bp_diastolic  &gt;= 90, 'true', 'false')"/>
-      <bind nodeset="/data/calc_gestational_hypertension_serious" type="string" calculate="if( /data/perform_followup_group/confirm_pregnancy_duration_approximation  &gt; 20 and  /data/health_and_symptoms/bp_systolic  &gt;= 140 and  /data/health_and_symptoms/bp_diastolic  &gt;= 90 and (selected( /data/health_and_symptoms/concerning_pregnancy_symptoms , 'headache') or selected( /data/health_and_symptoms/concerning_pregnancy_symptoms , 'neck_stiffness') or selected( /data/health_and_symptoms/concerning_pregnancy_symptoms , 'blurred_vision') or selected( /data/health_and_symptoms/concerning_pregnancy_symptoms , 'epigastric_pain')), 'true', 'false')"/>
-      <bind nodeset="/data/calc_pre_eclampsia" type="string" calculate="if( /data/health_and_symptoms/bp_systolic  &gt;= 140 and  /data/health_and_symptoms/bp_diastolic  &gt;= 90 and (selected( /data/health_and_symptoms/concerning_pregnancy_symptoms , 'headache') or selected( /data/health_and_symptoms/concerning_pregnancy_symptoms , 'epigastric_pain') or selected( /data/health_and_symptoms/concerning_pregnancy_symptoms , 'blurred_vision') or selected( /data/health_and_symptoms/concerning_pregnancy_symptoms , 'edema')), 'true', 'false')"/>
+      <bind nodeset="/data/calc_gestational_hypertension_no_serious" type="string" calculate="if( /data/pregnancy_weeks  &gt;= 20 and ( /data/health_and_symptoms/bp_systolic  &gt;= 140 or  /data/health_and_symptoms/bp_diastolic  &gt;= 90), 'true', 'false')"/>
+      <bind nodeset="/data/calc_gestational_hypertension_serious" type="string" calculate="if( /data/pregnancy_weeks  &gt;= 20 and ( /data/health_and_symptoms/bp_systolic  &gt;= 140 or  /data/health_and_symptoms/bp_diastolic  &gt;= 90) and (selected( /data/health_and_symptoms/concerning_pregnancy_symptoms , 'headache') or selected( /data/health_and_symptoms/concerning_pregnancy_symptoms , 'neck_stiffness') or selected( /data/health_and_symptoms/concerning_pregnancy_symptoms , 'blurred_vision') or selected( /data/health_and_symptoms/concerning_pregnancy_symptoms , 'epigastric_pain')), 'true', 'false')"/>
+      <bind nodeset="/data/calc_pre_eclampsia" type="string" calculate="if(( /data/health_and_symptoms/bp_systolic  &gt;= 140 or  /data/health_and_symptoms/bp_diastolic  &gt;= 90) and (selected( /data/health_and_symptoms/concerning_pregnancy_symptoms , 'headache') or selected( /data/health_and_symptoms/concerning_pregnancy_symptoms , 'epigastric_pain') or selected( /data/health_and_symptoms/concerning_pregnancy_symptoms , 'blurred_vision') or selected( /data/health_and_symptoms/concerning_pregnancy_symptoms , 'edema')), 'true', 'false')"/>
       <bind nodeset="/data/calc_genitourinary_infections" type="string" calculate="if(selected( /data/health_and_symptoms/concerning_pregnancy_symptoms , 'burning_urination') or selected( /data/health_and_symptoms/concerning_pregnancy_symptoms , 'vaginal_itching') or selected( /data/health_and_symptoms/concerning_pregnancy_symptoms , 'vaginal_discharge') or selected( /data/health_and_symptoms/concerning_pregnancy_symptoms , 'positive_white_bloodcell_strip_in_urine'), 'true', 'false')"/>
-      <bind nodeset="/data/calc_threatened_miscarriage_less20" type="string" calculate="if( /data/perform_followup_group/confirm_pregnancy_duration_approximation  &lt; 20 and (selected( /data/health_and_symptoms/concerning_pregnancy_symptoms , 'bleeding') or selected( /data/health_and_symptoms/concerning_pregnancy_symptoms , 'pain_general')), 'true', 'false')"/>
-      <bind nodeset="/data/calc_threatened_miscarriage_greater20" type="string" calculate="if( /data/perform_followup_group/confirm_pregnancy_duration_approximation  &gt; 20 and (selected( /data/health_and_symptoms/concerning_pregnancy_symptoms , 'bleeding') or selected( /data/health_and_symptoms/concerning_pregnancy_symptoms , 'pain_general') or selected( /data/health_and_symptoms/concerning_pregnancy_symptoms , 'contractions')), 'true', 'false')"/>
+      <bind nodeset="/data/calc_threatened_miscarriage_less20" type="string" calculate="if( /data/pregnancy_weeks  &lt; 20 and (selected( /data/health_and_symptoms/concerning_pregnancy_symptoms , 'bleeding') or selected( /data/health_and_symptoms/concerning_pregnancy_symptoms , 'pain_general')), 'true', 'false')"/>
+      <bind nodeset="/data/calc_threatened_miscarriage_greater20" type="string" calculate="if( /data/pregnancy_weeks  &gt;= 20 and (selected( /data/health_and_symptoms/concerning_pregnancy_symptoms , 'bleeding') or selected( /data/health_and_symptoms/concerning_pregnancy_symptoms , 'pain_general') or selected( /data/health_and_symptoms/concerning_pregnancy_symptoms , 'contractions')), 'true', 'false')"/>
       <bind nodeset="/data/calc_prenatal_clinic" type="string" calculate="if( /data/perform_followup_group/followup_prenatal_clinic  = 'yes' or  /data/register_pregnancy_group/reg_followup_prenatal_clinic  = 'yes','true','false')"/>
       <bind nodeset="/data/results_group" relevant=" /data/calc_gestational_hypertension_no_serious  = 'true' or  /data/calc_gestational_hypertension_serious  = 'true' or  /data/calc_pre_eclampsia  = 'true' or  /data/calc_genitourinary_infections  = 'true' or  /data/calc_threatened_miscarriage_less20  = 'true' or  /data/calc_threatened_miscarriage_greater20  = 'true'"/>
       <bind nodeset="/data/results_group/res_gestational_hypertension_no_serious" readonly="true()" type="string" relevant=" /data/calc_gestational_hypertension_no_serious  = 'true' and  /data/calc_gestational_hypertension_serious  != 'true'"/>
@@ -991,13 +1021,14 @@ Pwosedi:
       <bind nodeset="/data/results_group/res_threatened_miscarriage_less20_action" readonly="true()" type="string" relevant=" /data/calc_threatened_miscarriage_less20  = 'true'"/>
       <bind nodeset="/data/results_group/res_threatened_miscarriage_greater20" readonly="true()" type="string" relevant=" /data/calc_threatened_miscarriage_greater20  = 'true'"/>
       <bind nodeset="/data/results_group/res_threatened_miscarriage_greater20_action" readonly="true()" type="string" relevant=" /data/calc_threatened_miscarriage_greater20  = 'true'"/>
-      <bind nodeset="/data/null_results_group" relevant=" /data/form_purpose_group/form_purpose  = 'perform_followup' and  /data/calc_gestational_hypertension_no_serious  != 'true' and  /data/calc_gestational_hypertension_serious  != 'true' and  /data/calc_pre_eclampsia  != 'true' and  /data/calc_genitourinary_infections  != 'true' and  /data/calc_threatened_miscarriage_less20  != 'true' and  /data/calc_threatened_miscarriage_greater20  != 'true'"/>
+      <bind nodeset="/data/null_results_group" relevant=" /data/form_purpose_group/form_purpose  != '' and  /data/calc_gestational_hypertension_no_serious  != 'true' and  /data/calc_gestational_hypertension_serious  != 'true' and  /data/calc_pre_eclampsia  != 'true' and  /data/calc_genitourinary_infections  != 'true' and  /data/calc_threatened_miscarriage_less20  != 'true' and  /data/calc_threatened_miscarriage_greater20  != 'true'"/>
       <bind nodeset="/data/null_results_group/null_results_note" readonly="true()" type="string"/>
       <bind nodeset="/data/data/_pregnancy_form_purpose" type="string" calculate="if( /data/form_purpose_group/form_purpose  != '',  /data/form_purpose_group/form_purpose , 'false')"/>
       <bind nodeset="/data/data/_register_last_menstruation" type="string" calculate="if( /data/register_pregnancy_group/register_last_menstruation  != '',  /data/register_pregnancy_group/register_last_menstruation , 'false')"/>
       <bind nodeset="/data/data/_pregnancy_test_result" type="string" calculate="if( /data/register_pregnancy_group/pregnancy_test_result  != '',  /data/register_pregnancy_group/pregnancy_test_result , 'false')"/>
       <bind nodeset="/data/data/_confirm_pregnancy_duration_menstruation" type="string" calculate="if( /data/perform_followup_group/confirm_pregnancy_duration_menstruation  != '',  /data/perform_followup_group/confirm_pregnancy_duration_menstruation , 'false')"/>
       <bind nodeset="/data/data/_confirm_pregnancy_duration_approximation" type="string" calculate="if( /data/perform_followup_group/confirm_pregnancy_duration_approximation  != '',  /data/perform_followup_group/confirm_pregnancy_duration_approximation , -1)"/>
+      <bind nodeset="/data/data/_pregnancy_weeks" type="string" calculate="if( /data/pregnancy_weeks  != '',  /data/pregnancy_weeks , -1)"/>
       <bind nodeset="/data/data/_bp_systolic" type="string" calculate="if( /data/health_and_symptoms/bp_systolic  != '',  /data/health_and_symptoms/bp_systolic , -1)"/>
       <bind nodeset="/data/data/_bp_diastolic" type="string" calculate="if( /data/health_and_symptoms/bp_diastolic  != '',  /data/health_and_symptoms/bp_diastolic , -1)"/>
       <bind nodeset="/data/data/_concerning_pregnancy_symptoms" type="string" calculate="if( /data/health_and_symptoms/concerning_pregnancy_symptoms  != '',  /data/health_and_symptoms/concerning_pregnancy_symptoms , 'false')"/>

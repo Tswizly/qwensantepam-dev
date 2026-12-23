@@ -15,13 +15,13 @@
             <value>Skin has red, tender, warm crusts or small lesions</value>
           </text>
           <text id="skin_symptoms-3">
-            <value>Itchy circular lesion with a raised edge and fine scaly area in the center with loss of hair .</value>
+            <value>Itchy circular lesion with a raised edge and fine scaly area in the center with loss of hair</value>
           </text>
           <text id="skin_symptoms-4">
-            <value>Rash and excoriations on turoso</value>
+            <value>Rash and excoriations on torso</value>
           </text>
           <text id="skin_symptoms-5">
-            <value>Rash burrows in web space and wrists</value>
+            <value>Rash with burrows in web space and wrists</value>
           </text>
           <text id="skin_symptoms-6">
             <value>Rash on body but not face</value>
@@ -93,10 +93,10 @@
             <value>The child may have Impetigo or Folliculitis. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/results_group/res_ring_worm:label">
-            <value>Ring Worm (Tinea)</value>
+            <value>Ringworm (Tinea)</value>
           </text>
           <text id="/data/results_group/res_ring_worm_action:label">
-            <value>The child may have Ring Worm. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
+            <value>The child may have Ringworm. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/results_group/res_scabies:label">
             <value>Scabies</value>
@@ -111,7 +111,7 @@
             <value>The infant may have Jaundice. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/null_results_group:label">
-            <value>Null Results Group</value>
+            <value>No Results</value>
           </text>
           <text id="/data/null_results_group/res_null_results:label">
             <value>No conditions were met. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
@@ -224,7 +224,7 @@
             <value>Le nourrisson pourrait avoir la jaunisse. Veuillez soumettre le formulaire et compléter l'examen médical, puis passer au formulaire récapitulatif des traitements médicamenteux et des consultations.</value>
           </text>
           <text id="/data/null_results_group:label">
-            <value>Groupe de résultats nuls</value>
+            <value>Aucun résultat</value>
           </text>
           <text id="/data/null_results_group/res_null_results:label">
             <value>Aucune condition n'a été remplie. Veuillez soumettre le formulaire et compléter le bilan de santé, puis passer au formulaire récapitulatif des procédures médicales et de consultation.</value>
@@ -373,7 +373,7 @@
             <value>Tibebe a ka gen lajònis. Soumèt fòm lan epi ranpli egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
           </text>
           <text id="/data/null_results_group:label">
-            <value>Gwoup rezilta nil</value>
+            <value>Pa gen rezilta</value>
           </text>
           <text id="/data/null_results_group/res_null_results:label">
             <value>Pa gen okenn kondisyon ki te ranpli. Soumèt fòm lan epi konplete egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
@@ -578,8 +578,8 @@
       <bind nodeset="/data/skin_checkup_group/skin_symptoms_label" type="string" calculate="concat(if(selected-at( /data/skin_checkup_group/skin_symptoms , 0) != '', jr:choice-name(selected-at( /data/skin_checkup_group/skin_symptoms , 0), ' /data/skin_checkup_group/skin_symptoms '), ''), if(selected-at( /data/skin_checkup_group/skin_symptoms , 1) != '', concat(', ', jr:choice-name(selected-at( /data/skin_checkup_group/skin_symptoms , 1), ' /data/skin_checkup_group/skin_symptoms ')), ''), if(selected-at( /data/skin_checkup_group/skin_symptoms , 2) != '', concat(', ', jr:choice-name(selected-at( /data/skin_checkup_group/skin_symptoms , 2), ' /data/skin_checkup_group/skin_symptoms ')), ''), if(selected-at( /data/skin_checkup_group/skin_symptoms , 3) != '', concat(', ', jr:choice-name(selected-at( /data/skin_checkup_group/skin_symptoms , 3), ' /data/skin_checkup_group/skin_symptoms ')), ''), if(selected-at( /data/skin_checkup_group/skin_symptoms , 4) != '', concat(', ', jr:choice-name(selected-at( /data/skin_checkup_group/skin_symptoms , 4), ' /data/skin_checkup_group/skin_symptoms ')), ''), if(selected-at( /data/skin_checkup_group/skin_symptoms , 5) != '', concat(', ', jr:choice-name(selected-at( /data/skin_checkup_group/skin_symptoms , 5), ' /data/skin_checkup_group/skin_symptoms ')), ''), if(selected-at( /data/skin_checkup_group/skin_symptoms , 6) != '', concat(', ', jr:choice-name(selected-at( /data/skin_checkup_group/skin_symptoms , 6), ' /data/skin_checkup_group/skin_symptoms ')), ''))"/>
       <bind nodeset="/data/skin_checkup_group/yellow_skin" type="string" relevant=" /data/patient_age_in_years  &lt; 1"/>
       <bind nodeset="/data/calc_impetigo" type="string" calculate="if(selected( /data/skin_checkup_group/skin_symptoms , 'crusts_lesions') or selected( /data/skin_checkup_group/skin_symptoms , 'blisters_sores_pustules'), 'true', 'false')"/>
-      <bind nodeset="/data/calc_ring_worm" type="string" calculate="if(selected( /data/skin_checkup_group/skin_symptoms , 'itchy_lesions'), 'true', 'false')"/>
-      <bind nodeset="/data/calc_scabies" type="string" calculate="if(selected( /data/skin_checkup_group/skin_symptoms , 'rash') and selected( /data/skin_checkup_group/skin_symptoms , 'web_space_wrists') and selected( /data/skin_checkup_group/skin_symptoms , 'face_spared'), 'true', 'false')"/>
+      <bind nodeset="/data/calc_ring_worm" type="string" calculate="if(selected( /data/skin_checkup_group/skin_symptoms , 'itching') or selected( /data/skin_checkup_group/skin_symptoms , 'itchy_lesions'), 'true', 'false')"/>
+      <bind nodeset="/data/calc_scabies" type="string" calculate="if(selected( /data/skin_checkup_group/skin_symptoms , 'rash') or selected( /data/skin_checkup_group/skin_symptoms , 'web_space_wrists') or selected( /data/skin_checkup_group/skin_symptoms , 'face_spared'), 'true', 'false')"/>
       <bind nodeset="/data/calc_jaundice" type="string" calculate="if( /data/skin_checkup_group/yellow_skin  = 'yes', 'true', 'false')"/>
       <bind nodeset="/data/results_group" relevant=" /data/calc_impetigo  = 'true' or  /data/calc_ring_worm  = 'true' or  /data/calc_scabies  = 'true' or  /data/calc_jaundice  = 'true'"/>
       <bind nodeset="/data/results_group/res_impetigo" readonly="true()" type="string" relevant=" /data/calc_impetigo  = 'true'"/>
@@ -667,7 +667,7 @@
     </group>
     <group appearance="field-list summary" ref="/data/null_results_group">
       <label ref="jr:itext('/data/null_results_group:label')"/>
-      <input ref="/data/null_results_group/res_null_results">
+      <input ref="/data/null_results_group/res_null_results" appearance="h1 green">
         <label ref="jr:itext('/data/null_results_group/res_null_results:label')"/>
       </input>
     </group>

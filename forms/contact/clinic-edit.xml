@@ -33,7 +33,7 @@
             <value>Enter the name manually</value>
           </text>
           <text id="name_type-1">
-            <value>Named after primary contact (eg Mary District)</value>
+            <value>Named after primary contact (e.g. Mary District)</value>
           </text>
           <text id="yes_no_generated_name-0">
             <value>Yes</value>

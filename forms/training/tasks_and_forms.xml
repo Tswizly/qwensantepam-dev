@@ -15,10 +15,10 @@ Tap a task to open its form. The patient is already filled in.</value>
             <value form="image">jr://images/card_1.png</value>
           </text>
           <text id="/data/card_2:label">
-            <value>Finish condition forms by the next day</value>
+            <value>Finish condition forms the same day</value>
           </text>
           <text id="/data/card_2/card_2_text:label">
-            <value>A condition form task appears on the day of triage and is due the next day. After that it leaves your list.
+            <value>A condition form task appears on the day of triage and must be done that same day. At midnight it leaves your list.
 
 The final summary only appears once every condition form from that triage is done, so a missed task means no summary for that visit.</value>
             <value form="image">jr://images/card_2.png</value>
@@ -67,10 +67,10 @@ Touchez une tâche pour ouvrir son formulaire. Le patient est déjà rempli.</va
             <value form="image">jr://images/card_1.png</value>
           </text>
           <text id="/data/card_2:label">
-            <value>Finir les formulaires avant le lendemain</value>
+            <value>Finir les formulaires le jour même</value>
           </text>
           <text id="/data/card_2/card_2_text:label">
-            <value>Une tâche de formulaire de condition apparaît le jour du triage et doit être faite le lendemain. Ensuite, elle disparaît de votre liste.
+            <value>Une tâche de formulaire de condition apparaît le jour du triage et doit être faite le jour même. À minuit, elle disparaît de votre liste.
 
 Le résumé final n'apparaît que lorsque tous les formulaires de ce triage sont faits : une tâche manquée signifie aucun résumé pour cette visite.</value>
             <value form="image">jr://images/card_2.png</value>
@@ -119,10 +119,10 @@ Peze yon travay pou louvri fòm li. Non pasyan an deja ranpli.</value>
             <value form="image">jr://images/card_1.png</value>
           </text>
           <text id="/data/card_2:label">
-            <value>Fini fòm yo anvan demen</value>
+            <value>Fini fòm yo menm jou a</value>
           </text>
           <text id="/data/card_2/card_2_text:label">
-            <value>Yon travay pou fòm pwoblèm parèt jou triyaj la, e ou dwe fini l pi ta nan denmen. Apre sa li soti nan lis ou.
+            <value>Yon travay pou fòm pwoblèm parèt jou triyaj la, e ou dwe fini l menm jou a. A minwi li soti nan lis ou.
 
 Rezime final la parèt sèlman lè tout fòm triyaj sa a fini. Si ou rate yon travay, vizit sa a p ap gen rezime.</value>
             <value form="image">jr://images/card_2.png</value>

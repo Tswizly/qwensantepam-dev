@@ -68,14 +68,20 @@
           <text id="/data/respiratory_assessment/fever_presence:label">
             <value>Does the youth have a fever?</value>
           </text>
+          <text id="/data/respiratory_assessment/patient_temperature:jr:constraintMsg">
+            <value>Must be between 30 and 45</value>
+          </text>
           <text id="/data/respiratory_assessment/patient_temperature:label">
-            <value>Patient temperature</value>
+            <value>Patient temperature (°C)</value>
           </text>
           <text id="/data/respiratory_assessment/fever_duration:label">
             <value>Fever duration (days)</value>
           </text>
           <text id="/data/respiratory_assessment/extended_fever_duration:label">
             <value>Has the fever been present every day?</value>
+          </text>
+          <text id="/data/respiratory_assessment/oxygen_saturation:jr:constraintMsg">
+            <value>Must be between 50 and 100</value>
           </text>
           <text id="/data/respiratory_assessment/oxygen_saturation:label">
             <value>Oxygen saturation</value>
@@ -102,7 +108,7 @@
             <value>Does the youth have a sore throat?</value>
           </text>
           <text id="/data/respiratory_assessment/throat_appearance:label">
-            <value>Does the throat appear red, swollen, covered in pus?</value>
+            <value>Does the throat appear red, swollen, or covered in pus?</value>
           </text>
           <text id="/data/results_group:label">
             <value>Results</value>
@@ -111,7 +117,7 @@
             <value>Flu-like Syndrome</value>
           </text>
           <text id="/data/results_group/res_flu_like_syndrome_action:label">
-            <value>The youth has flu like syndrome. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
+            <value>The youth has flu-like syndrome. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/results_group/res_pneumonia_pink:label">
             <value>Severe Pneumonia</value>
@@ -132,7 +138,7 @@
             <value>The youth has tonsillitis. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/null_results_group:label">
-            <value>Null Results</value>
+            <value>No Results</value>
           </text>
           <text id="/data/null_results_group/res_null:label">
             <value>No conditions were met. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
@@ -157,14 +163,20 @@
           <text id="/data/respiratory_assessment/fever_presence:label">
             <value>Le jeune homme a-t-il de la fièvre ?</value>
           </text>
+          <text id="/data/respiratory_assessment/patient_temperature:jr:constraintMsg">
+            <value>Doit être compris entre 30 et 45</value>
+          </text>
           <text id="/data/respiratory_assessment/patient_temperature:label">
-            <value>température du patient</value>
+            <value>Température du patient (°C)</value>
           </text>
           <text id="/data/respiratory_assessment/fever_duration:label">
             <value>Durée de la fièvre (jours)</value>
           </text>
           <text id="/data/respiratory_assessment/extended_fever_duration:label">
             <value>La fièvre a-t-elle été présente tous les jours ?</value>
+          </text>
+          <text id="/data/respiratory_assessment/oxygen_saturation:jr:constraintMsg">
+            <value>Doit être compris entre 50 et 100</value>
           </text>
           <text id="/data/respiratory_assessment/oxygen_saturation:label">
             <value>saturation en oxygène</value>
@@ -221,7 +233,7 @@
             <value>Le jeune souffre d'une angine. Veuillez remplir le formulaire et compléter le bilan de santé, puis passer au formulaire récapitulatif des traitements et des consultations.</value>
           </text>
           <text id="/data/null_results_group:label">
-            <value>Résultats Nuls</value>
+            <value>Aucun résultat</value>
           </text>
           <text id="/data/null_results_group/res_null:label">
             <value>Aucune condition n'a été remplie. Veuillez soumettre le formulaire et compléter le bilan de santé, puis passer au formulaire récapitulatif des procédures médicales et de consultation.</value>
@@ -345,14 +357,20 @@
           <text id="/data/respiratory_assessment/fever_presence:label">
             <value>Èske jèn gason an gen lafyèv?</value>
           </text>
+          <text id="/data/respiratory_assessment/patient_temperature:jr:constraintMsg">
+            <value>Dwe ant 30 ak 45</value>
+          </text>
           <text id="/data/respiratory_assessment/patient_temperature:label">
-            <value>Tanperati pasyan an</value>
+            <value>Tanperati pasyan an (°C)</value>
           </text>
           <text id="/data/respiratory_assessment/fever_duration:label">
             <value>Dire lafyèv la (jou)</value>
           </text>
           <text id="/data/respiratory_assessment/extended_fever_duration:label">
             <value>Èske lafyèv la te prezan chak jou?</value>
+          </text>
+          <text id="/data/respiratory_assessment/oxygen_saturation:jr:constraintMsg">
+            <value>Dwe ant 50 ak 100</value>
           </text>
           <text id="/data/respiratory_assessment/oxygen_saturation:label">
             <value>Saturasyon oksijèn</value>
@@ -409,7 +427,7 @@
             <value>Jèn nan gen amigdalit. Soumèt fòm lan epi ranpli egzamen an, answit ale nan fòm rezime a pou medikaman ak pwosedi konsèy.</value>
           </text>
           <text id="/data/null_results_group:label">
-            <value>Rezilta Nil</value>
+            <value>Pa gen rezilta</value>
           </text>
           <text id="/data/null_results_group/res_null:label">
             <value>Pa gen okenn kondisyon ki te ranpli. Soumèt fòm lan epi konplete egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
@@ -688,11 +706,11 @@
       <bind nodeset="/data/patient_age_in_weeks" type="string" calculate="floor((decimal-date-time(today()) - decimal-date-time( /data/patient_date_of_birth )) div 7)"/>
       <bind nodeset="/data/respiratory_assessment/fever_presence" type="string" required="true()"/>
       <bind nodeset="/data/respiratory_assessment/fever_presence_label" type="string" calculate="jr:choice-name( /data/respiratory_assessment/fever_presence , ' /data/respiratory_assessment/fever_presence ')"/>
-      <bind nodeset="/data/respiratory_assessment/patient_temperature" type="decimal" relevant=" /data/respiratory_assessment/fever_presence  = 'yes'"/>
+      <bind nodeset="/data/respiratory_assessment/patient_temperature" type="decimal" relevant=" /data/respiratory_assessment/fever_presence  = 'yes'" constraint=". &gt;= 30 and . &lt;= 45" jr:constraintMsg="jr:itext('/data/respiratory_assessment/patient_temperature:jr:constraintMsg')"/>
       <bind nodeset="/data/respiratory_assessment/fever_duration" type="int" relevant=" /data/respiratory_assessment/fever_presence  = 'yes'" constraint=". &lt;= 99"/>
       <bind nodeset="/data/respiratory_assessment/extended_fever_duration" type="string" required="true()" relevant=" /data/respiratory_assessment/fever_presence  = 'yes' and  /data/respiratory_assessment/fever_duration  &gt;= 7"/>
       <bind nodeset="/data/respiratory_assessment/extended_fever_duration_label" type="string" calculate="jr:choice-name( /data/respiratory_assessment/extended_fever_duration , ' /data/respiratory_assessment/extended_fever_duration ')"/>
-      <bind nodeset="/data/respiratory_assessment/oxygen_saturation" type="decimal" constraint=". &lt;= 101"/>
+      <bind nodeset="/data/respiratory_assessment/oxygen_saturation" type="decimal" constraint=". &gt;= 50 and . &lt;= 100" jr:constraintMsg="jr:itext('/data/respiratory_assessment/oxygen_saturation:jr:constraintMsg')"/>
       <bind nodeset="/data/respiratory_assessment/breathing_rate" type="int" required="true()" constraint=". &lt;= 999"/>
       <bind nodeset="/data/respiratory_assessment/cough_presence" type="string" required="true()"/>
       <bind nodeset="/data/respiratory_assessment/cough_presence_label" type="string" calculate="jr:choice-name( /data/respiratory_assessment/cough_presence , ' /data/respiratory_assessment/cough_presence ')"/>

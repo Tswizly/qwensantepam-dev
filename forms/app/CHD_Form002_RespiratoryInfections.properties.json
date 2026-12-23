@@ -1,9 +1,22 @@
 {
-  "title": "form.chd.respiratory_infections.title",
+  "title": [
+    {
+      "locale": "en",
+      "content": "Respiratory Infections Form - Child (0-5)"
+    },
+    {
+      "locale": "fr",
+      "content": "Formulaire infections respiratoires - Enfant (0-5 ans)"
+    },
+    {
+      "locale": "ht",
+      "content": "Fòm enfeksyon respiratwa - Timoun (0-5 an)"
+    }
+  ],
   "icon": "icon-condition-cough@2x",
   "context": {
     "person": false,
     "place": false,
     "expression": "ageInYears(contact) >= 0 && ageInYears(contact) <= 5"
   }
-}
+}

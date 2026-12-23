@@ -128,6 +128,9 @@
           <text id="/data/_nebulizer_used:label">
             <value>Passed from task</value>
           </text>
+          <text id="/data/_wheezing:label">
+            <value>Passed from task</value>
+          </text>
           <text id="/data/_result_severe_dehydration:label">
             <value>Passed from task</value>
           </text>
@@ -230,6 +233,45 @@
           <text id="/data/_chronic_condition_history:label">
             <value>Passed from task</value>
           </text>
+          <text id="/data/_other_symptom_duration:label">
+            <value>Passed from task</value>
+          </text>
+          <text id="/data/_prior_similar_episodes:label">
+            <value>Passed from task</value>
+          </text>
+          <text id="/data/_current_medications_taken:label">
+            <value>Passed from task</value>
+          </text>
+          <text id="/data/_medication_details:label">
+            <value>Passed from task</value>
+          </text>
+          <text id="/data/_chronic_condition_details:label">
+            <value>Passed from task</value>
+          </text>
+          <text id="/data/_other_symptom_description:label">
+            <value>Passed from task</value>
+          </text>
+          <text id="/data/_primary_body_system_label:label">
+            <value>Passed from task</value>
+          </text>
+          <text id="/data/_symptom_severity_label:label">
+            <value>Passed from task</value>
+          </text>
+          <text id="/data/_prior_similar_episodes_label:label">
+            <value>Passed from task</value>
+          </text>
+          <text id="/data/_current_medications_taken_label:label">
+            <value>Passed from task</value>
+          </text>
+          <text id="/data/_chronic_condition_history_label:label">
+            <value>Passed from task</value>
+          </text>
+          <text id="/data/_other_symptom_duration_label:label">
+            <value>Passed from task</value>
+          </text>
+          <text id="/data/_specific_symptoms_label:label">
+            <value>Passed from task</value>
+          </text>
           <text id="/data/summary_header:label">
             <value>Child Patient Summary</value>
           </text>
@@ -238,6 +280,9 @@
           </text>
           <text id="/data/summary_header/summary_instructions:label">
             <value>Clinical Findings &amp; Recommended Actions</value>
+          </text>
+          <text id="/data/summary_header/weight_used_note:label">
+            <value> Weight used for medicine amounts: <output value=" /data/_child_weight "/> kg</value>
           </text>
           <text id="/data/summary_header/res_triage_emergency:label">
             <value>Emergency Symptoms During Triage</value>
@@ -389,6 +434,12 @@
           <text id="/data/summary_header/res_severe_other_symptoms_protocol:label">
             <value>You will provide emergency stabilization, monitor vitals, and refer URGENTLY to the hospital.</value>
           </text>
+          <text id="/data/summary_header/res_other_symptoms:label">
+            <value>Other Symptoms</value>
+          </text>
+          <text id="/data/summary_header/res_other_symptoms_protocol:label">
+            <value>You will document the issue and treat as you are able.</value>
+          </text>
           <text id="/data/summary_header/res_urgent_ref:label">
             <value>Urgent / Emergency Referral Required</value>
           </text>
@@ -401,6 +452,18 @@
           <text id="/data/summary_header/res_no_condition_protocol:label">
             <value>You may provide routine health, immunization check, and preventive wellness counseling.</value>
           </text>
+          <text id="/data/grp_weight:label">
+            <value>Weight</value>
+          </text>
+          <text id="/data/grp_weight/weight_missing_note:label">
+            <value>The weight from triage was not found. The medicine amounts in this form depend on it.</value>
+          </text>
+          <text id="/data/grp_weight/weight_entered:jr:constraintMsg">
+            <value>Must be between 0.5 and 60 kg</value>
+          </text>
+          <text id="/data/grp_weight/weight_entered:label">
+            <value>Weigh the child and enter the weight (kg):</value>
+          </text>
           <text id="/data/grp_triage_emergency:label">
             <value>Emergency Symptoms During Triage</value>
           </text>
@@ -408,13 +471,13 @@
             <value>The patient had Emergency Symptoms During Triage</value>
           </text>
           <text id="/data/grp_triage_emergency/treatment_severe_dehydration:label">
-            <value>Severe Dehydration: Place Levine tube, provide ORS via tube, advise mother to give frequent sips of ORS and continue breastfeeding during transfer.</value>
+            <value>Severe Dehydration: Place Levin tube, provide ORS via tube, advise mother to give frequent sips of ORS and continue breastfeeding during transfer.</value>
           </text>
           <text id="/data/grp_triage_emergency/confirm_treatment_severe_dehydration_levin_tube:label">
-            <value>Did you place a Levine tube?</value>
+            <value>Did you place a Levin tube?</value>
           </text>
           <text id="/data/grp_triage_emergency/confirm_treatment_severe_dehydration_ORS:label">
-            <value>Did you provide 1 ORS packet via Levine tube?</value>
+            <value>Did you provide 1 ORS packet via Levin tube?</value>
           </text>
           <text id="/data/grp_triage_emergency/treatment_respiratory_distress:label">
             <value>Respiratory Distress: Give first dose of amoxicillin oral suspension, administer oxygen if available, keep airway clear and position child comfortably.</value>
@@ -432,7 +495,7 @@
             <value>Complicated Acute Malnutrition: Keep child warm to prevent hypothermia, give oral glucose/sugar water to prevent low blood sugar, do not force-feed.</value>
           </text>
           <text id="/data/grp_triage_emergency/confirm_treatment_acute_malnutrition:label">
-            <value>Did you give the child orgal glucose?</value>
+            <value>Did you give the child oral glucose?</value>
           </text>
           <text id="/data/grp_triage_emergency/treatment_bloated_extremities:label">
             <value>Bloated Child / Inflamed Lower Limbs / Anuria: Position upright, monitor vitals closely, avoid fluid overload, and prepare for immediate specialized renal/pediatric transfer.</value>
@@ -1010,6 +1073,35 @@ For the product selected above you will dispense <output value=" /data/grp_amox_
           <text id="/data/grp_moderate_anemia/moderate_anemia_notes:label">
             <value>Clinical notes:</value>
           </text>
+          <text id="/data/grp_other_symptoms:label">
+            <value>Other Symptoms</value>
+          </text>
+          <text id="/data/grp_other_symptoms/other_symptoms_notification:label">
+            <value>The child has Other Symptoms recorded</value>
+          </text>
+          <text id="/data/grp_other_symptoms/other_symptoms_findings:label">
+            <value> Other Symptoms Findings:
+- Primary Body System: <output value=" /data/_primary_body_system_label "/>
+- Severity: <output value=" /data/_symptom_severity_label "/>
+- Duration: <output value=" /data/_other_symptom_duration_label "/>
+- Prior Similar Episodes: <output value=" /data/_prior_similar_episodes_label "/>
+- Current Medications: <output value=" /data/grp_other_symptoms/medications_display "/>
+- Chronic Conditions: <output value=" /data/grp_other_symptoms/chronic_conditions_display "/></value>
+          </text>
+          <text id="/data/grp_other_symptoms/other_symptoms_findings_symptoms:label">
+            <value> - Symptoms: <output value=" /data/_specific_symptoms_label "/></value>
+          </text>
+          <text id="/data/grp_other_symptoms/other_symptoms_findings_description:label">
+            <value> - Description: <output value=" /data/_other_symptom_description "/></value>
+          </text>
+          <text id="/data/grp_other_symptoms/other_symptoms_protocol:label">
+            <value>Protocol:
+- Evaluate presenting symptoms, monitor vital signs if necessary.
+- Provide targeted symptom relief, or refer to a specialist as required.</value>
+          </text>
+          <text id="/data/grp_other_symptoms/other_symptoms_notes:label">
+            <value>Clinical notes:</value>
+          </text>
           <text id="/data/grp_vaccinations:label">
             <value>Vaccination Status</value>
           </text>
@@ -1065,7 +1157,7 @@ For the product selected above you will dispense <output value=" /data/grp_amox_
             <value>Which location did you refer?</value>
           </text>
           <text id="/data/referrals/referral_location_other:label">
-            <value>If other which location?</value>
+            <value>If other, which location?</value>
           </text>
           <text id="/data/prescription_summary:label">
             <value>Prescription Summary</value>
@@ -1099,6 +1191,48 @@ For the product selected above you will dispense <output value=" /data/grp_amox_
           <text id="amox_susp_products-1">
             <value>Amoxicilline suspension 125 mg/5 ml</value>
           </text>
+          <text id="/data/_wheezing:label">
+            <value>Transmis par la tâche</value>
+          </text>
+          <text id="/data/_other_symptom_duration:label">
+            <value>Transmis par la tâche</value>
+          </text>
+          <text id="/data/_prior_similar_episodes:label">
+            <value>Transmis par la tâche</value>
+          </text>
+          <text id="/data/_current_medications_taken:label">
+            <value>Transmis par la tâche</value>
+          </text>
+          <text id="/data/_medication_details:label">
+            <value>Transmis par la tâche</value>
+          </text>
+          <text id="/data/_chronic_condition_details:label">
+            <value>Transmis par la tâche</value>
+          </text>
+          <text id="/data/_other_symptom_description:label">
+            <value>Transmis par la tâche</value>
+          </text>
+          <text id="/data/_primary_body_system_label:label">
+            <value>Transmis par la tâche</value>
+          </text>
+          <text id="/data/_symptom_severity_label:label">
+            <value>Transmis par la tâche</value>
+          </text>
+          <text id="/data/_prior_similar_episodes_label:label">
+            <value>Transmis par la tâche</value>
+          </text>
+          <text id="/data/_current_medications_taken_label:label">
+            <value>Transmis par la tâche</value>
+          </text>
+          <text id="/data/_chronic_condition_history_label:label">
+            <value>Transmis par la tâche</value>
+          </text>
+          <text id="/data/_other_symptom_duration_label:label">
+            <value>Transmis par la tâche</value>
+          </text>
+          <text id="/data/_specific_symptoms_label:label">
+            <value>Transmis par la tâche</value>
+          </text>
           <text id="/data/summary_header:label">
             <value>Sommaire du patient pédiatrique</value>
           </text>
@@ -1107,6 +1241,9 @@ For the product selected above you will dispense <output value=" /data/grp_amox_
           </text>
           <text id="/data/summary_header/summary_instructions:label">
             <value>Résultats cliniques et actions recommandées</value>
+          </text>
+          <text id="/data/summary_header/weight_used_note:label">
+            <value> Poids utilisé pour les quantités de médicaments : <output value=" /data/_child_weight "/> kg</value>
           </text>
           <text id="/data/summary_header/res_triage_emergency:label">
             <value>Symptômes d'urgence lors du triage</value>
@@ -1255,6 +1392,12 @@ For the product selected above you will dispense <output value=" /data/grp_amox_
           <text id="/data/summary_header/res_severe_other_symptoms_protocol:label">
             <value>Vous assurerez la stabilisation d'urgence, surveillerez les signes vitaux et transférerez d'URGENCE le patient à l'hôpital.</value>
           </text>
+          <text id="/data/summary_header/res_other_symptoms:label">
+            <value>Autres symptômes</value>
+          </text>
+          <text id="/data/summary_header/res_other_symptoms_protocol:label">
+            <value>Vous documenterez le problème et traiterez selon vos moyens.</value>
+          </text>
           <text id="/data/summary_header/res_urgent_ref:label">
             <value>Orientation urgente / en urgence requise</value>
           </text>
@@ -1266,6 +1409,18 @@ For the product selected above you will dispense <output value=" /data/grp_amox_
           </text>
           <text id="/data/summary_header/res_no_condition_protocol:label">
             <value>Vous fournirez des conseils de santé générale, vérifierez les vaccins et donnerez des conseils préventifs.</value>
+          </text>
+          <text id="/data/grp_weight:label">
+            <value>Poids</value>
+          </text>
+          <text id="/data/grp_weight/weight_missing_note:label">
+            <value>Le poids du triage est introuvable. Les quantités de médicaments de ce formulaire en dépendent.</value>
+          </text>
+          <text id="/data/grp_weight/weight_entered:jr:constraintMsg">
+            <value>Doit être compris entre 0.5 et 60 kg</value>
+          </text>
+          <text id="/data/grp_weight/weight_entered:label">
+            <value>Pesez l'enfant et saisissez le poids (kg) :</value>
           </text>
           <text id="/data/grp_triage_emergency:label">
             <value>Symptômes d'urgence lors du triage</value>
@@ -1944,6 +2099,35 @@ Avec le produit choisi ci-dessus, vous distribuerez <output value=" /data/grp_am
             <value>Si vous avez distribué une quantité différente de médicaments, notez combien.</value>
           </text>
           <text id="/data/grp_moderate_anemia/moderate_anemia_notes:label">
+            <value>Notes cliniques :</value>
+          </text>
+          <text id="/data/grp_other_symptoms:label">
+            <value>Autres symptômes</value>
+          </text>
+          <text id="/data/grp_other_symptoms/other_symptoms_notification:label">
+            <value>D'autres symptômes ont été notés pour l'enfant</value>
+          </text>
+          <text id="/data/grp_other_symptoms/other_symptoms_findings:label">
+            <value> Constatations sur les autres symptômes :
+- Système corporel principal : <output value=" /data/_primary_body_system_label "/>
+- Gravité : <output value=" /data/_symptom_severity_label "/>
+- Durée : <output value=" /data/_other_symptom_duration_label "/>
+- Épisodes similaires antérieurs : <output value=" /data/_prior_similar_episodes_label "/>
+- Médicaments actuels : <output value=" /data/grp_other_symptoms/medications_display "/>
+- Maladies chroniques : <output value=" /data/grp_other_symptoms/chronic_conditions_display "/></value>
+          </text>
+          <text id="/data/grp_other_symptoms/other_symptoms_findings_symptoms:label">
+            <value> - Symptômes : <output value=" /data/_specific_symptoms_label "/></value>
+          </text>
+          <text id="/data/grp_other_symptoms/other_symptoms_findings_description:label">
+            <value> - Description : <output value=" /data/_other_symptom_description "/></value>
+          </text>
+          <text id="/data/grp_other_symptoms/other_symptoms_protocol:label">
+            <value>Protocole :
+- Évaluer les symptômes présentés et surveiller les signes vitaux si nécessaire.
+- Soulager les symptômes ou orienter vers un spécialiste au besoin.</value>
+          </text>
+          <text id="/data/grp_other_symptoms/other_symptoms_notes:label">
             <value>Notes cliniques :</value>
           </text>
           <text id="/data/grp_vaccinations:label">
@@ -2716,6 +2900,48 @@ Avec le produit choisi ci-dessus, vous distribuerez <output value=" /data/grp_am
           <text id="amox_susp_products-1">
             <value>Amoksisilin sispansyon 125 mg/5 ml</value>
           </text>
+          <text id="/data/_wheezing:label">
+            <value>Pase soti nan travay la</value>
+          </text>
+          <text id="/data/_other_symptom_duration:label">
+            <value>Pase soti nan travay la</value>
+          </text>
+          <text id="/data/_prior_similar_episodes:label">
+            <value>Pase soti nan travay la</value>
+          </text>
+          <text id="/data/_current_medications_taken:label">
+            <value>Pase soti nan travay la</value>
+          </text>
+          <text id="/data/_medication_details:label">
+            <value>Pase soti nan travay la</value>
+          </text>
+          <text id="/data/_chronic_condition_details:label">
+            <value>Pase soti nan travay la</value>
+          </text>
+          <text id="/data/_other_symptom_description:label">
+            <value>Pase soti nan travay la</value>
+          </text>
+          <text id="/data/_primary_body_system_label:label">
+            <value>Pase soti nan travay la</value>
+          </text>
+          <text id="/data/_symptom_severity_label:label">
+            <value>Pase soti nan travay la</value>
+          </text>
+          <text id="/data/_prior_similar_episodes_label:label">
+            <value>Pase soti nan travay la</value>
+          </text>
+          <text id="/data/_current_medications_taken_label:label">
+            <value>Pase soti nan travay la</value>
+          </text>
+          <text id="/data/_chronic_condition_history_label:label">
+            <value>Pase soti nan travay la</value>
+          </text>
+          <text id="/data/_other_symptom_duration_label:label">
+            <value>Pase soti nan travay la</value>
+          </text>
+          <text id="/data/_specific_symptoms_label:label">
+            <value>Pase soti nan travay la</value>
+          </text>
           <text id="/data/summary_header:label">
             <value>Rezime pasyan timoun</value>
           </text>
@@ -2724,6 +2950,9 @@ Avec le produit choisi ci-dessus, vous distribuerez <output value=" /data/grp_am
           </text>
           <text id="/data/summary_header/summary_instructions:label">
             <value>Rezilta Klinik ak Aksyon Rekòmande</value>
+          </text>
+          <text id="/data/summary_header/weight_used_note:label">
+            <value> Pwa ki sèvi pou kantite medikaman: <output value=" /data/_child_weight "/> kg</value>
           </text>
           <text id="/data/summary_header/res_triage_emergency:label">
             <value>Sentòm Ijans Pandan Triyaj</value>
@@ -2872,6 +3101,12 @@ Avec le produit choisi ci-dessus, vous distribuerez <output value=" /data/grp_am
           <text id="/data/summary_header/res_severe_other_symptoms_protocol:label">
             <value>Ou pral bay estabilizasyon ijans, siveye siy vital yo, epi refere pasyan an IJANSMAN nan lopital la.</value>
           </text>
+          <text id="/data/summary_header/res_other_symptoms:label">
+            <value>Lòt sentòm</value>
+          </text>
+          <text id="/data/summary_header/res_other_symptoms_protocol:label">
+            <value>W ap ekri pwoblèm nan epi trete l jan ou kapab.</value>
+          </text>
           <text id="/data/summary_header/res_urgent_ref:label">
             <value>Referans Ijan / Ijans Obligatwa</value>
           </text>
@@ -2883,6 +3118,18 @@ Avec le produit choisi ci-dessus, vous distribuerez <output value=" /data/grp_am
           </text>
           <text id="/data/summary_header/res_no_condition_protocol:label">
             <value>W ap bay konsèy sou bon sante, tcheke vaksen yo, epi bay konsèy prevantif.</value>
+          </text>
+          <text id="/data/grp_weight:label">
+            <value>Pwa</value>
+          </text>
+          <text id="/data/grp_weight/weight_missing_note:label">
+            <value>Nou pa jwenn pwa ki te pran nan triyaj la. Kantite medikaman nan fòm sa a depann de li.</value>
+          </text>
+          <text id="/data/grp_weight/weight_entered:jr:constraintMsg">
+            <value>Dwe ant 0.5 ak 60 kg</value>
+          </text>
+          <text id="/data/grp_weight/weight_entered:label">
+            <value>Peze timoun nan epi antre pwa a (kg):</value>
           </text>
           <text id="/data/grp_triage_emergency:label">
             <value>Sentòm Ijans Pandan Triyaj</value>
@@ -3558,6 +3805,35 @@ Avèk pwodwi ou chwazi anwo a, w ap bay <output value=" /data/grp_amox_susp_prod
             <value>Si ou te distribye yon kantite dwòg diferan, anrejistre konbyen.</value>
           </text>
           <text id="/data/grp_moderate_anemia/moderate_anemia_notes:label">
+            <value>Nòt klinik:</value>
+          </text>
+          <text id="/data/grp_other_symptoms:label">
+            <value>Lòt sentòm</value>
+          </text>
+          <text id="/data/grp_other_symptoms/other_symptoms_notification:label">
+            <value>Yo note lòt sentòm pou timoun nan</value>
+          </text>
+          <text id="/data/grp_other_symptoms/other_symptoms_findings:label">
+            <value> Sa nou jwenn sou lòt sentòm yo:
+- Sistèm prensipal nan kò a: <output value=" /data/_primary_body_system_label "/>
+- Gravite: <output value=" /data/_symptom_severity_label "/>
+- Dire: <output value=" /data/_other_symptom_duration_label "/>
+- Epizòd menm jan an anvan: <output value=" /data/_prior_similar_episodes_label "/>
+- Medikaman aktyèl yo: <output value=" /data/grp_other_symptoms/medications_display "/>
+- Maladi kwonik: <output value=" /data/grp_other_symptoms/chronic_conditions_display "/></value>
+          </text>
+          <text id="/data/grp_other_symptoms/other_symptoms_findings_symptoms:label">
+            <value> - Sentòm: <output value=" /data/_specific_symptoms_label "/></value>
+          </text>
+          <text id="/data/grp_other_symptoms/other_symptoms_findings_description:label">
+            <value> - Deskripsyon: <output value=" /data/_other_symptom_description "/></value>
+          </text>
+          <text id="/data/grp_other_symptoms/other_symptoms_protocol:label">
+            <value>Pwotokòl:
+- Evalye sentòm yo, kontwole siy vital yo si sa nesesè.
+- Soulaje sentòm yo, oswa refere bay yon espesyalis si sa nesesè.</value>
+          </text>
+          <text id="/data/grp_other_symptoms/other_symptoms_notes:label">
             <value>Nòt klinik:</value>
           </text>
           <text id="/data/grp_vaccinations:label">
@@ -4371,6 +4647,7 @@ Avèk pwodwi ou chwazi anwo a, w ap bay <output value=" /data/grp_amox_susp_prod
           <_result_flu_like_syndrome tag="hidden"/>
           <_fast_breathing tag="hidden"/>
           <_nebulizer_used tag="hidden"/>
+          <_wheezing/>
           <_result_severe_dehydration tag="hidden"/>
           <_calc_severe_dehydration tag="hidden"/>
           <_result_some_dehydration tag="hidden"/>
@@ -4405,6 +4682,19 @@ Avèk pwodwi ou chwazi anwo a, w ap bay <output value=" /data/grp_amox_susp_prod
           <_primary_body_system tag="hidden"/>
           <_symptom_severity tag="hidden"/>
           <_chronic_condition_history tag="hidden"/>
+          <_other_symptom_duration/>
+          <_prior_similar_episodes/>
+          <_current_medications_taken/>
+          <_medication_details/>
+          <_chronic_condition_details/>
+          <_other_symptom_description/>
+          <_primary_body_system_label/>
+          <_symptom_severity_label/>
+          <_prior_similar_episodes_label/>
+          <_current_medications_taken_label/>
+          <_chronic_condition_history_label/>
+          <_other_symptom_duration_label/>
+          <_specific_symptoms_label/>
           <resp_result_psbi tag="hidden"/>
           <resp_result_severe_pneumonia tag="hidden"/>
           <resp_result_pneumonia tag="hidden"/>
@@ -4455,6 +4745,7 @@ Avèk pwodwi ou chwazi anwo a, w ap bay <output value=" /data/grp_amox_susp_prod
           <summary_header tag="hidden">
             <summary_overview/>
             <summary_instructions/>
+            <weight_used_note tag="hidden"/>
             <res_triage_emergency/>
             <res_triage_emergency_protocol/>
             <res_severe_pneumonia/>
@@ -4505,11 +4796,17 @@ Avèk pwodwi ou chwazi anwo a, w ap bay <output value=" /data/grp_amox_susp_prod
             <res_vision_screening_protocol/>
             <res_severe_other_symptoms/>
             <res_severe_other_symptoms_protocol/>
+            <res_other_symptoms tag="hidden"/>
+            <res_other_symptoms_protocol tag="hidden"/>
             <res_urgent_ref/>
             <res_urgent_ref_protocol/>
             <res_no_condition/>
             <res_no_condition_protocol/>
           </summary_header>
+          <grp_weight>
+            <weight_missing_note tag="hidden"/>
+            <weight_entered/>
+          </grp_weight>
           <grp_triage_emergency>
             <emergency_symptoms_during_triage_notification tag="hidden"/>
             <treatment_severe_dehydration tag="hidden"/>
@@ -4754,6 +5051,16 @@ Avèk pwodwi ou chwazi anwo a, w ap bay <output value=" /data/grp_amox_susp_prod
             <moderate_anemia_med_not_confirmed_reason/>
             <moderate_anemia_notes/>
           </grp_moderate_anemia>
+          <grp_other_symptoms>
+            <other_symptoms_notification tag="hidden"/>
+            <medications_display tag="hidden"/>
+            <chronic_conditions_display tag="hidden"/>
+            <other_symptoms_findings tag="hidden"/>
+            <other_symptoms_findings_symptoms tag="hidden"/>
+            <other_symptoms_findings_description tag="hidden"/>
+            <other_symptoms_protocol tag="hidden"/>
+            <other_symptoms_notes/>
+          </grp_other_symptoms>
           <grp_vaccinations>
             <vaccination_notification/>
             <vaccination_protocol/>
@@ -4975,6 +5282,7 @@ Avèk pwodwi ou chwazi anwo a, w ap bay <output value=" /data/grp_amox_susp_prod
       <bind nodeset="/data/_result_flu_like_syndrome" type="string"/>
       <bind nodeset="/data/_fast_breathing" type="string"/>
       <bind nodeset="/data/_nebulizer_used" type="string"/>
+      <bind nodeset="/data/_wheezing" type="string"/>
       <bind nodeset="/data/_result_severe_dehydration" type="string"/>
       <bind nodeset="/data/_calc_severe_dehydration" type="string"/>
       <bind nodeset="/data/_result_some_dehydration" type="string"/>
@@ -5009,6 +5317,19 @@ Avèk pwodwi ou chwazi anwo a, w ap bay <output value=" /data/grp_amox_susp_prod
       <bind nodeset="/data/_primary_body_system" type="string"/>
       <bind nodeset="/data/_symptom_severity" type="string"/>
       <bind nodeset="/data/_chronic_condition_history" type="string"/>
+      <bind nodeset="/data/_other_symptom_duration" type="string"/>
+      <bind nodeset="/data/_prior_similar_episodes" type="string"/>
+      <bind nodeset="/data/_current_medications_taken" type="string"/>
+      <bind nodeset="/data/_medication_details" type="string"/>
+      <bind nodeset="/data/_chronic_condition_details" type="string"/>
+      <bind nodeset="/data/_other_symptom_description" type="string"/>
+      <bind nodeset="/data/_primary_body_system_label" type="string"/>
+      <bind nodeset="/data/_symptom_severity_label" type="string"/>
+      <bind nodeset="/data/_prior_similar_episodes_label" type="string"/>
+      <bind nodeset="/data/_current_medications_taken_label" type="string"/>
+      <bind nodeset="/data/_chronic_condition_history_label" type="string"/>
+      <bind nodeset="/data/_other_symptom_duration_label" type="string"/>
+      <bind nodeset="/data/_specific_symptoms_label" type="string"/>
       <bind nodeset="/data/resp_result_psbi" type="string" calculate=" /data/_result_psbi "/>
       <bind nodeset="/data/resp_result_severe_pneumonia" type="string" calculate=" /data/_result_severe_pneumonia "/>
       <bind nodeset="/data/resp_result_pneumonia" type="string" calculate=" /data/_result_pneumonia "/>
@@ -5038,8 +5359,8 @@ Avèk pwodwi ou chwazi anwo a, w ap bay <output value=" /data/grp_amox_susp_prod
       <bind nodeset="/data/vision_screening_referral" type="string" calculate="if( /data/_screening_result  = 'refer', 'true', 'false')"/>
       <bind nodeset="/data/other_symptom_severity" type="string" calculate=" /data/_symptom_severity "/>
       <bind nodeset="/data/_result_urgent_referral" type="string" calculate="if( /data/_result_severe_pneumonia  = 'true' or  /data/_result_severe_dehydration  = 'true' or  /data/_calc_severe_dehydration  = 'true' or  /data/_result_persistent_diarrhea  = 'true' or  /data/_calc_persistent_diarrhea  = 'true' or  /data/_result_cholera  = 'true' or  /data/_calc_cholera  = 'true' or  /data/_result_severe_malnutrition_anemia  = 'true' or  /data/_result_severe_anemia  = 'true' or  /data/_has_emergency_symptoms  = 'true' or  /data/_result_psbi  = 'true' or  /data/_calc_infant_severe_dehydration  = 'true' or  /data/_referral_needed  = 'yes' or  /data/_severity_level  = 'severe' or  /data/_bleeding  = 'active_heavy' or  /data/_symptom_severity  = 'severe' or  /data/_screening_result  = 'refer', 'true', 'false')"/>
-      <bind nodeset="/data/has_positive_condition" type="string" calculate="if( /data/_result_urgent_referral  = 'true' or  /data/_result_pneumonia  = 'true' or  /data/_result_cough_or_cold  = 'true' or  /data/_result_tonsillitis  = 'true' or  /data/_result_flu_like_syndrome  = 'true' or  /data/_result_some_dehydration  = 'true' or  /data/_calc_some_dehydration  = 'true' or  /data/_result_no_dehydration  = 'true' or  /data/_calc_no_dehydration  = 'true' or  /data/_result_dysentery  = 'true' or  /data/_calc_dysentery  = 'true' or  /data/_result_gastritis  = 'true' or  /data/_calc_gastritis  = 'true' or  /data/_result_impetigo  = 'true' or  /data/_result_ring_worm  = 'true' or  /data/_result_scabies  = 'true' or  /data/_result_jaundice  = 'true' or  /data/_result_moderate_anemia  = 'true' or  /data/_has_emergency_symptoms  = 'true' or  /data/_result_psbi  = 'true' or  /data/_result_local_infection  = 'true' or  /data/_calc_infant_severe_dehydration  = 'true' or  /data/_calc_infant_some_dehydration  = 'true' or  /data/_calc_infant_no_dehydration  = 'true' or  /data/_screening_result  = 'refer' or  /data/_referral_needed  = 'yes' or  /data/_severity_level  = 'severe' or  /data/_bleeding  = 'active_heavy' or  /data/_infection_symptoms  != '' and  /data/_infection_symptoms  != 'none' or  /data/_symptom_severity  = 'severe', 'true', 'false')"/>
-      <bind nodeset="/data/child_weight_num" type="string" calculate="if( /data/_child_weight  != '' and number( /data/_child_weight ) &gt; 0, number( /data/_child_weight ), 10)"/>
+      <bind nodeset="/data/has_positive_condition" type="string" calculate="if( /data/_result_urgent_referral  = 'true' or  /data/_result_pneumonia  = 'true' or  /data/_result_cough_or_cold  = 'true' or  /data/_result_tonsillitis  = 'true' or  /data/_result_flu_like_syndrome  = 'true' or  /data/_result_some_dehydration  = 'true' or  /data/_calc_some_dehydration  = 'true' or  /data/_result_no_dehydration  = 'true' or  /data/_calc_no_dehydration  = 'true' or  /data/_result_dysentery  = 'true' or  /data/_calc_dysentery  = 'true' or  /data/_result_gastritis  = 'true' or  /data/_calc_gastritis  = 'true' or  /data/_result_impetigo  = 'true' or  /data/_result_ring_worm  = 'true' or  /data/_result_scabies  = 'true' or  /data/_result_jaundice  = 'true' or  /data/_result_moderate_anemia  = 'true' or  /data/_has_emergency_symptoms  = 'true' or  /data/_result_psbi  = 'true' or  /data/_result_local_infection  = 'true' or  /data/_calc_infant_severe_dehydration  = 'true' or  /data/_calc_infant_some_dehydration  = 'true' or  /data/_calc_infant_no_dehydration  = 'true' or  /data/_screening_result  = 'refer' or  /data/_referral_needed  = 'yes' or  /data/_severity_level  = 'severe' or  /data/_bleeding  = 'active_heavy' or  /data/_infection_symptoms  != '' and  /data/_infection_symptoms  != 'none' or  /data/_symptom_severity  = 'severe' or  /data/_primary_body_system  != '', 'true', 'false')"/>
+      <bind nodeset="/data/child_weight_num" type="string" calculate="if( /data/_child_weight  != '' and number( /data/_child_weight ) &gt; 0, number( /data/_child_weight ),  /data/grp_weight/weight_entered )"/>
       <bind nodeset="/data/qty_amoxicillin_suspension" type="string" calculate="if( /data/child_weight_num  &lt; 10, 50, if( /data/child_weight_num  &lt; 15, 100, 150))"/>
       <bind nodeset="/data/qty_paracetamol_syrup" type="string" calculate="if( /data/child_weight_num  &lt; 6, 15, if( /data/child_weight_num  &lt; 10, 30, if( /data/child_weight_num  &lt; 14, 45, 60)))"/>
       <bind nodeset="/data/qty_salbutamol_syrup" type="string" calculate="if( /data/child_weight_num  &lt; 6, 15, if( /data/child_weight_num  &lt; 10, 30, if( /data/child_weight_num  &lt; 14, 40, 60)))"/>
@@ -5058,6 +5379,7 @@ Avèk pwodwi ou chwazi anwo a, w ap bay <output value=" /data/grp_amox_susp_prod
       <bind nodeset="/data/qty_vitamin_a" type="string" calculate="1"/>
       <bind nodeset="/data/summary_header/summary_overview" readonly="true()" type="string"/>
       <bind nodeset="/data/summary_header/summary_instructions" readonly="true()" type="string"/>
+      <bind nodeset="/data/summary_header/weight_used_note" readonly="true()" type="string" relevant=" /data/_child_weight  != '' and number( /data/_child_weight ) &gt; 0"/>
       <bind nodeset="/data/summary_header/res_triage_emergency" readonly="true()" type="string" relevant=" /data/_has_emergency_symptoms  = 'true'"/>
       <bind nodeset="/data/summary_header/res_triage_emergency_protocol" readonly="true()" type="string" relevant=" /data/_has_emergency_symptoms  = 'true'"/>
       <bind nodeset="/data/summary_header/res_severe_pneumonia" readonly="true()" type="string" relevant=" /data/_result_severe_pneumonia  = 'true'"/>
@@ -5108,10 +5430,15 @@ Avèk pwodwi ou chwazi anwo a, w ap bay <output value=" /data/grp_amox_susp_prod
       <bind nodeset="/data/summary_header/res_vision_screening_protocol" readonly="true()" type="string" relevant=" /data/vision_screening_referral  = 'true'"/>
       <bind nodeset="/data/summary_header/res_severe_other_symptoms" readonly="true()" type="string" relevant=" /data/other_symptom_severity  = 'severe'"/>
       <bind nodeset="/data/summary_header/res_severe_other_symptoms_protocol" readonly="true()" type="string" relevant=" /data/other_symptom_severity  = 'severe'"/>
+      <bind nodeset="/data/summary_header/res_other_symptoms" readonly="true()" type="string" relevant=" /data/_primary_body_system  != '' and  /data/other_symptom_severity  != 'severe'"/>
+      <bind nodeset="/data/summary_header/res_other_symptoms_protocol" readonly="true()" type="string" relevant=" /data/_primary_body_system  != '' and  /data/other_symptom_severity  != 'severe'"/>
       <bind nodeset="/data/summary_header/res_urgent_ref" readonly="true()" type="string" relevant=" /data/_result_urgent_referral  = 'true'"/>
       <bind nodeset="/data/summary_header/res_urgent_ref_protocol" readonly="true()" type="string" relevant=" /data/_result_urgent_referral  = 'true'"/>
       <bind nodeset="/data/summary_header/res_no_condition" readonly="true()" type="string" relevant=" /data/has_positive_condition  = 'false'"/>
       <bind nodeset="/data/summary_header/res_no_condition_protocol" readonly="true()" type="string" relevant=" /data/has_positive_condition  = 'false'"/>
+      <bind nodeset="/data/grp_weight" relevant="not( /data/_child_weight  != '' and number( /data/_child_weight ) &gt; 0)"/>
+      <bind nodeset="/data/grp_weight/weight_missing_note" readonly="true()" type="string"/>
+      <bind nodeset="/data/grp_weight/weight_entered" type="decimal" required="true()" constraint=". &gt;= 0.5 and . &lt;= 60" jr:constraintMsg="jr:itext('/data/grp_weight/weight_entered:jr:constraintMsg')"/>
       <bind nodeset="/data/grp_triage_emergency" relevant=" /data/_has_emergency_symptoms  = 'true'"/>
       <bind nodeset="/data/grp_triage_emergency/emergency_symptoms_during_triage_notification" readonly="true()" type="string"/>
       <bind nodeset="/data/grp_triage_emergency/treatment_severe_dehydration" readonly="true()" type="string" relevant=" /data/_emergency_dehydration  = 'true'"/>
@@ -5161,7 +5488,7 @@ Avèk pwodwi ou chwazi anwo a, w ap bay <output value=" /data/grp_amox_susp_prod
       <bind nodeset="/data/grp_pneumonia/confirm_amoxicillin_suspension_pneu" type="string"/>
       <bind nodeset="/data/grp_pneumonia/confirm_amoxicillin_suspension_pneu_label" type="string" calculate="concat(if(selected-at( /data/grp_pneumonia/confirm_amoxicillin_suspension_pneu , 0) != '', jr:choice-name(selected-at( /data/grp_pneumonia/confirm_amoxicillin_suspension_pneu , 0), ' /data/grp_pneumonia/confirm_amoxicillin_suspension_pneu '), ''))"/>
       <bind nodeset="/data/grp_pneumonia/_data_amoxicillin_suspension_pneu_distributed" type="string" calculate="if(selected( /data/grp_pneumonia/confirm_amoxicillin_suspension_pneu , 'confirmation'),  /data/grp_amox_susp_product/amox_susp_units , 0)"/>
-      <bind nodeset="/data/grp_pneumonia/confirm_salbutamol_syrup_pneu" type="string"/>
+      <bind nodeset="/data/grp_pneumonia/confirm_salbutamol_syrup_pneu" type="string" relevant=" /data/_wheezing  = 'true' or  /data/_nebulizer_used  = 'true'"/>
       <bind nodeset="/data/grp_pneumonia/confirm_salbutamol_syrup_pneu_label" type="string" calculate="concat(if(selected-at( /data/grp_pneumonia/confirm_salbutamol_syrup_pneu , 0) != '', jr:choice-name(selected-at( /data/grp_pneumonia/confirm_salbutamol_syrup_pneu , 0), ' /data/grp_pneumonia/confirm_salbutamol_syrup_pneu '), ''))"/>
       <bind nodeset="/data/grp_pneumonia/_data_salbutamol_syrup_pneu_distributed" type="string" calculate="if(selected( /data/grp_pneumonia/confirm_salbutamol_syrup_pneu , 'confirmation'),  /data/qty_salbutamol_syrup , 0)"/>
       <bind nodeset="/data/grp_pneumonia/pneu_med_not_confirmed_reason" type="string" required="true()" relevant="not(selected( /data/grp_pneumonia/confirm_amoxicillin_suspension_pneu , 'confirmation'))"/>
@@ -5335,10 +5662,19 @@ Avèk pwodwi ou chwazi anwo a, w ap bay <output value=" /data/grp_amox_susp_prod
       <bind nodeset="/data/grp_moderate_anemia/_data_vitamin_a_malnutrition_distributed" type="string" calculate="if(selected( /data/grp_moderate_anemia/confirm_vitamin_a_malnutrition , 'confirmation'),  /data/qty_vitamin_a , 0)"/>
       <bind nodeset="/data/grp_moderate_anemia/moderate_anemia_med_not_confirmed_reason" type="string" required="true()" relevant="not(selected( /data/grp_moderate_anemia/confirm_iron_folic_acid_malnutrition , 'confirmation')) or ( /data/patient_age_in_months  &gt;= 12 and not(selected( /data/grp_moderate_anemia/confirm_albendazole_dewormer_malnutrition , 'confirmation')))"/>
       <bind nodeset="/data/grp_moderate_anemia/moderate_anemia_notes" type="string"/>
+      <bind nodeset="/data/grp_other_symptoms" relevant=" /data/_primary_body_system  != ''"/>
+      <bind nodeset="/data/grp_other_symptoms/other_symptoms_notification" readonly="true()" type="string"/>
+      <bind nodeset="/data/grp_other_symptoms/medications_display" type="string" calculate="concat( /data/_current_medications_taken_label , if( /data/_medication_details  != '', concat(' (',  /data/_medication_details , ')'), ''))"/>
+      <bind nodeset="/data/grp_other_symptoms/chronic_conditions_display" type="string" calculate="concat( /data/_chronic_condition_history_label , if( /data/_chronic_condition_details  != '', concat(' (',  /data/_chronic_condition_details , ')'), ''))"/>
+      <bind nodeset="/data/grp_other_symptoms/other_symptoms_findings" readonly="true()" type="string"/>
+      <bind nodeset="/data/grp_other_symptoms/other_symptoms_findings_symptoms" readonly="true()" type="string" relevant=" /data/_specific_symptoms_label  != ''"/>
+      <bind nodeset="/data/grp_other_symptoms/other_symptoms_findings_description" readonly="true()" type="string" relevant=" /data/_other_symptom_description  != ''"/>
+      <bind nodeset="/data/grp_other_symptoms/other_symptoms_protocol" readonly="true()" type="string"/>
+      <bind nodeset="/data/grp_other_symptoms/other_symptoms_notes" type="string"/>
       <bind nodeset="/data/grp_vaccinations" relevant=" /data/_vaccinated_as_expected  != 'true'"/>
       <bind nodeset="/data/grp_vaccinations/vaccination_notification" readonly="true()" type="string"/>
       <bind nodeset="/data/grp_vaccinations/vaccination_protocol" readonly="true()" type="string"/>
-      <bind nodeset="/data/grp_vit_a_dewormer" relevant="( /data/_needs_vitamin_a  = 'true' and not(selected( /data/grp_moderate_anemia/confirm_vitamin_a_malnutrition , 'confirmation'))) or ( /data/_needs_albendazole  = 'true' and not(selected( /data/grp_moderate_anemia/confirm_albendazole_dewormer_malnutrition , 'confirmation')))"/>
+      <bind nodeset="/data/grp_vit_a_dewormer" relevant="( /data/_needs_vitamin_a  = 'true' and  /data/patient_age_in_months  &gt;= 6 and not(selected( /data/grp_moderate_anemia/confirm_vitamin_a_malnutrition , 'confirmation'))) or ( /data/_needs_albendazole  = 'true' and  /data/patient_age_in_months  &gt;= 12 and not(selected( /data/grp_moderate_anemia/confirm_albendazole_dewormer_malnutrition , 'confirmation')))"/>
       <bind nodeset="/data/grp_vit_a_dewormer/vit_a_dewormer_notification" readonly="true()" type="string"/>
       <bind nodeset="/data/grp_vit_a_dewormer/vit_a_dewormer_protocol" readonly="true()" type="string"/>
       <bind nodeset="/data/grp_vit_a_dewormer/confirm_vitamin_a_6_11mo_dewormer" type="string" relevant=" /data/_needs_vitamin_a  = 'true' and  /data/patient_age_in_months  &gt;= 6 and  /data/patient_age_in_months  &lt; 12 and not(selected( /data/grp_moderate_anemia/confirm_vitamin_a_malnutrition , 'confirmation'))"/>
@@ -5469,6 +5805,9 @@ Avèk pwodwi ou chwazi anwo a, w ap bay <output value=" /data/grp_amox_susp_prod
       </input>
       <input ref="/data/summary_header/summary_instructions" appearance="h2">
         <label ref="jr:itext('/data/summary_header/summary_instructions:label')"/>
+      </input>
+      <input ref="/data/summary_header/weight_used_note">
+        <label ref="jr:itext('/data/summary_header/weight_used_note:label')"/>
       </input>
       <input ref="/data/summary_header/res_triage_emergency" appearance="h1 red">
         <label ref="jr:itext('/data/summary_header/res_triage_emergency:label')"/>
@@ -5620,6 +5959,12 @@ Avèk pwodwi ou chwazi anwo a, w ap bay <output value=" /data/grp_amox_susp_prod
       <input ref="/data/summary_header/res_severe_other_symptoms_protocol">
         <label ref="jr:itext('/data/summary_header/res_severe_other_symptoms_protocol:label')"/>
       </input>
+      <input ref="/data/summary_header/res_other_symptoms" appearance="h1 yellow">
+        <label ref="jr:itext('/data/summary_header/res_other_symptoms:label')"/>
+      </input>
+      <input ref="/data/summary_header/res_other_symptoms_protocol">
+        <label ref="jr:itext('/data/summary_header/res_other_symptoms_protocol:label')"/>
+      </input>
       <input ref="/data/summary_header/res_urgent_ref" appearance="h1 red">
         <label ref="jr:itext('/data/summary_header/res_urgent_ref:label')"/>
       </input>
@@ -5631,6 +5976,15 @@ Avèk pwodwi ou chwazi anwo a, w ap bay <output value=" /data/grp_amox_susp_prod
       </input>
       <input ref="/data/summary_header/res_no_condition_protocol">
         <label ref="jr:itext('/data/summary_header/res_no_condition_protocol:label')"/>
+      </input>
+    </group>
+    <group appearance="field-list" ref="/data/grp_weight">
+      <label ref="jr:itext('/data/grp_weight:label')"/>
+      <input ref="/data/grp_weight/weight_missing_note" appearance="h1 yellow">
+        <label ref="jr:itext('/data/grp_weight/weight_missing_note:label')"/>
+      </input>
+      <input ref="/data/grp_weight/weight_entered">
+        <label ref="jr:itext('/data/grp_weight/weight_entered:label')"/>
       </input>
     </group>
     <group appearance="field-list summary" ref="/data/grp_triage_emergency">
@@ -6246,6 +6600,27 @@ Avèk pwodwi ou chwazi anwo a, w ap bay <output value=" /data/grp_amox_susp_prod
       </input>
       <input ref="/data/grp_moderate_anemia/moderate_anemia_notes">
         <label ref="jr:itext('/data/grp_moderate_anemia/moderate_anemia_notes:label')"/>
+      </input>
+    </group>
+    <group appearance="field-list" ref="/data/grp_other_symptoms">
+      <label ref="jr:itext('/data/grp_other_symptoms:label')"/>
+      <input ref="/data/grp_other_symptoms/other_symptoms_notification" appearance="h1 yellow">
+        <label ref="jr:itext('/data/grp_other_symptoms/other_symptoms_notification:label')"/>
+      </input>
+      <input ref="/data/grp_other_symptoms/other_symptoms_findings">
+        <label ref="jr:itext('/data/grp_other_symptoms/other_symptoms_findings:label')"/>
+      </input>
+      <input ref="/data/grp_other_symptoms/other_symptoms_findings_symptoms">
+        <label ref="jr:itext('/data/grp_other_symptoms/other_symptoms_findings_symptoms:label')"/>
+      </input>
+      <input ref="/data/grp_other_symptoms/other_symptoms_findings_description">
+        <label ref="jr:itext('/data/grp_other_symptoms/other_symptoms_findings_description:label')"/>
+      </input>
+      <input ref="/data/grp_other_symptoms/other_symptoms_protocol">
+        <label ref="jr:itext('/data/grp_other_symptoms/other_symptoms_protocol:label')"/>
+      </input>
+      <input ref="/data/grp_other_symptoms/other_symptoms_notes">
+        <label ref="jr:itext('/data/grp_other_symptoms/other_symptoms_notes:label')"/>
       </input>
     </group>
     <group appearance="field-list" ref="/data/grp_vaccinations">

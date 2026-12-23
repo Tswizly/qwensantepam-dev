@@ -54,19 +54,25 @@
             <value>What is the cough like?</value>
           </text>
           <text id="/data/respiratory_conditions_group/breathing_rate:label">
-            <value>What is the patients breathing rate?</value>
+            <value>What is the patient's breathing rate?</value>
           </text>
           <text id="/data/respiratory_conditions_group/breathing_rate:hint">
             <value>Determine with pulse oximeter if possible.</value>
           </text>
+          <text id="/data/respiratory_conditions_group/oxygen_saturation:jr:constraintMsg">
+            <value>Must be between 50 and 100</value>
+          </text>
           <text id="/data/respiratory_conditions_group/oxygen_saturation:label">
-            <value>What is the patients oxygen saturation</value>
+            <value>What is the patient's oxygen saturation?</value>
           </text>
           <text id="/data/respiratory_conditions_group/fever:label">
             <value>Does the patient have a fever?</value>
           </text>
+          <text id="/data/respiratory_conditions_group/temperature:jr:constraintMsg">
+            <value>Must be between 30 and 45</value>
+          </text>
           <text id="/data/respiratory_conditions_group/temperature:label">
-            <value>What is the patients temperature?</value>
+            <value>What is the patient's temperature?</value>
           </text>
           <text id="/data/respiratory_conditions_group/fever_duration:label">
             <value>How long has the patient had this fever?</value>
@@ -96,7 +102,7 @@
             <value>Does the patient have jugular venous distention?</value>
           </text>
           <text id="/data/respiratory_conditions_group/oedema_feet_ankles:label">
-            <value>Does the patient have oedema of feet and ankles?</value>
+            <value>Does the patient have edema of feet and ankles?</value>
           </text>
           <text id="/data/respiratory_conditions_group/respiratory_distress_after_exercise:label">
             <value>Does the patient have respiratory distress after exercise?</value>
@@ -135,10 +141,10 @@
             <value>The patient is at risk of cardiac decompensation. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/results_group/res_cardiac_decompensation:label">
-            <value>Decompensation cardiaque</value>
+            <value>Cardiac decompensation</value>
           </text>
           <text id="/data/results_group/res_cardiac_decompensation_action:label">
-            <value>The patient may have decompensation cardiaque.
+            <value>The patient may have cardiac decompensation.
 
 Procedure:
 - Refer to hospital</value>
@@ -211,11 +217,17 @@ Procedure:
           <text id="/data/respiratory_conditions_group/breathing_rate:hint">
             <value>Déterminer avec un oxymètre de pouls si possible.</value>
           </text>
+          <text id="/data/respiratory_conditions_group/oxygen_saturation:jr:constraintMsg">
+            <value>Doit être compris entre 50 et 100</value>
+          </text>
           <text id="/data/respiratory_conditions_group/oxygen_saturation:label">
             <value>Quelle est la saturation en oxygène du patient ?</value>
           </text>
           <text id="/data/respiratory_conditions_group/fever:label">
             <value>Le patient a-t-il de la fièvre ?</value>
+          </text>
+          <text id="/data/respiratory_conditions_group/temperature:jr:constraintMsg">
+            <value>Doit être compris entre 30 et 45</value>
           </text>
           <text id="/data/respiratory_conditions_group/temperature:label">
             <value>Quelle est la température du patient ?</value>
@@ -364,11 +376,17 @@ Procédure :
           <text id="/data/respiratory_conditions_group/breathing_rate:hint">
             <value>Detèmine ak yon oksimèt si sa posib.</value>
           </text>
+          <text id="/data/respiratory_conditions_group/oxygen_saturation:jr:constraintMsg">
+            <value>Dwe ant 50 ak 100</value>
+          </text>
           <text id="/data/respiratory_conditions_group/oxygen_saturation:label">
             <value>Ki nivo oksijèn pasyan an?</value>
           </text>
           <text id="/data/respiratory_conditions_group/fever:label">
             <value>Èske pasyan an gen lafyèv?</value>
+          </text>
+          <text id="/data/respiratory_conditions_group/temperature:jr:constraintMsg">
+            <value>Dwe ant 30 ak 45</value>
           </text>
           <text id="/data/respiratory_conditions_group/temperature:label">
             <value>Ki tanperati pasyan an?</value>
@@ -702,10 +720,10 @@ Pwosedi:
       <bind nodeset="/data/respiratory_conditions_group/qualify_cough" type="string" relevant=" /data/respiratory_conditions_group/elderly_coughing  = 'yes'"/>
       <bind nodeset="/data/respiratory_conditions_group/qualify_cough_label" type="string" calculate="concat(if(selected-at( /data/respiratory_conditions_group/qualify_cough , 0) != '', jr:choice-name(selected-at( /data/respiratory_conditions_group/qualify_cough , 0), ' /data/respiratory_conditions_group/qualify_cough '), ''), if(selected-at( /data/respiratory_conditions_group/qualify_cough , 1) != '', concat(', ', jr:choice-name(selected-at( /data/respiratory_conditions_group/qualify_cough , 1), ' /data/respiratory_conditions_group/qualify_cough ')), ''))"/>
       <bind nodeset="/data/respiratory_conditions_group/breathing_rate" type="int" required="true()" constraint=". &lt;= 999"/>
-      <bind nodeset="/data/respiratory_conditions_group/oxygen_saturation" type="decimal" constraint=". &lt;= 100"/>
+      <bind nodeset="/data/respiratory_conditions_group/oxygen_saturation" type="decimal" constraint=". &gt;= 50 and . &lt;= 100" jr:constraintMsg="jr:itext('/data/respiratory_conditions_group/oxygen_saturation:jr:constraintMsg')"/>
       <bind nodeset="/data/respiratory_conditions_group/fever" type="string" required="true()"/>
       <bind nodeset="/data/respiratory_conditions_group/fever_label" type="string" calculate="jr:choice-name( /data/respiratory_conditions_group/fever , ' /data/respiratory_conditions_group/fever ')"/>
-      <bind nodeset="/data/respiratory_conditions_group/temperature" type="decimal" relevant=" /data/respiratory_conditions_group/fever  = 'yes'" constraint=". &lt;= 999"/>
+      <bind nodeset="/data/respiratory_conditions_group/temperature" type="decimal" relevant=" /data/respiratory_conditions_group/fever  = 'yes'" constraint=". &gt;= 30 and . &lt;= 45" jr:constraintMsg="jr:itext('/data/respiratory_conditions_group/temperature:jr:constraintMsg')"/>
       <bind nodeset="/data/respiratory_conditions_group/fever_duration" type="int" relevant=" /data/respiratory_conditions_group/fever  = 'yes'"/>
       <bind nodeset="/data/respiratory_conditions_group/wheezing" type="string" required="true()"/>
       <bind nodeset="/data/respiratory_conditions_group/wheezing_label" type="string" calculate="jr:choice-name( /data/respiratory_conditions_group/wheezing , ' /data/respiratory_conditions_group/wheezing ')"/>
@@ -733,7 +751,7 @@ Pwosedi:
       <bind nodeset="/data/calc_pneumonia" type="string" calculate="if( /data/respiratory_conditions_group/temperature  &gt; 38 and  /data/respiratory_conditions_group/fever_duration  &gt; 7 and  /data/respiratory_conditions_group/elderly_coughing  = 'yes' and  /data/respiratory_conditions_group/respiratory_distress  = 'yes', 'true', 'false')"/>
       <bind nodeset="/data/calc_cardiac_decompensation_risk" type="string" calculate="if( /data/respiratory_conditions_group/jugular_venous_distention  = 'yes' or  /data/respiratory_conditions_group/oedema_feet_ankles  = 'yes' or  /data/respiratory_conditions_group/respiratory_distress_after_exercise  = 'yes', 'true', 'false')"/>
       <bind nodeset="/data/calc_cardiac_decompensation" type="string" calculate="if( /data/respiratory_conditions_group/tiredness  = 'yes' and  /data/respiratory_conditions_group/symptoms_duration_weeks  &gt;= 2, 'true', 'false')"/>
-      <bind nodeset="/data/calc_flu_like_syndrome" type="string" calculate="if( /data/calc_tuberculosis  = 'false' and  /data/respiratory_conditions_group/wheezing  = 'no', 'true', 'false')"/>
+      <bind nodeset="/data/calc_flu_like_syndrome" type="string" calculate="if( /data/calc_tuberculosis  = 'false' and  /data/respiratory_conditions_group/wheezing  = 'no' and ( /data/respiratory_conditions_group/elderly_coughing  = 'yes' or  /data/respiratory_conditions_group/fever  = 'yes' or  /data/respiratory_conditions_group/respiratory_distress  = 'yes'), 'true', 'false')"/>
       <bind nodeset="/data/results_group" relevant=" /data/calc_tuberculosis  = 'true' or  /data/calc_asthma  = 'true' or  /data/calc_pneumonia  = 'true' or  /data/calc_cardiac_decompensation_risk  = 'true' or  /data/calc_cardiac_decompensation  = 'true' or  /data/calc_flu_like_syndrome  = 'true'"/>
       <bind nodeset="/data/results_group/res_tuberculosis" readonly="true()" type="string" relevant=" /data/calc_tuberculosis  = 'true'"/>
       <bind nodeset="/data/results_group/res_tuberculosis_action" readonly="true()" type="string" relevant=" /data/calc_tuberculosis  = 'true'"/>

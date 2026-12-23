@@ -15,7 +15,7 @@
             <value>Iron and Folic Acid</value>
           </text>
           <text id="refer_location-0">
-            <value>Zanmi Lsante health center in Cerca La Source</value>
+            <value>Zanmi Lasante health center in Cerca La Source</value>
           </text>
           <text id="refer_location-1">
             <value>Hopital Sainte Therese</value>
@@ -200,7 +200,7 @@
           <text id="/data/_primary_body_system:label">
             <value>Passed from task</value>
           </text>
-          <text id="/data/_symptom_duration:label">
+          <text id="/data/_other_symptom_duration:label">
             <value>Passed from task</value>
           </text>
           <text id="/data/_symptom_severity:label">
@@ -257,6 +257,54 @@
           <text id="/data/_symptoms_constitutional:label">
             <value>Passed from task</value>
           </text>
+          <text id="/data/_va_distance_right_label:label">
+            <value>Passed from task</value>
+          </text>
+          <text id="/data/_va_distance_left_label:label">
+            <value>Passed from task</value>
+          </text>
+          <text id="/data/_body_part_label:label">
+            <value>Passed from task</value>
+          </text>
+          <text id="/data/_wound_types_label:label">
+            <value>Passed from task</value>
+          </text>
+          <text id="/data/_severity_level_label:label">
+            <value>Passed from task</value>
+          </text>
+          <text id="/data/_wound_duration_label:label">
+            <value>Passed from task</value>
+          </text>
+          <text id="/data/_bleeding_label:label">
+            <value>Passed from task</value>
+          </text>
+          <text id="/data/_infection_symptoms_label:label">
+            <value>Passed from task</value>
+          </text>
+          <text id="/data/_referral_needed_label:label">
+            <value>Passed from task</value>
+          </text>
+          <text id="/data/_primary_body_system_label:label">
+            <value>Passed from task</value>
+          </text>
+          <text id="/data/_symptom_severity_label:label">
+            <value>Passed from task</value>
+          </text>
+          <text id="/data/_prior_similar_episodes_label:label">
+            <value>Passed from task</value>
+          </text>
+          <text id="/data/_current_medications_taken_label:label">
+            <value>Passed from task</value>
+          </text>
+          <text id="/data/_chronic_condition_history_label:label">
+            <value>Passed from task</value>
+          </text>
+          <text id="/data/_other_symptom_duration_label:label">
+            <value>Passed from task</value>
+          </text>
+          <text id="/data/_specific_symptoms_label:label">
+            <value>Passed from task</value>
+          </text>
           <text id="/data/_pregnancy_form_purpose:label">
             <value>Passed from task</value>
           </text>
@@ -289,6 +337,15 @@
           </text>
           <text id="/data/summary_header/summary_instructions:label">
             <value>Clinical Findings &amp; Recommended Actions</value>
+          </text>
+          <text id="/data/summary_header/res_multiple_antibiotics:label">
+            <value>Multiple Antibiotics Given</value>
+          </text>
+          <text id="/data/summary_header/res_multiple_antibiotics_protocol:label">
+            <value> More than one antibiotic has been given in this visit (<output value=" /data/antibiotics_given_count "/>). Check that the patient needs each one.</value>
+          </text>
+          <text id="/data/summary_header/weight_used_note:label">
+            <value> Weight used for medicine amounts: <output value=" /data/patient_weight "/> kg</value>
           </text>
           <text id="/data/summary_header/res_triage_emergency:label">
             <value>Emergency Symptoms During Triage</value>
@@ -452,6 +509,18 @@
           <text id="/data/summary_header/res_no_condition_protocol:label">
             <value>You may provide routine health education, nutritional guidance, and wellness counseling.</value>
           </text>
+          <text id="/data/grp_weight:label">
+            <value>Weight</value>
+          </text>
+          <text id="/data/grp_weight/weight_missing_note:label">
+            <value>The weight from triage was not found. The medicine amounts in this form depend on it.</value>
+          </text>
+          <text id="/data/grp_weight/weight_entered:jr:constraintMsg">
+            <value>Must be between 5 and 200 kg</value>
+          </text>
+          <text id="/data/grp_weight/weight_entered:label">
+            <value>Weigh the patient and enter the weight (kg):</value>
+          </text>
           <text id="/data/grp_triage_emergency:label">
             <value>Emergency Symptoms During Triage</value>
           </text>
@@ -459,13 +528,13 @@
             <value>The patient had Emergency Symptoms During Triage</value>
           </text>
           <text id="/data/grp_triage_emergency/treatment_severe_dehydration:label">
-            <value>Severe Dehydration: Place Levine tube, provide ORS via tube, advise mother to give frequent sips of ORS and continue breastfeeding during transfer.</value>
+            <value>Severe Dehydration: Place Levin tube, provide ORS via tube, advise mother to give frequent sips of ORS and continue breastfeeding during transfer.</value>
           </text>
           <text id="/data/grp_triage_emergency/confirm_treatment_severe_dehydration_levin_tube:label">
-            <value>Did you place a Levine tube?</value>
+            <value>Did you place a Levin tube?</value>
           </text>
           <text id="/data/grp_triage_emergency/confirm_treatment_severe_dehydration_ORS:label">
-            <value>Did you provide 1 ORS packet via Levine tube?</value>
+            <value>Did you provide 1 ORS packet via Levin tube?</value>
           </text>
           <text id="/data/grp_triage_emergency/treatment_respiratory_distress:label">
             <value>Respiratory Distress: Give first dose of amoxicillin oral suspension, administer oxygen if available, keep airway clear and position child comfortably.</value>
@@ -483,7 +552,7 @@
             <value>Complicated Acute Malnutrition: Keep child warm to prevent hypothermia, give oral glucose/sugar water to prevent low blood sugar, do not force-feed.</value>
           </text>
           <text id="/data/grp_triage_emergency/confirm_treatment_acute_malnutrition:label">
-            <value>Did you give the child orgal glucose?</value>
+            <value>Did you give the child oral glucose?</value>
           </text>
           <text id="/data/grp_triage_emergency/treatment_bloated_extremities:label">
             <value>Bloated Child / Inflamed Lower Limbs / Anuria: Position upright, monitor vitals closely, avoid fluid overload, and prepare for immediate specialized renal/pediatric transfer.</value>
@@ -510,7 +579,7 @@
           </text>
           <text id="/data/grp_pre_eclampsia/pre_eclampsia_counseling:label">
             <value>Counseling: 
-- (TODO counseling not provided in care protocols - added as place holder for nurse feedback)</value>
+- (TODO counseling not provided in care protocols - added as placeholder for nurse feedback)</value>
           </text>
           <text id="/data/grp_pre_eclampsia/confirm_nifedipine_20mg_pre_eclampsia:label">
             <value>Did you administer 1 Nifedipine 20mg?</value>
@@ -528,17 +597,17 @@
             <value>Threatened Miscarriage (&gt;20 wks)</value>
           </text>
           <text id="/data/grp_threatened_miscarriage_gt20/miscarriage_gt20_notification:label">
-            <value>The patient is Threatened Miscarriage</value>
+            <value>The patient has Threatened Miscarriage</value>
           </text>
           <text id="/data/grp_threatened_miscarriage_gt20/miscarriage_gt20_protocol:label">
             <value>Protocol: 
 - Administer 1 Nifedipine 20mg immediately
-- Aminister 1 Paracetamol 500mg immediately
+- Administer 1 Paracetamol 500mg immediately
 - Immediate hospital referral.</value>
           </text>
           <text id="/data/grp_threatened_miscarriage_gt20/miscarriage_gt20_counseling:label">
             <value>Counseling: 
-- (TODO counseling not provided in care protocols - added as place holder for nurse feedback)</value>
+- (TODO counseling not provided in care protocols - added as placeholder for nurse feedback)</value>
           </text>
           <text id="/data/grp_threatened_miscarriage_gt20/confirm_nifedipine_20mg_gt20:label">
             <value>Did you administer 1 Nifedipine 20mg?</value>
@@ -559,7 +628,7 @@
             <value>Threatened Miscarriage (&lt;20 wks)</value>
           </text>
           <text id="/data/grp_threatened_miscarriage_lt20/miscarriage_lt20_notification:label">
-            <value>The patient is Threatened Miscarriage</value>
+            <value>The patient has Threatened Miscarriage</value>
           </text>
           <text id="/data/grp_threatened_miscarriage_lt20/miscarriage_lt20_protocol:label">
             <value>Protocol: 
@@ -568,7 +637,7 @@
           </text>
           <text id="/data/grp_threatened_miscarriage_lt20/miscarriage_lt20_counseling:label">
             <value>Counseling: 
-- (TODO counseling not provided in care protocols - added as place holder for nurse feedback)</value>
+- (TODO counseling not provided in care protocols - added as placeholder for nurse feedback)</value>
           </text>
           <text id="/data/grp_threatened_miscarriage_lt20/confirm_paracetamol_500mg_lt20:label">
             <value>Did you administer 1 Paracetamol 500mg?</value>
@@ -595,7 +664,7 @@
           </text>
           <text id="/data/grp_gestational_htn_sev/gest_htn_sev_counseling:label">
             <value>Counseling: 
-- (TODO counseling not provided in care protocols - added as place holder for nurse feedback)</value>
+- (TODO counseling not provided in care protocols - added as placeholder for nurse feedback)</value>
           </text>
           <text id="/data/grp_gestational_htn_sev/confirm_nifedipine_20mg_gest_sev:label">
             <value>Did you administer 1 Nifedipine 20mg?</value>
@@ -652,7 +721,7 @@
 - Provide hygiene counseling</value>
           </text>
           <text id="/data/grp_preg_uti/confirm_amoxicillin_500mg_preg:label">
-            <value>Did you distribute 21 Amoxicillin 500mg ?</value>
+            <value>Did you distribute 21 Amoxicillin 500mg?</value>
           </text>
           <text id="/data/grp_preg_uti/preg_uti_med_not_confirmed_reason:label">
             <value>You have left at least one drug confirmation blank. If this is intentional, record why below.</value>
@@ -666,8 +735,14 @@
           <text id="/data/grp_pregnancy_registration_summary:label">
             <value>Pregnancy Registration Summary</value>
           </text>
-          <text id="/data/grp_pregnancy_registration_summary/pregnancy_test_result_display:label">
-            <value> Pregnancy test result: <output value=" /data/_pregnancy_test_result "/></value>
+          <text id="/data/grp_pregnancy_registration_summary/pregnancy_test_result_display_positive:label">
+            <value>Pregnancy test result: Positive</value>
+          </text>
+          <text id="/data/grp_pregnancy_registration_summary/pregnancy_test_result_display_negative:label">
+            <value>Pregnancy test result: Negative</value>
+          </text>
+          <text id="/data/grp_pregnancy_registration_summary/pregnancy_test_result_display_inconculsive:label">
+            <value>Pregnancy test result: Unclear</value>
           </text>
           <text id="/data/grp_pregnancy_registration_summary/prenatal_appointments_reminder:label">
             <value>Remind the patient to attend her prenatal appointments.</value>
@@ -708,7 +783,7 @@
           </text>
           <text id="/data/grp_pneumonia/pneu_yellow_protocol:label">
             <value>Protocol:
-- Distribute 21 Amoxycilline 500mg tablets to be taken 3 times daily for 7 days
+- Distribute 21 Amoxicillin 500mg tablets to be taken 3 times daily for 7 days
 - Distribute Acetaminophen 500mg tablets based on weight to be taken 3 times daily for 3 days</value>
           </text>
           <text id="/data/grp_pneumonia/pneu_yellow_counseling:label">
@@ -718,7 +793,7 @@
 - Drink plenty of liquids (soup, juice, treated water)</value>
           </text>
           <text id="/data/grp_pneumonia/confirm_amoxycillin_500mg_pneu:label">
-            <value>Did you distribute 21 Amoxycilline 500mg?</value>
+            <value>Did you distribute 21 Amoxicillin 500mg?</value>
           </text>
           <text id="/data/grp_pneumonia/confirm_paracetamol_pneu:label">
             <value> Did you distribute <output value=" /data/grp_pneumonia/paracetamol_pneu_qty "/> Paracetamol 500mg?</value>
@@ -879,6 +954,12 @@
 - Go to the hospital if condition does not improve within 48 hours
 - Wash hands with soap and water after defecation and before eating</value>
           </text>
+          <text id="/data/grp_dysentery/preg_warning_dysentery:label">
+            <value>**PREGNANCY WARNING: this patient is pregnant.** Ciprofloxacin is not recommended in pregnancy. Speak with a doctor or your supervisor before giving it.</value>
+          </text>
+          <text id="/data/grp_dysentery/preg_check_dysentery:label">
+            <value>Before giving this medicine, ask the patient if she could be pregnant. Ciprofloxacin is not recommended in pregnancy.</value>
+          </text>
           <text id="/data/grp_dysentery/confirm_cipro_dysentery:label">
             <value> Did you distribute <output value=" /data/grp_dysentery/cipro_dysentery_qty "/> Ciprofloxacin 500mg?</value>
           </text>
@@ -950,6 +1031,12 @@
           </text>
           <text id="/data/grp_ringworm/confirm_antifungal_cream_ringworm:label">
             <value>Did you distribute 1 tube Ketoconazole Antifungal Cream?</value>
+          </text>
+          <text id="/data/grp_ringworm/preg_warning_ringworm:label">
+            <value>**PREGNANCY WARNING: this patient is pregnant.** Griseofulvin is not recommended in pregnancy. Speak with a doctor or your supervisor before giving it.</value>
+          </text>
+          <text id="/data/grp_ringworm/preg_check_ringworm:label">
+            <value>Before giving this medicine, ask the patient if she could be pregnant. Griseofulvin is not recommended in pregnancy.</value>
           </text>
           <text id="/data/grp_ringworm/confirm_griseofulvin_ringworm_yesno:label">
             <value>Will you distribute 84 Griseofulvin 125mg tablets?</value>
@@ -1116,6 +1203,12 @@
 - All sexual partners must be treated simultaneously
 - Use condoms consistently</value>
           </text>
+          <text id="/data/grp_other_std/preg_warning_std:label">
+            <value>**PREGNANCY WARNING: this patient is pregnant.** Ciprofloxacin and doxycycline are not recommended in pregnancy. Speak with a doctor or your supervisor before giving it.</value>
+          </text>
+          <text id="/data/grp_other_std/preg_check_std:label">
+            <value>Before giving this medicine, ask the patient if she could be pregnant. Ciprofloxacin and doxycycline are not recommended in pregnancy.</value>
+          </text>
           <text id="/data/grp_other_std/confirm_cipro_std_youth:label">
             <value>Did you distribute 6 Ciprofloxacin 500mg?</value>
           </text>
@@ -1165,20 +1258,22 @@
           <text id="/data/grp_vision_refer:label">
             <value>Vision Referral Details</value>
           </text>
-          <text id="/data/grp_vision_refer/vision_va_right_disp:label">
-            <value> Visual Acuity (Right): <output value=" /data/_va_distance_right "/></value>
+          <text id="/data/grp_vision_refer/vision_va_disp:label">
+            <value> Visual acuity:
+- Right eye, distance: <output value=" /data/_va_distance_right_label "/>
+- Left eye, distance: <output value=" /data/_va_distance_left_label "/></value>
           </text>
-          <text id="/data/grp_vision_refer/vision_va_left_disp:label">
-            <value> Visual Acuity (Left): <output value=" /data/_va_distance_left "/></value>
+          <text id="/data/grp_vision_refer/referral_reasons_title:label">
+            <value>Reasons for referral:</value>
           </text>
-          <text id="/data/grp_vision_refer/vision_referral_reason_history_disp:label">
-            <value> Referral Reason - History: <output value=" /data/_referral_reason_history "/></value>
+          <text id="/data/grp_vision_refer/referral_reason_history_disp:label">
+            <value>- Medical history</value>
           </text>
-          <text id="/data/grp_vision_refer/vision_referral_reason_va_disp:label">
-            <value> Referral Reason - Visual Acuity: <output value=" /data/_referral_reason_va "/></value>
+          <text id="/data/grp_vision_refer/referral_reason_va_disp:label">
+            <value>- Reduced visual acuity</value>
           </text>
-          <text id="/data/grp_vision_refer/vision_referral_reason_external_disp:label">
-            <value> Referral Reason - External Signs: <output value=" /data/_referral_reason_external "/></value>
+          <text id="/data/grp_vision_refer/referral_reason_external_disp:label">
+            <value>- Signs seen on the outside of the eye</value>
           </text>
           <text id="/data/grp_vision_refer/vision_refer_protocol:label">
             <value>Protocol:
@@ -1191,23 +1286,15 @@
           <text id="/data/grp_wound:label">
             <value>Wound Care Details</value>
           </text>
-          <text id="/data/grp_wound/wound_body_part_disp:label">
-            <value> Body Part: <output value=" /data/_body_part "/></value>
-          </text>
-          <text id="/data/grp_wound/wound_types_disp:label">
-            <value> Wound Types: <output value=" /data/_wound_types "/></value>
-          </text>
-          <text id="/data/grp_wound/wound_severity_level_disp:label">
-            <value> Severity Level: <output value=" /data/_severity_level "/></value>
-          </text>
-          <text id="/data/grp_wound/wound_bleeding_disp:label">
-            <value> Bleeding: <output value=" /data/_bleeding "/></value>
-          </text>
-          <text id="/data/grp_wound/wound_infection_symptoms_disp:label">
-            <value> Infection Symptoms: <output value=" /data/_infection_symptoms "/></value>
-          </text>
-          <text id="/data/grp_wound/wound_referral_needed_disp:label">
-            <value> Referral Needed: <output value=" /data/_referral_needed "/></value>
+          <text id="/data/grp_wound/wound_findings:label">
+            <value> Wound Assessment Findings:
+- Body Part: <output value=" /data/_body_part_label "/>
+- Wound Type: <output value=" /data/_wound_types_label "/>
+- Severity: <output value=" /data/_severity_level_label "/>
+- When it happened: <output value=" /data/_wound_duration_label "/>
+- Bleeding: <output value=" /data/_bleeding_label "/>
+- Signs of Infection: <output value=" /data/_infection_symptoms_label "/>
+- Referral Needed: <output value=" /data/_referral_needed_label "/></value>
           </text>
           <text id="/data/grp_wound/wound_protocol:label">
             <value>Protocol:
@@ -1221,17 +1308,20 @@
           <text id="/data/grp_other_symptoms:label">
             <value>Other Symptoms Details</value>
           </text>
-          <text id="/data/grp_other_symptoms/other_primary_body_system_disp:label">
-            <value> Primary Body System: <output value=" /data/_primary_body_system "/></value>
+          <text id="/data/grp_other_symptoms/other_symptoms_findings:label">
+            <value> Other Symptoms Findings:
+- Primary Body System: <output value=" /data/_primary_body_system_label "/>
+- Severity: <output value=" /data/_symptom_severity_label "/>
+- Duration: <output value=" /data/_other_symptom_duration_label "/>
+- Prior Similar Episodes: <output value=" /data/_prior_similar_episodes_label "/>
+- Current Medications: <output value=" /data/grp_other_symptoms/medications_display "/>
+- Chronic Conditions: <output value=" /data/grp_other_symptoms/chronic_conditions_display "/></value>
           </text>
-          <text id="/data/grp_other_symptoms/other_symptom_duration_disp:label">
-            <value> Symptom Duration: <output value=" /data/_symptom_duration "/></value>
+          <text id="/data/grp_other_symptoms/other_symptoms_findings_symptoms:label">
+            <value> - Symptoms: <output value=" /data/_specific_symptoms_label "/></value>
           </text>
-          <text id="/data/grp_other_symptoms/other_symptom_severity_disp:label">
-            <value> Symptom Severity: <output value=" /data/_symptom_severity "/></value>
-          </text>
-          <text id="/data/grp_other_symptoms/other_symptom_description_disp:label">
-            <value> Description: <output value=" /data/_other_symptom_description "/></value>
+          <text id="/data/grp_other_symptoms/other_symptoms_findings_description:label">
+            <value> - Description: <output value=" /data/_other_symptom_description "/></value>
           </text>
           <text id="/data/grp_other_symptoms/other_symptoms_protocol:label">
             <value>Protocol:
@@ -1274,6 +1364,15 @@ OR
           <text id="/data/grp_additional_prescriptions/additional_med_notes:label">
             <value>Clinical notes:</value>
           </text>
+          <text id="/data/grp_multiple_antibiotics:label">
+            <value>Multiple Antibiotics Given</value>
+          </text>
+          <text id="/data/grp_multiple_antibiotics/multiple_antibiotics_notification:label">
+            <value>Multiple Antibiotics Given</value>
+          </text>
+          <text id="/data/grp_multiple_antibiotics/multiple_antibiotics_note:label">
+            <value> More than one antibiotic has been given in this visit (<output value=" /data/antibiotics_given_count "/>). Check that the patient needs each one.</value>
+          </text>
           <text id="/data/referrals:label">
             <value>Refer</value>
           </text>
@@ -1301,7 +1400,7 @@ OR
             <value>Fer et acide folique</value>
           </text>
           <text id="refer_location-0">
-            <value>Centre de santé Zanmi Lsante à Cerca La Source</value>
+            <value>Centre de santé Zanmi Lasante à Cerca La Source</value>
           </text>
           <text id="refer_location-1">
             <value>Hôpital Sainte-Thérèse</value>
@@ -1318,6 +1417,54 @@ OR
           <text id="yes_no-1">
             <value>Non</value>
           </text>
+          <text id="/data/_va_distance_right_label:label">
+            <value>Transmis par la tâche</value>
+          </text>
+          <text id="/data/_va_distance_left_label:label">
+            <value>Transmis par la tâche</value>
+          </text>
+          <text id="/data/_body_part_label:label">
+            <value>Transmis par la tâche</value>
+          </text>
+          <text id="/data/_wound_types_label:label">
+            <value>Transmis par la tâche</value>
+          </text>
+          <text id="/data/_severity_level_label:label">
+            <value>Transmis par la tâche</value>
+          </text>
+          <text id="/data/_wound_duration_label:label">
+            <value>Transmis par la tâche</value>
+          </text>
+          <text id="/data/_bleeding_label:label">
+            <value>Transmis par la tâche</value>
+          </text>
+          <text id="/data/_infection_symptoms_label:label">
+            <value>Transmis par la tâche</value>
+          </text>
+          <text id="/data/_referral_needed_label:label">
+            <value>Transmis par la tâche</value>
+          </text>
+          <text id="/data/_primary_body_system_label:label">
+            <value>Transmis par la tâche</value>
+          </text>
+          <text id="/data/_symptom_severity_label:label">
+            <value>Transmis par la tâche</value>
+          </text>
+          <text id="/data/_prior_similar_episodes_label:label">
+            <value>Transmis par la tâche</value>
+          </text>
+          <text id="/data/_current_medications_taken_label:label">
+            <value>Transmis par la tâche</value>
+          </text>
+          <text id="/data/_chronic_condition_history_label:label">
+            <value>Transmis par la tâche</value>
+          </text>
+          <text id="/data/_other_symptom_duration_label:label">
+            <value>Transmis par la tâche</value>
+          </text>
+          <text id="/data/_specific_symptoms_label:label">
+            <value>Transmis par la tâche</value>
+          </text>
           <text id="/data/summary_header:label">
             <value>Sommaire du patient adolescent</value>
           </text>
@@ -1326,6 +1473,15 @@ OR
           </text>
           <text id="/data/summary_header/summary_instructions:label">
             <value>Résultats cliniques et actions recommandées</value>
+          </text>
+          <text id="/data/summary_header/res_multiple_antibiotics:label">
+            <value>Plusieurs antibiotiques donnés</value>
+          </text>
+          <text id="/data/summary_header/res_multiple_antibiotics_protocol:label">
+            <value> Plus d'un antibiotique a été donné lors de cette visite (<output value=" /data/antibiotics_given_count "/>). Vérifiez que le patient a besoin de chacun.</value>
+          </text>
+          <text id="/data/summary_header/weight_used_note:label">
+            <value> Poids utilisé pour les quantités de médicaments : <output value=" /data/patient_weight "/> kg</value>
           </text>
           <text id="/data/summary_header/res_triage_emergency:label">
             <value>Symptômes d'urgence lors du triage</value>
@@ -1488,6 +1644,18 @@ OR
           </text>
           <text id="/data/summary_header/res_no_condition_protocol:label">
             <value>Vous fournirez des conseils de santé générale et de prévention.</value>
+          </text>
+          <text id="/data/grp_weight:label">
+            <value>Poids</value>
+          </text>
+          <text id="/data/grp_weight/weight_missing_note:label">
+            <value>Le poids du triage est introuvable. Les quantités de médicaments de ce formulaire en dépendent.</value>
+          </text>
+          <text id="/data/grp_weight/weight_entered:jr:constraintMsg">
+            <value>Doit être compris entre 5 et 200 kg</value>
+          </text>
+          <text id="/data/grp_weight/weight_entered:label">
+            <value>Pesez le patient et saisissez le poids (kg) :</value>
           </text>
           <text id="/data/grp_triage_emergency:label">
             <value>Symptômes d'urgence lors du triage</value>
@@ -1740,8 +1908,14 @@ Distribuer 21 comprimés d'amoxicilline 500 mg à prendre 3 fois par jour pendan
           <text id="/data/grp_pregnancy_registration_summary:label">
             <value>Résumé de l'enregistrement de la grossesse</value>
           </text>
-          <text id="/data/grp_pregnancy_registration_summary/pregnancy_test_result_display:label">
-            <value> Résultat du test de grossesse : <output value=" /data/_pregnancy_test_result "/></value>
+          <text id="/data/grp_pregnancy_registration_summary/pregnancy_test_result_display_positive:label">
+            <value>Résultat du test de grossesse : Positif</value>
+          </text>
+          <text id="/data/grp_pregnancy_registration_summary/pregnancy_test_result_display_negative:label">
+            <value>Résultat du test de grossesse : Négatif</value>
+          </text>
+          <text id="/data/grp_pregnancy_registration_summary/pregnancy_test_result_display_inconculsive:label">
+            <value>Résultat du test de grossesse : Peu clair</value>
           </text>
           <text id="/data/grp_pregnancy_registration_summary/prenatal_appointments_reminder:label">
             <value>Rappelez à la patiente d'assister à ses consultations prénatales.</value>
@@ -1953,6 +2127,12 @@ Distribuer 21 comprimés d'amoxicilline 500 mg à prendre 3 fois par jour pendan
 - Aller à l'hôpital si pas d'amélioration sous 48 heures
 - Se laver les mains au savon après défécation et avant de manger</value>
           </text>
+          <text id="/data/grp_dysentery/preg_warning_dysentery:label">
+            <value>**ATTENTION GROSSESSE : cette patiente est enceinte.** La ciprofloxacine est déconseillée pendant la grossesse. Parlez à un médecin ou à votre superviseur avant de le donner.</value>
+          </text>
+          <text id="/data/grp_dysentery/preg_check_dysentery:label">
+            <value>Avant de donner ce médicament, demandez à la patiente si elle pourrait être enceinte. La ciprofloxacine est déconseillée pendant la grossesse.</value>
+          </text>
           <text id="/data/grp_dysentery/confirm_cipro_dysentery:label">
             <value> Avez-vous distribué <output value=" /data/grp_dysentery/cipro_dysentery_qty "/> comprimés de ciprofloxacine 500 mg ?</value>
           </text>
@@ -2024,6 +2204,12 @@ Distribuer 21 comprimés d'amoxicilline 500 mg à prendre 3 fois par jour pendan
           </text>
           <text id="/data/grp_ringworm/confirm_antifungal_cream_ringworm:label">
             <value>Avez-vous distribué 1 tube de crème antifongique au kétoconazole ?</value>
+          </text>
+          <text id="/data/grp_ringworm/preg_warning_ringworm:label">
+            <value>**ATTENTION GROSSESSE : cette patiente est enceinte.** La griséofulvine est déconseillée pendant la grossesse. Parlez à un médecin ou à votre superviseur avant de le donner.</value>
+          </text>
+          <text id="/data/grp_ringworm/preg_check_ringworm:label">
+            <value>Avant de donner ce médicament, demandez à la patiente si elle pourrait être enceinte. La griséofulvine est déconseillée pendant la grossesse.</value>
           </text>
           <text id="/data/grp_ringworm/confirm_griseofulvin_ringworm_yesno:label">
             <value>Allez-vous distribuer 84 comprimés de griséofulvine 125 mg ?</value>
@@ -2190,6 +2376,12 @@ Distribuer 21 comprimés d'amoxicilline 500 mg à prendre 3 fois par jour pendan
 - Tous les partenaires doivent être traités en même temps
 - Utiliser systématiquement des préservatifs</value>
           </text>
+          <text id="/data/grp_other_std/preg_warning_std:label">
+            <value>**ATTENTION GROSSESSE : cette patiente est enceinte.** La ciprofloxacine et la doxycycline sont déconseillées pendant la grossesse. Parlez à un médecin ou à votre superviseur avant de le donner.</value>
+          </text>
+          <text id="/data/grp_other_std/preg_check_std:label">
+            <value>Avant de donner ce médicament, demandez à la patiente si elle pourrait être enceinte. La ciprofloxacine et la doxycycline sont déconseillées pendant la grossesse.</value>
+          </text>
           <text id="/data/grp_other_std/confirm_cipro_std_youth:label">
             <value>Avez-vous distribué 6 comprimés de ciprofloxacine 500 mg ?</value>
           </text>
@@ -2239,20 +2431,22 @@ Distribuer 21 comprimés d'amoxicilline 500 mg à prendre 3 fois par jour pendan
           <text id="/data/grp_vision_refer:label">
             <value>Détails de l'orientation visuelle</value>
           </text>
-          <text id="/data/grp_vision_refer/vision_va_right_disp:label">
-            <value> Acuité visuelle (droite) : <output value=" /data/_va_distance_right "/></value>
+          <text id="/data/grp_vision_refer/vision_va_disp:label">
+            <value> Acuité visuelle :
+- Œil droit, de loin: <output value=" /data/_va_distance_right_label "/>
+- Œil gauche, de loin: <output value=" /data/_va_distance_left_label "/></value>
           </text>
-          <text id="/data/grp_vision_refer/vision_va_left_disp:label">
-            <value> Acuité visuelle (gauche) : <output value=" /data/_va_distance_left "/></value>
+          <text id="/data/grp_vision_refer/referral_reasons_title:label">
+            <value>Motifs de référence :</value>
           </text>
-          <text id="/data/grp_vision_refer/vision_referral_reason_history_disp:label">
-            <value> Raison de référence - Antécédents : <output value=" /data/_referral_reason_history "/></value>
+          <text id="/data/grp_vision_refer/referral_reason_history_disp:label">
+            <value>- Antécédents médicaux</value>
           </text>
-          <text id="/data/grp_vision_refer/vision_referral_reason_va_disp:label">
-            <value> Raison de référence - Acuité visuelle : <output value=" /data/_referral_reason_va "/></value>
+          <text id="/data/grp_vision_refer/referral_reason_va_disp:label">
+            <value>- Acuité visuelle réduite</value>
           </text>
-          <text id="/data/grp_vision_refer/vision_referral_reason_external_disp:label">
-            <value> Raison de référence - Signes externes : <output value=" /data/_referral_reason_external "/></value>
+          <text id="/data/grp_vision_refer/referral_reason_external_disp:label">
+            <value>- Signes externes à l'œil</value>
           </text>
           <text id="/data/grp_vision_refer/vision_refer_protocol:label">
             <value>Protocole :
@@ -2267,23 +2461,15 @@ Distribuer 21 comprimés d'amoxicilline 500 mg à prendre 3 fois par jour pendan
           <text id="/data/grp_wound:label">
             <value>Détails des soins de plaie</value>
           </text>
-          <text id="/data/grp_wound/wound_body_part_disp:label">
-            <value> Partie du corps : <output value=" /data/_body_part "/></value>
-          </text>
-          <text id="/data/grp_wound/wound_types_disp:label">
-            <value> Types de plaie : <output value=" /data/_wound_types "/></value>
-          </text>
-          <text id="/data/grp_wound/wound_severity_level_disp:label">
-            <value> Niveau de gravité : <output value=" /data/_severity_level "/></value>
-          </text>
-          <text id="/data/grp_wound/wound_bleeding_disp:label">
-            <value> Saignement : <output value=" /data/_bleeding "/></value>
-          </text>
-          <text id="/data/grp_wound/wound_infection_symptoms_disp:label">
-            <value> Symptômes d'infection : <output value=" /data/_infection_symptoms "/></value>
-          </text>
-          <text id="/data/grp_wound/wound_referral_needed_disp:label">
-            <value> Orientation requise : <output value=" /data/_referral_needed "/></value>
+          <text id="/data/grp_wound/wound_findings:label">
+            <value> Résultats de l'évaluation de la plaie :
+- Partie du corps : <output value=" /data/_body_part_label "/>
+- Type de plaie : <output value=" /data/_wound_types_label "/>
+- Gravité : <output value=" /data/_severity_level_label "/>
+- Moment de la blessure : <output value=" /data/_wound_duration_label "/>
+- Saignement : <output value=" /data/_bleeding_label "/>
+- Signes d'infection : <output value=" /data/_infection_symptoms_label "/>
+- Référence nécessaire : <output value=" /data/_referral_needed_label "/></value>
           </text>
           <text id="/data/grp_wound/wound_protocol:label">
             <value>Protocole :
@@ -2297,17 +2483,20 @@ Distribuer 21 comprimés d'amoxicilline 500 mg à prendre 3 fois par jour pendan
           <text id="/data/grp_other_symptoms:label">
             <value>Détails des autres symptômes</value>
           </text>
-          <text id="/data/grp_other_symptoms/other_primary_body_system_disp:label">
-            <value> Système corporel principal : <output value=" /data/_primary_body_system "/></value>
+          <text id="/data/grp_other_symptoms/other_symptoms_findings:label">
+            <value> Constatations sur les autres symptômes :
+- Système corporel principal : <output value=" /data/_primary_body_system_label "/>
+- Gravité : <output value=" /data/_symptom_severity_label "/>
+- Durée : <output value=" /data/_other_symptom_duration_label "/>
+- Épisodes similaires antérieurs : <output value=" /data/_prior_similar_episodes_label "/>
+- Médicaments actuels : <output value=" /data/grp_other_symptoms/medications_display "/>
+- Maladies chroniques : <output value=" /data/grp_other_symptoms/chronic_conditions_display "/></value>
           </text>
-          <text id="/data/grp_other_symptoms/other_symptom_duration_disp:label">
-            <value> Durée des symptômes : <output value=" /data/_symptom_duration "/></value>
+          <text id="/data/grp_other_symptoms/other_symptoms_findings_symptoms:label">
+            <value> - Symptômes : <output value=" /data/_specific_symptoms_label "/></value>
           </text>
-          <text id="/data/grp_other_symptoms/other_symptom_severity_disp:label">
-            <value> Gravité des symptômes : <output value=" /data/_symptom_severity "/></value>
-          </text>
-          <text id="/data/grp_other_symptoms/other_symptom_description_disp:label">
-            <value> Description : <output value=" /data/_other_symptom_description "/></value>
+          <text id="/data/grp_other_symptoms/other_symptoms_findings_description:label">
+            <value> - Description : <output value=" /data/_other_symptom_description "/></value>
           </text>
           <text id="/data/grp_other_symptoms/other_symptoms_protocol:label">
             <value>Protocole :
@@ -2351,6 +2540,15 @@ OU
           </text>
           <text id="/data/grp_additional_prescriptions/additional_med_notes:label">
             <value>Notes cliniques :</value>
+          </text>
+          <text id="/data/grp_multiple_antibiotics:label">
+            <value>Plusieurs antibiotiques donnés</value>
+          </text>
+          <text id="/data/grp_multiple_antibiotics/multiple_antibiotics_notification:label">
+            <value>Plusieurs antibiotiques donnés</value>
+          </text>
+          <text id="/data/grp_multiple_antibiotics/multiple_antibiotics_note:label">
+            <value> Plus d'un antibiotique a été donné lors de cette visite (<output value=" /data/antibiotics_given_count "/>). Vérifiez que le patient a besoin de chacun.</value>
           </text>
           <text id="/data/referrals:label">
             <value>Référer</value>
@@ -2589,7 +2787,7 @@ OU
           <text id="/data/_primary_body_system:label">
             <value>-</value>
           </text>
-          <text id="/data/_symptom_duration:label">
+          <text id="/data/_other_symptom_duration:label">
             <value>-</value>
           </text>
           <text id="/data/_symptom_severity:label">
@@ -2880,7 +3078,7 @@ OU
             <value>Fè ak asid folik</value>
           </text>
           <text id="refer_location-0">
-            <value>Sant sante Zanmi Lsante nan Cerca La Source</value>
+            <value>Sant sante Zanmi Lasante nan Cerca La Source</value>
           </text>
           <text id="refer_location-1">
             <value>Lopital Sainte Thérèse</value>
@@ -2897,6 +3095,54 @@ OU
           <text id="yes_no-1">
             <value>Non</value>
           </text>
+          <text id="/data/_va_distance_right_label:label">
+            <value>Pase soti nan travay la</value>
+          </text>
+          <text id="/data/_va_distance_left_label:label">
+            <value>Pase soti nan travay la</value>
+          </text>
+          <text id="/data/_body_part_label:label">
+            <value>Pase soti nan travay la</value>
+          </text>
+          <text id="/data/_wound_types_label:label">
+            <value>Pase soti nan travay la</value>
+          </text>
+          <text id="/data/_severity_level_label:label">
+            <value>Pase soti nan travay la</value>
+          </text>
+          <text id="/data/_wound_duration_label:label">
+            <value>Pase soti nan travay la</value>
+          </text>
+          <text id="/data/_bleeding_label:label">
+            <value>Pase soti nan travay la</value>
+          </text>
+          <text id="/data/_infection_symptoms_label:label">
+            <value>Pase soti nan travay la</value>
+          </text>
+          <text id="/data/_referral_needed_label:label">
+            <value>Pase soti nan travay la</value>
+          </text>
+          <text id="/data/_primary_body_system_label:label">
+            <value>Pase soti nan travay la</value>
+          </text>
+          <text id="/data/_symptom_severity_label:label">
+            <value>Pase soti nan travay la</value>
+          </text>
+          <text id="/data/_prior_similar_episodes_label:label">
+            <value>Pase soti nan travay la</value>
+          </text>
+          <text id="/data/_current_medications_taken_label:label">
+            <value>Pase soti nan travay la</value>
+          </text>
+          <text id="/data/_chronic_condition_history_label:label">
+            <value>Pase soti nan travay la</value>
+          </text>
+          <text id="/data/_other_symptom_duration_label:label">
+            <value>Pase soti nan travay la</value>
+          </text>
+          <text id="/data/_specific_symptoms_label:label">
+            <value>Pase soti nan travay la</value>
+          </text>
           <text id="/data/summary_header:label">
             <value>Rezime pasyan jèn</value>
           </text>
@@ -2905,6 +3151,15 @@ OU
           </text>
           <text id="/data/summary_header/summary_instructions:label">
             <value>Rezilta Klinik ak Aksyon Rekòmande</value>
+          </text>
+          <text id="/data/summary_header/res_multiple_antibiotics:label">
+            <value>Plizyè antibyotik bay</value>
+          </text>
+          <text id="/data/summary_header/res_multiple_antibiotics_protocol:label">
+            <value> Yo bay plis pase yon antibyotik nan vizit sa a (<output value=" /data/antibiotics_given_count "/>). Verifye pasyan an bezwen chak nan yo.</value>
+          </text>
+          <text id="/data/summary_header/weight_used_note:label">
+            <value> Pwa ki sèvi pou kantite medikaman: <output value=" /data/patient_weight "/> kg</value>
           </text>
           <text id="/data/summary_header/res_triage_emergency:label">
             <value>Sentòm Ijans Pandan Triyaj</value>
@@ -3067,6 +3322,18 @@ OU
           </text>
           <text id="/data/summary_header/res_no_condition_protocol:label">
             <value>W ap bay konsèy sou bon sante ak prevansyon woutin.</value>
+          </text>
+          <text id="/data/grp_weight:label">
+            <value>Pwa</value>
+          </text>
+          <text id="/data/grp_weight/weight_missing_note:label">
+            <value>Nou pa jwenn pwa ki te pran nan triyaj la. Kantite medikaman nan fòm sa a depann de li.</value>
+          </text>
+          <text id="/data/grp_weight/weight_entered:jr:constraintMsg">
+            <value>Dwe ant 5 ak 200 kg</value>
+          </text>
+          <text id="/data/grp_weight/weight_entered:label">
+            <value>Peze pasyan an epi antre pwa a (kg):</value>
           </text>
           <text id="/data/grp_triage_emergency:label">
             <value>Sentòm Ijans Pandan Triyaj</value>
@@ -3300,8 +3567,14 @@ OU
           <text id="/data/grp_pregnancy_registration_summary:label">
             <value>Rezime Enskripsyon Gwosès</value>
           </text>
-          <text id="/data/grp_pregnancy_registration_summary/pregnancy_test_result_display:label">
-            <value> Rezilta tès gwosès : <output value=" /data/_pregnancy_test_result "/></value>
+          <text id="/data/grp_pregnancy_registration_summary/pregnancy_test_result_display_positive:label">
+            <value>Rezilta tès gwosès: Pozitif</value>
+          </text>
+          <text id="/data/grp_pregnancy_registration_summary/pregnancy_test_result_display_negative:label">
+            <value>Rezilta tès gwosès: Negatif</value>
+          </text>
+          <text id="/data/grp_pregnancy_registration_summary/pregnancy_test_result_display_inconculsive:label">
+            <value>Rezilta tès gwosès: Pa klè</value>
           </text>
           <text id="/data/grp_pregnancy_registration_summary/prenatal_appointments_reminder:label">
             <value>Sonje pasyan an pou l ale nan randevou prenatal li yo.</value>
@@ -3513,6 +3786,12 @@ OU
 - Ale lopital si pa gen amelyorasyon nan 48 èdtan
 - Lave men ak dlo ak savon apre watè ak anvan ou manje</value>
           </text>
+          <text id="/data/grp_dysentery/preg_warning_dysentery:label">
+            <value>**ATANSYON GWOSÈS: pasyan sa a ansent.** Siprofloksasin pa rekòmande pandan gwosès. Pale ak yon doktè oswa sipèvizè ou anvan ou bay li.</value>
+          </text>
+          <text id="/data/grp_dysentery/preg_check_dysentery:label">
+            <value>Anvan ou bay medikaman sa a, mande pasyan an si li ka ansent. Siprofloksasin pa rekòmande pandan gwosès.</value>
+          </text>
           <text id="/data/grp_dysentery/confirm_cipro_dysentery:label">
             <value> Èske ou te distribye <output value=" /data/grp_dysentery/cipro_dysentery_qty "/> Siprofloksasin 500mg?</value>
           </text>
@@ -3584,6 +3863,12 @@ OU
           </text>
           <text id="/data/grp_ringworm/confirm_antifungal_cream_ringworm:label">
             <value>Èske ou te distribye 1 boutèy/tib krèm antifonjik Ketoconazole?</value>
+          </text>
+          <text id="/data/grp_ringworm/preg_warning_ringworm:label">
+            <value>**ATANSYON GWOSÈS: pasyan sa a ansent.** Griseofulvin pa rekòmande pandan gwosès. Pale ak yon doktè oswa sipèvizè ou anvan ou bay li.</value>
+          </text>
+          <text id="/data/grp_ringworm/preg_check_ringworm:label">
+            <value>Anvan ou bay medikaman sa a, mande pasyan an si li ka ansent. Griseofulvin pa rekòmande pandan gwosès.</value>
           </text>
           <text id="/data/grp_ringworm/confirm_griseofulvin_ringworm_yesno:label">
             <value>Èske w ap distribye 84 grenn Griseofulvin 125mg?</value>
@@ -3750,6 +4035,12 @@ OU
 - Tout patnè dwe jwenn tretman an menm tan
 - Toujou itilize kapòt</value>
           </text>
+          <text id="/data/grp_other_std/preg_warning_std:label">
+            <value>**ATANSYON GWOSÈS: pasyan sa a ansent.** Siprofloksasin ak doksisiklin pa rekòmande pandan gwosès. Pale ak yon doktè oswa sipèvizè ou anvan ou bay li.</value>
+          </text>
+          <text id="/data/grp_other_std/preg_check_std:label">
+            <value>Anvan ou bay medikaman sa a, mande pasyan an si li ka ansent. Siprofloksasin ak doksisiklin pa rekòmande pandan gwosès.</value>
+          </text>
           <text id="/data/grp_other_std/confirm_cipro_std_youth:label">
             <value>Èske ou te distribye 6 Siprofloksasin 500mg?</value>
           </text>
@@ -3799,20 +4090,22 @@ OU
           <text id="/data/grp_vision_refer:label">
             <value>Detay Referans Vizyon</value>
           </text>
-          <text id="/data/grp_vision_refer/vision_va_right_disp:label">
-            <value> Akwite vizyèl (dwa) : <output value=" /data/_va_distance_right "/></value>
+          <text id="/data/grp_vision_refer/vision_va_disp:label">
+            <value> Vizyon:
+- Je dwat, lwen: <output value=" /data/_va_distance_right_label "/>
+- Je gòch, lwen: <output value=" /data/_va_distance_left_label "/></value>
           </text>
-          <text id="/data/grp_vision_refer/vision_va_left_disp:label">
-            <value> Akwite vizyèl (goch) : <output value=" /data/_va_distance_left "/></value>
+          <text id="/data/grp_vision_refer/referral_reasons_title:label">
+            <value>Rezon pou referans la:</value>
           </text>
-          <text id="/data/grp_vision_refer/vision_referral_reason_history_disp:label">
-            <value> Rezon referans - Istwa: <output value=" /data/_referral_reason_history "/></value>
+          <text id="/data/grp_vision_refer/referral_reason_history_disp:label">
+            <value>- Istwa medikal</value>
           </text>
-          <text id="/data/grp_vision_refer/vision_referral_reason_va_disp:label">
-            <value> Rezon referans - Akwite vizyèl: <output value=" /data/_referral_reason_va "/></value>
+          <text id="/data/grp_vision_refer/referral_reason_va_disp:label">
+            <value>- Vizyon ki diminye</value>
           </text>
-          <text id="/data/grp_vision_refer/vision_referral_reason_external_disp:label">
-            <value> Rezon referans - Siy ekstèn: <output value=" /data/_referral_reason_external "/></value>
+          <text id="/data/grp_vision_refer/referral_reason_external_disp:label">
+            <value>- Siy sou deyò je a</value>
           </text>
           <text id="/data/grp_vision_refer/vision_refer_protocol:label">
             <value>Pwotokòl:
@@ -3825,23 +4118,15 @@ OU
           <text id="/data/grp_wound:label">
             <value>Detay Swen Blesi</value>
           </text>
-          <text id="/data/grp_wound/wound_body_part_disp:label">
-            <value> Pati nan kò a: <output value=" /data/_body_part "/></value>
-          </text>
-          <text id="/data/grp_wound/wound_types_disp:label">
-            <value> Kalite blesi: <output value=" /data/_wound_types "/></value>
-          </text>
-          <text id="/data/grp_wound/wound_severity_level_disp:label">
-            <value> Nivo gravite: <output value=" /data/_severity_level "/></value>
-          </text>
-          <text id="/data/grp_wound/wound_bleeding_disp:label">
-            <value> Senyen: <output value=" /data/_bleeding "/></value>
-          </text>
-          <text id="/data/grp_wound/wound_infection_symptoms_disp:label">
-            <value> Sentòm enfeksyon: <output value=" /data/_infection_symptoms "/></value>
-          </text>
-          <text id="/data/grp_wound/wound_referral_needed_disp:label">
-            <value> Referans nesesè: <output value=" /data/_referral_needed "/></value>
+          <text id="/data/grp_wound/wound_findings:label">
+            <value> Rezilta evalyasyon blesi a:
+- Pati nan kò a: <output value=" /data/_body_part_label "/>
+- Kalite blesi: <output value=" /data/_wound_types_label "/>
+- Gravite: <output value=" /data/_severity_level_label "/>
+- Lè sa te rive: <output value=" /data/_wound_duration_label "/>
+- Senyen: <output value=" /data/_bleeding_label "/>
+- Siy enfeksyon: <output value=" /data/_infection_symptoms_label "/>
+- Referans nesesè: <output value=" /data/_referral_needed_label "/></value>
           </text>
           <text id="/data/grp_wound/wound_protocol:label">
             <value>Pwotokòl :
@@ -3855,17 +4140,20 @@ OU
           <text id="/data/grp_other_symptoms:label">
             <value>Detay Lòt Sentòm</value>
           </text>
-          <text id="/data/grp_other_symptoms/other_primary_body_system_disp:label">
-            <value> Sistèm kò prensipal: <output value=" /data/_primary_body_system "/></value>
+          <text id="/data/grp_other_symptoms/other_symptoms_findings:label">
+            <value> Sa nou jwenn sou lòt sentòm yo:
+- Sistèm prensipal nan kò a: <output value=" /data/_primary_body_system_label "/>
+- Gravite: <output value=" /data/_symptom_severity_label "/>
+- Dire: <output value=" /data/_other_symptom_duration_label "/>
+- Epizòd menm jan an anvan: <output value=" /data/_prior_similar_episodes_label "/>
+- Medikaman aktyèl yo: <output value=" /data/grp_other_symptoms/medications_display "/>
+- Maladi kwonik: <output value=" /data/grp_other_symptoms/chronic_conditions_display "/></value>
           </text>
-          <text id="/data/grp_other_symptoms/other_symptom_duration_disp:label">
-            <value> Dire sentòm yo: <output value=" /data/_symptom_duration "/></value>
+          <text id="/data/grp_other_symptoms/other_symptoms_findings_symptoms:label">
+            <value> - Sentòm: <output value=" /data/_specific_symptoms_label "/></value>
           </text>
-          <text id="/data/grp_other_symptoms/other_symptom_severity_disp:label">
-            <value> Gravite sentòm yo: <output value=" /data/_symptom_severity "/></value>
-          </text>
-          <text id="/data/grp_other_symptoms/other_symptom_description_disp:label">
-            <value> Deskripsyon: <output value=" /data/_other_symptom_description "/></value>
+          <text id="/data/grp_other_symptoms/other_symptoms_findings_description:label">
+            <value> - Deskripsyon: <output value=" /data/_other_symptom_description "/></value>
           </text>
           <text id="/data/grp_other_symptoms/other_symptoms_protocol:label">
             <value>Pwotokòl:
@@ -3907,6 +4195,15 @@ OSWA
           </text>
           <text id="/data/grp_additional_prescriptions/additional_med_notes:label">
             <value>Nòt klinik:</value>
+          </text>
+          <text id="/data/grp_multiple_antibiotics:label">
+            <value>Plizyè antibyotik bay</value>
+          </text>
+          <text id="/data/grp_multiple_antibiotics/multiple_antibiotics_notification:label">
+            <value>Plizyè antibyotik bay</value>
+          </text>
+          <text id="/data/grp_multiple_antibiotics/multiple_antibiotics_note:label">
+            <value> Yo bay plis pase yon antibyotik nan vizit sa a (<output value=" /data/antibiotics_given_count "/>). Verifye pasyan an bezwen chak nan yo.</value>
           </text>
           <text id="/data/referrals:label">
             <value>Refere</value>
@@ -4145,7 +4442,7 @@ OSWA
           <text id="/data/_primary_body_system:label">
             <value>-</value>
           </text>
-          <text id="/data/_symptom_duration:label">
+          <text id="/data/_other_symptom_duration:label">
             <value>-</value>
           </text>
           <text id="/data/_symptom_severity:label">
@@ -4518,7 +4815,7 @@ OSWA
           <_infection_symptoms tag="hidden"/>
           <_referral_needed tag="hidden"/>
           <_primary_body_system tag="hidden"/>
-          <_symptom_duration tag="hidden"/>
+          <_other_symptom_duration tag="hidden"/>
           <_symptom_severity tag="hidden"/>
           <_prior_similar_episodes tag="hidden"/>
           <_current_medications_taken tag="hidden"/>
@@ -4537,6 +4834,22 @@ OSWA
           <_symptoms_ophthalmologic tag="hidden"/>
           <_symptoms_mental_health tag="hidden"/>
           <_symptoms_constitutional tag="hidden"/>
+          <_va_distance_right_label/>
+          <_va_distance_left_label/>
+          <_body_part_label/>
+          <_wound_types_label/>
+          <_severity_level_label/>
+          <_wound_duration_label/>
+          <_bleeding_label/>
+          <_infection_symptoms_label/>
+          <_referral_needed_label/>
+          <_primary_body_system_label/>
+          <_symptom_severity_label/>
+          <_prior_similar_episodes_label/>
+          <_current_medications_taken_label/>
+          <_chronic_condition_history_label/>
+          <_other_symptom_duration_label/>
+          <_specific_symptoms_label/>
           <_pregnancy_form_purpose tag="hidden"/>
           <_pregnancy_test_result tag="hidden"/>
           <_result_gestational_hypertension_no_serious tag="hidden"/>
@@ -4547,9 +4860,15 @@ OSWA
           <_result_threatened_miscarriage_greater20 tag="hidden"/>
           <_result_urgent_referral tag="hidden"/>
           <has_positive_condition tag="hidden"/>
+          <is_pregnant tag="hidden"/>
+          <could_be_pregnant tag="hidden"/>
+          <dose_weight tag="hidden"/>
           <summary_header tag="hidden">
             <summary_overview/>
             <summary_instructions/>
+            <res_multiple_antibiotics tag="hidden"/>
+            <res_multiple_antibiotics_protocol tag="hidden"/>
+            <weight_used_note tag="hidden"/>
             <res_triage_emergency/>
             <res_triage_emergency_protocol/>
             <res_pneumonia_pink/>
@@ -4605,6 +4924,10 @@ OSWA
             <res_no_condition/>
             <res_no_condition_protocol/>
           </summary_header>
+          <grp_weight>
+            <weight_missing_note tag="hidden"/>
+            <weight_entered/>
+          </grp_weight>
           <grp_triage_emergency>
             <emergency_symptoms_during_triage_notification/>
             <treatment_severe_dehydration/>
@@ -4693,7 +5016,9 @@ OSWA
             <preg_uti_notes tag="hidden"/>
           </grp_preg_uti>
           <grp_pregnancy_registration_summary tag="hidden">
-            <pregnancy_test_result_display tag="hidden"/>
+            <pregnancy_test_result_display_positive tag="hidden"/>
+            <pregnancy_test_result_display_negative tag="hidden"/>
+            <pregnancy_test_result_display_inconculsive tag="hidden"/>
             <prenatal_appointments_reminder tag="hidden"/>
           </grp_pregnancy_registration_summary>
           <grp_pneumonia_severe>
@@ -4778,6 +5103,8 @@ OSWA
             <dysentery_protocol/>
             <dysentery_counseling/>
             <cipro_dysentery_qty tag="hidden"/>
+            <preg_warning_dysentery tag="hidden"/>
+            <preg_check_dysentery tag="hidden"/>
             <confirm_cipro_dysentery tag="hidden"/>
             <confirm_cipro_dysentery_label/>
             <_data_cipro_dysentery_distributed tag="hidden"/>
@@ -4811,6 +5138,8 @@ OSWA
             <confirm_antifungal_cream_ringworm tag="hidden"/>
             <confirm_antifungal_cream_ringworm_label/>
             <_data_antifungal_cream_ringworm_distributed tag="hidden"/>
+            <preg_warning_ringworm tag="hidden"/>
+            <preg_check_ringworm tag="hidden"/>
             <confirm_griseofulvin_ringworm_yesno tag="hidden"/>
             <confirm_griseofulvin_ringworm_yesno_label/>
             <confirm_griseofulvin_ringworm tag="hidden"/>
@@ -4878,6 +5207,8 @@ OSWA
             <other_std_notification/>
             <other_std_protocol/>
             <other_std_counseling/>
+            <preg_warning_std tag="hidden"/>
+            <preg_check_std tag="hidden"/>
             <confirm_cipro_std_youth tag="hidden"/>
             <confirm_cipro_std_youth_label/>
             <_data_cipro_std_youth_distributed tag="hidden"/>
@@ -4901,29 +5232,25 @@ OSWA
             <anemia_notes/>
           </grp_anemia>
           <grp_vision_refer>
-            <vision_va_right_disp/>
-            <vision_va_left_disp/>
-            <vision_referral_reason_history_disp/>
-            <vision_referral_reason_va_disp/>
-            <vision_referral_reason_external_disp/>
+            <vision_va_disp tag="hidden"/>
+            <referral_reasons_title tag="hidden"/>
+            <referral_reason_history_disp tag="hidden"/>
+            <referral_reason_va_disp tag="hidden"/>
+            <referral_reason_external_disp tag="hidden"/>
             <vision_refer_protocol tag="hidden"/>
             <vision_notes/>
           </grp_vision_refer>
           <grp_wound>
-            <wound_body_part_disp/>
-            <wound_types_disp/>
-            <wound_severity_level_disp/>
-            <wound_bleeding_disp/>
-            <wound_infection_symptoms_disp/>
-            <wound_referral_needed_disp/>
+            <wound_findings tag="hidden"/>
             <wound_protocol/>
             <wound_summary_notes/>
           </grp_wound>
           <grp_other_symptoms>
-            <other_primary_body_system_disp/>
-            <other_symptom_duration_disp/>
-            <other_symptom_severity_disp/>
-            <other_symptom_description_disp/>
+            <medications_display tag="hidden"/>
+            <chronic_conditions_display tag="hidden"/>
+            <other_symptoms_findings tag="hidden"/>
+            <other_symptoms_findings_symptoms tag="hidden"/>
+            <other_symptoms_findings_description tag="hidden"/>
             <other_symptoms_protocol/>
             <other_symptoms_notes/>
           </grp_other_symptoms>
@@ -4940,6 +5267,12 @@ OSWA
             <additional_med_not_confirmed_reason/>
             <additional_med_notes/>
           </grp_additional_prescriptions>
+          <grp_multiple_antibiotics>
+            <multiple_antibiotics_notification tag="hidden"/>
+            <multiple_antibiotics_note tag="hidden"/>
+          </grp_multiple_antibiotics>
+          <antibiotics_given_count tag="hidden"/>
+          <_multiple_antibiotics tag="hidden"/>
           <referrals>
             <referral_location tag="hidden"/>
             <referral_location_label/>
@@ -5129,7 +5462,7 @@ OSWA
       <bind nodeset="/data/_infection_symptoms" type="string"/>
       <bind nodeset="/data/_referral_needed" type="string"/>
       <bind nodeset="/data/_primary_body_system" type="string"/>
-      <bind nodeset="/data/_symptom_duration" type="string"/>
+      <bind nodeset="/data/_other_symptom_duration" type="string"/>
       <bind nodeset="/data/_symptom_severity" type="string"/>
       <bind nodeset="/data/_prior_similar_episodes" type="string"/>
       <bind nodeset="/data/_current_medications_taken" type="string"/>
@@ -5148,6 +5481,22 @@ OSWA
       <bind nodeset="/data/_symptoms_ophthalmologic" type="string"/>
       <bind nodeset="/data/_symptoms_mental_health" type="string"/>
       <bind nodeset="/data/_symptoms_constitutional" type="string"/>
+      <bind nodeset="/data/_va_distance_right_label" type="string"/>
+      <bind nodeset="/data/_va_distance_left_label" type="string"/>
+      <bind nodeset="/data/_body_part_label" type="string"/>
+      <bind nodeset="/data/_wound_types_label" type="string"/>
+      <bind nodeset="/data/_severity_level_label" type="string"/>
+      <bind nodeset="/data/_wound_duration_label" type="string"/>
+      <bind nodeset="/data/_bleeding_label" type="string"/>
+      <bind nodeset="/data/_infection_symptoms_label" type="string"/>
+      <bind nodeset="/data/_referral_needed_label" type="string"/>
+      <bind nodeset="/data/_primary_body_system_label" type="string"/>
+      <bind nodeset="/data/_symptom_severity_label" type="string"/>
+      <bind nodeset="/data/_prior_similar_episodes_label" type="string"/>
+      <bind nodeset="/data/_current_medications_taken_label" type="string"/>
+      <bind nodeset="/data/_chronic_condition_history_label" type="string"/>
+      <bind nodeset="/data/_other_symptom_duration_label" type="string"/>
+      <bind nodeset="/data/_specific_symptoms_label" type="string"/>
       <bind nodeset="/data/_pregnancy_form_purpose" type="string"/>
       <bind nodeset="/data/_pregnancy_test_result" type="string"/>
       <bind nodeset="/data/_result_gestational_hypertension_no_serious" type="string"/>
@@ -5156,10 +5505,16 @@ OSWA
       <bind nodeset="/data/_result_genitourinary_infections" type="string"/>
       <bind nodeset="/data/_result_threatened_miscarriage_less20" type="string"/>
       <bind nodeset="/data/_result_threatened_miscarriage_greater20" type="string"/>
-      <bind nodeset="/data/_result_urgent_referral" type="string" calculate="if( /data/_result_pneumonia_pink  = 'true' or  /data/_result_glomerulonephritis  = 'true' or  /data/_result_gastritis  = 'true' or  /data/_has_emergency_symptoms  = 'true' or  /data/_referral_needed  = 'yes' or  /data/_severity_level  = 'severe' or  /data/_bleeding  = 'active_heavy' or  /data/_symptom_severity  = 'severe', 'true', 'false')"/>
-      <bind nodeset="/data/has_positive_condition" type="string" calculate="if( /data/_result_urgent_referral  = 'true' or  /data/_result_flu_like_syndrome  = 'true' or  /data/_result_pneumonia_yellow  = 'true' or  /data/_result_tonsillitis  = 'true' or  /data/_result_gastritis  = 'true' or  /data/_result_dehydration  = 'true' or  /data/_result_dysentery  = 'true' or  /data/_result_impetigo  = 'true' or  /data/_result_ring_worm  = 'true' or  /data/_result_scabies  = 'true' or  /data/_result_uti  = 'true' or  /data/_result_glomerulonephritis  = 'true' or  /data/_result_syphilis  = 'true' or  /data/_result_other_std  = 'true' or  /data/_result_anemia  = 'true' or  /data/_has_emergency_symptoms  = 'true' or  /data/_screening_result  = 'refer' or  /data/_body_part  != '' or  /data/_primary_body_system  != '', 'true', 'false')"/>
+      <bind nodeset="/data/_result_urgent_referral" type="string" calculate="if( /data/_result_pneumonia_pink  = 'true' or  /data/_result_glomerulonephritis  = 'true' or  /data/_result_gastritis  = 'true' or  /data/_has_emergency_symptoms  = 'true' or  /data/_referral_needed  = 'yes' or  /data/_severity_level  = 'severe' or  /data/_bleeding  = 'active_heavy' or  /data/_symptom_severity  = 'severe' or  /data/_result_gestational_hypertension_serious  = 'true' or  /data/_result_pre_eclampsia  = 'true' or  /data/_result_threatened_miscarriage_less20  = 'true' or  /data/_result_threatened_miscarriage_greater20  = 'true', 'true', 'false')"/>
+      <bind nodeset="/data/has_positive_condition" type="string" calculate="if( /data/_result_urgent_referral  = 'true' or  /data/_result_flu_like_syndrome  = 'true' or  /data/_result_pneumonia_yellow  = 'true' or  /data/_result_tonsillitis  = 'true' or  /data/_result_gastritis  = 'true' or  /data/_result_dehydration  = 'true' or  /data/_result_dysentery  = 'true' or  /data/_result_impetigo  = 'true' or  /data/_result_ring_worm  = 'true' or  /data/_result_scabies  = 'true' or  /data/_result_uti  = 'true' or  /data/_result_glomerulonephritis  = 'true' or  /data/_result_syphilis  = 'true' or  /data/_result_other_std  = 'true' or  /data/_result_anemia  = 'true' or  /data/_has_emergency_symptoms  = 'true' or  /data/_screening_result  = 'refer' or  /data/_body_part  != '' or  /data/_primary_body_system  != '' or  /data/_result_gestational_hypertension_no_serious  = 'true' or  /data/_result_genitourinary_infections  = 'true', 'true', 'false')"/>
+      <bind nodeset="/data/is_pregnant" type="string" calculate="if(( /data/_pregnancy_form_purpose  = 'register_pregnancy' or  /data/_pregnancy_form_purpose  = 'perform_followup') and  /data/_pregnancy_test_result  != 'negative', 'true', 'false')"/>
+      <bind nodeset="/data/could_be_pregnant" type="string" calculate="if( /data/patient_sex  = 'female' and  /data/patient_age_in_years  &gt;= 12 and  /data/patient_age_in_years  &lt; 50 and  /data/is_pregnant  = 'false' and  /data/_pregnancy_test_result  != 'negative', 'true', 'false')"/>
+      <bind nodeset="/data/dose_weight" type="string" calculate="if( /data/patient_weight  != '' and number( /data/patient_weight ) &gt; 0, number( /data/patient_weight ),  /data/grp_weight/weight_entered )"/>
       <bind nodeset="/data/summary_header/summary_overview" readonly="true()" type="string"/>
       <bind nodeset="/data/summary_header/summary_instructions" readonly="true()" type="string"/>
+      <bind nodeset="/data/summary_header/res_multiple_antibiotics" readonly="true()" type="string" relevant=" /data/antibiotics_given_count  &gt; 1"/>
+      <bind nodeset="/data/summary_header/res_multiple_antibiotics_protocol" readonly="true()" type="string" relevant=" /data/antibiotics_given_count  &gt; 1"/>
+      <bind nodeset="/data/summary_header/weight_used_note" readonly="true()" type="string" relevant=" /data/patient_weight  != '' and number( /data/patient_weight ) &gt; 0"/>
       <bind nodeset="/data/summary_header/res_triage_emergency" readonly="true()" type="string" relevant=" /data/_has_emergency_symptoms  = 'true'"/>
       <bind nodeset="/data/summary_header/res_triage_emergency_protocol" readonly="true()" type="string" relevant=" /data/_has_emergency_symptoms  = 'true'"/>
       <bind nodeset="/data/summary_header/res_pneumonia_pink" readonly="true()" type="string" relevant=" /data/_result_pneumonia_pink  = 'true'"/>
@@ -5214,6 +5569,9 @@ OSWA
       <bind nodeset="/data/summary_header/res_urgent_ref_protocol" readonly="true()" type="string" relevant=" /data/_result_urgent_referral  = 'true'"/>
       <bind nodeset="/data/summary_header/res_no_condition" readonly="true()" type="string" relevant=" /data/has_positive_condition  = 'false'"/>
       <bind nodeset="/data/summary_header/res_no_condition_protocol" readonly="true()" type="string" relevant=" /data/has_positive_condition  = 'false'"/>
+      <bind nodeset="/data/grp_weight" relevant="not( /data/patient_weight  != '' and number( /data/patient_weight ) &gt; 0)"/>
+      <bind nodeset="/data/grp_weight/weight_missing_note" readonly="true()" type="string"/>
+      <bind nodeset="/data/grp_weight/weight_entered" type="decimal" required="true()" constraint=". &gt;= 5 and . &lt;= 200" jr:constraintMsg="jr:itext('/data/grp_weight/weight_entered:jr:constraintMsg')"/>
       <bind nodeset="/data/grp_triage_emergency" relevant=" /data/_has_emergency_symptoms  = 'true'"/>
       <bind nodeset="/data/grp_triage_emergency/emergency_symptoms_during_triage_notification" readonly="true()" type="string"/>
       <bind nodeset="/data/grp_triage_emergency/treatment_severe_dehydration" readonly="true()" type="string" relevant=" /data/_emergency_dehydration  = 'true'"/>
@@ -5295,13 +5653,15 @@ OSWA
       <bind nodeset="/data/grp_preg_uti/preg_uti_med_not_confirmed_reason" type="string" required="true()" relevant="not(selected( /data/grp_preg_uti/confirm_amoxicillin_500mg_preg , 'confirmation'))"/>
       <bind nodeset="/data/grp_preg_uti/preg_uti_notes" type="string"/>
       <bind nodeset="/data/grp_pregnancy_registration_summary" relevant=" /data/_pregnancy_form_purpose  = 'register_pregnancy'"/>
-      <bind nodeset="/data/grp_pregnancy_registration_summary/pregnancy_test_result_display" readonly="true()" type="string" relevant=" /data/_pregnancy_test_result  != ''"/>
+      <bind nodeset="/data/grp_pregnancy_registration_summary/pregnancy_test_result_display_positive" readonly="true()" type="string" relevant=" /data/_pregnancy_test_result  = 'positive'"/>
+      <bind nodeset="/data/grp_pregnancy_registration_summary/pregnancy_test_result_display_negative" readonly="true()" type="string" relevant=" /data/_pregnancy_test_result  = 'negative'"/>
+      <bind nodeset="/data/grp_pregnancy_registration_summary/pregnancy_test_result_display_inconculsive" readonly="true()" type="string" relevant=" /data/_pregnancy_test_result  = 'inconculsive'"/>
       <bind nodeset="/data/grp_pregnancy_registration_summary/prenatal_appointments_reminder" readonly="true()" type="string" relevant=" /data/_pregnancy_test_result  != 'negative'"/>
       <bind nodeset="/data/grp_pneumonia_severe" relevant=" /data/_result_pneumonia_pink  = 'true'"/>
       <bind nodeset="/data/grp_pneumonia_severe/pneu_sev_notification" readonly="true()" type="string"/>
       <bind nodeset="/data/grp_pneumonia_severe/pneu_sev_protocol" readonly="true()" type="string"/>
       <bind nodeset="/data/grp_pneumonia_severe/pneu_sev_counseling" readonly="true()" type="string"/>
-      <bind nodeset="/data/grp_pneumonia_severe/metamizol_dose_ml" type="string" calculate="if( /data/patient_weight  &lt; 22.5, '0.4', if( /data/patient_weight  &lt; 27.5, '0.5', if( /data/patient_weight  &lt; 32.5, '0.6', if( /data/patient_weight  &lt; 37.5, '0.7', if( /data/patient_weight  &lt; 42.5, '0.8', if( /data/patient_weight  &lt; 47.5, '0.9', '1.0'))))))"/>
+      <bind nodeset="/data/grp_pneumonia_severe/metamizol_dose_ml" type="string" calculate="if( /data/dose_weight  &lt; 22.5, '0.4', if( /data/dose_weight  &lt; 27.5, '0.5', if( /data/dose_weight  &lt; 32.5, '0.6', if( /data/dose_weight  &lt; 37.5, '0.7', if( /data/dose_weight  &lt; 42.5, '0.8', if( /data/dose_weight  &lt; 47.5, '0.9', '1.0'))))))"/>
       <bind nodeset="/data/grp_pneumonia_severe/confirm_metamizol_inj" type="string"/>
       <bind nodeset="/data/grp_pneumonia_severe/confirm_metamizol_inj_label" type="string" calculate="if( /data/grp_pneumonia_severe/confirm_metamizol_inj  != '', jr:choice-name( /data/grp_pneumonia_severe/confirm_metamizol_inj , ' /data/grp_pneumonia_severe/confirm_metamizol_inj '), '')"/>
       <bind nodeset="/data/grp_pneumonia_severe/_data_metamizol_inj_distributed" type="string" calculate="if(selected( /data/grp_pneumonia_severe/confirm_metamizol_inj , 'confirmation'), 1, 0)"/>
@@ -5314,7 +5674,7 @@ OSWA
       <bind nodeset="/data/grp_pneumonia/confirm_amoxycillin_500mg_pneu" type="string"/>
       <bind nodeset="/data/grp_pneumonia/confirm_amoxycillin_500mg_pneu_label" type="string" calculate="if( /data/grp_pneumonia/confirm_amoxycillin_500mg_pneu  != '', jr:choice-name( /data/grp_pneumonia/confirm_amoxycillin_500mg_pneu , ' /data/grp_pneumonia/confirm_amoxycillin_500mg_pneu '), '')"/>
       <bind nodeset="/data/grp_pneumonia/_data_amoxycillin_500mg_pneu_distributed" type="string" calculate="if(selected( /data/grp_pneumonia/confirm_amoxycillin_500mg_pneu , 'confirmation'), 21, 0)"/>
-      <bind nodeset="/data/grp_pneumonia/paracetamol_pneu_qty" type="string" calculate="if( /data/patient_weight  &lt; 25, 5, if( /data/patient_weight  &lt; 40, 9, if( /data/patient_weight  &lt; 60, 14, 18)))"/>
+      <bind nodeset="/data/grp_pneumonia/paracetamol_pneu_qty" type="string" calculate="if( /data/dose_weight  &lt; 25, 5, if( /data/dose_weight  &lt; 40, 9, if( /data/dose_weight  &lt; 60, 14, 18)))"/>
       <bind nodeset="/data/grp_pneumonia/confirm_paracetamol_pneu" type="string"/>
       <bind nodeset="/data/grp_pneumonia/confirm_paracetamol_pneu_label" type="string" calculate="if( /data/grp_pneumonia/confirm_paracetamol_pneu  != '', jr:choice-name( /data/grp_pneumonia/confirm_paracetamol_pneu , ' /data/grp_pneumonia/confirm_paracetamol_pneu '), '')"/>
       <bind nodeset="/data/grp_pneumonia/_data_paracetamol_pneu_distributed" type="string" calculate="if(selected( /data/grp_pneumonia/confirm_paracetamol_pneu , 'confirmation'),  /data/grp_pneumonia/paracetamol_pneu_qty , 0)"/>
@@ -5338,7 +5698,7 @@ OSWA
       <bind nodeset="/data/grp_tonsillitis/confirm_amoxicillin_tonsillitis" type="string"/>
       <bind nodeset="/data/grp_tonsillitis/confirm_amoxicillin_tonsillitis_label" type="string" calculate="if( /data/grp_tonsillitis/confirm_amoxicillin_tonsillitis  != '', jr:choice-name( /data/grp_tonsillitis/confirm_amoxicillin_tonsillitis , ' /data/grp_tonsillitis/confirm_amoxicillin_tonsillitis '), '')"/>
       <bind nodeset="/data/grp_tonsillitis/_data_amoxicillin_tonsillitis_distributed" type="string" calculate="if(selected( /data/grp_tonsillitis/confirm_amoxicillin_tonsillitis , 'confirmation'), 15, 0)"/>
-      <bind nodeset="/data/grp_tonsillitis/paracetamol_tonsillitis_qty" type="string" calculate="if( /data/patient_weight  &lt; 25, 5, if( /data/patient_weight  &lt; 40, 9, if( /data/patient_weight  &lt; 60, 14, 18)))"/>
+      <bind nodeset="/data/grp_tonsillitis/paracetamol_tonsillitis_qty" type="string" calculate="if( /data/dose_weight  &lt; 25, 5, if( /data/dose_weight  &lt; 40, 9, if( /data/dose_weight  &lt; 60, 14, 18)))"/>
       <bind nodeset="/data/grp_tonsillitis/confirm_paracetamol_tonsillitis" type="string"/>
       <bind nodeset="/data/grp_tonsillitis/confirm_paracetamol_tonsillitis_label" type="string" calculate="if( /data/grp_tonsillitis/confirm_paracetamol_tonsillitis  != '', jr:choice-name( /data/grp_tonsillitis/confirm_paracetamol_tonsillitis , ' /data/grp_tonsillitis/confirm_paracetamol_tonsillitis '), '')"/>
       <bind nodeset="/data/grp_tonsillitis/_data_paracetamol_tonsillitis_distributed" type="string" calculate="if(selected( /data/grp_tonsillitis/confirm_paracetamol_tonsillitis , 'confirmation'),  /data/grp_tonsillitis/paracetamol_tonsillitis_qty , 0)"/>
@@ -5372,7 +5732,9 @@ OSWA
       <bind nodeset="/data/grp_dysentery/dysentery_notification" readonly="true()" type="string"/>
       <bind nodeset="/data/grp_dysentery/dysentery_protocol" readonly="true()" type="string"/>
       <bind nodeset="/data/grp_dysentery/dysentery_counseling" readonly="true()" type="string"/>
-      <bind nodeset="/data/grp_dysentery/cipro_dysentery_qty" type="string" calculate="if( /data/patient_weight  &lt; 35, 3, 6)"/>
+      <bind nodeset="/data/grp_dysentery/cipro_dysentery_qty" type="string" calculate="if( /data/dose_weight  &lt; 35, 3, 6)"/>
+      <bind nodeset="/data/grp_dysentery/preg_warning_dysentery" readonly="true()" type="string" relevant=" /data/is_pregnant  = 'true'"/>
+      <bind nodeset="/data/grp_dysentery/preg_check_dysentery" readonly="true()" type="string" relevant=" /data/could_be_pregnant  = 'true'"/>
       <bind nodeset="/data/grp_dysentery/confirm_cipro_dysentery" type="string"/>
       <bind nodeset="/data/grp_dysentery/confirm_cipro_dysentery_label" type="string" calculate="if( /data/grp_dysentery/confirm_cipro_dysentery  != '', jr:choice-name( /data/grp_dysentery/confirm_cipro_dysentery , ' /data/grp_dysentery/confirm_cipro_dysentery '), '')"/>
       <bind nodeset="/data/grp_dysentery/_data_cipro_dysentery_distributed" type="string" calculate="if(selected( /data/grp_dysentery/confirm_cipro_dysentery , 'confirmation'),  /data/grp_dysentery/cipro_dysentery_qty , 0)"/>
@@ -5385,7 +5747,7 @@ OSWA
       <bind nodeset="/data/grp_impetigo/impetigo_notification" readonly="true()" type="string"/>
       <bind nodeset="/data/grp_impetigo/impetigo_protocol" readonly="true()" type="string"/>
       <bind nodeset="/data/grp_impetigo/impetigo_counseling" readonly="true()" type="string"/>
-      <bind nodeset="/data/grp_impetigo/cloxacillin_impetigo_qty" type="string" calculate="if( /data/patient_weight  &lt; 40, 20, 40)"/>
+      <bind nodeset="/data/grp_impetigo/cloxacillin_impetigo_qty" type="string" calculate="if( /data/dose_weight  &lt; 40, 20, 40)"/>
       <bind nodeset="/data/grp_impetigo/confirm_cloxacillin_impetigo_yesno" type="string" required="true()"/>
       <bind nodeset="/data/grp_impetigo/confirm_cloxacillin_impetigo_yesno_label" type="string" calculate="if( /data/grp_impetigo/confirm_cloxacillin_impetigo_yesno  != '', jr:choice-name( /data/grp_impetigo/confirm_cloxacillin_impetigo_yesno , ' /data/grp_impetigo/confirm_cloxacillin_impetigo_yesno '), '')"/>
       <bind nodeset="/data/grp_impetigo/confirm_cloxacillin_impetigo" type="string" relevant=" /data/grp_impetigo/confirm_cloxacillin_impetigo_yesno  = 'yes'"/>
@@ -5400,10 +5762,12 @@ OSWA
       <bind nodeset="/data/grp_ringworm/ringworm_notification" readonly="true()" type="string"/>
       <bind nodeset="/data/grp_ringworm/ringworm_protocol" readonly="true()" type="string"/>
       <bind nodeset="/data/grp_ringworm/ringworm_counseling" readonly="true()" type="string"/>
-      <bind nodeset="/data/grp_ringworm/cloxacillin_ringworm_qty" type="string" calculate="if( /data/patient_weight  &lt; 40, 20, 40)"/>
+      <bind nodeset="/data/grp_ringworm/cloxacillin_ringworm_qty" type="string" calculate="if( /data/dose_weight  &lt; 40, 20, 40)"/>
       <bind nodeset="/data/grp_ringworm/confirm_antifungal_cream_ringworm" type="string"/>
       <bind nodeset="/data/grp_ringworm/confirm_antifungal_cream_ringworm_label" type="string" calculate="if( /data/grp_ringworm/confirm_antifungal_cream_ringworm  != '', jr:choice-name( /data/grp_ringworm/confirm_antifungal_cream_ringworm , ' /data/grp_ringworm/confirm_antifungal_cream_ringworm '), '')"/>
       <bind nodeset="/data/grp_ringworm/_data_antifungal_cream_ringworm_distributed" type="string" calculate="if(selected( /data/grp_ringworm/confirm_antifungal_cream_ringworm , 'confirmation'), 1, 0)"/>
+      <bind nodeset="/data/grp_ringworm/preg_warning_ringworm" readonly="true()" type="string" relevant=" /data/is_pregnant  = 'true'"/>
+      <bind nodeset="/data/grp_ringworm/preg_check_ringworm" readonly="true()" type="string" relevant=" /data/could_be_pregnant  = 'true'"/>
       <bind nodeset="/data/grp_ringworm/confirm_griseofulvin_ringworm_yesno" type="string" required="true()"/>
       <bind nodeset="/data/grp_ringworm/confirm_griseofulvin_ringworm_yesno_label" type="string" calculate="if( /data/grp_ringworm/confirm_griseofulvin_ringworm_yesno  != '', jr:choice-name( /data/grp_ringworm/confirm_griseofulvin_ringworm_yesno , ' /data/grp_ringworm/confirm_griseofulvin_ringworm_yesno '), '')"/>
       <bind nodeset="/data/grp_ringworm/confirm_griseofulvin_ringworm" type="string" relevant=" /data/grp_ringworm/confirm_griseofulvin_ringworm_yesno  = 'yes'"/>
@@ -5420,7 +5784,7 @@ OSWA
       <bind nodeset="/data/grp_scabies/scabies_notification" readonly="true()" type="string"/>
       <bind nodeset="/data/grp_scabies/scabies_protocol" readonly="true()" type="string"/>
       <bind nodeset="/data/grp_scabies/scabies_counseling" readonly="true()" type="string"/>
-      <bind nodeset="/data/grp_scabies/cloxacillin_scabies_qty" type="string" calculate="if( /data/patient_weight  &lt; 40, 20, 40)"/>
+      <bind nodeset="/data/grp_scabies/cloxacillin_scabies_qty" type="string" calculate="if( /data/dose_weight  &lt; 40, 20, 40)"/>
       <bind nodeset="/data/grp_scabies/confirm_benzyl_benzoate_scabies" type="string"/>
       <bind nodeset="/data/grp_scabies/confirm_benzyl_benzoate_scabies_label" type="string" calculate="if( /data/grp_scabies/confirm_benzyl_benzoate_scabies  != '', jr:choice-name( /data/grp_scabies/confirm_benzyl_benzoate_scabies , ' /data/grp_scabies/confirm_benzyl_benzoate_scabies '), '')"/>
       <bind nodeset="/data/grp_scabies/_data_benzyl_benzoate_scabies_distributed" type="string" calculate="if(selected( /data/grp_scabies/confirm_benzyl_benzoate_scabies , 'confirmation'), 1, 0)"/>
@@ -5438,7 +5802,7 @@ OSWA
       <bind nodeset="/data/grp_uti/uti_notification" readonly="true()" type="string"/>
       <bind nodeset="/data/grp_uti/uti_protocol" readonly="true()" type="string"/>
       <bind nodeset="/data/grp_uti/uti_counseling" readonly="true()" type="string"/>
-      <bind nodeset="/data/grp_uti/cotrimoxazole_uti_qty" type="string" calculate="if( /data/patient_weight  &lt; 25, 14, 28)"/>
+      <bind nodeset="/data/grp_uti/cotrimoxazole_uti_qty" type="string" calculate="if( /data/dose_weight  &lt; 25, 14, 28)"/>
       <bind nodeset="/data/grp_uti/confirm_cotrimoxazole_uti" type="string"/>
       <bind nodeset="/data/grp_uti/confirm_cotrimoxazole_uti_label" type="string" calculate="if( /data/grp_uti/confirm_cotrimoxazole_uti  != '', jr:choice-name( /data/grp_uti/confirm_cotrimoxazole_uti , ' /data/grp_uti/confirm_cotrimoxazole_uti '), '')"/>
       <bind nodeset="/data/grp_uti/_data_cotrimoxazole_uti_distributed" type="string" calculate="if(selected( /data/grp_uti/confirm_cotrimoxazole_uti , 'confirmation'),  /data/grp_uti/cotrimoxazole_uti_qty , 0)"/>
@@ -5466,6 +5830,8 @@ OSWA
       <bind nodeset="/data/grp_other_std/other_std_notification" readonly="true()" type="string"/>
       <bind nodeset="/data/grp_other_std/other_std_protocol" readonly="true()" type="string"/>
       <bind nodeset="/data/grp_other_std/other_std_counseling" readonly="true()" type="string"/>
+      <bind nodeset="/data/grp_other_std/preg_warning_std" readonly="true()" type="string" relevant=" /data/is_pregnant  = 'true'"/>
+      <bind nodeset="/data/grp_other_std/preg_check_std" readonly="true()" type="string" relevant=" /data/could_be_pregnant  = 'true'"/>
       <bind nodeset="/data/grp_other_std/confirm_cipro_std_youth" type="string"/>
       <bind nodeset="/data/grp_other_std/confirm_cipro_std_youth_label" type="string" calculate="if( /data/grp_other_std/confirm_cipro_std_youth  != '', jr:choice-name( /data/grp_other_std/confirm_cipro_std_youth , ' /data/grp_other_std/confirm_cipro_std_youth '), '')"/>
       <bind nodeset="/data/grp_other_std/_data_cipro_std_youth_distributed" type="string" calculate="if(selected( /data/grp_other_std/confirm_cipro_std_youth , 'confirmation'), 6, 0)"/>
@@ -5487,27 +5853,23 @@ OSWA
       <bind nodeset="/data/grp_anemia/anemia_med_not_confirmed_reason" type="string" required="true()" relevant="not(selected( /data/grp_anemia/confirm_iron_folic_acid_youth , 'confirmation')) or not(selected( /data/grp_anemia/confirm_albendazole_youth , 'confirmation'))"/>
       <bind nodeset="/data/grp_anemia/anemia_notes" type="string"/>
       <bind nodeset="/data/grp_vision_refer" relevant=" /data/_screening_result  = 'refer'"/>
-      <bind nodeset="/data/grp_vision_refer/vision_va_right_disp" readonly="true()" type="string"/>
-      <bind nodeset="/data/grp_vision_refer/vision_va_left_disp" readonly="true()" type="string"/>
-      <bind nodeset="/data/grp_vision_refer/vision_referral_reason_history_disp" readonly="true()" type="string"/>
-      <bind nodeset="/data/grp_vision_refer/vision_referral_reason_va_disp" readonly="true()" type="string"/>
-      <bind nodeset="/data/grp_vision_refer/vision_referral_reason_external_disp" readonly="true()" type="string"/>
+      <bind nodeset="/data/grp_vision_refer/vision_va_disp" readonly="true()" type="string" relevant=" /data/_va_distance_right_label  != '' or  /data/_va_distance_left_label  != ''"/>
+      <bind nodeset="/data/grp_vision_refer/referral_reasons_title" readonly="true()" type="string"/>
+      <bind nodeset="/data/grp_vision_refer/referral_reason_history_disp" readonly="true()" type="string" relevant=" /data/_referral_reason_history  = 'true'"/>
+      <bind nodeset="/data/grp_vision_refer/referral_reason_va_disp" readonly="true()" type="string" relevant=" /data/_referral_reason_va  = 'true'"/>
+      <bind nodeset="/data/grp_vision_refer/referral_reason_external_disp" readonly="true()" type="string" relevant=" /data/_referral_reason_external  = 'true'"/>
       <bind nodeset="/data/grp_vision_refer/vision_refer_protocol" readonly="true()" type="string"/>
       <bind nodeset="/data/grp_vision_refer/vision_notes" type="string"/>
       <bind nodeset="/data/grp_wound" relevant=" /data/_body_part  != ''"/>
-      <bind nodeset="/data/grp_wound/wound_body_part_disp" readonly="true()" type="string"/>
-      <bind nodeset="/data/grp_wound/wound_types_disp" readonly="true()" type="string"/>
-      <bind nodeset="/data/grp_wound/wound_severity_level_disp" readonly="true()" type="string"/>
-      <bind nodeset="/data/grp_wound/wound_bleeding_disp" readonly="true()" type="string"/>
-      <bind nodeset="/data/grp_wound/wound_infection_symptoms_disp" readonly="true()" type="string"/>
-      <bind nodeset="/data/grp_wound/wound_referral_needed_disp" readonly="true()" type="string"/>
+      <bind nodeset="/data/grp_wound/wound_findings" readonly="true()" type="string"/>
       <bind nodeset="/data/grp_wound/wound_protocol" readonly="true()" type="string"/>
       <bind nodeset="/data/grp_wound/wound_summary_notes" type="string"/>
       <bind nodeset="/data/grp_other_symptoms" relevant=" /data/_primary_body_system  != ''"/>
-      <bind nodeset="/data/grp_other_symptoms/other_primary_body_system_disp" readonly="true()" type="string"/>
-      <bind nodeset="/data/grp_other_symptoms/other_symptom_duration_disp" readonly="true()" type="string"/>
-      <bind nodeset="/data/grp_other_symptoms/other_symptom_severity_disp" readonly="true()" type="string"/>
-      <bind nodeset="/data/grp_other_symptoms/other_symptom_description_disp" readonly="true()" type="string"/>
+      <bind nodeset="/data/grp_other_symptoms/medications_display" type="string" calculate="concat( /data/_current_medications_taken_label , if( /data/_medication_details  != '', concat(' (',  /data/_medication_details , ')'), ''))"/>
+      <bind nodeset="/data/grp_other_symptoms/chronic_conditions_display" type="string" calculate="concat( /data/_chronic_condition_history_label , if( /data/_chronic_condition_details  != '', concat(' (',  /data/_chronic_condition_details , ')'), ''))"/>
+      <bind nodeset="/data/grp_other_symptoms/other_symptoms_findings" readonly="true()" type="string"/>
+      <bind nodeset="/data/grp_other_symptoms/other_symptoms_findings_symptoms" readonly="true()" type="string" relevant=" /data/_specific_symptoms_label  != ''"/>
+      <bind nodeset="/data/grp_other_symptoms/other_symptoms_findings_description" readonly="true()" type="string" relevant=" /data/_other_symptom_description  != ''"/>
       <bind nodeset="/data/grp_other_symptoms/other_symptoms_protocol" readonly="true()" type="string"/>
       <bind nodeset="/data/grp_other_symptoms/other_symptoms_notes" type="string"/>
       <bind nodeset="/data/grp_additional_prescriptions" relevant="not(selected( /data/grp_pneumonia/confirm_paracetamol_pneu , 'confirmation') and selected( /data/grp_anemia/confirm_iron_folic_acid_youth , 'confirmation'))"/>
@@ -5522,6 +5884,11 @@ OSWA
       <bind nodeset="/data/grp_additional_prescriptions/_data_iron_folic_acid_additional_distributed" type="string" calculate="if(selected( /data/grp_additional_prescriptions/confirm_iron_folic_acid_additional , 'confirmation'), 14, 0)"/>
       <bind nodeset="/data/grp_additional_prescriptions/additional_med_not_confirmed_reason" type="string" required="true()" relevant="(selected( /data/grp_additional_prescriptions/prescribe_additional_medication , 'paracetamol') and not(selected( /data/grp_additional_prescriptions/confirm_paracetamol_500mg_additional , 'confirmation'))) or (selected( /data/grp_additional_prescriptions/prescribe_additional_medication , 'iron_folic_acid') and not(selected( /data/grp_additional_prescriptions/confirm_iron_folic_acid_additional , 'confirmation')))"/>
       <bind nodeset="/data/grp_additional_prescriptions/additional_med_notes" type="string"/>
+      <bind nodeset="/data/grp_multiple_antibiotics" relevant=" /data/antibiotics_given_count  &gt; 1"/>
+      <bind nodeset="/data/grp_multiple_antibiotics/multiple_antibiotics_notification" readonly="true()" type="string"/>
+      <bind nodeset="/data/grp_multiple_antibiotics/multiple_antibiotics_note" readonly="true()" type="string"/>
+      <bind nodeset="/data/antibiotics_given_count" type="string" calculate="if( /data/grp_preg_uti/_data_amoxicillin_500mg_preg_distributed  &gt; 0, 1, 0) + if( /data/grp_pneumonia/_data_amoxycillin_500mg_pneu_distributed  &gt; 0, 1, 0) + if( /data/grp_flu_like/_data_amoxicillin_flu_distributed  &gt; 0, 1, 0) + if( /data/grp_tonsillitis/_data_amoxicillin_tonsillitis_distributed  &gt; 0, 1, 0) + if( /data/grp_dysentery/_data_cipro_dysentery_distributed  &gt; 0, 1, 0) + if( /data/grp_impetigo/_data_cloxacillin_impetigo_distributed  &gt; 0, 1, 0) + if( /data/grp_ringworm/_data_cloxacillin_ringworm_distributed  &gt; 0, 1, 0) + if( /data/grp_scabies/_data_cloxacillin_scabies_distributed  &gt; 0, 1, 0) + if( /data/grp_uti/_data_cotrimoxazole_uti_distributed  &gt; 0, 1, 0) + if( /data/grp_syphilis/_data_benzathine_penicillin_youth_distributed  &gt; 0, 1, 0) + if( /data/grp_other_std/_data_cipro_std_youth_distributed  &gt; 0, 1, 0) + if( /data/grp_other_std/_data_doxycycline_std_youth_distributed  &gt; 0, 1, 0)"/>
+      <bind nodeset="/data/_multiple_antibiotics" type="string" calculate="if( /data/antibiotics_given_count  &gt; 1, 'true', 'false')"/>
       <bind nodeset="/data/referrals" relevant=" /data/_result_urgent_referral  = 'true'"/>
       <bind nodeset="/data/referrals/referral_location" type="string" required="true()"/>
       <bind nodeset="/data/referrals/referral_location_label" type="string" calculate="if( /data/referrals/referral_location  != '', jr:choice-name( /data/referrals/referral_location , ' /data/referrals/referral_location '), '')"/>
@@ -5606,6 +5973,15 @@ OSWA
       </input>
       <input ref="/data/summary_header/summary_instructions" appearance="h2">
         <label ref="jr:itext('/data/summary_header/summary_instructions:label')"/>
+      </input>
+      <input ref="/data/summary_header/res_multiple_antibiotics" appearance="h1 yellow">
+        <label ref="jr:itext('/data/summary_header/res_multiple_antibiotics:label')"/>
+      </input>
+      <input ref="/data/summary_header/res_multiple_antibiotics_protocol">
+        <label ref="jr:itext('/data/summary_header/res_multiple_antibiotics_protocol:label')"/>
+      </input>
+      <input ref="/data/summary_header/weight_used_note">
+        <label ref="jr:itext('/data/summary_header/weight_used_note:label')"/>
       </input>
       <input ref="/data/summary_header/res_triage_emergency" appearance="h1 red">
         <label ref="jr:itext('/data/summary_header/res_triage_emergency:label')"/>
@@ -5768,6 +6144,15 @@ OSWA
       </input>
       <input ref="/data/summary_header/res_no_condition_protocol">
         <label ref="jr:itext('/data/summary_header/res_no_condition_protocol:label')"/>
+      </input>
+    </group>
+    <group appearance="field-list" ref="/data/grp_weight">
+      <label ref="jr:itext('/data/grp_weight:label')"/>
+      <input ref="/data/grp_weight/weight_missing_note" appearance="h1 yellow">
+        <label ref="jr:itext('/data/grp_weight/weight_missing_note:label')"/>
+      </input>
+      <input ref="/data/grp_weight/weight_entered">
+        <label ref="jr:itext('/data/grp_weight/weight_entered:label')"/>
       </input>
     </group>
     <group appearance="field-list summary" ref="/data/grp_triage_emergency">
@@ -5998,8 +6383,14 @@ OSWA
     </group>
     <group appearance="field-list" ref="/data/grp_pregnancy_registration_summary">
       <label ref="jr:itext('/data/grp_pregnancy_registration_summary:label')"/>
-      <input ref="/data/grp_pregnancy_registration_summary/pregnancy_test_result_display">
-        <label ref="jr:itext('/data/grp_pregnancy_registration_summary/pregnancy_test_result_display:label')"/>
+      <input ref="/data/grp_pregnancy_registration_summary/pregnancy_test_result_display_positive">
+        <label ref="jr:itext('/data/grp_pregnancy_registration_summary/pregnancy_test_result_display_positive:label')"/>
+      </input>
+      <input ref="/data/grp_pregnancy_registration_summary/pregnancy_test_result_display_negative">
+        <label ref="jr:itext('/data/grp_pregnancy_registration_summary/pregnancy_test_result_display_negative:label')"/>
+      </input>
+      <input ref="/data/grp_pregnancy_registration_summary/pregnancy_test_result_display_inconculsive">
+        <label ref="jr:itext('/data/grp_pregnancy_registration_summary/pregnancy_test_result_display_inconculsive:label')"/>
       </input>
       <input ref="/data/grp_pregnancy_registration_summary/prenatal_appointments_reminder">
         <label ref="jr:itext('/data/grp_pregnancy_registration_summary/prenatal_appointments_reminder:label')"/>
@@ -6207,6 +6598,12 @@ OSWA
       <input ref="/data/grp_dysentery/dysentery_counseling">
         <label ref="jr:itext('/data/grp_dysentery/dysentery_counseling:label')"/>
       </input>
+      <input ref="/data/grp_dysentery/preg_warning_dysentery" appearance="red">
+        <label ref="jr:itext('/data/grp_dysentery/preg_warning_dysentery:label')"/>
+      </input>
+      <input ref="/data/grp_dysentery/preg_check_dysentery" appearance="yellow">
+        <label ref="jr:itext('/data/grp_dysentery/preg_check_dysentery:label')"/>
+      </input>
       <select ref="/data/grp_dysentery/confirm_cipro_dysentery">
         <label ref="jr:itext('/data/grp_dysentery/confirm_cipro_dysentery:label')"/>
         <itemset nodeset="instance('drug_confirmation')/root/item">
@@ -6287,6 +6684,12 @@ OSWA
           <label ref="jr:itext(itextId)"/>
         </itemset>
       </select>
+      <input ref="/data/grp_ringworm/preg_warning_ringworm" appearance="red">
+        <label ref="jr:itext('/data/grp_ringworm/preg_warning_ringworm:label')"/>
+      </input>
+      <input ref="/data/grp_ringworm/preg_check_ringworm" appearance="yellow">
+        <label ref="jr:itext('/data/grp_ringworm/preg_check_ringworm:label')"/>
+      </input>
       <select1 ref="/data/grp_ringworm/confirm_griseofulvin_ringworm_yesno">
         <label ref="jr:itext('/data/grp_ringworm/confirm_griseofulvin_ringworm_yesno:label')"/>
         <itemset nodeset="instance('yes_no')/root/item">
@@ -6459,6 +6862,12 @@ OSWA
       <input ref="/data/grp_other_std/other_std_counseling">
         <label ref="jr:itext('/data/grp_other_std/other_std_counseling:label')"/>
       </input>
+      <input ref="/data/grp_other_std/preg_warning_std" appearance="red">
+        <label ref="jr:itext('/data/grp_other_std/preg_warning_std:label')"/>
+      </input>
+      <input ref="/data/grp_other_std/preg_check_std" appearance="yellow">
+        <label ref="jr:itext('/data/grp_other_std/preg_check_std:label')"/>
+      </input>
       <select ref="/data/grp_other_std/confirm_cipro_std_youth">
         <label ref="jr:itext('/data/grp_other_std/confirm_cipro_std_youth:label')"/>
         <itemset nodeset="instance('drug_confirmation')/root/item">
@@ -6516,20 +6925,20 @@ OSWA
     </group>
     <group appearance="field-list" ref="/data/grp_vision_refer">
       <label ref="jr:itext('/data/grp_vision_refer:label')"/>
-      <input ref="/data/grp_vision_refer/vision_va_right_disp">
-        <label ref="jr:itext('/data/grp_vision_refer/vision_va_right_disp:label')"/>
+      <input ref="/data/grp_vision_refer/vision_va_disp">
+        <label ref="jr:itext('/data/grp_vision_refer/vision_va_disp:label')"/>
       </input>
-      <input ref="/data/grp_vision_refer/vision_va_left_disp">
-        <label ref="jr:itext('/data/grp_vision_refer/vision_va_left_disp:label')"/>
+      <input ref="/data/grp_vision_refer/referral_reasons_title">
+        <label ref="jr:itext('/data/grp_vision_refer/referral_reasons_title:label')"/>
       </input>
-      <input ref="/data/grp_vision_refer/vision_referral_reason_history_disp">
-        <label ref="jr:itext('/data/grp_vision_refer/vision_referral_reason_history_disp:label')"/>
+      <input ref="/data/grp_vision_refer/referral_reason_history_disp">
+        <label ref="jr:itext('/data/grp_vision_refer/referral_reason_history_disp:label')"/>
       </input>
-      <input ref="/data/grp_vision_refer/vision_referral_reason_va_disp">
-        <label ref="jr:itext('/data/grp_vision_refer/vision_referral_reason_va_disp:label')"/>
+      <input ref="/data/grp_vision_refer/referral_reason_va_disp">
+        <label ref="jr:itext('/data/grp_vision_refer/referral_reason_va_disp:label')"/>
       </input>
-      <input ref="/data/grp_vision_refer/vision_referral_reason_external_disp">
-        <label ref="jr:itext('/data/grp_vision_refer/vision_referral_reason_external_disp:label')"/>
+      <input ref="/data/grp_vision_refer/referral_reason_external_disp">
+        <label ref="jr:itext('/data/grp_vision_refer/referral_reason_external_disp:label')"/>
       </input>
       <input ref="/data/grp_vision_refer/vision_refer_protocol">
         <label ref="jr:itext('/data/grp_vision_refer/vision_refer_protocol:label')"/>
@@ -6540,23 +6949,8 @@ OSWA
     </group>
     <group appearance="field-list" ref="/data/grp_wound">
       <label ref="jr:itext('/data/grp_wound:label')"/>
-      <input ref="/data/grp_wound/wound_body_part_disp">
-        <label ref="jr:itext('/data/grp_wound/wound_body_part_disp:label')"/>
-      </input>
-      <input ref="/data/grp_wound/wound_types_disp">
-        <label ref="jr:itext('/data/grp_wound/wound_types_disp:label')"/>
-      </input>
-      <input ref="/data/grp_wound/wound_severity_level_disp">
-        <label ref="jr:itext('/data/grp_wound/wound_severity_level_disp:label')"/>
-      </input>
-      <input ref="/data/grp_wound/wound_bleeding_disp">
-        <label ref="jr:itext('/data/grp_wound/wound_bleeding_disp:label')"/>
-      </input>
-      <input ref="/data/grp_wound/wound_infection_symptoms_disp">
-        <label ref="jr:itext('/data/grp_wound/wound_infection_symptoms_disp:label')"/>
-      </input>
-      <input ref="/data/grp_wound/wound_referral_needed_disp">
-        <label ref="jr:itext('/data/grp_wound/wound_referral_needed_disp:label')"/>
+      <input ref="/data/grp_wound/wound_findings">
+        <label ref="jr:itext('/data/grp_wound/wound_findings:label')"/>
       </input>
       <input ref="/data/grp_wound/wound_protocol">
         <label ref="jr:itext('/data/grp_wound/wound_protocol:label')"/>
@@ -6567,17 +6961,14 @@ OSWA
     </group>
     <group appearance="field-list" ref="/data/grp_other_symptoms">
       <label ref="jr:itext('/data/grp_other_symptoms:label')"/>
-      <input ref="/data/grp_other_symptoms/other_primary_body_system_disp">
-        <label ref="jr:itext('/data/grp_other_symptoms/other_primary_body_system_disp:label')"/>
+      <input ref="/data/grp_other_symptoms/other_symptoms_findings">
+        <label ref="jr:itext('/data/grp_other_symptoms/other_symptoms_findings:label')"/>
       </input>
-      <input ref="/data/grp_other_symptoms/other_symptom_duration_disp">
-        <label ref="jr:itext('/data/grp_other_symptoms/other_symptom_duration_disp:label')"/>
+      <input ref="/data/grp_other_symptoms/other_symptoms_findings_symptoms">
+        <label ref="jr:itext('/data/grp_other_symptoms/other_symptoms_findings_symptoms:label')"/>
       </input>
-      <input ref="/data/grp_other_symptoms/other_symptom_severity_disp">
-        <label ref="jr:itext('/data/grp_other_symptoms/other_symptom_severity_disp:label')"/>
-      </input>
-      <input ref="/data/grp_other_symptoms/other_symptom_description_disp">
-        <label ref="jr:itext('/data/grp_other_symptoms/other_symptom_description_disp:label')"/>
+      <input ref="/data/grp_other_symptoms/other_symptoms_findings_description">
+        <label ref="jr:itext('/data/grp_other_symptoms/other_symptoms_findings_description:label')"/>
       </input>
       <input ref="/data/grp_other_symptoms/other_symptoms_protocol">
         <label ref="jr:itext('/data/grp_other_symptoms/other_symptoms_protocol:label')"/>
@@ -6619,6 +7010,15 @@ OSWA
       </input>
       <input ref="/data/grp_additional_prescriptions/additional_med_notes">
         <label ref="jr:itext('/data/grp_additional_prescriptions/additional_med_notes:label')"/>
+      </input>
+    </group>
+    <group appearance="field-list" ref="/data/grp_multiple_antibiotics">
+      <label ref="jr:itext('/data/grp_multiple_antibiotics:label')"/>
+      <input ref="/data/grp_multiple_antibiotics/multiple_antibiotics_notification" appearance="h1 yellow">
+        <label ref="jr:itext('/data/grp_multiple_antibiotics/multiple_antibiotics_notification:label')"/>
+      </input>
+      <input ref="/data/grp_multiple_antibiotics/multiple_antibiotics_note">
+        <label ref="jr:itext('/data/grp_multiple_antibiotics/multiple_antibiotics_note:label')"/>
       </input>
     </group>
     <group appearance="field-list" ref="/data/referrals">

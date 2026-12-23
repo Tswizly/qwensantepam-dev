@@ -471,7 +471,7 @@
             <value>Complete Generic Assessment Checkup</value>
           </text>
           <text id="/data/submission_group/submit_instruction_body:label">
-            <value>Please review record any other clinical observations below. Tap the submit button below.</value>
+            <value>Please review and record any other clinical observations below, then tap the submit button below.</value>
           </text>
           <text id="/data/submission_group/submission_clinical_note:label">
             <value>Clinical Notes:</value>
@@ -1009,7 +1009,7 @@
           <text id="/data/data/_primary_body_system:label">
             <value>-</value>
           </text>
-          <text id="/data/data/_symptom_duration:label">
+          <text id="/data/data/_other_symptom_duration:label">
             <value>-</value>
           </text>
           <text id="/data/data/_symptom_severity:label">
@@ -1602,7 +1602,7 @@
           <text id="/data/data/_primary_body_system:label">
             <value>-</value>
           </text>
-          <text id="/data/data/_symptom_duration:label">
+          <text id="/data/data/_other_symptom_duration:label">
             <value>-</value>
           </text>
           <text id="/data/data/_symptom_severity:label">
@@ -1761,7 +1761,7 @@
           </submission_group>
           <data tag="hidden">
             <_primary_body_system tag="hidden"/>
-            <_symptom_duration tag="hidden"/>
+            <_other_symptom_duration tag="hidden"/>
             <_symptom_severity tag="hidden"/>
             <_prior_similar_episodes tag="hidden"/>
             <_current_medications_taken tag="hidden"/>
@@ -1781,6 +1781,13 @@
             <_symptoms_mental_health tag="hidden"/>
             <_symptoms_constitutional tag="hidden"/>
             <_screening_type tag="hidden"/>
+            <_primary_body_system_label tag="hidden"/>
+            <_symptom_severity_label tag="hidden"/>
+            <_prior_similar_episodes_label tag="hidden"/>
+            <_current_medications_taken_label tag="hidden"/>
+            <_chronic_condition_history_label tag="hidden"/>
+            <_other_symptom_duration_label tag="hidden"/>
+            <_specific_symptoms_label tag="hidden"/>
           </data>
           <meta tag="hidden">
             <instanceID/>
@@ -2318,7 +2325,7 @@
       <bind nodeset="/data/submission_group/submit_instruction_body" readonly="true()" type="string"/>
       <bind nodeset="/data/submission_group/submission_clinical_note" type="string"/>
       <bind nodeset="/data/data/_primary_body_system" type="string" calculate=" /data/general_assessment_group/primary_body_system "/>
-      <bind nodeset="/data/data/_symptom_duration" type="string" calculate=" /data/general_assessment_group/symptom_duration "/>
+      <bind nodeset="/data/data/_other_symptom_duration" type="string" calculate=" /data/general_assessment_group/symptom_duration "/>
       <bind nodeset="/data/data/_symptom_severity" type="string" calculate=" /data/general_assessment_group/symptom_severity "/>
       <bind nodeset="/data/data/_prior_similar_episodes" type="string" calculate="if( /data/general_assessment_group/prior_similar_episodes  = 'yes', 'true', 'false')"/>
       <bind nodeset="/data/data/_current_medications_taken" type="string" calculate="if( /data/general_assessment_group/current_medications_taken  = 'yes', 'true', 'false')"/>
@@ -2338,6 +2345,13 @@
       <bind nodeset="/data/data/_symptoms_mental_health" type="string" calculate="if( /data/general_assessment_group/symptoms_mental_health  != '',  /data/general_assessment_group/symptoms_mental_health , '')"/>
       <bind nodeset="/data/data/_symptoms_constitutional" type="string" calculate="if( /data/general_assessment_group/symptoms_constitutional  != '',  /data/general_assessment_group/symptoms_constitutional , '')"/>
       <bind nodeset="/data/data/_screening_type" type="string" calculate="'generic_unclassified_symptoms'"/>
+      <bind nodeset="/data/data/_primary_body_system_label" type="string" calculate="if( /data/general_assessment_group/primary_body_system_label  != '',  /data/general_assessment_group/primary_body_system_label , '')"/>
+      <bind nodeset="/data/data/_symptom_severity_label" type="string" calculate="if( /data/general_assessment_group/symptom_severity_label  != '',  /data/general_assessment_group/symptom_severity_label , '')"/>
+      <bind nodeset="/data/data/_prior_similar_episodes_label" type="string" calculate="if( /data/general_assessment_group/prior_similar_episodes_label  != '',  /data/general_assessment_group/prior_similar_episodes_label , '')"/>
+      <bind nodeset="/data/data/_current_medications_taken_label" type="string" calculate="if( /data/general_assessment_group/current_medications_taken_label  != '',  /data/general_assessment_group/current_medications_taken_label , '')"/>
+      <bind nodeset="/data/data/_chronic_condition_history_label" type="string" calculate="if( /data/general_assessment_group/chronic_condition_history_label  != '',  /data/general_assessment_group/chronic_condition_history_label , '')"/>
+      <bind nodeset="/data/data/_other_symptom_duration_label" type="string" calculate="if( /data/general_assessment_group/symptom_duration_label  != '',  /data/general_assessment_group/symptom_duration_label , '')"/>
+      <bind nodeset="/data/data/_specific_symptoms_label" type="string" calculate="concat(if( /data/general_assessment_group/symptoms_cardiovascular_label  != '', concat( /data/general_assessment_group/symptoms_cardiovascular_label , '; '), ''), if( /data/general_assessment_group/symptoms_respiratory_label  != '', concat( /data/general_assessment_group/symptoms_respiratory_label , '; '), ''), if( /data/general_assessment_group/symptoms_gastrointestinal_label  != '', concat( /data/general_assessment_group/symptoms_gastrointestinal_label , '; '), ''), if( /data/general_assessment_group/symptoms_neurological_label  != '', concat( /data/general_assessment_group/symptoms_neurological_label , '; '), ''), if( /data/general_assessment_group/symptoms_musculoskeletal_label  != '', concat( /data/general_assessment_group/symptoms_musculoskeletal_label , '; '), ''), if( /data/general_assessment_group/symptoms_dermatological_label  != '', concat( /data/general_assessment_group/symptoms_dermatological_label , '; '), ''), if( /data/general_assessment_group/symptoms_genitourinary_label  != '', concat( /data/general_assessment_group/symptoms_genitourinary_label , '; '), ''), if( /data/general_assessment_group/symptoms_ent_dental_label  != '', concat( /data/general_assessment_group/symptoms_ent_dental_label , '; '), ''), if( /data/general_assessment_group/symptoms_ophthalmologic_label  != '', concat( /data/general_assessment_group/symptoms_ophthalmologic_label , '; '), ''), if( /data/general_assessment_group/symptoms_mental_health_label  != '', concat( /data/general_assessment_group/symptoms_mental_health_label , '; '), ''), if( /data/general_assessment_group/symptoms_constitutional_label  != '', concat( /data/general_assessment_group/symptoms_constitutional_label , '; '), ''))"/>
       <bind nodeset="/data/meta/instanceID" type="string" readonly="true()" jr:preload="uid"/>
     </model>
   </h:head>

@@ -138,10 +138,10 @@
             <value>Risk of STD (Ulcer)</value>
           </text>
           <text id="/data/results_group/res_std_ulcer_action:label">
-            <value>The patient has a risk of Ulcer Risk of Syphilis. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
+            <value>The patient has a genital ulcer and is at risk of syphilis. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/null_results_group:label">
-            <value>Null Results</value>
+            <value>No Results</value>
           </text>
           <text id="/data/null_results_group/null_results_note:label">
             <value>No conditions were met. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
@@ -284,7 +284,7 @@
             <value>Le patient présente un risque d'ulcère et de syphilis. Veuillez soumettre le formulaire et compléter l'examen médical, puis passer au formulaire récapitulatif des traitements médicamenteux et des consultations.</value>
           </text>
           <text id="/data/null_results_group:label">
-            <value>Résultats nuls</value>
+            <value>Aucun résultat</value>
           </text>
           <text id="/data/null_results_group/null_results_note:label">
             <value>Aucune condition n'a été remplie. Veuillez soumettre le formulaire et compléter le bilan de santé, puis passer au formulaire récapitulatif des procédures médicales et de consultation.</value>
@@ -427,7 +427,7 @@
             <value>Pasyan an gen yon risk pou li gen ilsè oswa sifilis. Soumèt fòm lan epi ranpli egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
           </text>
           <text id="/data/null_results_group:label">
-            <value>Rezilta nil</value>
+            <value>Pa gen rezilta</value>
           </text>
           <text id="/data/null_results_group/null_results_note:label">
             <value>Pa gen okenn kondisyon ki te ranpli. Soumèt fòm lan epi konplete egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>

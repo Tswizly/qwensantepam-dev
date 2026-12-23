@@ -1,9 +1,22 @@
 {
-  "title": "form.gen.death_report.title",
+  "title": [
+    {
+      "locale": "en",
+      "content": "Death Report"
+    },
+    {
+      "locale": "fr",
+      "content": "Déclaration de décès"
+    },
+    {
+      "locale": "ht",
+      "content": "Rapò lanmò"
+    }
+  ],
   "icon": "icon-death-general",
   "context": {
     "person": true,
     "place": false,
     "expression": "summary.alive"
   }
-}
+}

@@ -30,6 +30,7 @@ const getReportConditions = (report) => {
   if (hasFlag('_result_hyperglycemia_mild')) conditions.push({ key: 'condition.hyperglycemia_mild', type: 'chronic' });
   if (hasFlag('_result_hyperglycemia_moderate')) conditions.push({ key: 'condition.hyperglycemia_moderate', type: 'chronic' });
   if (hasFlag('_result_hyperglycemia_severe')) conditions.push({ key: 'condition.hyperglycemia_severe', type: 'chronic' });
+  if (hasFlag('_result_hypoglycemia')) conditions.push({ key: 'condition.hypoglycemia', type: 'temporary' });
 
   if (hasFlag('stroke', '_result_stroke')) conditions.push({ key: 'condition.stroke', type: 'chronic' });
   if (hasFlag('_result_old_stroke')) conditions.push({ key: 'condition.old_stroke', type: 'chronic' });
@@ -74,7 +75,16 @@ const getReportConditions = (report) => {
   if (hasFlag('_result_pneumonia_yellow')) conditions.push({ key: 'condition.pneumonia_yellow', type: 'temporary' });
   if (hasFlag('_result_tonsillitis', 'resp_result_tonsillitis')) conditions.push({ key: 'condition.tonsillitis', type: 'temporary' });
   if (hasFlag('_result_cough_or_cold', 'resp_result_cough_cold')) conditions.push({ key: 'condition.cough_or_cold', type: 'temporary' });
-  if (hasFlag('_result_risk_malaria')) conditions.push({ key: 'condition.risk_malaria', type: 'temporary' });
+
+  // Malaria: the test result decides. The risk is only listed while there is no clear result.
+  const malariaTest = fields._malaria_rapid_test_result || fields._rapid_test_result ||
+    data._malaria_rapid_test_result || data._rapid_test_result || '';
+  if (malariaTest === 'positive') {
+    conditions.push({ key: 'condition.malaria', type: 'temporary' });
+  } else if (malariaTest !== 'negative' && hasFlag('_result_risk_malaria')) {
+    conditions.push({ key: 'condition.risk_malaria', type: 'temporary' });
+  }
+
 
   // Skin conditions
   if (hasFlag('skin_condition')) conditions.push({ key: 'condition.skin_condition', type: 'temporary' });
@@ -96,6 +106,7 @@ const getReportConditions = (report) => {
   if (hasFlag('_result_gastritis_serious')) conditions.push({ key: 'condition.gastritis_serious', type: 'temporary' });
 
   if (hasFlag('_result_acute_diarrhea')) conditions.push({ key: 'condition.acute_diarrhea', type: 'temporary' });
+  if (hasFlag('_result_bloody_diarrhea')) conditions.push({ key: 'condition.bloody_diarrhea', type: 'temporary' });
   if (hasFlag('_result_persistent_diarrhea', '_calc_persistent_diarrhea', 'digestive_result_persistent_diarrhea')) {
     conditions.push({ key: 'condition.persistent_diarrhea', type: 'temporary' });
   }
@@ -185,38 +196,27 @@ const getReportConditions = (report) => {
 };
 
 // Extract distributed drugs
+// Reads only the summary form's top-level total_* fields: one per drug, already summed
+// across conditions. The *_distributed fields are the parts of those totals, so counting
+// both doubled every quantity. (The prescription_summary group is saved as a separate
+// stock document, so it is not in report.fields.)
 const getDrugsDistributed = (fields) => {
-  const drugs = {};
-  const traverse = (obj) => {
-    for (const key in obj) {
-      if (typeof obj[key] === 'object' && obj[key] !== null) {
-        traverse(obj[key]);
-      } else if (key.includes('total_') || key.includes('_distributed')) {
-        const val = Number(obj[key]);
-        if (!isNaN(val) && val > 0) {
-          const rawKey = key
-            .replace(/_?total_?/g, '')
-            .replace(/_?data_?/g, '')
-            .replace(/_?distributed_?/g, '')
-            .replace(/_?sev_?/g, '')
-            .replace(/_?preg_?/g, '')
-            .replace(/_?scabies_?/g, '')
-            .replace(/_?ringworm_?/g, '')
-            .replace(/_?additional_?/g, '')
-            .replace(/_?gt20_?/g, '')
-            .trim();
-          
-          const drugItemKey = `cht-stock-monitoring-workflow.items.${rawKey}.label`;
-          const translatedName = t(drugItemKey) !== drugItemKey ? t(drugItemKey) : rawKey.replace(/_/g, ' ');
-          drugs[translatedName] = (drugs[translatedName] || 0) + val;
-        }
-      }
+  const parts = [];
+  Object.keys(fields || {}).forEach((key) => {
+    if (key.indexOf('total_') !== 0) {
+      return;
     }
-  };
-  traverse(fields);
-
-  const drugList = Object.entries(drugs).map(([name, qty]) => `${name}: ${qty}`);
-  return drugList.length > 0 ? drugList.join(', ') : t('contact_summary.none');
+    const qty = Number(fields[key]);
+    if (isNaN(qty) || qty <= 0) {
+      return;
+    }
+    const name = key.slice('total_'.length);
+    const itemKey = `cht-stock-monitoring-workflow.items.${name}.label`;
+    const translated = t(itemKey);
+    const label = translated && translated !== itemKey ? translated : name.replace(/_/g, ' ');
+    parts.push(`${label}: ${qty}`);
+  });
+  return parts.length > 0 ? parts.join(', ') : t('contact_summary.none');
 };
 
 // --- Assessment History Card ---
@@ -297,6 +297,12 @@ if (chronicFields.length > 0) {
   activeConditions.push(...chronicFields);
 }
 
+// Hypertension and diabetes always have a more exact entry (grade or sugar level) in the recent list.
+// Stroke and asthma have none, so they are only left out when already listed as chronic above.
+const hiddenRecentKeys = ['condition.hypertension', 'condition.diabetes'];
+if (hasChronicCondition(thisContact, 'chronic_stroke', 'previous_stroke')) hiddenRecentKeys.push('condition.stroke');
+if (hasChronicCondition(thisContact, 'chronic_asthma', 'asthma')) hiddenRecentKeys.push('condition.asthma');
+
 // 2. TEMPORARY (RECENT) CONDITIONS
 const THIRTY_DAYS_MS = 30 * 24 * 60 * 60 * 1000;
 const now = new Date().getTime();
@@ -311,7 +317,7 @@ const recentFields = [];
     
     if (diffMs <= THIRTY_DAYS_MS) {
       conditions.forEach(cond => {
-        if (!['condition.hypertension', 'condition.diabetes', 'condition.stroke', 'condition.asthma'].includes(cond.key) && !recentSet.has(cond.key)) {
+        if (!hiddenRecentKeys.includes(cond.key) && !recentSet.has(cond.key)) {
           recentSet.add(cond.key);
           const daysAgo = Math.floor(diffMs / (1000 * 60 * 60 * 24));
           const dayString = daysAgo === 0 
@@ -378,4 +384,4 @@ module.exports = {
   context: {
     alive: isAlive
   }
-};
+};

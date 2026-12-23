@@ -192,7 +192,7 @@
             <value>Risk of Cholera</value>
           </text>
           <text id="/data/results_group/res_cholera_action:label">
-            <value>If you are in an area iwht Cholera, the child may have Cholera. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
+            <value>If you are in an area with Cholera, the child may have Cholera. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/results_group/res_infant_severe_dehydration:label">
             <value>Severe Dehydration</value>
@@ -941,7 +941,7 @@
       <bind nodeset="/data/calc_some_dehydration" type="string" calculate="if( /data/patient_age_in_months  &lt; 2,  /data/calc_infant_some_dehydration , if( /data/calc_some_dehydration_signs  &gt;= 2 and  /data/calc_severe_dehydration  != 'true', 'true', 'false'))"/>
       <bind nodeset="/data/calc_no_dehydration" type="string" calculate="if( /data/patient_age_in_months  &lt; 2,  /data/calc_infant_no_dehydration , if( /data/calc_severe_dehydration  != 'true' and  /data/calc_some_dehydration  != 'true' and  /data/digestive_checkup_group/diarrhea  = 'yes', 'true', 'false'))"/>
       <bind nodeset="/data/calc_persistent_diarrhea" type="string" calculate="if( /data/patient_age_in_months  &gt;= 2 and  /data/digestive_checkup_group/diarrhea_duration  &gt;= 14, 'true', 'false')"/>
-      <bind nodeset="/data/calc_dysentery" type="string" calculate="if( /data/patient_age_in_months  &gt;= 2 and  /data/digestive_checkup_group/diarrhea_duration  &gt;= 14 and  /data/digestive_checkup_group/diarrhea_blood  = 'yes', 'true', 'false')"/>
+      <bind nodeset="/data/calc_dysentery" type="string" calculate="if( /data/patient_age_in_months  &gt;= 2 and  /data/digestive_checkup_group/diarrhea  = 'yes' and  /data/digestive_checkup_group/diarrhea_blood  = 'yes', 'true', 'false')"/>
       <bind nodeset="/data/calc_gastritis" type="string" calculate="if( /data/patient_age_in_months  &gt;= 2 and  /data/digestive_checkup_group/vomiting_repeatedly  = 'yes', 'true', 'false')"/>
       <bind nodeset="/data/calc_cholera" type="string" calculate="if( /data/patient_age_in_months  &gt;= 2 and  /data/digestive_checkup_group/diarrhea_color  = 'gray_white' and  /data/digestive_checkup_group/diarrhea_frequency  &gt;= 3, 'true', 'false')"/>
       <bind nodeset="/data/results_group" relevant=" /data/calc_severe_dehydration  = 'true' or  /data/calc_some_dehydration  = 'true' or  /data/calc_no_dehydration  = 'true' or  /data/calc_persistent_diarrhea  = 'true' or  /data/calc_dysentery  = 'true' or  /data/calc_gastritis  = 'true' or  /data/calc_cholera  = 'true'"/>
