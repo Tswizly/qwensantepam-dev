@@ -232,25 +232,18 @@ const assessmentHistoryFields = allReports
   .filter(report => targetForms.includes(report.form))
   .sort((a, b) => b.reported_date - a.reported_date)
   .flatMap(report => {
-    const dateStr = new Date(report.reported_date).toLocaleDateString();
+    const reportDate = new Date(report.reported_date);
+    const month = t(`contact_summary.month.${reportDate.getMonth() + 1}`);
+    const dateStr = `${reportDate.getDate()} ${month} ${reportDate.getFullYear()}`;
     const conditionsFound = getReportConditions(report);
-    const conditionsText = conditionsFound.length > 0 
-      ? conditionsFound.map(c => t(c.key)).join(', ') 
+    const conditionsText = conditionsFound.length > 0
+      ? conditionsFound.map(c => t(c.key)).join(', ')
       : t('contact_summary.none');
-      
-    const drugsText = getDrugsDistributed(report.fields || {});
-    
+
     return [
-      {
-        label: t('contact_summary.assessment_on_date', { date: dateStr }),
-        value: `${t('contact_summary.screened_positive_for')}: ${conditionsText}`,
-        width: 12
-      },
-      {
-        label: '',
-        value: `${t('contact_summary.drugs_distributed')}: ${drugsText}`,
-        width: 12
-      }
+      { label: t('contact_summary.assessment_on_date', { date: dateStr }), value: '', width: 12 },
+      { label: 'contact_summary.screened_positive_for', value: conditionsText, width: 12 },
+      { label: 'contact_summary.drugs_distributed', value: getDrugsDistributed(report.fields || {}), width: 12 },
     ];
   });
 
@@ -384,4 +377,4 @@ module.exports = {
   context: {
     alive: isAlive
   }
-};
+};

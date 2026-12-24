@@ -78,7 +78,7 @@
             <value>Results</value>
           </text>
           <text id="/data/results_group/res_arthroses_arthritis:label">
-            <value>Arthroses / Arthritis</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Arthroses / Arthritis&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_arthroses_arthritis_action:label">
             <value>The patient may have Arthroses / Arthritis. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
@@ -87,7 +87,7 @@
             <value>No Results</value>
           </text>
           <text id="/data/null_results_group/null_results_note:label">
-            <value>No conditions were met. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;No problem found by this form. Submit it, then continue with the next task.&lt;/div&gt;</value>
           </text>
         </translation>
         <translation lang="fr">
@@ -164,16 +164,16 @@
             <value>Résultats</value>
           </text>
           <text id="/data/results_group/res_arthroses_arthritis:label">
-            <value>Arthrose / Arthrite</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Arthrose / Arthrite&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_arthroses_arthritis_action:label">
-            <value>Le patient peut souffrir d'arthrose/d'arthrite. Veuillez soumettre le formulaire et compléter l'examen, puis passer au formulaire récapitulatif des traitements médicamenteux et des consultations.</value>
+            <value>Le patient peut souffrir d'arthrose/d'arthrite. Veuillez soumettre le formulaire et terminer l'examen, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
           </text>
           <text id="/data/null_results_group:label">
             <value>Aucun résultat</value>
           </text>
           <text id="/data/null_results_group/null_results_note:label">
-            <value>Aucune condition n'a été remplie. Veuillez soumettre le formulaire et compléter le bilan de santé, puis passer au formulaire récapitulatif des procédures médicales et de consultation.</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Aucun problème trouvé par ce formulaire. Soumettez-le, puis passez à la tâche suivante.&lt;/div&gt;</value>
           </text>
         </translation>
         <translation lang="ht">
@@ -250,7 +250,7 @@
             <value>Rezilta</value>
           </text>
           <text id="/data/results_group/res_arthroses_arthritis:label">
-            <value>Atrit / Artroz</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Atrit / Artroz&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_arthroses_arthritis_action:label">
             <value>Pasyan an ka gen artroz/atrit. Soumèt fòm lan epi ranpli egzamen medikal la, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
@@ -259,7 +259,7 @@
             <value>Pa gen rezilta</value>
           </text>
           <text id="/data/null_results_group/null_results_note:label">
-            <value>Pa gen okenn kondisyon ki te ranpli. Soumèt fòm lan epi konplete egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Fòm sa a pa jwenn okenn pwoblèm. Soumèt li, epi kontinye ak pwochen travay la.&lt;/div&gt;</value>
           </text>
         </translation>
       </itext>

@@ -18,5 +18,19 @@
     "person": true,
     "place": false,
     "expression": "summary.alive"
-  }
-}
+  },
+  "hidden_fields": [
+    "patient_age_in_days",
+    "patient_age_in_months",
+    "patient_age_in_weeks",
+    "patient_age_in_years",
+    "patient_date_of_birth",
+    "patient_id",
+    "patient_name",
+    "patient_sex",
+    "patient_short_name",
+    "patient_uuid",
+    "source",
+    "source_id"
+  ]
+}

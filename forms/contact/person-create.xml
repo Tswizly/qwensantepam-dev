@@ -146,13 +146,13 @@ DOB ISO: <output value=" /data/person/ephemeral_dob/dob_iso "/></value>
             <value>Sex</value>
           </text>
           <text id="/data/person/phone:jr:constraintMsg">
-            <value>Please enter a valid local number, or use the standard international format, which includes a plus sign (+) and country code. For example: +254712345678</value>
+            <value>This number is not valid or is already used by another person in the app. Enter a different number, with the country code. For example: +509 3412 3456</value>
           </text>
           <text id="/data/person/phone:label">
             <value>Phone Number</value>
           </text>
           <text id="/data/person/phone_alternate:jr:constraintMsg">
-            <value>Please enter a valid local number, or use the standard international format, which includes a plus sign (+) and country code. For example: +254712345678</value>
+            <value>This number is not valid or is already used by another person in the app. Enter a different number, with the country code. For example: +509 3412 3456</value>
           </text>
           <text id="/data/person/phone_alternate:label">
             <value>Alternate Phone Number</value>
@@ -220,7 +220,7 @@ DOB ISO: <output value=" /data/person/ephemeral_dob/dob_iso "/></value>
             <value>Département du pays</value>
           </text>
           <text id="place_type-1">
-            <value>Région de supervision</value>
+            <value>Région du superviseur</value>
           </text>
           <text id="place_type-2">
             <value>Zone infirmière</value>
@@ -241,16 +241,16 @@ DOB ISO: <output value=" /data/person/ephemeral_dob/dob_iso "/></value>
             <value>Aucune des réponses ci-dessus</value>
           </text>
           <text id="/data/inputs/user/contact_id:label">
-            <value>Identifiant du contact</value>
+            <value>Identifiant de contact de l'utilisateur connecté</value>
           </text>
           <text id="/data/inputs/user/facility_id:label">
-            <value>Identifiant du centre</value>
+            <value>Identifiant du lieu de l'utilisateur connecté</value>
           </text>
           <text id="/data/inputs/user/name:label">
-            <value>Nom</value>
+            <value>Nom de l'utilisateur connecté</value>
           </text>
           <text id="/data/init/parent_id:label">
-            <value>Associé avec</value>
+            <value>Appartient à</value>
           </text>
           <text id="/data/init/parent_id:hint">
             <value><output value=" /data/init/type_label "/></value>
@@ -265,7 +265,7 @@ DOB ISO: <output value=" /data/person/ephemeral_dob/dob_iso "/></value>
             <value>identifiant du parent</value>
           </text>
           <text id="/data/person/type:label">
-            <value>Type</value>
+            <value>Type de personne</value>
           </text>
           <text id="/data/person/name:label">
             <value>Nom</value>
@@ -313,16 +313,16 @@ DOB ISO: <output value=" /data/person/ephemeral_dob/dob_iso "/></value>
             <value>Sexe</value>
           </text>
           <text id="/data/person/phone:jr:constraintMsg">
-            <value>Veuillez entrer un numéro local valide ou utiliser le format international standard, qui comprend un signe plus (+) et le code du pays. Par exemple: +254712345678</value>
+            <value>Ce numéro n'est pas valide ou est déjà utilisé par une autre personne dans l'application. Saisissez un autre numéro, avec l'indicatif du pays. Par exemple : +509 3412 3456</value>
           </text>
           <text id="/data/person/phone:label">
-            <value>Téléphone</value>
+            <value>Numéro de téléphone</value>
           </text>
           <text id="/data/person/phone_alternate:jr:constraintMsg">
-            <value>Veuillez entrer un numéro local valide ou utiliser le format international standard, qui comprend un signe plus (+) et le code du pays. Par exemple: +254712345678</value>
+            <value>Ce numéro n'est pas valide ou est déjà utilisé par une autre personne dans l'application. Saisissez un autre numéro, avec l'indicatif du pays. Par exemple : +509 3412 3456</value>
           </text>
           <text id="/data/person/phone_alternate:label">
-            <value>Téléphone alternatif</value>
+            <value>Autre numéro de téléphone</value>
           </text>
           <text id="/data/person/role:label">
             <value>Rôle</value>
@@ -390,7 +390,7 @@ DOB ISO: <output value=" /data/person/ephemeral_dob/dob_iso "/></value>
             <value>Depatman peyi a</value>
           </text>
           <text id="place_type-1">
-            <value>Rejyon sipèvizyon</value>
+            <value>Rejyon sipèvizè</value>
           </text>
           <text id="place_type-2">
             <value>Zòn enfimyè</value>
@@ -414,13 +414,13 @@ DOB ISO: <output value=" /data/person/ephemeral_dob/dob_iso "/></value>
             <value>Idantifyan kontak itilizatè a</value>
           </text>
           <text id="/data/inputs/user/facility_id:label">
-            <value>Idantifyan sant lan</value>
+            <value>Idantifyan kote itilizatè a</value>
           </text>
           <text id="/data/inputs/user/name:label">
             <value>Non itilizatè a</value>
           </text>
           <text id="/data/init/parent_id:label">
-            <value>Asosye ak</value>
+            <value>Fè pati</value>
           </text>
           <text id="/data/init/parent_id:hint">
             <value><output value=" /data/init/type_label "/></value>
@@ -483,13 +483,13 @@ DOB ISO: <output value=" /data/person/ephemeral_dob/dob_iso "/></value>
             <value>Sèks</value>
           </text>
           <text id="/data/person/phone:jr:constraintMsg">
-            <value>Tanpri antre yon nimewo lokal ki valab, oswa itilize fòma entènasyonal estanda a, ki gen ladan yon siy plis (+) ak kòd peyi a. Pa egzanp: +254712345678</value>
+            <value>Nimewo sa a pa valab oswa yon lòt moun deja itilize li nan aplikasyon an. Antre yon lòt nimewo, ak kòd peyi a. Pa egzanp: +509 3412 3456</value>
           </text>
           <text id="/data/person/phone:label">
             <value>Nimewo telefòn</value>
           </text>
           <text id="/data/person/phone_alternate:jr:constraintMsg">
-            <value>Tanpri antre yon nimewo lokal ki valab, oswa itilize fòma entènasyonal estanda a, ki gen ladan yon siy plis (+) ak kòd peyi a. Pa egzanp: +254712345678</value>
+            <value>Nimewo sa a pa valab oswa yon lòt moun deja itilize li nan aplikasyon an. Antre yon lòt nimewo, ak kòd peyi a. Pa egzanp: +509 3412 3456</value>
           </text>
           <text id="/data/person/phone_alternate:label">
             <value>Lòt nimewo telefòn</value>

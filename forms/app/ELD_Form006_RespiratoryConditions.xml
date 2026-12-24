@@ -162,31 +162,31 @@
             <value>Results</value>
           </text>
           <text id="/data/results_group/res_tuberculosis:label">
-            <value>Tuberculosis</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Tuberculosis&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_tuberculosis_action:label">
             <value>The patient may have Tuberculosis. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/results_group/res_asthma:label">
-            <value>Asthma</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Asthma&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_asthma_action:label">
             <value>The patient may have Asthma. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/results_group/res_pneumonia:label">
-            <value>Pneumonia</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Pneumonia&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_pneumonia_action:label">
             <value>The patient may have Pneumonia. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/results_group/res_cardiac_decompensation_risk:label">
-            <value>Risk of cardiac decompensation</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Risk of cardiac decompensation&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_cardiac_decompensation_risk_action:label">
             <value>The patient is at risk of cardiac decompensation. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/results_group/res_cardiac_decompensation:label">
-            <value>Cardiac decompensation</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Cardiac decompensation&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_cardiac_decompensation_action:label">
             <value>The patient may have cardiac decompensation.
@@ -195,16 +195,16 @@ Procedure:
 - Refer to hospital</value>
           </text>
           <text id="/data/results_group/res_flu_like_syndrome:label">
-            <value>Flu-Like Syndrome</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Flu-Like Syndrome&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_flu_like_syndrome_action:label">
             <value>The patient has flu-like syndrome. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/null_results_group:label">
-            <value>No Conditions Met</value>
+            <value>No Problem Found</value>
           </text>
           <text id="/data/null_results_group/null_results_note:label">
-            <value>No conditions were met. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
+            <value>No problem found by this form. Submit it, then continue with the next task.</value>
           </text>
         </translation>
         <translation lang="fr">
@@ -252,6 +252,12 @@ Procedure:
           </text>
           <text id="/data/inputs/contact/_id:label">
             <value>Quel est le nom du patient ?</value>
+          </text>
+          <text id="/data/inputs/contact/sex:label">
+            <value>Sexe</value>
+          </text>
+          <text id="/data/inputs/contact/parent/parent/contact/phone:label">
+            <value>Téléphone de l'infirmière</value>
           </text>
           <text id="/data/respiratory_conditions_group:label">
             <value>Conditions Respiratoires</value>
@@ -329,31 +335,31 @@ Procedure:
             <value>Résultats</value>
           </text>
           <text id="/data/results_group/res_tuberculosis:label">
-            <value>Tuberculose</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Tuberculose&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_tuberculosis_action:label">
-            <value>Le patient pourrait être atteint de tuberculose. Veuillez soumettre le formulaire et compléter l'examen médical, puis passer au formulaire récapitulatif des traitements et des consultations.</value>
+            <value>Le patient pourrait être atteint de tuberculose. Veuillez soumettre le formulaire et terminer l'examen, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
           </text>
           <text id="/data/results_group/res_asthma:label">
-            <value>Asthme</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Asthme&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_asthma_action:label">
-            <value>Le patient pourrait souffrir d'asthme. Veuillez soumettre le formulaire et compléter l'examen, puis passer au formulaire récapitulatif des médicaments et des consultations.</value>
+            <value>Le patient pourrait souffrir d'asthme. Veuillez soumettre le formulaire et terminer l'examen, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
           </text>
           <text id="/data/results_group/res_pneumonia:label">
-            <value>Pneumonie</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Pneumonie&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_pneumonia_action:label">
-            <value>Le patient pourrait souffrir de pneumonie. Veuillez soumettre le formulaire et compléter l'examen, puis passer au formulaire récapitulatif des médicaments et des consultations.</value>
+            <value>Le patient pourrait souffrir de pneumonie. Veuillez soumettre le formulaire et terminer l'examen, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
           </text>
           <text id="/data/results_group/res_cardiac_decompensation_risk:label">
-            <value>Risque de décompensation cardiaque</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Risque de décompensation cardiaque&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_cardiac_decompensation_risk_action:label">
-            <value>Le patient présente un risque de décompensation cardiaque. Veuillez soumettre le formulaire et compléter l'examen, puis passer au formulaire récapitulatif des traitements médicamenteux et des consultations.</value>
+            <value>Le patient présente un risque de décompensation cardiaque. Veuillez soumettre le formulaire et terminer l'examen, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
           </text>
           <text id="/data/results_group/res_cardiac_decompensation:label">
-            <value>Décompensation cardiaque</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Décompensation cardiaque&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_cardiac_decompensation_action:label">
             <value>Le patient présente peut-être une décompensation cardiaque.
@@ -363,16 +369,16 @@ Procédure :
 - Transfert à l'hôpital</value>
           </text>
           <text id="/data/results_group/res_flu_like_syndrome:label">
-            <value>Syndrome grippal</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Syndrome grippal&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_flu_like_syndrome_action:label">
-            <value>Le patient présente un syndrome grippal. Veuillez soumettre le formulaire et compléter l'examen, puis passer au formulaire récapitulatif des médicaments et des consultations.</value>
+            <value>Le patient présente un syndrome grippal. Veuillez soumettre le formulaire et terminer l'examen, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
           </text>
           <text id="/data/null_results_group:label">
-            <value>Aucune condition remplie</value>
+            <value>Aucun problème trouvé</value>
           </text>
           <text id="/data/null_results_group/null_results_note:label">
-            <value>Aucune condition n'a été remplie. Veuillez soumettre le formulaire et compléter le bilan de santé, puis passer au formulaire récapitulatif des procédures médicales et de consultation.</value>
+            <value>Aucun problème trouvé par ce formulaire. Soumettez-le, puis passez à la tâche suivante.</value>
           </text>
           <text id="/data/inputs/source:label">
             <value>-</value>
@@ -395,9 +401,6 @@ Procédure :
           <text id="/data/inputs/contact/date_of_birth:label">
             <value>-</value>
           </text>
-          <text id="/data/inputs/contact/sex:label">
-            <value>-</value>
-          </text>
           <text id="/data/inputs/contact/chronic_asthma:label">
             <value>-</value>
           </text>
@@ -405,9 +408,6 @@ Procédure :
             <value>-</value>
           </text>
           <text id="/data/inputs/contact/parent/parent/contact/nurse_name:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact/parent/parent/contact/phone:label">
             <value>-</value>
           </text>
         </translation>
@@ -428,7 +428,7 @@ Procédure :
             <value>Tibèkiloz</value>
           </text>
           <text id="followed_up_conditions-1">
-            <value>Opresyon</value>
+            <value>Asm</value>
           </text>
           <text id="followed_up_conditions-2">
             <value>Nemoni</value>
@@ -456,6 +456,12 @@ Procédure :
           </text>
           <text id="/data/inputs/contact/_id:label">
             <value>Ki non pasyan an?</value>
+          </text>
+          <text id="/data/inputs/contact/sex:label">
+            <value>Sèks</value>
+          </text>
+          <text id="/data/inputs/contact/parent/parent/contact/phone:label">
+            <value>Telefòn enfimyè</value>
           </text>
           <text id="/data/respiratory_conditions_group:label">
             <value>Kondisyon Respiratwa</value>
@@ -533,31 +539,31 @@ Procédure :
             <value>Rezilta yo</value>
           </text>
           <text id="/data/results_group/res_tuberculosis:label">
-            <value>Tibèkiloz</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Tibèkiloz&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_tuberculosis_action:label">
             <value>Pasyan an ka gen tibèkiloz. Soumèt fòm lan epi ranpli egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
           </text>
           <text id="/data/results_group/res_asthma:label">
-            <value>Asm</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Asm&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_asthma_action:label">
             <value>Pasyan an ka gen Asm. Soumèt fòm lan epi ranpli egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
           </text>
           <text id="/data/results_group/res_pneumonia:label">
-            <value>Nemoni</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Nemoni&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_pneumonia_action:label">
             <value>Pasyan an ka gen nemoni. Soumèt fòm lan epi ranpli egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
           </text>
           <text id="/data/results_group/res_cardiac_decompensation_risk:label">
-            <value>Risk pou dekonpansasyon kadyak</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Risk pou dekonpansasyon kadyak&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_cardiac_decompensation_risk_action:label">
             <value>Pasyan an gen risk pou li gen dekonpansasyon kadyak. Soumèt fòm lan epi ranpli egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
           </text>
           <text id="/data/results_group/res_cardiac_decompensation:label">
-            <value>Dekonpansasyon kadyak</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Dekonpansasyon kadyak&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_cardiac_decompensation_action:label">
             <value>Pasyan an ka gen dekonpansasyon kadyak.
@@ -566,16 +572,16 @@ Pwosedi:
 - Voye l nan lopital la</value>
           </text>
           <text id="/data/results_group/res_flu_like_syndrome:label">
-            <value>Sendwòm gripal</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Sendwòm gripal&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_flu_like_syndrome_action:label">
             <value>Pasyan an gen yon sendwòm gripal. Soumèt fòm lan epi konplete egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
           </text>
           <text id="/data/null_results_group:label">
-            <value>Pa Gen Kondisyon Ki Ranpli</value>
+            <value>Pa gen pwoblèm ki jwenn</value>
           </text>
           <text id="/data/null_results_group/null_results_note:label">
-            <value>Pa gen okenn kondisyon ki te ranpli. Soumèt fòm lan epi konplete egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
+            <value>Fòm sa a pa jwenn okenn pwoblèm. Soumèt li, epi kontinye ak pwochen travay la.</value>
           </text>
           <text id="/data/inputs/source:label">
             <value>-</value>
@@ -598,9 +604,6 @@ Pwosedi:
           <text id="/data/inputs/contact/date_of_birth:label">
             <value>-</value>
           </text>
-          <text id="/data/inputs/contact/sex:label">
-            <value>-</value>
-          </text>
           <text id="/data/inputs/contact/chronic_asthma:label">
             <value>-</value>
           </text>
@@ -608,9 +611,6 @@ Pwosedi:
             <value>-</value>
           </text>
           <text id="/data/inputs/contact/parent/parent/contact/nurse_name:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact/parent/parent/contact/phone:label">
             <value>-</value>
           </text>
         </translation>

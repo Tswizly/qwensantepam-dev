@@ -18,5 +18,8 @@
     "person": false,
     "place": false,
     "expression": "ageInYears(contact) >= 6 && ageInYears(contact) <= 17"
-  }
+  },
+  "hidden_fields": [
+    "data"
+  ]
 }

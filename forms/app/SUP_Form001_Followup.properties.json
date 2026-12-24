@@ -17,5 +17,22 @@
   "context": {
     "person": false,
     "place": false
-  }
+  },
+  "hidden_fields": [
+    "followup_alert_details",
+    "followup_alert_type",
+    "followup_source_date",
+    "followup_source_form",
+    "followup_source_report_id",
+    "n_alert_death",
+    "n_alert_incident",
+    "n_alert_notifiable_disease",
+    "n_alert_open_visit",
+    "n_alert_undo_death",
+    "n_alert_urgent_referral",
+    "patient_id",
+    "patient_name",
+    "patient_uuid",
+    "place_id"
+  ]
 }

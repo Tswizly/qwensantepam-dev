@@ -243,7 +243,7 @@
             <value>Emergency Triage Summary</value>
           </text>
           <text id="/data/emergency_triage_summary/emergency_action_note:label">
-            <value>Emergency Symptoms Reported</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Emergency Symptoms Reported&lt;/div&gt;</value>
           </text>
           <text id="/data/emergency_triage_summary/emergency_action:label">
             <value>Refer patient immediately. Establish IV line if needed. Inform patient about specific measures to take during referral.</value>
@@ -458,7 +458,7 @@
             <value>Commencer le triage</value>
           </text>
           <text id="triage_choice-1">
-            <value>Sélectionner manuellement les formulaires d'état de santé</value>
+            <value>Sélectionner manuellement les formulaires de condition</value>
           </text>
           <text id="forms_adult-0">
             <value>Dépistage de l'anémie</value>
@@ -473,10 +473,10 @@
             <value>Dépistage de la fièvre et/ou du paludisme</value>
           </text>
           <text id="forms_adult-4">
-            <value>Hypertension / Dépistage des événements cardiovasculaires</value>
+            <value>Dépistage de l'hypertension / des événements cardiovasculaires</value>
           </text>
           <text id="forms_adult-5">
-            <value>Inscription à la grossesse, suivi ou situation d'urgence</value>
+            <value>Enregistrement de la grossesse, suivi ou situation d'urgence</value>
           </text>
           <text id="forms_adult-6">
             <value>Dépistage des affections respiratoires</value>
@@ -515,7 +515,7 @@
             <value>Dépistage de la fièvre et/ou du paludisme</value>
           </text>
           <text id="forms_elderly-5">
-            <value>Hypertension / Dépistage des événements cardiovasculaires</value>
+            <value>Dépistage de l'hypertension / des événements cardiovasculaires</value>
           </text>
           <text id="forms_elderly-6">
             <value>Dépistage des affections respiratoires</value>
@@ -596,10 +596,10 @@
             <value>Résumé du triage d'urgence</value>
           </text>
           <text id="/data/emergency_triage_summary/emergency_action_note:label">
-            <value>Symptômes d'urgence signalés</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Symptômes d'urgence signalés&lt;/div&gt;</value>
           </text>
           <text id="/data/emergency_triage_summary/emergency_action:label">
-            <value>Orienter immédiatement le patient vers un autre établissement. Poser une voie intraveineuse si nécessaire. Informer le patient des mesures spécifiques à prendre pendant son transfert.</value>
+            <value>Référer immédiatement le patient. Poser une voie intraveineuse si nécessaire. Informer le patient des mesures spécifiques à prendre pendant la référence.</value>
           </text>
           <text id="/data/vitals_general_group:label">
             <value>Signes vitaux et évaluation générale</value>
@@ -718,7 +718,7 @@
             <value>Non</value>
           </text>
           <text id="emergency_symptoms-0">
-            <value>Chanjman nan eta konsyans, kriz kourbasyon/kriz krizikal, enkapasite pou bwè, difikilte pou respire</value>
+            <value>Chanjman nan eta konsyans, kriz konvilsyon, enkapasite pou bwè, difikilte pou respire</value>
           </text>
           <text id="emergency_symptoms-1">
             <value>Chòk, tansyon ba, gwo emoraji, gwo dezidratasyon</value>
@@ -745,7 +745,7 @@
             <value>Senyen, doulè, kontraksyon, gwo maltèt, vizyon twoub, anfle/edèm</value>
           </text>
           <text id="general_symptoms_adult-5">
-            <value>Tous, souf kout oswa difikilte pou respire</value>
+            <value>Tous, respirasyon k ap sifle, oswa difikilte pou respire</value>
           </text>
           <text id="general_symptoms_adult-6">
             <value>Bouton sou po, gratèl, blesi oswa chanjman nan koulè po a</value>
@@ -754,7 +754,7 @@
             <value>Pèt mouvman toudenkou, paralizi nan figi, oswa difikilte pou pale</value>
           </text>
           <text id="general_symptoms_adult-8">
-            <value>Vizyon twoub, pèdi zye/vizyon, oswa doulè nan je</value>
+            <value>Vizyon twoub, pèdi vizyon, oswa doulè nan je</value>
           </text>
           <text id="general_symptoms_adult-9">
             <value>Doulè lè w ap pipi, ekoulman ki pa nòmal, oswa maleng nan pati prive</value>
@@ -784,7 +784,7 @@
             <value>Maltèt, doulè oswa kou rèd, vètij, kè plen, vizyon twoub</value>
           </text>
           <text id="general_symptoms_elderly-5">
-            <value>Tous, souf kout, difikilte pou respire, venn nan kou gonfle</value>
+            <value>Tous, respirasyon k ap sifle, souf kout, venn nan kou gonfle</value>
           </text>
           <text id="general_symptoms_elderly-6">
             <value>Bouton sou po, gratèl, blesi oswa chanjman nan koulè po a</value>
@@ -793,7 +793,7 @@
             <value>Pèt mouvman toudenkou, paralizi nan figi, oswa difikilte pou pale</value>
           </text>
           <text id="general_symptoms_elderly-8">
-            <value>Vizyon twoub, pèdi zye/vizyon, oswa doulè nan je</value>
+            <value>Vizyon twoub, pèdi vizyon, oswa doulè nan je</value>
           </text>
           <text id="general_symptoms_elderly-9">
             <value>Doulè lè w ap pipi, ekoulman ki pa nòmal, maleng nan pati prive, oswa retansyon pipi</value>
@@ -820,34 +820,34 @@
             <value>Depistaj dyabèt</value>
           </text>
           <text id="forms_adult-2">
-            <value>Dépistage des troubles digestifs</value>
+            <value>Depistaj pwoblèm dijestif</value>
           </text>
           <text id="forms_adult-3">
-            <value>Dépistage de la fièvre et/ou du paludisme</value>
+            <value>Depistaj lafyèv ak/oswa malarya</value>
           </text>
           <text id="forms_adult-4">
-            <value>Hypertension / Dépistage des événements cardiovasculaires</value>
+            <value>Depistaj tansyon wo / evènman kadyovaskilè</value>
           </text>
           <text id="forms_adult-5">
-            <value>Inscription à la grossesse, suivi ou situation d'urgence</value>
+            <value>Enskripsyon gwosès, swivi, oswa sitiyasyon ijans</value>
           </text>
           <text id="forms_adult-6">
-            <value>Dépistage des affections respiratoires</value>
+            <value>Depistaj pwoblèm respiratwa</value>
           </text>
           <text id="forms_adult-7">
-            <value>Dépistage des affections cutanées</value>
+            <value>Depistaj pwoblèm po</value>
           </text>
           <text id="forms_adult-8">
-            <value>Depistaj AVC yo</value>
+            <value>Depistaj konjesyon serebral (AVC)</value>
           </text>
           <text id="forms_adult-9">
             <value>Depistaj vizyèl</value>
           </text>
           <text id="forms_adult-10">
-            <value>Dépistage des infections urinaires et des IST</value>
+            <value>Depistaj enfeksyon nan pipi ak MST</value>
           </text>
           <text id="forms_adult-11">
-            <value>Swen jwèt yo</value>
+            <value>Swen blesi</value>
           </text>
           <text id="forms_adult-12">
             <value>Lòt / sentòm ki pa klase</value>
@@ -856,37 +856,37 @@
             <value>Depistaj anemi</value>
           </text>
           <text id="forms_elderly-1">
-            <value>Dépistage de la douleur chronique</value>
+            <value>Depistaj doulè kwonik</value>
           </text>
           <text id="forms_elderly-2">
             <value>Depistaj dyabèt</value>
           </text>
           <text id="forms_elderly-3">
-            <value>Dépistage des troubles digestifs</value>
+            <value>Depistaj pwoblèm dijestif</value>
           </text>
           <text id="forms_elderly-4">
-            <value>Dépistage de la fièvre et/ou du paludisme</value>
+            <value>Depistaj lafyèv ak/oswa malarya</value>
           </text>
           <text id="forms_elderly-5">
-            <value>Hypertension / Dépistage des événements cardiovasculaires</value>
+            <value>Depistaj tansyon wo / evènman kadyovaskilè</value>
           </text>
           <text id="forms_elderly-6">
-            <value>Dépistage des affections respiratoires</value>
+            <value>Depistaj pwoblèm respiratwa</value>
           </text>
           <text id="forms_elderly-7">
-            <value>Dépistage des affections cutanées</value>
+            <value>Depistaj pwoblèm po</value>
           </text>
           <text id="forms_elderly-8">
-            <value>Depistaj AVC yo</value>
+            <value>Depistaj konjesyon serebral (AVC)</value>
           </text>
           <text id="forms_elderly-9">
             <value>Depistaj vizyèl</value>
           </text>
           <text id="forms_elderly-10">
-            <value>Dépistage des infections urinaires et des IST</value>
+            <value>Depistaj enfeksyon nan pipi ak MST</value>
           </text>
           <text id="forms_elderly-11">
-            <value>Swen jwèt yo</value>
+            <value>Swen blesi</value>
           </text>
           <text id="forms_elderly-12">
             <value>Lòt / sentòm ki pa klase</value>
@@ -937,7 +937,7 @@
             <value>Èske ou ta renmen kòmanse triyaj oswa chwazi fòmilè kondisyon yo alamen pou ranpli?</value>
           </text>
           <text id="/data/emergency_triage_group:label">
-            <value>Triyaj Dijans</value>
+            <value>Triyaj ijans</value>
           </text>
           <text id="/data/emergency_triage_group/has_emergency_symptoms:label">
             <value>Èske gen nenpòt sentòm ijans ki prezan ?</value>
@@ -946,10 +946,10 @@
             <value>Ki sentòm ijans ki prezan ?</value>
           </text>
           <text id="/data/emergency_triage_summary:label">
-            <value>Rezime Triyaj Dijans</value>
+            <value>Rezime triyaj ijans</value>
           </text>
           <text id="/data/emergency_triage_summary/emergency_action_note:label">
-            <value>Sentòm Ijans Rapòte</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Sentòm Ijans Rapòte&lt;/div&gt;</value>
           </text>
           <text id="/data/emergency_triage_summary/emergency_action:label">
             <value>Voye pasyan an imedyatman. Mete an plas yon liy IV si sa nesesè. Enfòme pasyan an sou mezi espesifik pou pran pandan referans lan.</value>
@@ -979,7 +979,7 @@
             <value>Dwe ant 50 ak 100 %</value>
           </text>
           <text id="/data/vitals_general_group/pulse_ox:label">
-            <value>Sitiyasyon oksijèn (SpO2)</value>
+            <value>Saturasyon oksijèn (SpO2)</value>
           </text>
           <text id="/data/vitals_general_group/respiratory_rate:label">
             <value>Frekans respiratwa</value>
@@ -1006,10 +1006,10 @@
             <value>Chwazi Fòmilè yo</value>
           </text>
           <text id="/data/select_form/forms_elderly:label">
-            <value>Tanpri chwazi nan lis la anba fòm yo, pa bezwen pasyan an :</value>
+            <value>Tanpri chwazi nan lis ki anba a tout fòm pasyan an bezwen:</value>
           </text>
           <text id="/data/select_form/forms_adults:label">
-            <value>Tanpri chwazi nan lis la anba fòm yo, pa bezwen pasyan an :</value>
+            <value>Tanpri chwazi nan lis ki anba a tout fòm pasyan an bezwen:</value>
           </text>
           <text id="/data/next_steps_group:label">
             <value>Dapre evalyasyon oswa seleksyon yo, pasyan an ap gen pou ranpli fòmilè sa yo :</value>
@@ -1042,10 +1042,10 @@
             <value>- Fòmilè Pwoblèm Po</value>
           </text>
           <text id="/data/next_steps_group/note_stroke:label">
-            <value>- Fòmilè Kriz Apopleksi (AVC)</value>
+            <value>- Fòmilè Konjesyon Serebral (AVC)</value>
           </text>
           <text id="/data/next_steps_group/note_uti_std:label">
-            <value>- Fòmilè Enfeksyon nan Pipi ak Maladi Transmèt Seksyèlman (IST)</value>
+            <value>- Fòmilè Enfeksyon nan Pipi ak MST</value>
           </text>
           <text id="/data/next_steps_group/note_vision:label">
             <value>- Fòmilè Pwoblèm Je / Vizyon</value>

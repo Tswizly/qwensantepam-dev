@@ -45,7 +45,7 @@ Use it to avoid giving the same medicine twice and to spot patients who keep com
             <value>Using what you read</value>
           </text>
           <text id="/data/card_5/card_5_text:label">
-            <value>A known hypertensive patient gets a follow-up path on the hypertension form, so check the chronic conditions are right. If a chronic condition is missing, the summary will offer an **Update Patient Chronic Conditions** task.</value>
+            <value>A known hypertensive patient gets a follow-up path on the hypertension form, so check the chronic conditions are right. If a chronic condition is missing, the summary will offer an **Update Chronic Conditions** task.</value>
             <value form="image">jr://images/card_5.png</value>
           </text>
         </translation>
@@ -55,14 +55,14 @@ Use it to avoid giving the same medicine twice and to spot patients who keep com
           </text>
           <text id="/data/card_1/card_1_text:label">
             <value>Ouvrez le profil du patient et lisez-le avant le triage. En une minute, il vous dit qui est le patient, ce qu'il a et ce qu'il a reçu la dernière fois.</value>
-            <value form="image">jr://images/card_1.png</value>
+            <value form="image">jr://images/card_1_fr.png</value>
           </text>
           <text id="/data/card_2:label">
             <value>Le haut du profil</value>
           </text>
           <text id="/data/card_2/card_2_text:label">
             <value>Montre l'identifiant, l'âge, le sexe, le téléphone et la zone du patient. Corrigez une date de naissance erronée avant le triage, car l'âge décide des formulaires.</value>
-            <value form="image">jr://images/card_2.png</value>
+            <value form="image">jr://images/card_2_fr.png</value>
           </text>
           <text id="/data/card_3:label">
             <value>Carte État de santé actuel</value>
@@ -71,7 +71,7 @@ Use it to avoid giving the same medicine twice and to spot patients who keep com
             <value>- **Maladies chroniques** : hypertension, diabète, AVC antérieur ou asthme enregistrés sur le profil. Elles restent jusqu'à ce que quelqu'un modifie le profil.
 - **Affections récentes** : tout dépistage positif des 30 derniers jours, avec depuis quand, par exemple *Dépisté il y a 3 jours*.
 - **Aucune affection active** veut dire que rien n'a été trouvé en 30 jours.</value>
-            <value form="image">jr://images/card_3.png</value>
+            <value form="image">jr://images/card_3_fr.png</value>
           </text>
           <text id="/data/card_4:label">
             <value>Carte Historique des évaluations</value>
@@ -84,14 +84,14 @@ Use it to avoid giving the same medicine twice and to spot patients who keep com
 - **Médicaments distribués** avec les quantités
 
 Utilisez-la pour éviter de donner deux fois le même médicament et repérer les patients qui reviennent souvent.</value>
-            <value form="image">jr://images/card_4.png</value>
+            <value form="image">jr://images/card_4_fr.png</value>
           </text>
           <text id="/data/card_5:label">
             <value>Utiliser ce que vous lisez</value>
           </text>
           <text id="/data/card_5/card_5_text:label">
-            <value>Un patient hypertendu connu a un parcours de suivi dans le formulaire hypertension : vérifiez que les maladies chroniques sont justes. S'il en manque une, le résumé proposera une tâche **Mettre à jour les maladies chroniques du patient**.</value>
-            <value form="image">jr://images/card_5.png</value>
+            <value>Un patient hypertendu connu a un parcours de suivi dans le formulaire hypertension : vérifiez que les maladies chroniques sont justes. S'il en manque une, le résumé proposera une tâche **Mettre à jour les maladies chroniques**.</value>
+            <value form="image">jr://images/card_5_fr.png</value>
           </text>
         </translation>
         <translation lang="ht">
@@ -100,23 +100,23 @@ Utilisez-la pour éviter de donner deux fois le même médicament et repérer le
           </text>
           <text id="/data/card_1/card_1_text:label">
             <value>Louvri pwofil pasyan an epi li l anvan ou kòmanse triyaj. Nan yon minit li di w kiyès pasyan an ye, sa li genyen, ak sa yo te ba li dènye fwa.</value>
-            <value form="image">jr://images/card_1.png</value>
+            <value form="image">jr://images/card_1_fr.png</value>
           </text>
           <text id="/data/card_2:label">
             <value>Anlè pwofil la</value>
           </text>
           <text id="/data/card_2/card_2_text:label">
             <value>Montre nimewo idantifikasyon pasyan an, laj, sèks, nimewo telefòn, ak zòn li. Korije yon move dat nesans anvan triyaj, paske laj la deside ki fòm yo.</value>
-            <value form="image">jr://images/card_2.png</value>
+            <value form="image">jr://images/card_2_fr.png</value>
           </text>
           <text id="/data/card_3:label">
             <value>Kat Eta sante aktyèl</value>
           </text>
           <text id="/data/card_3/card_3_text:label">
             <value>- **Maladi kwonik**: tansyon, dyabèt, ansyen estwòk oswa opresyon ki anrejistre sou pwofil la. Yo rete la jiskaske yon moun modifye pwofil la.
-- **Maladi resan**: tout sa pasyan an te depiste pozitif pou li nan dènye 30 jou yo, ak depi konbyen tan.
+- **Maladi resan**: tout sa pasyan an te depiste pozitif pou li nan dènye 30 jou yo, ak depi konbyen tan, pa egzanp *Depiste sa gen 3 jou*.
 - **Pa gen maladi aktif** vle di yo pa jwenn anyen nan 30 jou.</value>
-            <value form="image">jr://images/card_3.png</value>
+            <value form="image">jr://images/card_3_fr.png</value>
           </text>
           <text id="/data/card_4:label">
             <value>Kat Istorik evalyasyon yo</value>
@@ -129,32 +129,32 @@ Utilisez-la pour éviter de donner deux fois le même médicament et repérer le
 - **Medikaman distribye** ak kantite yo bay
 
 Sèvi ak li pou pa bay menm medikaman an de fwa, e pou wè pasyan ki toujou ap tounen.</value>
-            <value form="image">jr://images/card_4.png</value>
+            <value form="image">jr://images/card_4_fr.png</value>
           </text>
           <text id="/data/card_5:label">
             <value>Sèvi ak sa ou li</value>
           </text>
           <text id="/data/card_5/card_5_text:label">
-            <value>Yon pasyan ki konnen li fè tansyon gen yon chemen swivi nan fòm tansyon an, kidonk verifye maladi kwonik yo bon. Si youn manke, rezime a ap ofri yon travay **Mete ajou maladi kwonik pasyan an**.</value>
-            <value form="image">jr://images/card_5.png</value>
+            <value>Yon pasyan ki konnen li fè tansyon gen yon chemen swivi nan fòm tansyon an, kidonk verifye maladi kwonik yo bon. Si youn manke, rezime a ap ofri yon travay **Mete ajou maladi kwonik**.</value>
+            <value form="image">jr://images/card_5_fr.png</value>
           </text>
         </translation>
       </itext>
       <instance>
         <data id="training:patient_profile_cards" version="2026122002" prefix="J1!training:patient_profile_cards!" delimiter="#">
-          <card_1>
+          <card_1 tag="hidden">
             <card_1_text/>
           </card_1>
-          <card_2>
+          <card_2 tag="hidden">
             <card_2_text/>
           </card_2>
-          <card_3>
+          <card_3 tag="hidden">
             <card_3_text/>
           </card_3>
-          <card_4>
+          <card_4 tag="hidden">
             <card_4_text/>
           </card_4>
-          <card_5>
+          <card_5 tag="hidden">
             <card_5_text/>
           </card_5>
           <meta tag="hidden">

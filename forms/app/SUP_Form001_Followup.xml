@@ -464,28 +464,28 @@
             <contact>
               <_id/>
               <name/>
-              <patient_id/>
+              <patient_id tag="hidden"/>
               <parent>
                 <_id/>
               </parent>
             </contact>
           </inputs>
-          <patient_uuid/>
-          <patient_id/>
-          <patient_name/>
-          <place_id/>
-          <followup_alert_type/>
-          <followup_source_report_id/>
-          <followup_source_form/>
-          <followup_source_date/>
-          <followup_alert_details/>
+          <patient_uuid tag="hidden"/>
+          <patient_id tag="hidden"/>
+          <patient_name tag="hidden"/>
+          <place_id tag="hidden"/>
+          <followup_alert_type tag="hidden"/>
+          <followup_source_report_id tag="hidden"/>
+          <followup_source_form tag="hidden"/>
+          <followup_source_date tag="hidden"/>
+          <followup_alert_details tag="hidden"/>
           <followup>
-            <n_alert_incident/>
-            <n_alert_death/>
-            <n_alert_undo_death/>
-            <n_alert_urgent_referral/>
-            <n_alert_notifiable_disease/>
-            <n_alert_open_visit/>
+            <n_alert_incident tag="hidden"/>
+            <n_alert_death tag="hidden"/>
+            <n_alert_undo_death tag="hidden"/>
+            <n_alert_urgent_referral tag="hidden"/>
+            <n_alert_notifiable_disease tag="hidden"/>
+            <n_alert_open_visit tag="hidden"/>
             <spoke_with_nurse/>
             <contact_method/>
             <referral_outcome/>

@@ -210,43 +210,43 @@
             <value>Results</value>
           </text>
           <text id="/data/results_group/res_severe_pneumonia:label">
-            <value>Severe Pneumonia or Very Severe Disease</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Severe Pneumonia or Very Severe Disease&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_severe_pneumonia_action:label">
             <value>The child may have severe pneumonia or another severe disease. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/results_group/res_psbi:label">
-            <value>Possible Serious Bacterial Infection or Very Serious Disease</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Possible Serious Bacterial Infection or Very Serious Disease&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_psbi_action:label">
             <value>Give first dose of intramuscular antibiotics (Ceftriaxone) and Acetaminophen. Advise mother how to keep infant warm. Refer URGENTLY to hospital.</value>
           </text>
           <text id="/data/results_group/res_local_infection:label">
-            <value>Local Bacterial Infection</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Local Bacterial Infection&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_local_infection_action:label">
             <value>Give oral amoxicillin for 5 days. Apply antibiotic ointment locally. Teach mother how to safely clean infected site. Continue breastfeeding. Follow-up in 3 days.</value>
           </text>
           <text id="/data/results_group/res_pneumonia:label">
-            <value>Pneumonia</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Pneumonia&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_pneumonia_action:label">
             <value>The child may have Pneumonia. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/results_group/res_cough_or_cold:label">
-            <value>Cough or Cold</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Cough or Cold&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_cough_or_cold_action:label">
             <value>The child may have a cough or cold. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/results_group/res_tonsillitis:label">
-            <value>Tonsillitis</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Tonsillitis&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_tonsillitis_action:label">
             <value>The child has Tonsillitis. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/results_group/res_flu_like_syndrome:label">
-            <value>Flu-Like Syndrome</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Flu-Like Syndrome&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_flu_like_syndrome_action:label">
             <value>The child may have Flu-Like Syndrome. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
@@ -255,19 +255,7 @@
             <value>No Results</value>
           </text>
           <text id="/data/null_results_group/null_results_note:label">
-            <value>No conditions were met. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
-          </text>
-          <text id="/data/calc_flu_like_syndrome:jr:constraintMsg">
-            <value>-</value>
-          </text>
-          <text id="/data/calc_cough_or_cold:jr:constraintMsg">
-            <value>-</value>
-          </text>
-          <text id="/data/calc_pneumonia:jr:constraintMsg">
-            <value>-</value>
-          </text>
-          <text id="/data/calc_tonsillitis:jr:constraintMsg">
-            <value>-</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;No problem found by this form. Submit it, then continue with the next task.&lt;/div&gt;</value>
           </text>
         </translation>
         <translation lang="fr">
@@ -472,68 +460,56 @@
           <text id="/data/respiratory_checkup_group/throat_appearance:label">
             <value>La gorge paraît-elle rouge, enflée ou recouverte de pus à l'examen ?</value>
           </text>
-          <text id="/data/calc_flu_like_syndrome:jr:constraintMsg">
-            <value> if(<output value=" /data/calc_severe_pneumonia "/> != 'true' and <output value=" /data/calc_psbi "/> != 'true' and <output value=" /data/calc_pneumonia "/> != 'true' and <output value=" /data/calc_infant_pneumonia "/> != 'true' and <output value=" /data/calc_local_infection "/> != 'true' and <output value=" /data/respiratory_checkup_group/fever_presence "/> = 'yes' and <output value=" /data/respiratory_checkup_group/runny_nose "/> = 'yes' and <output value=" /data/respiratory_checkup_group/child_coughing "/> = 'yes' and <output value=" /data/respiratory_checkup_group/poor_appetite "/> = 'yes', 'true', 'false')</value>
-          </text>
-          <text id="/data/calc_cough_or_cold:jr:constraintMsg">
-            <value> if(<output value=" /data/calc_severe_pneumonia "/> != 'true' and <output value=" /data/calc_psbi "/> != 'true' and <output value=" /data/calc_pneumonia "/> != 'true' and <output value=" /data/calc_infant_pneumonia "/> != 'true' and <output value=" /data/calc_local_infection "/> != 'true' and <output value=" /data/calc_tonsillitis "/> != 'true' and <output value=" /data/calc_flu_like_syndrome "/> != 'true' and (<output value=" /data/respiratory_checkup_group/child_coughing "/> = 'yes' or <output value=" /data/respiratory_checkup_group/runny_nose "/> = 'yes' or (<output value=" /data/patient_age_in_days "/> &gt;= 60 and <output value=" /data/respiratory_checkup_group/sore_throat "/> = 'yes')), 'true', 'false')</value>
-          </text>
           <text id="/data/results_group:label">
             <value>Résultats</value>
           </text>
           <text id="/data/results_group/res_severe_pneumonia:label">
-            <value>Pneumonie grave ou maladie très grave</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Pneumonie grave ou maladie très grave&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_severe_pneumonia_action:label">
-            <value>L'enfant peut souffrir d'une pneumonie sévère ou d'une autre maladie grave. Veuillez soumettre le formulaire et compléter l'examen médical, puis passer au formulaire récapitulatif des traitements et des consultations.</value>
+            <value>L'enfant peut souffrir d'une pneumonie sévère ou d'une autre maladie grave. Veuillez soumettre le formulaire et terminer l'examen, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
           </text>
           <text id="/data/results_group/res_psbi:label">
-            <value>Infection bactérienne sévère possible ou maladie très grave</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Infection bactérienne sévère possible ou maladie très grave&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_psbi_action:label">
             <value>Administrer la première dose d'antibiotique par voie intramusculaire (Ceftriaxone) et paracétamol. Conseiller à la mère de garder le nourrisson au chaud. Référer D'URGENCE à l'hôpital.</value>
           </text>
           <text id="/data/results_group/res_local_infection:label">
-            <value>Infection bactérienne locale</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Infection bactérienne locale&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_local_infection_action:label">
             <value>Donner de l'amoxicilline par voie orale pendant 5 jours. Appliquer une pommade antibiotique localement. Enseigner à la mère comment nettoyer le site infecté en toute sécurité. Continuer l'allaitement. Suivi dans 3 jours.</value>
           </text>
           <text id="/data/results_group/res_pneumonia:label">
-            <value>Pneumonie</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Pneumonie&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_pneumonia_action:label">
-            <value>L'enfant pourrait avoir une pneumonie. Veuillez soumettre le formulaire et compléter l'examen médical, puis passer au formulaire récapitulatif des médicaments et des consultations.</value>
+            <value>L'enfant pourrait avoir une pneumonie. Veuillez soumettre le formulaire et terminer l'examen, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
           </text>
           <text id="/data/results_group/res_cough_or_cold:label">
-            <value>Toux ou rhume</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Toux ou rhume&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_cough_or_cold_action:label">
-            <value>L'enfant peut avoir une toux ou un rhume. Veuillez soumettre le formulaire et compléter l'examen médical, puis passer au formulaire récapitulatif des médicaments et des consultations.</value>
+            <value>L'enfant peut avoir une toux ou un rhume. Veuillez soumettre le formulaire et terminer l'examen, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
           </text>
           <text id="/data/results_group/res_tonsillitis:label">
-            <value>Amygdalite</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Amygdalite&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_tonsillitis_action:label">
-            <value>L'enfant souffre d'une angine. Veuillez soumettre le formulaire et compléter l'examen médical, puis passer au formulaire récapitulatif des médicaments et des consultations.</value>
+            <value>L'enfant souffre d'une angine. Veuillez soumettre le formulaire et terminer l'examen, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
           </text>
           <text id="/data/results_group/res_flu_like_syndrome:label">
-            <value>Syndrome grippal</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Syndrome grippal&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_flu_like_syndrome_action:label">
-            <value>L'enfant présente peut-être un syndrome grippal. Veuillez soumettre le formulaire et compléter l'examen médical, puis passer au formulaire récapitulatif des traitements médicamenteux et des consultations.</value>
+            <value>L'enfant présente peut-être un syndrome grippal. Veuillez soumettre le formulaire et terminer l'examen, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
           </text>
           <text id="/data/null_results_group:label">
             <value>Aucun résultat</value>
           </text>
           <text id="/data/null_results_group/null_results_note:label">
-            <value>Aucune condition n'a été remplie. Veuillez soumettre le formulaire et compléter le bilan de santé, puis passer au formulaire récapitulatif des procédures médicales et de consultation.</value>
-          </text>
-          <text id="/data/calc_pneumonia:jr:constraintMsg">
-            <value>-</value>
-          </text>
-          <text id="/data/calc_tonsillitis:jr:constraintMsg">
-            <value>-</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Aucun problème trouvé par ce formulaire. Soumettez-le, puis passez à la tâche suivante.&lt;/div&gt;</value>
           </text>
         </translation>
         <translation lang="ht">
@@ -738,53 +714,47 @@
           <text id="/data/respiratory_checkup_group/throat_appearance:label">
             <value>Èske gòj la parèt wouj, anfle, oswa kouvri ak pi lè ou enspekte li?</value>
           </text>
-          <text id="/data/calc_pneumonia:jr:constraintMsg">
-            <value> if(<output value=" /data/patient_age_in_days "/> &gt;= 60 and <output value=" /data/calc_severe_pneumonia "/> != 'true' and (selected(<output value=" /data/respiratory_checkup_group/cough_danger_signs "/>, 'nasal_flaring') or (selected(<output value=" /data/respiratory_checkup_group/cough_danger_signs "/>, 'wheezing') and (<output value=" /data/respiratory_checkup_group/after_nebulising_breathing "/> = 'yes' or <output value=" /data/respiratory_checkup_group/after_nebulising_chest_indrawing "/> = 'yes')) or (not(selected(<output value=" /data/respiratory_checkup_group/cough_danger_signs "/>, 'wheezing')) and (<output value=" /data/calc_fast_breathing "/> = 'true' or selected(<output value=" /data/respiratory_checkup_group/cough_danger_signs "/>, 'chest_indrawing')))), 'true', 'false')</value>
-          </text>
-          <text id="/data/calc_tonsillitis:jr:constraintMsg">
-            <value> if(<output value=" /data/patient_age_in_days "/> &gt;= 60 and <output value=" /data/calc_severe_pneumonia "/> != 'true' and <output value=" /data/calc_pneumonia "/> != 'true' and <output value=" /data/respiratory_checkup_group/fever_presence "/> = 'yes' and <output value=" /data/respiratory_checkup_group/sore_throat "/> = 'yes' and <output value=" /data/respiratory_checkup_group/poor_appetite "/> = 'yes' and <output value=" /data/respiratory_checkup_group/throat_appearance "/> = 'yes', 'true', 'false')</value>
-          </text>
           <text id="/data/results_group:label">
             <value>Rezilta yo</value>
           </text>
           <text id="/data/results_group/res_severe_pneumonia:label">
-            <value>Nemoni grav oswa maladi ki trè grav</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Nemoni grav oswa maladi ki trè grav&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_severe_pneumonia_action:label">
             <value>Timoun nan ka gen yon nemoni grav oswa yon lòt maladi grav. Soumèt fòm lan epi ranpli egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
           </text>
           <text id="/data/results_group/res_psbi:label">
-            <value>Posib Enfeksyon Bakteryen Grav oswa Maladi Trè Grav</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Posib Enfeksyon Bakteryen Grav oswa Maladi Trè Grav&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_psbi_action:label">
-            <value>Bay premye dòz antibiyotik nan misk (Sèftriyaksòn) ak Asetaminofèn. Konseye manman an kijan pou l kenbe tibebe a cho sou wout lopital la. Refere TIBEBE A AN IJANS nan lopital la.</value>
+            <value>Bay premye dòz antibyotik nan misk (Sèftriyaksòn) ak Asetaminofèn. Konseye manman an kijan pou l kenbe tibebe a cho. Refere AN IJANS nan lopital.</value>
           </text>
           <text id="/data/results_group/res_local_infection:label">
-            <value>Enfeksyon Bakteryen Lokal</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Enfeksyon Bakteryen Lokal&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_local_infection_action:label">
-            <value>Bay amoksisilin nan bouch pandan 5 jou. Mete pomad antibiyotik sou kote a. Montre manman an kijan pou l netwaye kote ki enfekte a san danje. Kontinye bay tete. Enfimyè ap rele nan 3 jou.</value>
+            <value>Bay amoksisilin nan bouch pandan 5 jou. Mete ponmad antibyotik sou kote a. Montre manman an kijan pou l netwaye kote ki enfekte a san danje. Kontinye bay tete. Fè swivi nan 3 jou.</value>
           </text>
           <text id="/data/results_group/res_pneumonia:label">
-            <value>Nemoni</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Nemoni&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_pneumonia_action:label">
             <value>Timoun nan ka gen nemoni. Soumèt fòm lan epi ranpli egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
           </text>
           <text id="/data/results_group/res_cough_or_cold:label">
-            <value>Tous oswa grip</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Tous oswa grip&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_cough_or_cold_action:label">
             <value>Timoun nan ka gen yon tous oswa yon grip. Soumèt fòm lan epi ranpli egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
           </text>
           <text id="/data/results_group/res_tonsillitis:label">
-            <value>Tonsilit</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Amigdalit&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_tonsillitis_action:label">
             <value>Timoun nan gen amigdalit. Soumèt fòm lan epi ranpli egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
           </text>
           <text id="/data/results_group/res_flu_like_syndrome:label">
-            <value>Sendwòm grip la</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Sendwòm grip la&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_flu_like_syndrome_action:label">
             <value>Timoun nan ka gen Sendwòm Grip la. Soumèt fòm lan epi ranpli egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
@@ -793,13 +763,7 @@
             <value>Pa gen rezilta</value>
           </text>
           <text id="/data/null_results_group/null_results_note:label">
-            <value>Pa gen okenn kondisyon ki te ranpli. Soumèt fòm lan epi konplete egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
-          </text>
-          <text id="/data/calc_flu_like_syndrome:jr:constraintMsg">
-            <value>-</value>
-          </text>
-          <text id="/data/calc_cough_or_cold:jr:constraintMsg">
-            <value>-</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Fòm sa a pa jwenn okenn pwoblèm. Soumèt li, epi kontinye ak pwochen travay la.&lt;/div&gt;</value>
           </text>
         </translation>
       </itext>
@@ -879,7 +843,7 @@
             <oxygen_saturation/>
             <cough_danger_signs tag="hidden"/>
             <cough_danger_signs_label/>
-            <nebulizer_instructions_note/>
+            <nebulizer_instructions_note tag="hidden"/>
             <has_nebulizer_equipment tag="hidden"/>
             <has_nebulizer_equipment_label/>
             <after_nebulising_breathing tag="hidden"/>
@@ -1134,10 +1098,10 @@
       <bind nodeset="/data/calc_psbi" type="string" calculate="if( /data/patient_age_in_days  &lt; 60 and ( /data/respiratory_checkup_group/infant_feeding  = 'not_able_to_feed' or  /data/respiratory_checkup_group/infant_feeding  = 'not_feeding_well' or  /data/respiratory_checkup_group/infant_convulsions  = 'yes' or selected( /data/respiratory_checkup_group/cough_danger_signs , 'chest_indrawing') or  /data/respiratory_checkup_group/child_temperature  &gt;= 38 or ( /data/respiratory_checkup_group/child_temperature  &lt; 35.5 and  /data/respiratory_checkup_group/child_temperature  &gt; 0) or  /data/respiratory_checkup_group/infant_movement  = 'only_stimulated' or  /data/respiratory_checkup_group/infant_movement  = 'no_movement' or ( /data/patient_age_in_days  &lt; 7 and  /data/calc_fast_breathing  = 'true') or ( /data/respiratory_checkup_group/oxygen_saturation  &lt; 90 and  /data/respiratory_checkup_group/oxygen_saturation  &gt; 0)), 'true', 'false')"/>
       <bind nodeset="/data/calc_infant_pneumonia" type="string" calculate="if( /data/patient_age_in_days  &gt;= 7 and  /data/patient_age_in_days  &lt; 60 and  /data/calc_psbi  != 'true' and  /data/calc_fast_breathing  = 'true', 'true', 'false')"/>
       <bind nodeset="/data/calc_local_infection" type="string" calculate="if( /data/patient_age_in_days  &lt; 60 and  /data/calc_psbi  != 'true' and  /data/calc_infant_pneumonia  != 'true' and (selected( /data/respiratory_checkup_group/infant_infection_signs , 'umbilicus_red_pus') or selected( /data/respiratory_checkup_group/infant_infection_signs , 'skin_pustules')), 'true', 'false')"/>
-      <bind nodeset="/data/calc_pneumonia" type="string" jr:constraintMsg="jr:itext('/data/calc_pneumonia:jr:constraintMsg')" calculate="if( /data/calc_severe_pneumonia  != 'true' and (selected( /data/respiratory_checkup_group/cough_danger_signs , 'nasal_flaring') or (selected( /data/respiratory_checkup_group/cough_danger_signs , 'wheezing') and ( /data/respiratory_checkup_group/after_nebulising_breathing  = 'yes' or  /data/respiratory_checkup_group/after_nebulising_chest_indrawing  = 'yes')) or (not(selected( /data/respiratory_checkup_group/cough_danger_signs , 'wheezing')) and ( /data/calc_fast_breathing  = 'true' or selected( /data/respiratory_checkup_group/cough_danger_signs , 'chest_indrawing')))), 'true', 'false')"/>
-      <bind nodeset="/data/calc_tonsillitis" type="string" jr:constraintMsg="jr:itext('/data/calc_tonsillitis:jr:constraintMsg')" calculate="if( /data/calc_severe_pneumonia  != 'true' and  /data/calc_pneumonia  != 'true' and  /data/respiratory_checkup_group/fever_presence  = 'yes' and  /data/respiratory_checkup_group/sore_throat  = 'yes' and  /data/respiratory_checkup_group/poor_appetite  = 'yes' and  /data/respiratory_checkup_group/throat_appearance  = 'yes', 'true', 'false')"/>
-      <bind nodeset="/data/calc_flu_like_syndrome" type="string" jr:constraintMsg="jr:itext('/data/calc_flu_like_syndrome:jr:constraintMsg')" calculate="if( /data/calc_severe_pneumonia  != 'true' and  /data/calc_pneumonia  != 'true' and  /data/respiratory_checkup_group/fever_presence  = 'yes' and  /data/respiratory_checkup_group/runny_nose  = 'yes' and  /data/respiratory_checkup_group/child_coughing  = 'yes' and  /data/respiratory_checkup_group/poor_appetite  = 'yes', 'true', 'false')"/>
-      <bind nodeset="/data/calc_cough_or_cold" type="string" jr:constraintMsg="jr:itext('/data/calc_cough_or_cold:jr:constraintMsg')" calculate="if( /data/calc_severe_pneumonia  != 'true' and  /data/calc_pneumonia  != 'true' and  /data/calc_tonsillitis  != 'true' and  /data/calc_flu_like_syndrome  != 'true' and ( /data/respiratory_checkup_group/child_coughing  = 'yes' or  /data/respiratory_checkup_group/runny_nose  = 'yes' or  /data/respiratory_checkup_group/sore_throat  = 'yes'), 'true', 'false')"/>
+      <bind nodeset="/data/calc_pneumonia" type="string" calculate="if( /data/calc_severe_pneumonia  != 'true' and (selected( /data/respiratory_checkup_group/cough_danger_signs , 'nasal_flaring') or (selected( /data/respiratory_checkup_group/cough_danger_signs , 'wheezing') and ( /data/respiratory_checkup_group/after_nebulising_breathing  = 'yes' or  /data/respiratory_checkup_group/after_nebulising_chest_indrawing  = 'yes')) or (not(selected( /data/respiratory_checkup_group/cough_danger_signs , 'wheezing')) and ( /data/calc_fast_breathing  = 'true' or selected( /data/respiratory_checkup_group/cough_danger_signs , 'chest_indrawing')))), 'true', 'false')"/>
+      <bind nodeset="/data/calc_tonsillitis" type="string" calculate="if( /data/calc_severe_pneumonia  != 'true' and  /data/calc_pneumonia  != 'true' and  /data/respiratory_checkup_group/fever_presence  = 'yes' and  /data/respiratory_checkup_group/sore_throat  = 'yes' and  /data/respiratory_checkup_group/poor_appetite  = 'yes' and  /data/respiratory_checkup_group/throat_appearance  = 'yes', 'true', 'false')"/>
+      <bind nodeset="/data/calc_flu_like_syndrome" type="string" calculate="if( /data/calc_severe_pneumonia  != 'true' and  /data/calc_pneumonia  != 'true' and  /data/respiratory_checkup_group/fever_presence  = 'yes' and  /data/respiratory_checkup_group/runny_nose  = 'yes' and  /data/respiratory_checkup_group/child_coughing  = 'yes' and  /data/respiratory_checkup_group/poor_appetite  = 'yes', 'true', 'false')"/>
+      <bind nodeset="/data/calc_cough_or_cold" type="string" calculate="if( /data/calc_severe_pneumonia  != 'true' and  /data/calc_pneumonia  != 'true' and  /data/calc_tonsillitis  != 'true' and  /data/calc_flu_like_syndrome  != 'true' and ( /data/respiratory_checkup_group/child_coughing  = 'yes' or  /data/respiratory_checkup_group/runny_nose  = 'yes' or  /data/respiratory_checkup_group/sore_throat  = 'yes'), 'true', 'false')"/>
       <bind nodeset="/data/results_group" relevant=" /data/calc_severe_pneumonia  = 'true' or  /data/calc_psbi  = 'true' or  /data/calc_pneumonia  = 'true' or  /data/calc_infant_pneumonia  = 'true' or  /data/calc_local_infection  = 'true' or  /data/calc_tonsillitis  = 'true' or  /data/calc_cough_or_cold  = 'true' or  /data/calc_flu_like_syndrome  = 'true'"/>
       <bind nodeset="/data/results_group/res_severe_pneumonia" readonly="true()" type="string" relevant=" /data/calc_severe_pneumonia  = 'true'"/>
       <bind nodeset="/data/results_group/res_severe_pneumonia_action" readonly="true()" type="string" relevant=" /data/calc_severe_pneumonia  = 'true'"/>

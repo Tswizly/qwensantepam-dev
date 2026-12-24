@@ -146,13 +146,13 @@ DOB Calendar: <output value=" /data/contact/ephemeral_dob/dob_calendar "/>
 DOB ISO: <output value=" /data/contact/ephemeral_dob/dob_iso "/></value>
           </text>
           <text id="/data/contact/phone:jr:constraintMsg">
-            <value>Please enter a valid local number, or use the standard international format, which includes a plus sign (+) and country code. For example: +254712345678</value>
+            <value>This number is not valid or is already used by another person in the app. Enter a different number, with the country code. For example: +509 3412 3456</value>
           </text>
           <text id="/data/contact/phone:label">
             <value>Phone Number</value>
           </text>
           <text id="/data/contact/phone_alternate:jr:constraintMsg">
-            <value>Please enter a valid local number, or use the standard international format, which includes a plus sign (+) and country code. For example: +254712345678</value>
+            <value>This number is not valid or is already used by another person in the app. Enter a different number, with the country code. For example: +509 3412 3456</value>
           </text>
           <text id="/data/contact/phone_alternate:label">
             <value>Alternate Phone Number</value>
@@ -193,10 +193,10 @@ DOB ISO: <output value=" /data/contact/ephemeral_dob/dob_iso "/></value>
             <value>Non</value>
           </text>
           <text id="male_female-0">
-            <value>Femelle</value>
+            <value>Femme</value>
           </text>
           <text id="male_female-1">
-            <value>Mâle</value>
+            <value>Homme</value>
           </text>
           <text id="contact-0">
             <value>Créer une nouvelle personne</value>
@@ -238,7 +238,7 @@ DOB ISO: <output value=" /data/contact/ephemeral_dob/dob_iso "/></value>
             <value>Département du pays</value>
           </text>
           <text id="place_type-1">
-            <value>Région de supervision</value>
+            <value>Région du superviseur</value>
           </text>
           <text id="place_type-2">
             <value>Zone infirmière</value>
@@ -327,13 +327,13 @@ Date de naissance calendaire : <output value=" /data/contact/ephemeral_dob/dob_c
 Date de naissance ISO : <output value=" /data/contact/ephemeral_dob/dob_iso "/></value>
           </text>
           <text id="/data/contact/phone:jr:constraintMsg">
-            <value>Veuillez saisir un numéro local valide ou utiliser le format international standard, qui comprend un signe plus (+) et l'indicatif du pays. Par exemple : +254712345678</value>
+            <value>Ce numéro n'est pas valide ou est déjà utilisé par une autre personne dans l'application. Saisissez un autre numéro, avec l'indicatif du pays. Par exemple : +509 3412 3456</value>
           </text>
           <text id="/data/contact/phone:label">
             <value>Numéro de téléphone</value>
           </text>
           <text id="/data/contact/phone_alternate:jr:constraintMsg">
-            <value>Veuillez saisir un numéro local valide ou utiliser le format international standard, qui comprend un signe plus (+) et l'indicatif du pays. Par exemple : +254712345678</value>
+            <value>Ce numéro n'est pas valide ou est déjà utilisé par une autre personne dans l'application. Saisissez un autre numéro, avec l'indicatif du pays. Par exemple : +509 3412 3456</value>
           </text>
           <text id="/data/contact/phone_alternate:label">
             <value>Numéro de téléphone alternatif</value>
@@ -508,13 +508,13 @@ Kalandriye Dat Nesans: <output value=" /data/contact/ephemeral_dob/dob_calendar 
 Dat Nesans ISO: <output value=" /data/contact/ephemeral_dob/dob_iso "/></value>
           </text>
           <text id="/data/contact/phone:jr:constraintMsg">
-            <value>Tanpri antre yon nimewo lokal ki valab, oubyen itilize fòma entènasyonal estanda a, ki gen ladan yon siy plis (+) ak kòd peyi a. Pa egzanp: +254712345678</value>
+            <value>Nimewo sa a pa valab oswa yon lòt moun deja itilize li nan aplikasyon an. Antre yon lòt nimewo, ak kòd peyi a. Pa egzanp: +509 3412 3456</value>
           </text>
           <text id="/data/contact/phone:label">
             <value>Nimewo Telefòn</value>
           </text>
           <text id="/data/contact/phone_alternate:jr:constraintMsg">
-            <value>Tanpri antre yon nimewo lokal ki valab, oubyen itilize fòma entènasyonal estanda a, ki gen ladan yon siy plis (+) ak kòd peyi a. Pa egzanp: +254712345678</value>
+            <value>Nimewo sa a pa valab oswa yon lòt moun deja itilize li nan aplikasyon an. Antre yon lòt nimewo, ak kòd peyi a. Pa egzanp: +509 3412 3456</value>
           </text>
           <text id="/data/contact/phone_alternate:label">
             <value>Nimewo Telefòn Altènatif</value>

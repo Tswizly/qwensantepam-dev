@@ -18,5 +18,9 @@
     "person": false,
     "place": false,
     "expression": "ageInYears(contact) >= 18"
-  }
-}
+  },
+  "hidden_fields": [
+    "_triage_bp_diastolic",
+    "_triage_bp_systolic"
+  ]
+}

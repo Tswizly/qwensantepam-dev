@@ -218,6 +218,12 @@
           <text id="/data/inputs/source_id:label">
             <value>Source ID</value>
           </text>
+          <text id="/data/inputs/user/contact_id:label">
+            <value>Contact</value>
+          </text>
+          <text id="/data/inputs/contact/_id:label">
+            <value>Contact</value>
+          </text>
           <text id="/data/select_items:label">
             <value>Select the category of what you want to return</value>
           </text>
@@ -1043,6 +1049,9 @@
           <text id="/data/summary/s_malaria_rdt:label">
             <value> Malaria Rapid Test: **<output value=" /data/stock/___malaria_rdt/malaria_rdt___count "/> unit**</value>
           </text>
+          <text id="/data/out:label">
+            <value>Stock totals</value>
+          </text>
         </translation>
         <translation lang="ht">
           <text id="categories-0">
@@ -1257,6 +1266,12 @@
           </text>
           <text id="/data/inputs/source_id:label">
             <value>Source ID</value>
+          </text>
+          <text id="/data/inputs/user/contact_id:label">
+            <value>Kontak</value>
+          </text>
+          <text id="/data/inputs/contact/_id:label">
+            <value>Kontak</value>
           </text>
           <text id="/data/select_items:label">
             <value>Chwazi kategori sa ou vle retounen an</value>
@@ -2083,6 +2098,9 @@
           <text id="/data/summary/s_malaria_rdt:label">
             <value> Tès rapid malarya: **<output value=" /data/stock/___malaria_rdt/malaria_rdt___count "/> inite**</value>
           </text>
+          <text id="/data/out:label">
+            <value>Total estòk</value>
+          </text>
         </translation>
         <translation lang="fr">
           <text id="categories-0">
@@ -2298,6 +2316,12 @@
           <text id="/data/inputs/source_id:label">
             <value>Source ID</value>
           </text>
+          <text id="/data/inputs/user/contact_id:label">
+            <value>Contact</value>
+          </text>
+          <text id="/data/inputs/contact/_id:label">
+            <value>Contact</value>
+          </text>
           <text id="/data/select_items:label">
             <value>Sélectionnez la catégorie de ce que vous souhaitez retourner</value>
           </text>
@@ -2314,7 +2338,7 @@
             <value>Amoxicilline 500mg</value>
           </text>
           <text id="/data/stock/___amoxicillin_tab_500mg/supply_amoxicillin_tab_500mg:label">
-            <value>Quantité de unité</value>
+            <value>Nombre d'unités</value>
           </text>
           <text id="/data/stock/___amoxicillin_tab_500mg/supply_amoxicillin_tab_500mg:hint">
             <value> Ajouter la quantité: <output value=" /data/stock/___amoxicillin_tab_500mg/supply_amoxicillin_tab_500mg "/> unité</value>
@@ -2323,7 +2347,7 @@
             <value>Paracétamol 500mg</value>
           </text>
           <text id="/data/stock/___paracetamol_tab_500mg/supply_paracetamol_tab_500mg:label">
-            <value>Quantité de unité</value>
+            <value>Nombre d'unités</value>
           </text>
           <text id="/data/stock/___paracetamol_tab_500mg/supply_paracetamol_tab_500mg:hint">
             <value> Ajouter la quantité: <output value=" /data/stock/___paracetamol_tab_500mg/supply_paracetamol_tab_500mg "/> unité</value>
@@ -2332,7 +2356,7 @@
             <value>Salbutamol 4mg</value>
           </text>
           <text id="/data/stock/___salbutamol_tab_4mg/supply_salbutamol_tab_4mg:label">
-            <value>Quantité de unité</value>
+            <value>Nombre d'unités</value>
           </text>
           <text id="/data/stock/___salbutamol_tab_4mg/supply_salbutamol_tab_4mg:hint">
             <value> Ajouter la quantité: <output value=" /data/stock/___salbutamol_tab_4mg/supply_salbutamol_tab_4mg "/> unité</value>
@@ -2341,7 +2365,7 @@
             <value>Zinc comprimé 20 mg</value>
           </text>
           <text id="/data/stock/___zinc_tab_20mg/supply_zinc_tab_20mg:label">
-            <value>Quantité de unité</value>
+            <value>Nombre d'unités</value>
           </text>
           <text id="/data/stock/___zinc_tab_20mg/supply_zinc_tab_20mg:hint">
             <value> Ajouter la quantité: <output value=" /data/stock/___zinc_tab_20mg/supply_zinc_tab_20mg "/> unité</value>
@@ -2350,7 +2374,7 @@
             <value>Ciprofloxacine 500mg</value>
           </text>
           <text id="/data/stock/___ciprofloxacin_tab_500mg/supply_ciprofloxacin_tab_500mg:label">
-            <value>Quantité de unité</value>
+            <value>Nombre d'unités</value>
           </text>
           <text id="/data/stock/___ciprofloxacin_tab_500mg/supply_ciprofloxacin_tab_500mg:hint">
             <value> Ajouter la quantité: <output value=" /data/stock/___ciprofloxacin_tab_500mg/supply_ciprofloxacin_tab_500mg "/> unité</value>
@@ -2359,7 +2383,7 @@
             <value>Cloxacilline 500mg</value>
           </text>
           <text id="/data/stock/___cloxacillin_tab_500mg/supply_cloxacillin_tab_500mg:label">
-            <value>Quantité de unité</value>
+            <value>Nombre d'unités</value>
           </text>
           <text id="/data/stock/___cloxacillin_tab_500mg/supply_cloxacillin_tab_500mg:hint">
             <value> Ajouter la quantité: <output value=" /data/stock/___cloxacillin_tab_500mg/supply_cloxacillin_tab_500mg "/> unité</value>
@@ -2368,7 +2392,7 @@
             <value>Griséofulvine comprimé 125 mg</value>
           </text>
           <text id="/data/stock/___griseofulvin_tab_125mg/supply_griseofulvin_tab_125mg:label">
-            <value>Quantité de unité</value>
+            <value>Nombre d'unités</value>
           </text>
           <text id="/data/stock/___griseofulvin_tab_125mg/supply_griseofulvin_tab_125mg:hint">
             <value> Ajouter la quantité: <output value=" /data/stock/___griseofulvin_tab_125mg/supply_griseofulvin_tab_125mg "/> unité</value>
@@ -2377,7 +2401,7 @@
             <value>Fer et Acide Folique</value>
           </text>
           <text id="/data/stock/___iron_folic_acid_tab/supply_iron_folic_acid_tab:label">
-            <value>Quantité de unité</value>
+            <value>Nombre d'unités</value>
           </text>
           <text id="/data/stock/___iron_folic_acid_tab/supply_iron_folic_acid_tab:hint">
             <value> Ajouter la quantité: <output value=" /data/stock/___iron_folic_acid_tab/supply_iron_folic_acid_tab "/> unité</value>
@@ -2386,7 +2410,7 @@
             <value>Albendazole comprimé 400 mg</value>
           </text>
           <text id="/data/stock/___albendazole_tab_400mg/supply_albendazole_tab_400mg:label">
-            <value>Quantité de unité</value>
+            <value>Nombre d'unités</value>
           </text>
           <text id="/data/stock/___albendazole_tab_400mg/supply_albendazole_tab_400mg:hint">
             <value> Ajouter la quantité: <output value=" /data/stock/___albendazole_tab_400mg/supply_albendazole_tab_400mg "/> unité</value>
@@ -2395,7 +2419,7 @@
             <value>Oméprazole 20mg</value>
           </text>
           <text id="/data/stock/___omeprazole_tab_20mg/supply_omeprazole_tab_20mg:label">
-            <value>Quantité de unité</value>
+            <value>Nombre d'unités</value>
           </text>
           <text id="/data/stock/___omeprazole_tab_20mg/supply_omeprazole_tab_20mg:hint">
             <value> Ajouter la quantité: <output value=" /data/stock/___omeprazole_tab_20mg/supply_omeprazole_tab_20mg "/> unité</value>
@@ -2404,7 +2428,7 @@
             <value>Nifédipine 10mg</value>
           </text>
           <text id="/data/stock/___nifedipine_tab_10mg/supply_nifedipine_tab_10mg:label">
-            <value>Quantité de unité</value>
+            <value>Nombre d'unités</value>
           </text>
           <text id="/data/stock/___nifedipine_tab_10mg/supply_nifedipine_tab_10mg:hint">
             <value> Ajouter la quantité: <output value=" /data/stock/___nifedipine_tab_10mg/supply_nifedipine_tab_10mg "/> unité</value>
@@ -2413,7 +2437,7 @@
             <value>Nifédipine 20mg</value>
           </text>
           <text id="/data/stock/___nifedipine_tab_20mg/supply_nifedipine_tab_20mg:label">
-            <value>Quantité de unité</value>
+            <value>Nombre d'unités</value>
           </text>
           <text id="/data/stock/___nifedipine_tab_20mg/supply_nifedipine_tab_20mg:hint">
             <value> Ajouter la quantité: <output value=" /data/stock/___nifedipine_tab_20mg/supply_nifedipine_tab_20mg "/> unité</value>
@@ -2422,7 +2446,7 @@
             <value>HCTZ comprimé 25 mg</value>
           </text>
           <text id="/data/stock/___hctz_tab_25mg/supply_hctz_tab_25mg:label">
-            <value>Quantité de unité</value>
+            <value>Nombre d'unités</value>
           </text>
           <text id="/data/stock/___hctz_tab_25mg/supply_hctz_tab_25mg:hint">
             <value> Ajouter la quantité: <output value=" /data/stock/___hctz_tab_25mg/supply_hctz_tab_25mg "/> unité</value>
@@ -2431,7 +2455,7 @@
             <value>Énalapril 10mg</value>
           </text>
           <text id="/data/stock/___enalapril_tab_10mg/supply_enalapril_tab_10mg:label">
-            <value>Quantité de unité</value>
+            <value>Nombre d'unités</value>
           </text>
           <text id="/data/stock/___enalapril_tab_10mg/supply_enalapril_tab_10mg:hint">
             <value> Ajouter la quantité: <output value=" /data/stock/___enalapril_tab_10mg/supply_enalapril_tab_10mg "/> unité</value>
@@ -2440,7 +2464,7 @@
             <value>Metformine 500mg</value>
           </text>
           <text id="/data/stock/___metformin_tab_500mg/supply_metformin_tab_500mg:label">
-            <value>Quantité de unité</value>
+            <value>Nombre d'unités</value>
           </text>
           <text id="/data/stock/___metformin_tab_500mg/supply_metformin_tab_500mg:hint">
             <value> Ajouter la quantité: <output value=" /data/stock/___metformin_tab_500mg/supply_metformin_tab_500mg "/> unité</value>
@@ -2449,7 +2473,7 @@
             <value>Métronidazole 500mg</value>
           </text>
           <text id="/data/stock/___metronidazole_tab_500mg/supply_metronidazole_tab_500mg:label">
-            <value>Quantité de unité</value>
+            <value>Nombre d'unités</value>
           </text>
           <text id="/data/stock/___metronidazole_tab_500mg/supply_metronidazole_tab_500mg:hint">
             <value> Ajouter la quantité: <output value=" /data/stock/___metronidazole_tab_500mg/supply_metronidazole_tab_500mg "/> unité</value>
@@ -2458,7 +2482,7 @@
             <value>Tinidazole 500mg</value>
           </text>
           <text id="/data/stock/___tinidazole_tab_500mg/supply_tinidazole_tab_500mg:label">
-            <value>Quantité de unité</value>
+            <value>Nombre d'unités</value>
           </text>
           <text id="/data/stock/___tinidazole_tab_500mg/supply_tinidazole_tab_500mg:hint">
             <value> Ajouter la quantité: <output value=" /data/stock/___tinidazole_tab_500mg/supply_tinidazole_tab_500mg "/> unité</value>
@@ -2467,7 +2491,7 @@
             <value>Chloroquine 150mg</value>
           </text>
           <text id="/data/stock/___chloroquine_tab_150mg/supply_chloroquine_tab_150mg:label">
-            <value>Quantité de unité</value>
+            <value>Nombre d'unités</value>
           </text>
           <text id="/data/stock/___chloroquine_tab_150mg/supply_chloroquine_tab_150mg:hint">
             <value> Ajouter la quantité: <output value=" /data/stock/___chloroquine_tab_150mg/supply_chloroquine_tab_150mg "/> unité</value>
@@ -2476,7 +2500,7 @@
             <value>Doxycycline 100mg</value>
           </text>
           <text id="/data/stock/___doxycycline_tab_100mg/supply_doxycycline_tab_100mg:label">
-            <value>Quantité de unité</value>
+            <value>Nombre d'unités</value>
           </text>
           <text id="/data/stock/___doxycycline_tab_100mg/supply_doxycycline_tab_100mg:hint">
             <value> Ajouter la quantité: <output value=" /data/stock/___doxycycline_tab_100mg/supply_doxycycline_tab_100mg "/> unité</value>
@@ -2485,7 +2509,7 @@
             <value>Cotrimoxazole comprimé 400/80 mg</value>
           </text>
           <text id="/data/stock/___cotrimoxazole_tab_400_80mg/supply_cotrimoxazole_tab_400_80mg:label">
-            <value>Quantité de unité</value>
+            <value>Nombre d'unités</value>
           </text>
           <text id="/data/stock/___cotrimoxazole_tab_400_80mg/supply_cotrimoxazole_tab_400_80mg:hint">
             <value> Ajouter la quantité: <output value=" /data/stock/___cotrimoxazole_tab_400_80mg/supply_cotrimoxazole_tab_400_80mg "/> unité</value>
@@ -2494,7 +2518,7 @@
             <value>Mioflex Forte</value>
           </text>
           <text id="/data/stock/___mioflex_forte_tab/supply_mioflex_forte_tab:label">
-            <value>Quantité de unité</value>
+            <value>Nombre d'unités</value>
           </text>
           <text id="/data/stock/___mioflex_forte_tab/supply_mioflex_forte_tab:hint">
             <value> Ajouter la quantité: <output value=" /data/stock/___mioflex_forte_tab/supply_mioflex_forte_tab "/> unité</value>
@@ -2503,7 +2527,7 @@
             <value>Azithromycine comprimé 500 mg</value>
           </text>
           <text id="/data/stock/___azithromycin_tab_500mg/supply_azithromycin_tab_500mg:label">
-            <value>Quantité de unité</value>
+            <value>Nombre d'unités</value>
           </text>
           <text id="/data/stock/___azithromycin_tab_500mg/supply_azithromycin_tab_500mg:hint">
             <value> Ajouter la quantité: <output value=" /data/stock/___azithromycin_tab_500mg/supply_azithromycin_tab_500mg "/> unité</value>
@@ -2512,7 +2536,7 @@
             <value>Vitamine C comprimé</value>
           </text>
           <text id="/data/stock/___vitamin_c_tab/supply_vitamin_c_tab:label">
-            <value>Quantité de unité</value>
+            <value>Nombre d'unités</value>
           </text>
           <text id="/data/stock/___vitamin_c_tab/supply_vitamin_c_tab:hint">
             <value> Ajouter la quantité: <output value=" /data/stock/___vitamin_c_tab/supply_vitamin_c_tab "/> unité</value>
@@ -2521,7 +2545,7 @@
             <value>Broncoviral</value>
           </text>
           <text id="/data/stock/___broncoviral_tab/supply_broncoviral_tab:label">
-            <value>Quantité de unité</value>
+            <value>Nombre d'unités</value>
           </text>
           <text id="/data/stock/___broncoviral_tab/supply_broncoviral_tab:hint">
             <value> Ajouter la quantité: <output value=" /data/stock/___broncoviral_tab/supply_broncoviral_tab "/> unité</value>
@@ -2530,7 +2554,7 @@
             <value>Amoxicilline suspension 250 mg/5 ml</value>
           </text>
           <text id="/data/stock/___amoxicillin_susp_250mg_5ml/supply_amoxicillin_susp_250mg_5ml:label">
-            <value>Quantité de unité</value>
+            <value>Nombre d'unités</value>
           </text>
           <text id="/data/stock/___amoxicillin_susp_250mg_5ml/supply_amoxicillin_susp_250mg_5ml:hint">
             <value> Ajouter la quantité: <output value=" /data/stock/___amoxicillin_susp_250mg_5ml/supply_amoxicillin_susp_250mg_5ml "/> unité</value>
@@ -2539,7 +2563,7 @@
             <value>Amoxicilline suspension 125 mg/5 ml</value>
           </text>
           <text id="/data/stock/___amoxicillin_susp_125mg_5ml/supply_amoxicillin_susp_125mg_5ml:label">
-            <value>Quantité de unité</value>
+            <value>Nombre d'unités</value>
           </text>
           <text id="/data/stock/___amoxicillin_susp_125mg_5ml/supply_amoxicillin_susp_125mg_5ml:hint">
             <value> Ajouter la quantité: <output value=" /data/stock/___amoxicillin_susp_125mg_5ml/supply_amoxicillin_susp_125mg_5ml "/> unité</value>
@@ -2548,7 +2572,7 @@
             <value>Paracétamol sirop 120 mg/5 ml</value>
           </text>
           <text id="/data/stock/___paracetamol_syrup_120mg_5ml/supply_paracetamol_syrup_120mg_5ml:label">
-            <value>Quantité de unité</value>
+            <value>Nombre d'unités</value>
           </text>
           <text id="/data/stock/___paracetamol_syrup_120mg_5ml/supply_paracetamol_syrup_120mg_5ml:hint">
             <value> Ajouter la quantité: <output value=" /data/stock/___paracetamol_syrup_120mg_5ml/supply_paracetamol_syrup_120mg_5ml "/> unité</value>
@@ -2557,7 +2581,7 @@
             <value>Salbutamol sirop 2 mg/5 ml</value>
           </text>
           <text id="/data/stock/___salbutamol_syrup_2mg_5ml/supply_salbutamol_syrup_2mg_5ml:label">
-            <value>Quantité de unité</value>
+            <value>Nombre d'unités</value>
           </text>
           <text id="/data/stock/___salbutamol_syrup_2mg_5ml/supply_salbutamol_syrup_2mg_5ml:hint">
             <value> Ajouter la quantité: <output value=" /data/stock/___salbutamol_syrup_2mg_5ml/supply_salbutamol_syrup_2mg_5ml "/> unité</value>
@@ -2566,7 +2590,7 @@
             <value>Ciprofloxacine suspension 250 mg/5 ml</value>
           </text>
           <text id="/data/stock/___ciprofloxacin_susp_250mg_5ml/supply_ciprofloxacin_susp_250mg_5ml:label">
-            <value>Quantité de unité</value>
+            <value>Nombre d'unités</value>
           </text>
           <text id="/data/stock/___ciprofloxacin_susp_250mg_5ml/supply_ciprofloxacin_susp_250mg_5ml:hint">
             <value> Ajouter la quantité: <output value=" /data/stock/___ciprofloxacin_susp_250mg_5ml/supply_ciprofloxacin_susp_250mg_5ml "/> unité</value>
@@ -2575,7 +2599,7 @@
             <value>Cloxacilline suspension 250 mg/5 ml</value>
           </text>
           <text id="/data/stock/___cloxacillin_susp_250mg_5ml/supply_cloxacillin_susp_250mg_5ml:label">
-            <value>Quantité de unité</value>
+            <value>Nombre d'unités</value>
           </text>
           <text id="/data/stock/___cloxacillin_susp_250mg_5ml/supply_cloxacillin_susp_250mg_5ml:hint">
             <value> Ajouter la quantité: <output value=" /data/stock/___cloxacillin_susp_250mg_5ml/supply_cloxacillin_susp_250mg_5ml "/> unité</value>
@@ -2584,7 +2608,7 @@
             <value>Oméprazole Injectable</value>
           </text>
           <text id="/data/stock/___omeprazole_inj_40mg/supply_omeprazole_inj_40mg:label">
-            <value>Quantité de unité</value>
+            <value>Nombre d'unités</value>
           </text>
           <text id="/data/stock/___omeprazole_inj_40mg/supply_omeprazole_inj_40mg:hint">
             <value> Ajouter la quantité: <output value=" /data/stock/___omeprazole_inj_40mg/supply_omeprazole_inj_40mg "/> unité</value>
@@ -2593,7 +2617,7 @@
             <value>Buscopan Injectable</value>
           </text>
           <text id="/data/stock/___buscopan_inj_20mg/supply_buscopan_inj_20mg:label">
-            <value>Quantité de unité</value>
+            <value>Nombre d'unités</value>
           </text>
           <text id="/data/stock/___buscopan_inj_20mg/supply_buscopan_inj_20mg:hint">
             <value> Ajouter la quantité: <output value=" /data/stock/___buscopan_inj_20mg/supply_buscopan_inj_20mg "/> unité</value>
@@ -2602,7 +2626,7 @@
             <value>Pénicilline Benzathine Injectable</value>
           </text>
           <text id="/data/stock/___benzathine_penicillin_inj_2_4mu/supply_benzathine_penicillin_inj_2_4mu:label">
-            <value>Quantité de unité</value>
+            <value>Nombre d'unités</value>
           </text>
           <text id="/data/stock/___benzathine_penicillin_inj_2_4mu/supply_benzathine_penicillin_inj_2_4mu:hint">
             <value> Ajouter la quantité: <output value=" /data/stock/___benzathine_penicillin_inj_2_4mu/supply_benzathine_penicillin_inj_2_4mu "/> unité</value>
@@ -2611,7 +2635,7 @@
             <value>Dexaméthasone Injectable</value>
           </text>
           <text id="/data/stock/___dexamethasone_inj_8mg/supply_dexamethasone_inj_8mg:label">
-            <value>Quantité de unité</value>
+            <value>Nombre d'unités</value>
           </text>
           <text id="/data/stock/___dexamethasone_inj_8mg/supply_dexamethasone_inj_8mg:hint">
             <value> Ajouter la quantité: <output value=" /data/stock/___dexamethasone_inj_8mg/supply_dexamethasone_inj_8mg "/> unité</value>
@@ -2620,7 +2644,7 @@
             <value>Métamizole injectable</value>
           </text>
           <text id="/data/stock/___metamizol_inj/supply_metamizol_inj:label">
-            <value>Quantité de unité</value>
+            <value>Nombre d'unités</value>
           </text>
           <text id="/data/stock/___metamizol_inj/supply_metamizol_inj:hint">
             <value> Ajouter la quantité: <output value=" /data/stock/___metamizol_inj/supply_metamizol_inj "/> unité</value>
@@ -2629,7 +2653,7 @@
             <value>Furosémide injectable</value>
           </text>
           <text id="/data/stock/___furosemide_inj/supply_furosemide_inj:label">
-            <value>Quantité de unité</value>
+            <value>Nombre d'unités</value>
           </text>
           <text id="/data/stock/___furosemide_inj/supply_furosemide_inj:hint">
             <value> Ajouter la quantité: <output value=" /data/stock/___furosemide_inj/supply_furosemide_inj "/> unité</value>
@@ -2638,7 +2662,7 @@
             <value>Ceftriaxone injectable</value>
           </text>
           <text id="/data/stock/___ceftriaxone_inj/supply_ceftriaxone_inj:label">
-            <value>Quantité de unité</value>
+            <value>Nombre d'unités</value>
           </text>
           <text id="/data/stock/___ceftriaxone_inj/supply_ceftriaxone_inj:hint">
             <value> Ajouter la quantité: <output value=" /data/stock/___ceftriaxone_inj/supply_ceftriaxone_inj "/> unité</value>
@@ -2647,7 +2671,7 @@
             <value>Glucose injectable</value>
           </text>
           <text id="/data/stock/___glucose_inj/supply_glucose_inj:label">
-            <value>Quantité de unité</value>
+            <value>Nombre d'unités</value>
           </text>
           <text id="/data/stock/___glucose_inj/supply_glucose_inj:hint">
             <value> Ajouter la quantité: <output value=" /data/stock/___glucose_inj/supply_glucose_inj "/> unité</value>
@@ -2656,7 +2680,7 @@
             <value>Ringer Lactate injectable</value>
           </text>
           <text id="/data/stock/___ringer_lactate_iv/supply_ringer_lactate_iv:label">
-            <value>Quantité de unité</value>
+            <value>Nombre d'unités</value>
           </text>
           <text id="/data/stock/___ringer_lactate_iv/supply_ringer_lactate_iv:hint">
             <value> Ajouter la quantité: <output value=" /data/stock/___ringer_lactate_iv/supply_ringer_lactate_iv "/> unité</value>
@@ -2665,7 +2689,7 @@
             <value>Gel Litacid</value>
           </text>
           <text id="/data/stock/___litacid_gel/supply_litacid_gel:label">
-            <value>Quantité de unité</value>
+            <value>Nombre d'unités</value>
           </text>
           <text id="/data/stock/___litacid_gel/supply_litacid_gel:hint">
             <value> Ajouter la quantité: <output value=" /data/stock/___litacid_gel/supply_litacid_gel "/> unité</value>
@@ -2674,7 +2698,7 @@
             <value>Lotion à la calamine</value>
           </text>
           <text id="/data/stock/___calamine_lotion/supply_calamine_lotion:label">
-            <value>Quantité de unité</value>
+            <value>Nombre d'unités</value>
           </text>
           <text id="/data/stock/___calamine_lotion/supply_calamine_lotion:hint">
             <value> Ajouter la quantité: <output value=" /data/stock/___calamine_lotion/supply_calamine_lotion "/> unité</value>
@@ -2683,7 +2707,7 @@
             <value>Lotion de benzoate de benzyle 25%</value>
           </text>
           <text id="/data/stock/___benzyl_benzoate_lotion_25pct/supply_benzyl_benzoate_lotion_25pct:label">
-            <value>Quantité de unité</value>
+            <value>Nombre d'unités</value>
           </text>
           <text id="/data/stock/___benzyl_benzoate_lotion_25pct/supply_benzyl_benzoate_lotion_25pct:hint">
             <value> Ajouter la quantité: <output value=" /data/stock/___benzyl_benzoate_lotion_25pct/supply_benzyl_benzoate_lotion_25pct "/> unité</value>
@@ -2692,7 +2716,7 @@
             <value>Pommade triple antibiotique</value>
           </text>
           <text id="/data/stock/___triple_antibiotic_oint/supply_triple_antibiotic_oint:label">
-            <value>Quantité de unité</value>
+            <value>Nombre d'unités</value>
           </text>
           <text id="/data/stock/___triple_antibiotic_oint/supply_triple_antibiotic_oint:hint">
             <value> Ajouter la quantité: <output value=" /data/stock/___triple_antibiotic_oint/supply_triple_antibiotic_oint "/> unité</value>
@@ -2701,7 +2725,7 @@
             <value>Crème au kétoconazole</value>
           </text>
           <text id="/data/stock/___ketoconazole_cream/supply_ketoconazole_cream:label">
-            <value>Quantité de unité</value>
+            <value>Nombre d'unités</value>
           </text>
           <text id="/data/stock/___ketoconazole_cream/supply_ketoconazole_cream:hint">
             <value> Ajouter la quantité: <output value=" /data/stock/___ketoconazole_cream/supply_ketoconazole_cream "/> unité</value>
@@ -2710,7 +2734,7 @@
             <value>Sachet de SRO</value>
           </text>
           <text id="/data/stock/___ors_sachet/supply_ors_sachet:label">
-            <value>Quantité de unité</value>
+            <value>Nombre d'unités</value>
           </text>
           <text id="/data/stock/___ors_sachet/supply_ors_sachet:hint">
             <value> Ajouter la quantité: <output value=" /data/stock/___ors_sachet/supply_ors_sachet "/> unité</value>
@@ -2719,7 +2743,7 @@
             <value>Capsule de vitamine A (total)</value>
           </text>
           <text id="/data/stock/___vitamin_a_cap/supply_vitamin_a_cap:label">
-            <value>Quantité de unité</value>
+            <value>Nombre d'unités</value>
           </text>
           <text id="/data/stock/___vitamin_a_cap/supply_vitamin_a_cap:hint">
             <value> Ajouter la quantité: <output value=" /data/stock/___vitamin_a_cap/supply_vitamin_a_cap "/> unité</value>
@@ -2728,7 +2752,7 @@
             <value>Perfusion IV</value>
           </text>
           <text id="/data/stock/___iv_line/supply_iv_line:label">
-            <value>Quantité de unité</value>
+            <value>Nombre d'unités</value>
           </text>
           <text id="/data/stock/___iv_line/supply_iv_line:hint">
             <value> Ajouter la quantité: <output value=" /data/stock/___iv_line/supply_iv_line "/> unité</value>
@@ -2737,7 +2761,7 @@
             <value>Lancettes</value>
           </text>
           <text id="/data/stock/___lancet/supply_lancet:label">
-            <value>Quantité de unité</value>
+            <value>Nombre d'unités</value>
           </text>
           <text id="/data/stock/___lancet/supply_lancet:hint">
             <value> Ajouter la quantité: <output value=" /data/stock/___lancet/supply_lancet "/> unité</value>
@@ -2746,7 +2770,7 @@
             <value>Bandelettes de glycémie</value>
           </text>
           <text id="/data/stock/___glucose_test_strip/supply_glucose_test_strip:label">
-            <value>Quantité de unité</value>
+            <value>Nombre d'unités</value>
           </text>
           <text id="/data/stock/___glucose_test_strip/supply_glucose_test_strip:hint">
             <value> Ajouter la quantité: <output value=" /data/stock/___glucose_test_strip/supply_glucose_test_strip "/> unité</value>
@@ -2755,7 +2779,7 @@
             <value>Cathéter IV 16G</value>
           </text>
           <text id="/data/stock/___iv_catheter_16g/supply_iv_catheter_16g:label">
-            <value>Quantité de unité</value>
+            <value>Nombre d'unités</value>
           </text>
           <text id="/data/stock/___iv_catheter_16g/supply_iv_catheter_16g:hint">
             <value> Ajouter la quantité: <output value=" /data/stock/___iv_catheter_16g/supply_iv_catheter_16g "/> unité</value>
@@ -2764,7 +2788,7 @@
             <value>Cathéter IV 18G</value>
           </text>
           <text id="/data/stock/___iv_catheter_18g/supply_iv_catheter_18g:label">
-            <value>Quantité de unité</value>
+            <value>Nombre d'unités</value>
           </text>
           <text id="/data/stock/___iv_catheter_18g/supply_iv_catheter_18g:hint">
             <value> Ajouter la quantité: <output value=" /data/stock/___iv_catheter_18g/supply_iv_catheter_18g "/> unité</value>
@@ -2773,7 +2797,7 @@
             <value>Cathéter IV 20G</value>
           </text>
           <text id="/data/stock/___iv_catheter_20g/supply_iv_catheter_20g:label">
-            <value>Quantité de unité</value>
+            <value>Nombre d'unités</value>
           </text>
           <text id="/data/stock/___iv_catheter_20g/supply_iv_catheter_20g:hint">
             <value> Ajouter la quantité: <output value=" /data/stock/___iv_catheter_20g/supply_iv_catheter_20g "/> unité</value>
@@ -2782,7 +2806,7 @@
             <value>Cathéter IV 22G</value>
           </text>
           <text id="/data/stock/___iv_catheter_22g/supply_iv_catheter_22g:label">
-            <value>Quantité de unité</value>
+            <value>Nombre d'unités</value>
           </text>
           <text id="/data/stock/___iv_catheter_22g/supply_iv_catheter_22g:hint">
             <value> Ajouter la quantité: <output value=" /data/stock/___iv_catheter_22g/supply_iv_catheter_22g "/> unité</value>
@@ -2791,7 +2815,7 @@
             <value>Cathéter IV 24G</value>
           </text>
           <text id="/data/stock/___iv_catheter_24g/supply_iv_catheter_24g:label">
-            <value>Quantité de unité</value>
+            <value>Nombre d'unités</value>
           </text>
           <text id="/data/stock/___iv_catheter_24g/supply_iv_catheter_24g:hint">
             <value> Ajouter la quantité: <output value=" /data/stock/___iv_catheter_24g/supply_iv_catheter_24g "/> unité</value>
@@ -2800,7 +2824,7 @@
             <value>Sonde de Levin taille 5</value>
           </text>
           <text id="/data/stock/___levin_tube_5/supply_levin_tube_5:label">
-            <value>Quantité de unité</value>
+            <value>Nombre d'unités</value>
           </text>
           <text id="/data/stock/___levin_tube_5/supply_levin_tube_5:hint">
             <value> Ajouter la quantité: <output value=" /data/stock/___levin_tube_5/supply_levin_tube_5 "/> unité</value>
@@ -2809,7 +2833,7 @@
             <value>Sonde de Levin taille 6</value>
           </text>
           <text id="/data/stock/___levin_tube_6/supply_levin_tube_6:label">
-            <value>Quantité de unité</value>
+            <value>Nombre d'unités</value>
           </text>
           <text id="/data/stock/___levin_tube_6/supply_levin_tube_6:hint">
             <value> Ajouter la quantité: <output value=" /data/stock/___levin_tube_6/supply_levin_tube_6 "/> unité</value>
@@ -2818,7 +2842,7 @@
             <value>Sonde de Levin taille 8</value>
           </text>
           <text id="/data/stock/___levin_tube_8/supply_levin_tube_8:label">
-            <value>Quantité de unité</value>
+            <value>Nombre d'unités</value>
           </text>
           <text id="/data/stock/___levin_tube_8/supply_levin_tube_8:hint">
             <value> Ajouter la quantité: <output value=" /data/stock/___levin_tube_8/supply_levin_tube_8 "/> unité</value>
@@ -2827,7 +2851,7 @@
             <value>Seringue 5 ml</value>
           </text>
           <text id="/data/stock/___syringe_5ml/supply_syringe_5ml:label">
-            <value>Quantité de unité</value>
+            <value>Nombre d'unités</value>
           </text>
           <text id="/data/stock/___syringe_5ml/supply_syringe_5ml:hint">
             <value> Ajouter la quantité: <output value=" /data/stock/___syringe_5ml/supply_syringe_5ml "/> unité</value>
@@ -2836,7 +2860,7 @@
             <value>Gants propres (boîte de 100)</value>
           </text>
           <text id="/data/stock/___gloves_clean_100/supply_gloves_clean_100:label">
-            <value>Quantité de unité</value>
+            <value>Nombre d'unités</value>
           </text>
           <text id="/data/stock/___gloves_clean_100/supply_gloves_clean_100:hint">
             <value> Ajouter la quantité: <output value=" /data/stock/___gloves_clean_100/supply_gloves_clean_100 "/> unité</value>
@@ -2845,7 +2869,7 @@
             <value>Gants stériles 7,5</value>
           </text>
           <text id="/data/stock/___gloves_sterile_7_5/supply_gloves_sterile_7_5:label">
-            <value>Quantité de unité</value>
+            <value>Nombre d'unités</value>
           </text>
           <text id="/data/stock/___gloves_sterile_7_5/supply_gloves_sterile_7_5:hint">
             <value> Ajouter la quantité: <output value=" /data/stock/___gloves_sterile_7_5/supply_gloves_sterile_7_5 "/> unité</value>
@@ -2854,7 +2878,7 @@
             <value>Gaze stérile 4x4</value>
           </text>
           <text id="/data/stock/___gauze_sterile_4x4/supply_gauze_sterile_4x4:label">
-            <value>Quantité de unité</value>
+            <value>Nombre d'unités</value>
           </text>
           <text id="/data/stock/___gauze_sterile_4x4/supply_gauze_sterile_4x4:hint">
             <value> Ajouter la quantité: <output value=" /data/stock/___gauze_sterile_4x4/supply_gauze_sterile_4x4 "/> unité</value>
@@ -2863,7 +2887,7 @@
             <value>Sparadrap 2,5 cm</value>
           </text>
           <text id="/data/stock/___adhesive_tape_2_5cm/supply_adhesive_tape_2_5cm:label">
-            <value>Quantité de unité</value>
+            <value>Nombre d'unités</value>
           </text>
           <text id="/data/stock/___adhesive_tape_2_5cm/supply_adhesive_tape_2_5cm:hint">
             <value> Ajouter la quantité: <output value=" /data/stock/___adhesive_tape_2_5cm/supply_adhesive_tape_2_5cm "/> unité</value>
@@ -2872,7 +2896,7 @@
             <value>Masque facial</value>
           </text>
           <text id="/data/stock/___face_mask/supply_face_mask:label">
-            <value>Quantité de unité</value>
+            <value>Nombre d'unités</value>
           </text>
           <text id="/data/stock/___face_mask/supply_face_mask:hint">
             <value> Ajouter la quantité: <output value=" /data/stock/___face_mask/supply_face_mask "/> unité</value>
@@ -2881,7 +2905,7 @@
             <value>Bandelettes urinaires</value>
           </text>
           <text id="/data/stock/___urine_test_strip/supply_urine_test_strip:label">
-            <value>Quantité de unité</value>
+            <value>Nombre d'unités</value>
           </text>
           <text id="/data/stock/___urine_test_strip/supply_urine_test_strip:hint">
             <value> Ajouter la quantité: <output value=" /data/stock/___urine_test_strip/supply_urine_test_strip "/> unité</value>
@@ -2890,7 +2914,7 @@
             <value>Test de grossesse</value>
           </text>
           <text id="/data/stock/___pregnancy_test/supply_pregnancy_test:label">
-            <value>Quantité de unité</value>
+            <value>Nombre d'unités</value>
           </text>
           <text id="/data/stock/___pregnancy_test/supply_pregnancy_test:hint">
             <value> Ajouter la quantité: <output value=" /data/stock/___pregnancy_test/supply_pregnancy_test "/> unité</value>
@@ -2899,7 +2923,7 @@
             <value>Test H. pylori</value>
           </text>
           <text id="/data/stock/___h_pylori_test/supply_h_pylori_test:label">
-            <value>Quantité de unité</value>
+            <value>Nombre d'unités</value>
           </text>
           <text id="/data/stock/___h_pylori_test/supply_h_pylori_test:hint">
             <value> Ajouter la quantité: <output value=" /data/stock/___h_pylori_test/supply_h_pylori_test "/> unité</value>
@@ -2908,7 +2932,7 @@
             <value>Test rapide du paludisme</value>
           </text>
           <text id="/data/stock/___malaria_rdt/supply_malaria_rdt:label">
-            <value>Quantité de unité</value>
+            <value>Nombre d'unités</value>
           </text>
           <text id="/data/stock/___malaria_rdt/supply_malaria_rdt:hint">
             <value> Ajouter la quantité: <output value=" /data/stock/___malaria_rdt/supply_malaria_rdt "/> unité</value>
@@ -3122,6 +3146,9 @@
           </text>
           <text id="/data/summary/s_malaria_rdt:label">
             <value> Test rapide du paludisme: **<output value=" /data/stock/___malaria_rdt/malaria_rdt___count "/> unité**</value>
+          </text>
+          <text id="/data/out:label">
+            <value>Totaux du stock</value>
           </text>
         </translation>
       </itext>
@@ -4072,8 +4099,8 @@
       <bind nodeset="/data/inputs" relevant="./source='user'"/>
       <bind nodeset="/data/inputs/source" type="string"/>
       <bind nodeset="/data/inputs/source_id" type="string"/>
-      <bind nodeset="/data/inputs/user/contact_id" type="db:person"/>
-      <bind nodeset="/data/inputs/contact/_id" type="db:person" required="true()"/>
+      <bind nodeset="/data/inputs/user/contact_id" type="string"/>
+      <bind nodeset="/data/inputs/contact/_id" type="string" required="true()"/>
       <bind nodeset="/data/inputs/contact/name" type="string"/>
       <bind nodeset="/data/inputs/contact/parent/_id" type="string"/>
       <bind nodeset="/data/place_id" type="string" calculate="../inputs/contact/parent/_id"/>
@@ -4574,15 +4601,16 @@
       <input ref="/data/inputs/source_id" appearance="hidden">
         <label ref="jr:itext('/data/inputs/source_id:label')"/>
       </input>
-      <group ref="/data/inputs/user">
-        <input ref="/data/inputs/user/contact_id" appearance="db-object"/>
+      <group appearance="field-list" ref="/data/inputs/user">
+        <input ref="/data/inputs/user/contact_id" appearance="select-contact type-person">
+          <label ref="jr:itext('/data/inputs/user/contact_id:label')"/>
+        </input>
       </group>
-      <group ref="/data/inputs/contact">
-        <input ref="/data/inputs/contact/_id" appearance="db-object"/>
-        <input ref="/data/inputs/contact/name" appearance="hidden"/>
-        <group appearance="hidden" ref="/data/inputs/contact/parent">
-          <input ref="/data/inputs/contact/parent/_id"/>
-        </group>
+      <group appearance="field-list" ref="/data/inputs/contact">
+        <input ref="/data/inputs/contact/_id" appearance="select-contact type-person">
+          <label ref="jr:itext('/data/inputs/contact/_id:label')"/>
+        </input>
+        <group appearance="field-list" ref="/data/inputs/contact/parent"/>
       </group>
     </group>
     <group appearance="field-list" ref="/data/select_items">
@@ -5284,10 +5312,12 @@
         <label ref="jr:itext('/data/summary/s_malaria_rdt:label')"/>
       </input>
     </group>
-    <group appearance="hidden" ref="/data/out"/>
+    <group appearance="hidden" ref="/data/out">
+      <label ref="jr:itext('/data/out:label')"/>
+    </group>
     <group appearance="field-list" ref="/data/stock_supply_doc">
-      <group ref="/data/stock_supply_doc/contact"/>
-      <group ref="/data/stock_supply_doc/fields"/>
+      <group appearance="field-list" ref="/data/stock_supply_doc/contact"/>
+      <group appearance="field-list" ref="/data/stock_supply_doc/fields"/>
     </group>
   </h:body>
 </h:html>

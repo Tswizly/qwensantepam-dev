@@ -61,10 +61,10 @@ Confirm only what you actually gave. If you gave less or nothing, leave it blank
             <value>Votre liste de tâches</value>
           </text>
           <text id="/data/card_1/card_1_text:label">
-            <value>**Tâches** montre ce que l'application attend de vous. Chaque tâche indique le patient, le formulaire et l'échéance, par exemple **1 jour restant**.
+            <value>**Tâches** montre ce que l'application attend de vous. Chaque tâche indique le patient, le formulaire et l'échéance, par exemple **À faire aujourd'hui** ou **1 jour restant**.
 
 Touchez une tâche pour ouvrir son formulaire. Le patient est déjà rempli.</value>
-            <value form="image">jr://images/card_1.png</value>
+            <value form="image">jr://images/card_1_fr.png</value>
           </text>
           <text id="/data/card_2:label">
             <value>Finir les formulaires le jour même</value>
@@ -73,14 +73,14 @@ Touchez une tâche pour ouvrir son formulaire. Le patient est déjà rempli.</va
             <value>Une tâche de formulaire de condition apparaît le jour du triage et doit être faite le jour même. À minuit, elle disparaît de votre liste.
 
 Le résumé final n'apparaît que lorsque tous les formulaires de ce triage sont faits : une tâche manquée signifie aucun résumé pour cette visite.</value>
-            <value form="image">jr://images/card_2.png</value>
+            <value form="image">jr://images/card_2_fr.png</value>
           </text>
           <text id="/data/card_3:label">
             <value>Le résumé reste plus longtemps</value>
           </text>
           <text id="/data/card_3/card_3_text:label">
             <value>La tâche de résumé final reste ouverte 30 jours. Remplissez-la quand même pendant la visite, avec le patient, pour donner les médicaments et les conseils qu'elle indique.</value>
-            <value form="image">jr://images/card_3.png</value>
+            <value form="image">jr://images/card_3_fr.png</value>
           </text>
           <text id="/data/card_4:label">
             <value>Bien remplir un formulaire</value>
@@ -89,7 +89,7 @@ Le résumé final n'apparaît que lorsque tous les formulaires de ce triage sont
             <value>- Répondez à chaque question obligatoire pour pouvoir continuer.
 - Lisez la page des résultats avant d'envoyer : elle dit ce que le patient a et quoi faire maintenant.
 - Quitter un formulaire en cours fait perdre ce que vous avez saisi.</value>
-            <value form="image">jr://images/card_4.png</value>
+            <value form="image">jr://images/card_4_fr.png</value>
           </text>
           <text id="/data/card_5:label">
             <value>Les confirmations de médicaments comptent</value>
@@ -98,14 +98,14 @@ Le résumé final n'apparaît que lorsque tous les formulaires de ce triage sont
             <value>Chaque médicament confirmé sur un résumé est retiré de votre stock et apparaît dans l'historique du patient.
 
 Ne confirmez que ce que vous avez vraiment donné. Si vous avez donné moins ou rien, laissez vide et expliquez dans la case qui apparaît.</value>
-            <value form="image">jr://images/card_5.png</value>
+            <value form="image">jr://images/card_5_fr.png</value>
           </text>
           <text id="/data/card_6:label">
             <value>Corriger une erreur</value>
           </text>
           <text id="/data/card_6/card_6_text:label">
             <value>Ouvrez **Rapports**, trouvez le formulaire et utilisez l'option de modification pour le corriger. Prévenez votre superviseur si l'erreur a changé le traitement donné.</value>
-            <value form="image">jr://images/card_6.png</value>
+            <value form="image">jr://images/card_6_fr.png</value>
           </text>
         </translation>
         <translation lang="ht">
@@ -113,10 +113,10 @@ Ne confirmez que ce que vous avez vraiment donné. Si vous avez donné moins ou 
             <value>Lis travay ou</value>
           </text>
           <text id="/data/card_1/card_1_text:label">
-            <value>**Tasks** montre sa aplikasyon an bezwen ou fè apre. Chak travay bay non pasyan an, fòm nan, ak ki lè pou fini l.
+            <value>**Travay** montre sa aplikasyon an bezwen ou fè apre. Chak travay bay non pasyan an, fòm nan, ak ki lè pou fini l, pa egzanp **Pou jodi a** oswa **1 jou ki rete**.
 
 Peze yon travay pou louvri fòm li. Non pasyan an deja ranpli.</value>
-            <value form="image">jr://images/card_1.png</value>
+            <value form="image">jr://images/card_1_fr.png</value>
           </text>
           <text id="/data/card_2:label">
             <value>Fini fòm yo menm jou a</value>
@@ -125,14 +125,14 @@ Peze yon travay pou louvri fòm li. Non pasyan an deja ranpli.</value>
             <value>Yon travay pou fòm pwoblèm parèt jou triyaj la, e ou dwe fini l menm jou a. A minwi li soti nan lis ou.
 
 Rezime final la parèt sèlman lè tout fòm triyaj sa a fini. Si ou rate yon travay, vizit sa a p ap gen rezime.</value>
-            <value form="image">jr://images/card_2.png</value>
+            <value form="image">jr://images/card_2_fr.png</value>
           </text>
           <text id="/data/card_3:label">
             <value>Rezime a rete pi lontan</value>
           </text>
           <text id="/data/card_3/card_3_text:label">
             <value>Travay rezime final la rete louvri pandan 30 jou. Men, ranpli l pandan vizit la, pandan pasyan an la avè w, pou w ka bay medikaman ak konsèy li bay yo.</value>
-            <value form="image">jr://images/card_3.png</value>
+            <value form="image">jr://images/card_3_fr.png</value>
           </text>
           <text id="/data/card_4:label">
             <value>Ranpli yon fòm byen</value>
@@ -141,7 +141,7 @@ Rezime final la parèt sèlman lè tout fòm triyaj sa a fini. Si ou rate yon tr
             <value>- Reponn chak kesyon ki obligatwa pou w ka kontinye.
 - Li paj rezilta a anvan w voye: li di w sa pasyan an genyen ak sa pou w fè kounye a.
 - Si ou kite yon fòm anvan ou fini, ou pèdi sa ou te antre.</value>
-            <value form="image">jr://images/card_4.png</value>
+            <value form="image">jr://images/card_4_fr.png</value>
           </text>
           <text id="/data/card_5:label">
             <value>Konfimasyon medikaman enpòtan</value>
@@ -150,35 +150,35 @@ Rezime final la parèt sèlman lè tout fòm triyaj sa a fini. Si ou rate yon tr
             <value>Chak medikaman ou konfime sou yon rezime soti nan stòk ou, e li parèt nan istorik pasyan an.
 
 Konfime sèlman sa ou bay vre. Si ou bay mwens oswa anyen, kite l vid epi esplike nan bwat ki parèt la.</value>
-            <value form="image">jr://images/card_5.png</value>
+            <value form="image">jr://images/card_5_fr.png</value>
           </text>
           <text id="/data/card_6:label">
             <value>Korije yon erè</value>
           </text>
           <text id="/data/card_6/card_6_text:label">
-            <value>Louvri **Reports**, jwenn fòm nan, epi sèvi ak opsyon modifye a pou korije l. Di sipèvizè w si erè a te chanje tretman ou te bay la.</value>
-            <value form="image">jr://images/card_6.png</value>
+            <value>Louvri **Rapò**, jwenn fòm nan, epi sèvi ak opsyon modifye a pou korije l. Di sipèvizè w si erè a te chanje tretman ou te bay la.</value>
+            <value form="image">jr://images/card_6_fr.png</value>
           </text>
         </translation>
       </itext>
       <instance>
         <data id="training:tasks_and_forms" version="2026122002" prefix="J1!training:tasks_and_forms!" delimiter="#">
-          <card_1>
+          <card_1 tag="hidden">
             <card_1_text/>
           </card_1>
-          <card_2>
+          <card_2 tag="hidden">
             <card_2_text/>
           </card_2>
-          <card_3>
+          <card_3 tag="hidden">
             <card_3_text/>
           </card_3>
-          <card_4>
+          <card_4 tag="hidden">
             <card_4_text/>
           </card_4>
-          <card_5>
+          <card_5 tag="hidden">
             <card_5_text/>
           </card_5>
-          <card_6>
+          <card_6 tag="hidden">
             <card_6_text/>
           </card_6>
           <meta tag="hidden">

@@ -66,7 +66,7 @@
             <value>Respiratory Conditions</value>
           </text>
           <text id="/data/respiratory_conditions_group/asthma_exists:label">
-            <value><output value=" /data/patient_name "/> has Asthma listed as a known condition.</value>
+            <value> &lt;div style="margin-left:-2rem"&gt;<output value=" /data/patient_name "/> has Asthma listed as a known condition.&lt;/div&gt;</value>
           </text>
           <text id="/data/respiratory_conditions_group/adult_coughing:label">
             <value>Does the adult have a cough?</value>
@@ -126,25 +126,25 @@
             <value>Results</value>
           </text>
           <text id="/data/results_group/res_tuberculosis:label">
-            <value>Risk of Tuberculosis</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Risk of Tuberculosis&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_tuberculosis_action:label">
             <value>The patient has a risk of tuberculosis. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/results_group/res_asthma:label">
-            <value>Asthma</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Asthma&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_asthma_action:label">
             <value>The patient has asthma. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/results_group/res_pneumonia:label">
-            <value>Risk of Pneumonia</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Risk of Pneumonia&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_pneumonia_action:label">
             <value>The patient has a risk of pneumonia. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/results_group/res_flu_like_syndrome:label">
-            <value>Flu-Like Syndrome</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Flu-Like Syndrome&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_flu_like_syndrome_action:label">
             <value>The patient has flu-like syndrome. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
@@ -153,7 +153,7 @@
             <value>No Results</value>
           </text>
           <text id="/data/null_results_group/no_treatment_note:label">
-            <value>No conditions were met. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;No problem found by this form. Submit it, then continue with the next task.&lt;/div&gt;</value>
           </text>
         </translation>
         <translation lang="fr">
@@ -185,31 +185,37 @@
             <value>ID Parent</value>
           </text>
           <text id="/data/inputs/contact/_id:label">
-            <value>Nom</value>
+            <value>Quel est le nom du patient ?</value>
           </text>
           <text id="/data/inputs/contact/name:label">
-            <value>Nom court</value>
+            <value>Nom</value>
           </text>
           <text id="/data/inputs/contact/short_name:label">
-            <value>ID du patient</value>
+            <value>Nom court</value>
           </text>
           <text id="/data/inputs/contact/patient_id:label">
-            <value>Date de naissance</value>
+            <value>ID du patient</value>
           </text>
           <text id="/data/inputs/contact/date_of_birth:label">
+            <value>Date de naissance</value>
+          </text>
+          <text id="/data/inputs/contact/sex:label">
             <value>Sexe</value>
           </text>
           <text id="/data/inputs/contact/chronic_asthma:label">
             <value>Asthme chronique</value>
           </text>
           <text id="/data/inputs/contact/parent/parent/contact/nurse_name:label">
+            <value>Nom de l'infirmière</value>
+          </text>
+          <text id="/data/inputs/contact/parent/parent/contact/phone:label">
             <value>Téléphone de l'infirmière</value>
           </text>
           <text id="/data/respiratory_conditions_group:label">
             <value>Conditions Respiratoires</value>
           </text>
           <text id="/data/respiratory_conditions_group/asthma_exists:label">
-            <value> Le patient <output value=" /data/patient_name "/> souffre d'asthme, une affection connue.</value>
+            <value> &lt;div style="margin-left:-2rem"&gt;L'asthme figure parmi les affections connues de <output value=" /data/patient_name "/>.&lt;/div&gt;</value>
           </text>
           <text id="/data/respiratory_conditions_group/adult_coughing:label">
             <value>L'adulte a-t-il une toux ?</value>
@@ -221,7 +227,7 @@
             <value>À quoi ressemble la toux ?</value>
           </text>
           <text id="/data/respiratory_conditions_group/breathing_rate:label">
-            <value>Quel est le rythme respiratoire des adultes ?</value>
+            <value>Quelle est la fréquence respiratoire de l'adulte ?</value>
           </text>
           <text id="/data/respiratory_conditions_group/breathing_rate:hint">
             <value>Déterminer avec un oxymètre de pouls si possible.</value>
@@ -230,7 +236,7 @@
             <value>Doit être compris entre 50 et 100</value>
           </text>
           <text id="/data/respiratory_conditions_group/oxygen_saturation:label">
-            <value>Quelle est la saturation en oxygène chez l'adulte ?</value>
+            <value>Quelle est la saturation en oxygène de l'adulte ?</value>
           </text>
           <text id="/data/respiratory_conditions_group/fever:label">
             <value>L'adulte a-t-il de la fièvre ?</value>
@@ -239,7 +245,7 @@
             <value>Doit être compris entre 30 et 45</value>
           </text>
           <text id="/data/respiratory_conditions_group/temperature:label">
-            <value>Quelle est la température des adultes ?</value>
+            <value>Quelle est la température de l'adulte ?</value>
           </text>
           <text id="/data/respiratory_conditions_group/fever_duration:label">
             <value>Depuis combien de temps l'adulte a-t-il cette fièvre ?</value>
@@ -269,42 +275,36 @@
             <value>Résultats</value>
           </text>
           <text id="/data/results_group/res_tuberculosis:label">
-            <value>Risque de tuberculose</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Risque de tuberculose&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_tuberculosis_action:label">
-            <value>Le patient présente un risque de tuberculose. Veuillez soumettre le formulaire et compléter l'examen médical, puis passer au formulaire récapitulatif des traitements médicamenteux et des consultations.</value>
+            <value>Le patient présente un risque de tuberculose. Veuillez soumettre le formulaire et terminer l'examen, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
           </text>
           <text id="/data/results_group/res_asthma:label">
-            <value>Asthme</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Asthme&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_asthma_action:label">
-            <value>Le patient souffre d'asthme. Veuillez soumettre le formulaire et compléter l'examen, puis passer au formulaire récapitulatif des médicaments et des consultations.</value>
+            <value>Le patient souffre d'asthme. Veuillez soumettre le formulaire et terminer l'examen, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
           </text>
           <text id="/data/results_group/res_pneumonia:label">
-            <value>Risque de pneumonie</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Risque de pneumonie&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_pneumonia_action:label">
-            <value>Le patient présente un risque de pneumonie. Veuillez soumettre le formulaire et compléter l'examen, puis passer au formulaire récapitulatif des médicaments et des consultations.</value>
+            <value>Le patient présente un risque de pneumonie. Veuillez soumettre le formulaire et terminer l'examen, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
           </text>
           <text id="/data/results_group/res_flu_like_syndrome:label">
-            <value>Syndrome grippal</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Syndrome grippal&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_flu_like_syndrome_action:label">
-            <value>Le patient présente un syndrome grippal. Veuillez soumettre le formulaire et compléter l'examen, puis passer au formulaire récapitulatif des médicaments et des consultations.</value>
+            <value>Le patient présente un syndrome grippal. Veuillez soumettre le formulaire et terminer l'examen, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
           </text>
           <text id="/data/null_results_group:label">
             <value>Aucun Résultat</value>
           </text>
           <text id="/data/null_results_group/no_treatment_note:label">
-            <value>Aucune condition n'a été remplie. Veuillez soumettre le formulaire et compléter le bilan de santé, puis passer au formulaire récapitulatif des procédures médicales et de consultation.</value>
-          </text>
-          <text id="/data/inputs/contact/sex:label">
-            <value>-</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Aucun problème trouvé par ce formulaire. Soumettez-le, puis passez à la tâche suivante.&lt;/div&gt;</value>
           </text>
           <text id="/data/inputs/contact/parent/_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact/parent/parent/contact/phone:label">
             <value>-</value>
           </text>
         </translation>
@@ -337,31 +337,37 @@
             <value>ID Paran</value>
           </text>
           <text id="/data/inputs/contact/_id:label">
-            <value>Non</value>
+            <value>Ki non pasyan an?</value>
           </text>
           <text id="/data/inputs/contact/name:label">
-            <value>Ti non</value>
+            <value>Non</value>
           </text>
           <text id="/data/inputs/contact/short_name:label">
-            <value>ID pasyan</value>
+            <value>Ti non</value>
           </text>
           <text id="/data/inputs/contact/patient_id:label">
-            <value>Dat nesans</value>
+            <value>ID pasyan</value>
           </text>
           <text id="/data/inputs/contact/date_of_birth:label">
+            <value>Dat nesans</value>
+          </text>
+          <text id="/data/inputs/contact/sex:label">
             <value>Sèks</value>
           </text>
           <text id="/data/inputs/contact/chronic_asthma:label">
             <value>Asm kwonik</value>
           </text>
           <text id="/data/inputs/contact/parent/parent/contact/nurse_name:label">
+            <value>Non enfimyè</value>
+          </text>
+          <text id="/data/inputs/contact/parent/parent/contact/phone:label">
             <value>Telefòn enfimyè</value>
           </text>
           <text id="/data/respiratory_conditions_group:label">
             <value>Kondisyon Respiratwa</value>
           </text>
           <text id="/data/respiratory_conditions_group/asthma_exists:label">
-            <value><output value=" /data/patient_name "/> gen Asm nan lis kòm yon kondisyon li te ye.</value>
+            <value> &lt;div style="margin-left:-2rem"&gt;<output value=" /data/patient_name "/> gen Asm nan lis kòm yon kondisyon li te ye.&lt;/div&gt;</value>
           </text>
           <text id="/data/respiratory_conditions_group/adult_coughing:label">
             <value>Èske granmoun nan gen tous?</value>
@@ -373,7 +379,7 @@
             <value>Ki jan tous la ye?</value>
           </text>
           <text id="/data/respiratory_conditions_group/breathing_rate:label">
-            <value>Ki vitès respirasyon yon granmoun?</value>
+            <value>Ki vitès respirasyon granmoun nan?</value>
           </text>
           <text id="/data/respiratory_conditions_group/breathing_rate:hint">
             <value>Detèmine ak yon oksimèt si posib.</value>
@@ -382,7 +388,7 @@
             <value>Dwe ant 50 ak 100</value>
           </text>
           <text id="/data/respiratory_conditions_group/oxygen_saturation:label">
-            <value>Ki sa saturasyon oksijèn nan granmoun?</value>
+            <value>Ki saturasyon oksijèn granmoun nan?</value>
           </text>
           <text id="/data/respiratory_conditions_group/fever:label">
             <value>Èske granmoun nan gen lafyèv?</value>
@@ -391,7 +397,7 @@
             <value>Dwe ant 30 ak 45</value>
           </text>
           <text id="/data/respiratory_conditions_group/temperature:label">
-            <value>Ki tanperati yon granmoun genyen?</value>
+            <value>Ki tanperati granmoun nan?</value>
           </text>
           <text id="/data/respiratory_conditions_group/fever_duration:label">
             <value>Depi konbyen tan granmoun nan gen lafyèv sa a?</value>
@@ -400,7 +406,7 @@
             <value>Inite a se jou</value>
           </text>
           <text id="/data/respiratory_conditions_group/wheezing:label">
-            <value>Èske granmoun nan ap respire avèk difikilte?</value>
+            <value>Èske respirasyon granmoun nan ap sifle?</value>
           </text>
           <text id="/data/respiratory_conditions_group/respiratory_distress:label">
             <value>Èske granmoun nan gen pwoblèm pou respire?</value>
@@ -421,25 +427,25 @@
             <value>Rezilta</value>
           </text>
           <text id="/data/results_group/res_tuberculosis:label">
-            <value>Risk pou tibèkiloz</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Risk pou tibèkiloz&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_tuberculosis_action:label">
             <value>Pasyan an gen risk pou l pran tibèkiloz. Soumèt fòm lan epi konplete egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
           </text>
           <text id="/data/results_group/res_asthma:label">
-            <value>Asm</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Asm&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_asthma_action:label">
-            <value>Pasyan an gen asma. Soumèt fòm lan epi konplete egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
+            <value>Pasyan an gen asm. Soumèt fòm lan epi konplete egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
           </text>
           <text id="/data/results_group/res_pneumonia:label">
-            <value>Risk pou nemoni</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Risk pou nemoni&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_pneumonia_action:label">
             <value>Pasyan an gen yon risk pou l pran nemoni. Soumèt fòm lan epi konplete egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
           </text>
           <text id="/data/results_group/res_flu_like_syndrome:label">
-            <value>Sendwòm gripal</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Sendwòm gripal&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_flu_like_syndrome_action:label">
             <value>Pasyan an gen yon sendwòm gripal. Soumèt fòm lan epi konplete egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
@@ -448,15 +454,9 @@
             <value>Pa gen Rezilta</value>
           </text>
           <text id="/data/null_results_group/no_treatment_note:label">
-            <value>Pa gen okenn kondisyon ki te ranpli. Soumèt fòm lan epi konplete egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
-          </text>
-          <text id="/data/inputs/contact/sex:label">
-            <value>-</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Fòm sa a pa jwenn okenn pwoblèm. Soumèt li, epi kontinye ak pwochen travay la.&lt;/div&gt;</value>
           </text>
           <text id="/data/inputs/contact/parent/_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact/parent/parent/contact/phone:label">
             <value>-</value>
           </text>
         </translation>

@@ -18,5 +18,8 @@
     "person": false,
     "place": false,
     "expression": "ageInYears(contact) >= 0 && ageInYears(contact) <= 5"
-  }
+  },
+  "hidden_fields": [
+    "ext_red_puffiness_around_eyes_label"
+  ]
 }

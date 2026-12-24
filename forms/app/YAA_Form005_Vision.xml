@@ -126,7 +126,7 @@
             <value>Results - Referral Required</value>
           </text>
           <text id="/data/results_refer_group/res_refer_banner:label">
-            <value>REFERRAL REQUIRED: Comprehensive Eye Examination Needed</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;REFERRAL REQUIRED: Comprehensive Eye Examination Needed&lt;/div&gt;</value>
           </text>
           <text id="/data/results_refer_group/res_refer_pain:label">
             <value>• Ocular Symptom: Eye pain, discomfort, or severe itchiness reported.</value>
@@ -147,7 +147,7 @@
             <value>Results - Screening Passed</value>
           </text>
           <text id="/data/results_pass_group/res_pass_banner:label">
-            <value>SCREENING PASSED: Vision Within Normal Limits</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;SCREENING PASSED: Vision Within Normal Limits&lt;/div&gt;</value>
           </text>
           <text id="/data/results_pass_group/res_pass_counseling:label">
             <value>Patient meets visual acuity thresholds (Distance &gt;= 6/12 in each eye) and no red flags or external abnormalities were observed. Counsel on regular follow-up checks, eye hygiene, and advising immediate consultation if vision changes occur.</value>
@@ -275,7 +275,7 @@
             <value>Résultats - Orientation requise</value>
           </text>
           <text id="/data/results_refer_group/res_refer_banner:label">
-            <value>ORIENTATION REQUISE : Examen ophtalmologique complet nécessaire</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;ORIENTATION REQUISE : Examen ophtalmologique complet nécessaire&lt;/div&gt;</value>
           </text>
           <text id="/data/results_refer_group/res_refer_pain:label">
             <value>• Symptôme oculaire : Douleur oculaire, gêne ou fortes démangeaisons signalées.</value>
@@ -296,7 +296,7 @@
             <value>Résultats - Dépistage réussi</value>
           </text>
           <text id="/data/results_pass_group/res_pass_banner:label">
-            <value>DÉPISTAGE RÉUSSI : Vision dans les limites normales</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;DÉPISTAGE RÉUSSI : Vision dans les limites normales&lt;/div&gt;</value>
           </text>
           <text id="/data/results_pass_group/res_pass_counseling:label">
             <value>Le patient répond aux seuils d'acuité visuelle (Distance &gt;= 6/12 pour chaque œil) et aucun signe d'alerte ni anomalie externe n'a été observé. Conseiller des contrôles de suivi réguliers, l'hygiène oculaire et recommander une consultation immédiate en cas de changement de vision.</value>
@@ -424,7 +424,7 @@
             <value>Rezilta - Referans nesesè</value>
           </text>
           <text id="/data/results_refer_group/res_refer_banner:label">
-            <value>REFERANS NESESÈ: Egzamen Je Konplè Nesesè</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;REFERANS NESESÈ: Egzamen Je Konplè Nesesè&lt;/div&gt;</value>
           </text>
           <text id="/data/results_refer_group/res_refer_pain:label">
             <value>• Sentòm nan je: Doulè nan je, malèz, oswa gwo demanjezon rapòte.</value>
@@ -445,7 +445,7 @@
             <value>Rezilta - Tès depistaj pase</value>
           </text>
           <text id="/data/results_pass_group/res_pass_banner:label">
-            <value>TÈS DEPISTAJ PASE: Vizyon nan limit nòmal yo</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;TÈS DEPISTAJ PASE: Vizyon nan limit nòmal yo&lt;/div&gt;</value>
           </text>
           <text id="/data/results_pass_group/res_pass_counseling:label">
             <value>Pasyan an satisfè papòt akwite vizyèl yo (Distans &gt;= 6/12 nan chak je) epi pa gen okenn siy danje oswa anòmalite ekstèn ki te obsève. Ba li konsèy sou kontwòl regilye, ijyèn je, epi konseye li pou li konsilte touswit si vizyon li chanje.</value>

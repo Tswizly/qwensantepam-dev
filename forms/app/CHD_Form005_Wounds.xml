@@ -204,7 +204,7 @@
             <value>Wound Care Summary &amp; Protocol</value>
           </text>
           <text id="/data/summary_group/summary_banner:label">
-            <value>Wound Documentation Complete</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Wound Documentation Complete&lt;/div&gt;</value>
           </text>
           <text id="/data/summary_group/summary_note:label">
             <value>Wound documentation is complete. Submit form and continue assessment.</value>
@@ -334,6 +334,12 @@
           <text id="/data/inputs/contact/_id:label">
             <value>Quel est le nom du patient ?</value>
           </text>
+          <text id="/data/inputs/contact/sex:label">
+            <value>Sexe</value>
+          </text>
+          <text id="/data/inputs/contact/parent/parent/contact/phone:label">
+            <value>Téléphone de l'infirmière</value>
+          </text>
           <text id="/data/wound_assessment_group:label">
             <value>Documentation des plaies</value>
           </text>
@@ -380,7 +386,7 @@
             <value>Résumé des soins de plaie et protocole</value>
           </text>
           <text id="/data/summary_group/summary_banner:label">
-            <value>Documentation complète sur la plaie</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Documentation complète sur la plaie&lt;/div&gt;</value>
           </text>
           <text id="/data/summary_group/summary_note:label">
             <value>La documentation relative à la plaie est complète. Veuillez soumettre le formulaire et poursuivre l'évaluation.</value>
@@ -409,16 +415,10 @@
           <text id="/data/inputs/contact/date_of_birth:label">
             <value>-</value>
           </text>
-          <text id="/data/inputs/contact/sex:label">
-            <value>-</value>
-          </text>
           <text id="/data/inputs/contact/parent/_id:label">
             <value>-</value>
           </text>
           <text id="/data/inputs/contact/parent/parent/contact/nurse_name:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact/parent/parent/contact/phone:label">
             <value>-</value>
           </text>
         </translation>
@@ -543,6 +543,12 @@
           <text id="/data/inputs/contact/_id:label">
             <value>Ki non pasyan an?</value>
           </text>
+          <text id="/data/inputs/contact/sex:label">
+            <value>Sèks</value>
+          </text>
+          <text id="/data/inputs/contact/parent/parent/contact/phone:label">
+            <value>Telefòn enfimyè</value>
+          </text>
           <text id="/data/wound_assessment_group:label">
             <value>Dokimantasyon blesi</value>
           </text>
@@ -559,7 +565,7 @@
             <value>Ki kalite blesi ki genyen ? (Chwazi tout sa ki aplike)</value>
           </text>
           <text id="/data/wound_assessment_group/wound_type_other:label">
-            <value>Espesifye lòt kalite blesi a :</value>
+            <value>Presize lòt kalite blesi a:</value>
           </text>
           <text id="/data/wound_assessment_group/severity_level:label">
             <value>Nivo gravite blesi a :</value>
@@ -589,7 +595,7 @@
             <value>Rezime swen blesi ak pwotokòl</value>
           </text>
           <text id="/data/summary_group/summary_banner:label">
-            <value>Dokimantasyon blesi a fini</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Dokimantasyon blesi a fini&lt;/div&gt;</value>
           </text>
           <text id="/data/summary_group/summary_note:label">
             <value>Dokimantasyon blesi a konplè. Soumèt fòm lan epi kontinye evalyasyon an.</value>
@@ -618,16 +624,10 @@
           <text id="/data/inputs/contact/date_of_birth:label">
             <value>-</value>
           </text>
-          <text id="/data/inputs/contact/sex:label">
-            <value>-</value>
-          </text>
           <text id="/data/inputs/contact/parent/_id:label">
             <value>-</value>
           </text>
           <text id="/data/inputs/contact/parent/parent/contact/nurse_name:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact/parent/parent/contact/phone:label">
             <value>-</value>
           </text>
         </translation>

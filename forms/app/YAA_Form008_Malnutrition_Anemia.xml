@@ -72,7 +72,7 @@
             <value>Results</value>
           </text>
           <text id="/data/results_group/res_anemia:label">
-            <value>Moderate Anemia</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Moderate Anemia&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_anemia_action:label">
             <value>The youth may have moderate anemia. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
@@ -81,7 +81,7 @@
             <value>No Results</value>
           </text>
           <text id="/data/null_results_group/null_results_note:label">
-            <value>No conditions were met. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;No problem found by this form. Submit it, then continue with the next task.&lt;/div&gt;</value>
           </text>
         </translation>
         <translation lang="fr">
@@ -146,22 +146,22 @@
             <value>Le patient ressent-il de la fatigue ou un essoufflement ?</value>
           </text>
           <text id="/data/skin_conditions_group/cold_hands_feet:label">
-            <value>Le patient a-t-il les mains froides au toucher ?</value>
+            <value>Le patient a-t-il les mains ou les pieds froids ?</value>
           </text>
           <text id="/data/results_group:label">
             <value>Résultats</value>
           </text>
           <text id="/data/results_group/res_anemia:label">
-            <value>Anémie modérée</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Anémie modérée&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_anemia_action:label">
-            <value>Le jeune peut présenter une anémie modérée. Veuillez soumettre le formulaire et compléter l'examen médical, puis passer au formulaire récapitulatif des procédures de traitement et de consultation.</value>
+            <value>Le jeune peut présenter une anémie modérée. Veuillez soumettre le formulaire et terminer l'examen, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
           </text>
           <text id="/data/null_results_group:label">
             <value>Aucun résultat</value>
           </text>
           <text id="/data/null_results_group/null_results_note:label">
-            <value>Aucune condition n'a été remplie. Veuillez soumettre le formulaire et compléter le bilan de santé, puis passer au formulaire récapitulatif des procédures médicales et de consultation.</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Aucun problème trouvé par ce formulaire. Soumettez-le, puis passez à la tâche suivante.&lt;/div&gt;</value>
           </text>
         </translation>
         <translation lang="ht">
@@ -220,19 +220,19 @@
             <value>Èske po a parèt pal oswa klè?</value>
           </text>
           <text id="/data/skin_conditions_group/sclera_appearance_abnormal:label">
-            <value>Èske blan je a parèt nòmal, oswa li gen yon koulè etranj?</value>
+            <value>Èske blan je a parèt pa nòmal, oswa li gen yon koulè etranj?</value>
           </text>
           <text id="/data/skin_conditions_group/tiredness:label">
             <value>Èske pasyan an ap santi l fatige oswa souf kout?</value>
           </text>
           <text id="/data/skin_conditions_group/cold_hands_feet:label">
-            <value>Èske pasyan an gen men oswa santiman frèt?</value>
+            <value>Èske pasyan an gen men oswa pye frèt?</value>
           </text>
           <text id="/data/results_group:label">
             <value>Rezilta</value>
           </text>
           <text id="/data/results_group/res_anemia:label">
-            <value>Anemi modere</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Anemi modere&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_anemia_action:label">
             <value>Jèn nan ka gen anemi modere. Soumèt fòm lan epi ranpli tchèkòp la, answit ale nan fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
@@ -241,7 +241,7 @@
             <value>Pa gen rezilta</value>
           </text>
           <text id="/data/null_results_group/null_results_note:label">
-            <value>Pa gen okenn kondisyon ki te ranpli. Soumèt fòm lan epi konplete egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Fòm sa a pa jwenn okenn pwoblèm. Soumèt li, epi kontinye ak pwochen travay la.&lt;/div&gt;</value>
           </text>
         </translation>
       </itext>

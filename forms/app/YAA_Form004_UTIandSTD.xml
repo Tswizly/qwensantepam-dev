@@ -120,25 +120,25 @@
             <value>Results</value>
           </text>
           <text id="/data/results_group/res_uti:label">
-            <value>UTI</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;UTI&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_uti_action:label">
             <value>The youth has a Urinary Tract Infection. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/results_group/res_glomerulonephritis:label">
-            <value>Risk of glomerulonephritis</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Risk of glomerulonephritis&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_glomerulonephritis_action:label">
             <value>The youth is at risk of glomerulonephritis. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/results_group/res_syphilis:label">
-            <value>Risk of Syphilis</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Risk of Syphilis&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_syphilis_action:label">
             <value>The youth is at risk of Syphilis. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/results_group/res_other_std:label">
-            <value>Risk of other STD</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Risk of other STD&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_other_std_action:label">
             <value>The youth is at risk of another STD. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
@@ -147,7 +147,7 @@
             <value>Null results</value>
           </text>
           <text id="/data/null_results_group/null_res_note:label">
-            <value>No conditions were met. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;No problem found by this form. Submit it, then continue with the next task.&lt;/div&gt;</value>
           </text>
         </translation>
         <translation lang="fr">
@@ -200,7 +200,7 @@
             <value>Non</value>
           </text>
           <text id="urine_strip_yes_no-2">
-            <value>Je n'ai pas utilisé de bandelette urinaire.</value>
+            <value>Bandelette urinaire non utilisée</value>
           </text>
           <text id="/data/inputs/source:label">
             <value>Source</value>
@@ -254,10 +254,10 @@
             <value>Doit être compris entre 30 et 45</value>
           </text>
           <text id="/data/perform_followup_group/temperature:label">
-            <value>Quelle est la température des jeunes ?</value>
+            <value>Quelle est la température du jeune ?</value>
           </text>
           <text id="/data/perform_followup_group/urinary_strip_feasibility:label">
-            <value>Peut-on réaliser un test urinaire ?</value>
+            <value>Est-il possible de faire un test avec une bandelette urinaire ?</value>
           </text>
           <text id="/data/perform_followup_group/urinary_strip_result:label">
             <value>La bandelette urinaire contient-elle des globules blancs ?</value>
@@ -266,34 +266,34 @@
             <value>Résultats</value>
           </text>
           <text id="/data/results_group/res_uti:label">
-            <value>infection urinaire</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;infection urinaire&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_uti_action:label">
-            <value>Le jeune souffre d'une infection urinaire. Veuillez remplir le formulaire et compléter le bilan de santé, puis passer au formulaire récapitulatif des traitements et des consultations.</value>
+            <value>Le jeune souffre d'une infection urinaire. Veuillez soumettre le formulaire et terminer l'examen, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
           </text>
           <text id="/data/results_group/res_glomerulonephritis:label">
-            <value>Risque de glomérulonéphrite</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Risque de glomérulonéphrite&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_glomerulonephritis_action:label">
-            <value>Ce jeune présente un risque de glomérulonéphrite. Veuillez remplir le formulaire et compléter l'examen médical, puis passer au formulaire récapitulatif des traitements médicamenteux et des consultations.</value>
+            <value>Ce jeune présente un risque de glomérulonéphrite. Veuillez soumettre le formulaire et terminer l'examen, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
           </text>
           <text id="/data/results_group/res_syphilis:label">
-            <value>Risque de syphilis</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Risque de syphilis&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_syphilis_action:label">
-            <value>Ce jeune est exposé au risque de syphilis. Veuillez remplir le formulaire et compléter le bilan de santé, puis passer au formulaire récapitulatif des traitements médicamenteux et des consultations.</value>
+            <value>Ce jeune est exposé au risque de syphilis. Veuillez soumettre le formulaire et terminer l'examen, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
           </text>
           <text id="/data/results_group/res_other_std:label">
-            <value>Risque d'autres IST</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Risque d'autres IST&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_other_std_action:label">
-            <value>Ce jeune est exposé à d'autres IST. Veuillez remplir le formulaire et compléter le bilan de santé, puis passer au formulaire récapitulatif des procédures de traitement et de consultation.</value>
+            <value>Ce jeune est exposé à d'autres IST. Veuillez soumettre le formulaire et terminer l'examen, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
           </text>
           <text id="/data/null_results_group:label">
             <value>Résultats nuls</value>
           </text>
           <text id="/data/null_results_group/null_res_note:label">
-            <value>Aucune condition n'a été remplie. Veuillez soumettre le formulaire et compléter le bilan de santé, puis passer au formulaire récapitulatif des procédures médicales et de consultation.</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Aucun problème trouvé par ce formulaire. Soumettez-le, puis passez à la tâche suivante.&lt;/div&gt;</value>
           </text>
         </translation>
         <translation lang="ht">
@@ -328,7 +328,7 @@
             <value>Pipi mawon</value>
           </text>
           <text id="uti_std_symptoms-6">
-            <value>Ekolman nan vajen oswa nan kanal pipi</value>
+            <value>Ekoulman nan vajen oswa nan kanal pipi</value>
           </text>
           <text id="uti_std_symptoms-7">
             <value>Ilsè nan pati jenital</value>
@@ -394,16 +394,16 @@
             <value>Tcheke enfeksyon pipi ak MST</value>
           </text>
           <text id="/data/perform_followup_group/uti_std_symptoms:label">
-            <value>Èske jèn nan prezante nenpòt nan sentòm enfeksyon urin oswa maladi transmisib sa yo?</value>
+            <value>Èske jèn nan prezante nenpòt nan sentòm enfeksyon nan aparèy urinè oswa MST sa yo?</value>
           </text>
           <text id="/data/perform_followup_group/temperature:jr:constraintMsg">
             <value>Dwe ant 30 ak 45</value>
           </text>
           <text id="/data/perform_followup_group/temperature:label">
-            <value>Ki tanperati jèn gason an?</value>
+            <value>Ki tanperati jèn nan?</value>
           </text>
           <text id="/data/perform_followup_group/urinary_strip_feasibility:label">
-            <value>Èske mwen ka fè yon tès urinè ak yon bann tès pipi?</value>
+            <value>Èske ou ka fè yon tès ak bann pipi?</value>
           </text>
           <text id="/data/perform_followup_group/urinary_strip_result:label">
             <value>Èske bann pipi a gen globil blan ladan l?</value>
@@ -412,25 +412,25 @@
             <value>Rezilta yo</value>
           </text>
           <text id="/data/results_group/res_uti:label">
-            <value>ITU</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Enfeksyon nan aparèy urinè&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_uti_action:label">
             <value>Jèn nan gen yon enfeksyon urinè. Soumèt fòm lan epi ranpli egzamen medikal la, answit ale nan fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
           </text>
           <text id="/data/results_group/res_glomerulonephritis:label">
-            <value>Risk pou glomerulonefrit</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Risk pou glomerulonefrit&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_glomerulonephritis_action:label">
             <value>Jèn nan gen risk pou l gen glomerulonefrit. Soumèt fòm lan epi ranpli egzamen medikal la, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
           </text>
           <text id="/data/results_group/res_syphilis:label">
-            <value>Risk pou sifilis</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Risk pou sifilis&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_syphilis_action:label">
             <value>Jèn nan an danje pou l pran sifilis. Soumèt fòm lan epi ranpli egzamen medikal la, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
           </text>
           <text id="/data/results_group/res_other_std:label">
-            <value>Risk pou lòt MST</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Risk pou lòt MST&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_other_std_action:label">
             <value>Jèn nan gen risk pou l pran lòt MST. Soumèt fòm lan epi ranpli egzamen an, answit ale nan fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
@@ -439,7 +439,7 @@
             <value>Rezilta nil</value>
           </text>
           <text id="/data/null_results_group/null_res_note:label">
-            <value>Pa gen okenn kondisyon ki te ranpli. Soumèt fòm lan epi konplete egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Fòm sa a pa jwenn okenn pwoblèm. Soumèt li, epi kontinye ak pwochen travay la.&lt;/div&gt;</value>
           </text>
         </translation>
       </itext>

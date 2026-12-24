@@ -96,19 +96,19 @@
             <value>Results</value>
           </text>
           <text id="/data/results_group/res_impetigo_folliculitis:label">
-            <value>Impetigo or Folliculitis</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Impetigo or Folliculitis&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_impetigo_folliculitis_action:label">
             <value>The patient may have impetigo or folliculitis. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/results_group/res_ring_worm:label">
-            <value>Ringworm</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Ringworm&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_ring_worm_action:label">
             <value>The patient may have ringworm. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/results_group/res_scabies:label">
-            <value>Scabies</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Scabies&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_scabies_action:label">
             <value>The patient may have scabies. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
@@ -117,7 +117,7 @@
             <value>No Action Required</value>
           </text>
           <text id="/data/null_results_group/null_results_note:label">
-            <value>No conditions were met. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;No problem found by this form. Submit it, then continue with the next task.&lt;/div&gt;</value>
           </text>
         </translation>
         <translation lang="fr">
@@ -203,28 +203,28 @@
             <value>Résultats</value>
           </text>
           <text id="/data/results_group/res_impetigo_folliculitis:label">
-            <value>Impétigo ou folliculite</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Impétigo ou folliculite&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_impetigo_folliculitis_action:label">
-            <value>Le patient peut présenter un impétigo ou une folliculite. Veuillez soumettre le formulaire et compléter l'examen, puis passer au formulaire récapitulatif des prescriptions et des consultations.</value>
+            <value>Le patient peut présenter un impétigo ou une folliculite. Veuillez soumettre le formulaire et terminer l'examen, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
           </text>
           <text id="/data/results_group/res_ring_worm:label">
-            <value>Teigne</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Teigne&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_ring_worm_action:label">
-            <value>Le patient pourrait être atteint de teigne. Veuillez soumettre le formulaire et compléter l'examen, puis passer au formulaire récapitulatif des traitements et des consultations.</value>
+            <value>Le patient pourrait être atteint de teigne. Veuillez soumettre le formulaire et terminer l'examen, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
           </text>
           <text id="/data/results_group/res_scabies:label">
-            <value>Gale</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Gale&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_scabies_action:label">
-            <value>Le patient pourrait être atteint de gale. Veuillez soumettre le formulaire et compléter l'examen, puis passer au formulaire récapitulatif des traitements et des consultations.</value>
+            <value>Le patient pourrait être atteint de gale. Veuillez soumettre le formulaire et terminer l'examen, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
           </text>
           <text id="/data/null_results_group:label">
             <value>Aucune action requise</value>
           </text>
           <text id="/data/null_results_group/null_results_note:label">
-            <value>Aucune condition n'a été remplie. Veuillez soumettre le formulaire et compléter le bilan de santé, puis passer au formulaire récapitulatif des procédures médicales et de consultation.</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Aucun problème trouvé par ce formulaire. Soumettez-le, puis passez à la tâche suivante.&lt;/div&gt;</value>
           </text>
           <text id="/data/inputs/source:label">
             <value>-</value>
@@ -268,7 +268,7 @@
             <value>Enpetigo oswa Folikulit</value>
           </text>
           <text id="followed_up_conditions-1">
-            <value>Pye Poudre</value>
+            <value>Vè anèl</value>
           </text>
           <text id="followed_up_conditions-2">
             <value>Gal</value>
@@ -319,19 +319,19 @@
             <value>Rezilta yo</value>
           </text>
           <text id="/data/results_group/res_impetigo_folliculitis:label">
-            <value>Enpetigo oswa Folikulit</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Enpetigo oswa Folikulit&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_impetigo_folliculitis_action:label">
             <value>Pasyan an ka gen enmpetigo oubyen folikulitis. Soumèt fòm lan epi ranpli egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
           </text>
           <text id="/data/results_group/res_ring_worm:label">
-            <value>Vè bag</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Vè anèl&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_ring_worm_action:label">
             <value>Pasyan an ka gen vè anèl. Soumèt fòm lan epi konplete egzamen an, answit kontinye ak fòm rezime pou medikaman ak pwosedi konsèy yo.</value>
           </text>
           <text id="/data/results_group/res_scabies:label">
-            <value>Gale</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Gal&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_scabies_action:label">
             <value>Pasyan an ka gen gal. Soumèt fòm lan epi konplete egzamen medikal la, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
@@ -340,7 +340,7 @@
             <value>Pa gen aksyon ki nesesè</value>
           </text>
           <text id="/data/null_results_group/null_results_note:label">
-            <value>Pa gen okenn kondisyon ki te ranpli. Soumèt fòm lan epi konplete egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Fòm sa a pa jwenn okenn pwoblèm. Soumèt li, epi kontinye ak pwochen travay la.&lt;/div&gt;</value>
           </text>
           <text id="/data/inputs/source:label">
             <value>-</value>

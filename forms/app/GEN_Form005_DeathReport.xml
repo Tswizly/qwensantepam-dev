@@ -104,7 +104,7 @@ Date of Death: <output value=" /data/death_details/date_of_death "/>&lt;/div&gt;
             <value>Note</value>
           </text>
           <text id="/data/group_review/r_referral:label">
-            <value> &lt;b&gt;You will never be able to do any follow ups on <output value=" /data/patient_name "/> when you submit this death report.&lt;/b&gt;</value>
+            <value> &lt;div style="margin-left:-2rem"&gt;&lt;b&gt;You will never be able to do any follow ups on <output value=" /data/patient_name "/> when you submit this death report.&lt;/b&gt;&lt;/div&gt;</value>
           </text>
           <text id="/data/group_review/r_undo:label">
             <value>You will be able to undo this death report later, if needed.</value>
@@ -210,7 +210,7 @@ Date de décès : <output value=" /data/death_details/date_of_death "/>&lt;/div&
             <value>Note</value>
           </text>
           <text id="/data/group_review/r_referral:label">
-            <value> &lt;b&gt;Vous ne pourrez plus effectuer aucun suivi concernant <output value=" /data/patient_name "/> après avoir soumis ce rapport de décès.&lt;/b&gt;</value>
+            <value> &lt;div style="margin-left:-2rem"&gt;&lt;b&gt;Vous ne pourrez plus effectuer aucun suivi concernant <output value=" /data/patient_name "/> après avoir soumis ce rapport de décès.&lt;/b&gt;&lt;/div&gt;</value>
           </text>
           <text id="/data/group_review/r_undo:label">
             <value>Vous pourrez annuler ce signalement de décès ultérieurement, si nécessaire.</value>
@@ -316,7 +316,7 @@ Dat Lanmò: <output value=" /data/death_details/date_of_death "/>&lt;/div&gt;</v
             <value>Nòt</value>
           </text>
           <text id="/data/group_review/r_referral:label">
-            <value> Ou p'ap janm ka fè okenn swivi sou <output value=" /data/patient_name "/> lè ou soumèt rapò lanmò sa a.</value>
+            <value> &lt;div style="margin-left:-2rem"&gt;&lt;b&gt;Ou p'ap janm ka fè okenn swivi sou <output value=" /data/patient_name "/> lè ou soumèt rapò lanmò sa a.&lt;/b&gt;&lt;/div&gt;</value>
           </text>
           <text id="/data/group_review/r_undo:label">
             <value>Ou ap kapab anile rapò lanmò sa a pita, si sa nesesè.</value>
@@ -334,8 +334,8 @@ Dat Lanmò: <output value=" /data/death_details/date_of_death "/>&lt;/div&gt;</v
                 <message/>
               </location>
             </meta>
-            <source>user</source>
-            <source_id/>
+            <source tag="hidden">user</source>
+            <source_id tag="hidden"/>
             <user>
               <contact_id/>
               <parent>
@@ -347,7 +347,7 @@ Dat Lanmò: <output value=" /data/death_details/date_of_death "/>&lt;/div&gt;</v
               <_id/>
               <name/>
               <short_name/>
-              <patient_id/>
+              <patient_id tag="hidden"/>
               <date_of_birth/>
               <sex/>
               <parent>
@@ -361,18 +361,18 @@ Dat Lanmò: <output value=" /data/death_details/date_of_death "/>&lt;/div&gt;</v
               </parent>
             </contact>
           </inputs>
-          <source>user</source>
-          <source_id/>
-          <patient_uuid/>
-          <patient_id/>
-          <patient_name/>
-          <patient_short_name/>
-          <patient_sex/>
-          <patient_date_of_birth>0</patient_date_of_birth>
-          <patient_age_in_years/>
-          <patient_age_in_months/>
-          <patient_age_in_days/>
-          <patient_age_in_weeks/>
+          <source tag="hidden">user</source>
+          <source_id tag="hidden"/>
+          <patient_uuid tag="hidden"/>
+          <patient_id tag="hidden"/>
+          <patient_name tag="hidden"/>
+          <patient_short_name tag="hidden"/>
+          <patient_sex tag="hidden"/>
+          <patient_date_of_birth tag="hidden">0</patient_date_of_birth>
+          <patient_age_in_years tag="hidden"/>
+          <patient_age_in_months tag="hidden"/>
+          <patient_age_in_days tag="hidden"/>
+          <patient_age_in_weeks tag="hidden"/>
           <death_details>
             <date_of_death/>
             <place_of_death/>

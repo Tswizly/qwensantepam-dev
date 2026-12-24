@@ -405,7 +405,7 @@
             <value>Final Submission</value>
           </text>
           <text id="/data/submission_group/submit_instruction_header:label">
-            <value>Complete Pediatric Assessment Form</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Complete Pediatric Assessment Form&lt;/div&gt;</value>
           </text>
           <text id="/data/submission_group/submit_instruction_body:label">
             <value>Please review all recorded symptoms and child findings. Enter any additional clinical notes below, then submit for clinical review.</value>
@@ -437,7 +437,7 @@
             <value>Neurologique &amp; Convulsions / Motricité</value>
           </text>
           <text id="body_system-4">
-            <value>Musculo-squelettique et orthopédique</value>
+            <value>Musculo-squelettique et orthopédique / Déformation</value>
           </text>
           <text id="body_system-5">
             <value>Dermatologique (Chronique / Atypique)</value>
@@ -446,16 +446,16 @@
             <value>Génito-urinaire et malformations congénitales</value>
           </text>
           <text id="body_system-7">
-            <value>ORL, Audition et Bucco-dentaire</value>
+            <value>ORL, audition et bouche / Fente / Dentaire</value>
           </text>
           <text id="body_system-8">
-            <value>Ophtalmologique / Yeux et vision</value>
+            <value>Ophtalmologique / Yeux et vision (strabisme/cataracte)</value>
           </text>
           <text id="body_system-9">
             <value>Retard de développement &amp; Anomalies congénitales</value>
           </text>
           <text id="body_system-10">
-            <value>Général / Cassure de courbe / Constitutionnel</value>
+            <value>Général / Systémique chronique / Retard de croissance</value>
           </text>
           <text id="body_system-11">
             <value>Autre affection pédiatrique non classée</value>
@@ -479,10 +479,10 @@
             <value>Stridor chronique / respiration bruyante au repos</value>
           </text>
           <text id="symptoms_resp-1">
-            <value>Toux chronique inexpliquée (&gt; 3 semaines)</value>
+            <value>Toux chronique persistante (&gt; 3 semaines, hors tuberculose et asthme)</value>
           </text>
           <text id="symptoms_resp-2">
-            <value>Épisodes récurrents de sifflement respiratoire</value>
+            <value>Épisodes récurrents de sifflement respiratoire (&gt; 2 épisodes chez le jeune enfant)</value>
           </text>
           <text id="symptoms_resp-3">
             <value>Déformation de la cage thoracique gênant la respiration</value>
@@ -521,7 +521,7 @@
             <value>Autre trouble neurologique ou neuromusculaire</value>
           </text>
           <text id="symptoms_msk-0">
-            <value>Déformation des membres, jambes arquées (rachitisme)</value>
+            <value>Déformation des membres, jambes arquées (rachitisme) ou genoux cagneux</value>
           </text>
           <text id="symptoms_msk-1">
             <value>Pied bot ou anomalie congénitale du pied</value>
@@ -530,7 +530,7 @@
             <value>Boiterie persistante ou refus de poser le pied</value>
           </text>
           <text id="symptoms_msk-3">
-            <value>Gonflement articulaire chronique ou douleurs articulaires</value>
+            <value>Douleur articulaire chronique ou gonflement articulaire sans traumatisme (arthrite/drépanocytose)</value>
           </text>
           <text id="symptoms_msk-4">
             <value>Autre problème musculo-squelettique ou osseux</value>
@@ -560,7 +560,7 @@
             <value>Hernie inguinale ou hydrocèle (liquide dans la bourse)</value>
           </text>
           <text id="symptoms_gu-3">
-            <value>Fuites urinaires diurnes ou écoulement continu</value>
+            <value>Incontinence de jour ou écoulement continu chez l'enfant plus grand</value>
           </text>
           <text id="symptoms_gu-4">
             <value>Autre affection urogénitale pédiatrique</value>
@@ -569,7 +569,7 @@
             <value>Écoulement d'oreille chronique (&gt; 2 sem) / perforation</value>
           </text>
           <text id="symptoms_ent-1">
-            <value>Suspicion de surdité / ne réagit pas aux sons</value>
+            <value>Suspicion de surdité / ne réagit pas aux sons ou retard de langage</value>
           </text>
           <text id="symptoms_ent-2">
             <value>Fente labio-palatine (bec-de-lièvre) / gêne succion</value>
@@ -614,7 +614,7 @@
             <value>Cassure de courbe de croissance / stagnation pondérale</value>
           </text>
           <text id="symptoms_general-1">
-            <value>Fièvre prolongée inexpliquée (&gt; 14 jours)</value>
+            <value>Fièvre prolongée inexpliquée (&gt; 14 jours sans cause trouvée)</value>
           </text>
           <text id="symptoms_general-2">
             <value>Ganglions chroniques augmentés de volume (adénopathies)</value>
@@ -655,6 +655,12 @@
           <text id="/data/inputs/contact/_id:label">
             <value>Quel est le nom du patient ?</value>
           </text>
+          <text id="/data/inputs/contact/sex:label">
+            <value>Sexe</value>
+          </text>
+          <text id="/data/inputs/contact/parent/parent/contact/phone:label">
+            <value>Téléphone de l'infirmière</value>
+          </text>
           <text id="/data/general_assessment_group:label">
             <value>Évaluation des symptômes pédiatriques non classés</value>
           </text>
@@ -665,7 +671,7 @@
             <value>Système corporel principal affecté / Domaine clinique :</value>
           </text>
           <text id="/data/general_assessment_group/primary_body_system:hint">
-            <value>Sélectionnez le système anatomique correspondant à la plainte de l'enfant</value>
+            <value>Sélectionnez le système anatomique correspondant à la plainte principale de l'enfant</value>
           </text>
           <text id="/data/general_assessment_group/symptoms_cardiovascular:label">
             <value>Symptômes cardiovasculaires spécifiques :</value>
@@ -683,7 +689,7 @@
             <value>Symptômes digestifs chroniques / non classés :</value>
           </text>
           <text id="/data/general_assessment_group/symptoms_gastrointestinal:hint">
-            <value>Exclure diarrhée/vomissements aigus simples sauf si chroniques ou atypiques</value>
+            <value>Exclure la diarrhée et les vomissements aigus simples, sauf s'ils sont chroniques, structurels ou atypiques</value>
           </text>
           <text id="/data/general_assessment_group/symptoms_neurological:label">
             <value>Symptômes neurologiques et convulsifs spécifiques :</value>
@@ -737,7 +743,7 @@
             <value>Décrivez le symptôme ou la plainte non répertorié(e) en détail :</value>
           </text>
           <text id="/data/general_assessment_group/other_symptom_description:hint">
-            <value>Fournissez des précisions sur le mode de début et les caractéristiques</value>
+            <value>Fournissez des précisions sur le mode de début, les facteurs déclenchants et les caractéristiques</value>
           </text>
           <text id="/data/general_assessment_group/symptom_duration:label">
             <value>Durée des symptômes actuels :</value>
@@ -767,7 +773,7 @@
             <value>Précisez les médicaments ou remèdes pris :</value>
           </text>
           <text id="/data/general_assessment_group/medication_details:hint">
-            <value>Notez les noms, posologie et durée des traitements</value>
+            <value>Notez les noms, la posologie et la durée des traitements si vous les connaissez</value>
           </text>
           <text id="/data/general_assessment_group/chronic_condition_history:label">
             <value>L'enfant a-t-il des antécédents de maladies chroniques ou anomalies congénitales ?</value>
@@ -785,16 +791,16 @@
             <value>Soumission finale</value>
           </text>
           <text id="/data/submission_group/submit_instruction_header:label">
-            <value>Finaliser le formulaire d'évaluation pédiatrique</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Finaliser le formulaire d'évaluation pédiatrique&lt;/div&gt;</value>
           </text>
           <text id="/data/submission_group/submit_instruction_body:label">
-            <value>Veuillez vérifier tous les symptômes notés chez l'enfant. Notez vos observations cliniques ci-dessous, puis soumettez le formulaire.</value>
+            <value>Veuillez vérifier tous les symptômes et constats notés chez l'enfant. Ajoutez vos notes cliniques ci-dessous, puis soumettez pour révision clinique.</value>
           </text>
           <text id="/data/submission_group/submission_clinical_note:label">
             <value>Notes cliniques pour examen :</value>
           </text>
           <text id="/data/submission_group/submission_clinical_note:hint">
-            <value>Consignez les observations détaillées, inquiétudes du parent ou signes d'examen</value>
+            <value>Consignez les observations détaillées, les inquiétudes du parent ou les signes d'examen pour la revue du projet pilote</value>
           </text>
           <text id="/data/inputs/source:label">
             <value>-</value>
@@ -817,16 +823,10 @@
           <text id="/data/inputs/contact/date_of_birth:label">
             <value>-</value>
           </text>
-          <text id="/data/inputs/contact/sex:label">
-            <value>-</value>
-          </text>
           <text id="/data/inputs/contact/parent/_id:label">
             <value>-</value>
           </text>
           <text id="/data/inputs/contact/parent/parent/contact/nurse_name:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact/parent/parent/contact/phone:label">
             <value>-</value>
           </text>
         </translation>
@@ -859,7 +859,7 @@
             <value>Jenito-urinè ak malfòmasyon depi nesans</value>
           </text>
           <text id="body_system-7">
-            <value>Zòrèy, Tande, Nen, Gòj ak Bouch/Dan</value>
+            <value>Zòrèy, Tande, Nen, Gòj ak Bouch / Bèk-de-lyèv / Dan</value>
           </text>
           <text id="body_system-8">
             <value>Je ak Vizyon (Je louche / Katarak)</value>
@@ -868,7 +868,7 @@
             <value>Reta nan devlopman ak pwoblèm depi nesans</value>
           </text>
           <text id="body_system-10">
-            <value>Jeneral / Timoun ki pa pran pwa / Lafyèv ki pa pase</value>
+            <value>Jeneral / Sistemik kwonik / Timoun ki pa grandi byen</value>
           </text>
           <text id="body_system-11">
             <value>Lòt plent oswa maladi timoun ki pa klase</value>
@@ -892,10 +892,10 @@
             <value>Respirasyon ki gen bri / gòj k ap sifle menm lè l kalm</value>
           </text>
           <text id="symptoms_resp-1">
-            <value>Tous ki gen plis pase 3 semèn ki pa vle pase</value>
+            <value>Tous kwonik ki pa vle pase (&gt; 3 semèn, ki pa tibèkiloz ni asm)</value>
           </text>
           <text id="symptoms_resp-2">
-            <value>Respirasyon k ap sifle ki repete plizyè fwa</value>
+            <value>Respirasyon k ap sifle ki repete (&gt; 2 fwa lakay yon jenn timoun)</value>
           </text>
           <text id="symptoms_resp-3">
             <value>Kòf lestomak ki defòme oswa ki antre anndan</value>
@@ -943,7 +943,7 @@
             <value>Timoun k ap bwate oswa ki refize poze pye l atè</value>
           </text>
           <text id="symptoms_msk-3">
-            <value>Jwenti anfle depi lontan oswa gwo doulè nan zo</value>
+            <value>Doulè nan jwenti depi lontan oswa jwenti anfle san li pa pran kou (atrit/anemi falsifòm)</value>
           </text>
           <text id="symptoms_msk-4">
             <value>Lòt pwoblèm nan zo oswa nan jwenti</value>
@@ -973,16 +973,16 @@
             <value>Èpni nan lenn oswa dlo nan bous grenn (idwosèl)</value>
           </text>
           <text id="symptoms_gu-3">
-            <value>Pipi k ap koule san rete nan lajounen</value>
+            <value>Pipi k ap sove lajounen oswa k ap koule san rete lakay yon timoun ki pi gran</value>
           </text>
           <text id="symptoms_gu-4">
             <value>Lòt pwoblèm nan pati pipi timoun nan</value>
           </text>
           <text id="symptoms_ent-0">
-            <value>Zòrèy k ap koule depi plis pase 2 semèn</value>
+            <value>Zòrèy k ap koule depi lontan (&gt; 2 semèn) oswa sispèk tenpan pèse</value>
           </text>
           <text id="symptoms_ent-1">
-            <value>Difikilte pou tande / pa reponn lè yo rele l</value>
+            <value>Sispèk timoun nan pa tande / li pa reyaji lè gen bri oswa li an reta pou l pale</value>
           </text>
           <text id="symptoms_ent-2">
             <value>Bèk-de-lyèv (bouch fann) oswa difikilte pou vale</value>
@@ -1027,7 +1027,7 @@
             <value>Timoun ki pa grandi oswa ki pa pran pwa depi plizyè mwa</value>
           </text>
           <text id="symptoms_general-1">
-            <value>Lafyèv ki gen plis pase 2 semèn san yo pa konn sa l genyen</value>
+            <value>Lafyèv ki dire lontan san esplikasyon (&gt; 14 jou san yo pa jwenn kòz la)</value>
           </text>
           <text id="symptoms_general-2">
             <value>Gwo boul gangliyon nan kou oswa nan lenn depi lontan</value>
@@ -1068,6 +1068,12 @@
           <text id="/data/inputs/contact/_id:label">
             <value>Ki non pasyan an?</value>
           </text>
+          <text id="/data/inputs/contact/sex:label">
+            <value>Sèks</value>
+          </text>
+          <text id="/data/inputs/contact/parent/parent/contact/phone:label">
+            <value>Telefòn enfimyè</value>
+          </text>
           <text id="/data/general_assessment_group:label">
             <value>Evalyasyon sentòm timoun ki pa nan lis la</value>
           </text>
@@ -1090,13 +1096,13 @@
             <value>Sentòm respiratwa kwonik / ki pa nan lis nòmal la :</value>
           </text>
           <text id="/data/general_assessment_group/symptoms_respiratory:hint">
-            <value>Pa mete tous oswa rimè senp PCIME sof si l pa janm pase oubyen li etranj</value>
+            <value>Pa mete tous oswa nemoni egi senp PCIME, sof si li pa janm pase oswa li etranj</value>
           </text>
           <text id="/data/general_assessment_group/symptoms_gastrointestinal:label">
             <value>Sentòm dijestif kwonik / ki pa nan lis nòmal la :</value>
           </text>
           <text id="/data/general_assessment_group/symptoms_gastrointestinal:hint">
-            <value>Pa mete dyare oswa vomisman senp sof si l dire lontan oswa etranj</value>
+            <value>Pa mete dyare oswa vomisman senp, sof si li dire lontan, si li gen kòz estriktirèl, oswa si li etranj</value>
           </text>
           <text id="/data/general_assessment_group/symptoms_neurological:label">
             <value>Sentòm newolojik ak kriz konvilsyon espesifik :</value>
@@ -1150,7 +1156,7 @@
             <value>Dekri lòt sentòm oswa plent ki pa nan lis la an detay :</value>
           </text>
           <text id="/data/general_assessment_group/other_symptom_description:hint">
-            <value>Bay tout detay sou ki jan sa kòmanse ak ki jan sa manifeste</value>
+            <value>Bay tout detay sou ki jan sa kòmanse, sa ki deklanche l, ak ki jan sa manifeste</value>
           </text>
           <text id="/data/general_assessment_group/symptom_duration:label">
             <value>Konbyen tan sentòm sa yo genyen depi yo kòmanse :</value>
@@ -1180,13 +1186,13 @@
             <value>Presize ki medikaman oswa remèd timoun nan pran :</value>
           </text>
           <text id="/data/general_assessment_group/medication_details:hint">
-            <value>Ekri non medikaman yo ak konbyen tan li genyen l ap pran yo</value>
+            <value>Ekri non medikaman yo, dòz yo ak konbyen tan pasyan an genyen l ap pran yo, si ou konnen</value>
           </text>
           <text id="/data/general_assessment_group/chronic_condition_history:label">
             <value>Èske timoun nan gen maladi kwonik li te fèt avè l oswa lòt maladi li abitye fè ?</value>
           </text>
           <text id="/data/general_assessment_group/chronic_condition_history:hint">
-            <value>tankou Anemi falsifòm (drépanocytose), Asma, Maladi Kè depi nesans, Kriz epilèpsi</value>
+            <value>tankou Anemi falsifòm (drépanocytose), Asm, Maladi kè depi nesans, Kriz epilepsi, Istwa malnitrisyon</value>
           </text>
           <text id="/data/general_assessment_group/chronic_condition_details:label">
             <value>Presize ki lòt maladi kwonik oswa pwoblèm depi nesans li genyen :</value>
@@ -1198,7 +1204,7 @@
             <value>Soumèt fòm nan</value>
           </text>
           <text id="/data/submission_group/submit_instruction_header:label">
-            <value>Konplete fòm evalyasyon timoun nan</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Konplete fòm evalyasyon timoun nan&lt;/div&gt;</value>
           </text>
           <text id="/data/submission_group/submit_instruction_body:label">
             <value>Tanpri verifye tout enfòmasyon ak sentòm ou te note yo. Ekri nòt klinik ou yo anba a epi klike sou bouton soumèt la pou doktè ka revize l.</value>
@@ -1207,7 +1213,7 @@
             <value>Nòt klinik pou revizyon :</value>
           </text>
           <text id="/data/submission_group/submission_clinical_note:hint">
-            <value>Mete detay sou sa w remake, sa paran an di, oswa obsèvasyon pou etid sa a</value>
+            <value>Ekri obsèvasyon an detay, enkyetid paran an, oswa sa ou jwenn nan egzamen an pou revizyon pwojè pilòt la</value>
           </text>
           <text id="/data/inputs/source:label">
             <value>-</value>
@@ -1230,16 +1236,10 @@
           <text id="/data/inputs/contact/date_of_birth:label">
             <value>-</value>
           </text>
-          <text id="/data/inputs/contact/sex:label">
-            <value>-</value>
-          </text>
           <text id="/data/inputs/contact/parent/_id:label">
             <value>-</value>
           </text>
           <text id="/data/inputs/contact/parent/parent/contact/nurse_name:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact/parent/parent/contact/phone:label">
             <value>-</value>
           </text>
         </translation>

@@ -14,6 +14,12 @@
           <text id="/data/inputs/source_id:label">
             <value>Source ID</value>
           </text>
+          <text id="/data/inputs/user/contact_id:label">
+            <value>Contact</value>
+          </text>
+          <text id="/data/inputs/contact/_id:label">
+            <value>Contact</value>
+          </text>
           <text id="/data/summary:label">
             <value>Summary</value>
           </text>
@@ -629,6 +635,9 @@
           <text id="/data/summary/malaria_rdt_note_required:label">
             <value> Stock required: **<output value=" /data/inputs/malaria_rdt_required "/> unit**</value>
           </text>
+          <text id="/data/out:label">
+            <value>Stock totals</value>
+          </text>
         </translation>
         <translation lang="ht">
           <text id="/data/inputs:label">
@@ -639,6 +648,12 @@
           </text>
           <text id="/data/inputs/source_id:label">
             <value>Source ID</value>
+          </text>
+          <text id="/data/inputs/user/contact_id:label">
+            <value>Kontak</value>
+          </text>
+          <text id="/data/inputs/contact/_id:label">
+            <value>Kontak</value>
           </text>
           <text id="/data/summary:label">
             <value>Rezime</value>
@@ -1255,6 +1270,9 @@
           <text id="/data/summary/malaria_rdt_note_required:label">
             <value> Stòk ki nesesè: **<output value=" /data/inputs/malaria_rdt_required "/> inite**</value>
           </text>
+          <text id="/data/out:label">
+            <value>Total estòk</value>
+          </text>
         </translation>
         <translation lang="fr">
           <text id="/data/inputs:label">
@@ -1265,6 +1283,12 @@
           </text>
           <text id="/data/inputs/source_id:label">
             <value>Source ID</value>
+          </text>
+          <text id="/data/inputs/user/contact_id:label">
+            <value>Contact</value>
+          </text>
+          <text id="/data/inputs/contact/_id:label">
+            <value>Contact</value>
           </text>
           <text id="/data/summary:label">
             <value>Résumé</value>
@@ -1881,6 +1905,9 @@
           <text id="/data/summary/malaria_rdt_note_required:label">
             <value> Stock requis: **<output value=" /data/inputs/malaria_rdt_required "/> unité**</value>
           </text>
+          <text id="/data/out:label">
+            <value>Totaux du stock</value>
+          </text>
         </translation>
       </itext>
       <instance>
@@ -2397,8 +2424,8 @@
       <bind nodeset="/data/inputs/malaria_rdt_at_hand" type="string"/>
       <bind nodeset="/data/inputs/source" type="string"/>
       <bind nodeset="/data/inputs/source_id" type="string"/>
-      <bind nodeset="/data/inputs/user/contact_id" type="db:person"/>
-      <bind nodeset="/data/inputs/contact/_id" type="db:person" required="true()"/>
+      <bind nodeset="/data/inputs/user/contact_id" type="string"/>
+      <bind nodeset="/data/inputs/contact/_id" type="string" required="true()"/>
       <bind nodeset="/data/inputs/contact/name" type="string"/>
       <bind nodeset="/data/inputs/contact/parent/_id" type="string"/>
       <bind nodeset="/data/place_id" type="string" calculate="../inputs/contact/parent/_id"/>
@@ -2621,15 +2648,16 @@
       <input ref="/data/inputs/source_id" appearance="hidden">
         <label ref="jr:itext('/data/inputs/source_id:label')"/>
       </input>
-      <group ref="/data/inputs/user">
-        <input ref="/data/inputs/user/contact_id" appearance="db-object"/>
+      <group appearance="field-list" ref="/data/inputs/user">
+        <input ref="/data/inputs/user/contact_id" appearance="select-contact type-person">
+          <label ref="jr:itext('/data/inputs/user/contact_id:label')"/>
+        </input>
       </group>
-      <group ref="/data/inputs/contact">
-        <input ref="/data/inputs/contact/_id" appearance="db-object"/>
-        <input ref="/data/inputs/contact/name" appearance="hidden"/>
-        <group appearance="hidden" ref="/data/inputs/contact/parent">
-          <input ref="/data/inputs/contact/parent/_id"/>
-        </group>
+      <group appearance="field-list" ref="/data/inputs/contact">
+        <input ref="/data/inputs/contact/_id" appearance="select-contact type-person">
+          <label ref="jr:itext('/data/inputs/contact/_id:label')"/>
+        </input>
+        <group appearance="field-list" ref="/data/inputs/contact/parent"/>
       </group>
     </group>
     <group appearance="field-list summary" ref="/data/summary">
@@ -3247,6 +3275,8 @@
         <label ref="jr:itext('/data/summary/malaria_rdt_note_required:label')"/>
       </input>
     </group>
-    <group appearance="hidden" ref="/data/out"/>
+    <group appearance="hidden" ref="/data/out">
+      <label ref="jr:itext('/data/out:label')"/>
+    </group>
   </h:body>
 </h:html>

@@ -129,7 +129,7 @@
             <value>Results - Referral Required</value>
           </text>
           <text id="/data/results_refer_group/res_refer_banner:label">
-            <value>REFERRAL REQUIRED: Comprehensive Pediatric Eye Examination Needed</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;REFERRAL REQUIRED: Comprehensive Pediatric Eye Examination Needed&lt;/div&gt;</value>
           </text>
           <text id="/data/results_refer_group/res_refer_history:label">
             <value>• Risk History: Premature birth, low birth weight, birth defect, systemic disease, or parent concern identified.</value>
@@ -150,7 +150,7 @@
             <value>Results - Screening Passed</value>
           </text>
           <text id="/data/results_pass_group/res_pass_banner:label">
-            <value>SCREENING PASSED: Vision and Eye Appearance Within Normal Limits</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;SCREENING PASSED: Vision and Eye Appearance Within Normal Limits&lt;/div&gt;</value>
           </text>
           <text id="/data/results_pass_group/res_pass_counseling:label">
             <value>Child meets visual acuity thresholds (Distance &gt;= 6/12 in each eye for ages 3-5) and no red flags or external abnormalities were observed. Counsel parent/carer on routine follow-up, eye hygiene (hand washing, avoiding eye rubbing), and prompt evaluation if symptoms appear.</value>
@@ -272,7 +272,7 @@
             <value>Rougeur ou gonflement autour des yeux ?</value>
           </text>
           <text id="/data/external_eye_group/ext_hazy_cornea:label">
-            <value>Opacité, opacité ou rougeur anormales sur la partie colorée (cornée/iris) ?</value>
+            <value>Voile anormal, opacité ou rougeur sur la partie colorée (cornée/iris) ?</value>
           </text>
           <text id="/data/external_eye_group/ext_unequal_alignment:label">
             <value>Yeux de taille inégale ou yeux non alignés (strabisme / œil dévié) ?</value>
@@ -281,7 +281,7 @@
             <value>Résultats - Orientation requise</value>
           </text>
           <text id="/data/results_refer_group/res_refer_banner:label">
-            <value>ORIENTATION REQUISE : Examen ophtalmologique pédiatrique complet nécessaire</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;ORIENTATION REQUISE : Examen ophtalmologique pédiatrique complet nécessaire&lt;/div&gt;</value>
           </text>
           <text id="/data/results_refer_group/res_refer_history:label">
             <value>• Antécédents de risque : Naissance prématurée, faible poids à la naissance, malformation congénitale, maladie systémique ou inquiétude parentale identifiés.</value>
@@ -302,7 +302,7 @@
             <value>Résultats - Test de dépistage réussi</value>
           </text>
           <text id="/data/results_pass_group/res_pass_banner:label">
-            <value>DÉPISTAGE RÉUSSI : Vision et aspect des yeux dans les limites normales</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;DÉPISTAGE RÉUSSI : Vision et aspect des yeux dans les limites normales&lt;/div&gt;</value>
           </text>
           <text id="/data/results_pass_group/res_pass_counseling:label">
             <value>L'enfant présente une acuité visuelle normale (distance ≥ 6/12 à chaque œil pour les enfants de 3 à 5 ans) et aucun signe d'alerte ni anomalie externe n'a été observé. Conseillez aux parents ou au tuteur l'importance d'un suivi régulier, d'une bonne hygiène oculaire (lavage des mains, éviter de se frotter les yeux) et d'une consultation rapide en cas d'apparition de symptômes.</value>
@@ -424,7 +424,7 @@
             <value>Woujè oswa anflamasyon alantou je yo?</value>
           </text>
           <text id="/data/external_eye_group/ext_hazy_cornea:label">
-            <value>Yon aparans twoub, yon aparans twoub, oswa yon woujè anòmal sou pati ki gen koulè a ​​(kònè/iris)?</value>
+            <value>Èske gen vwal, tach blan oswa woujè ki pa nòmal sou pati ki gen koulè a (kòne/iris)?</value>
           </text>
           <text id="/data/external_eye_group/ext_unequal_alignment:label">
             <value>Je yo gen yon gwosè inegal oswa je yo pa aliyen (strabism / je ki vire)?</value>
@@ -433,7 +433,7 @@
             <value>Rezilta - Referans obligatwa</value>
           </text>
           <text id="/data/results_refer_group/res_refer_banner:label">
-            <value>REFERANS NESESÈ: Egzamen konplè pou je pedyatrik nesesè</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;REFERANS NESESÈ: Egzamen konplè pou je pedyatrik nesesè&lt;/div&gt;</value>
           </text>
           <text id="/data/results_refer_group/res_refer_history:label">
             <value>• Istwa Risk: Akouchman prematire, pwa nesans ki ba, anomali konjenital, maladi sistemik, oswa enkyetid paran yo idantifye.</value>
@@ -454,10 +454,10 @@
             <value>Rezilta - Depistaj la reyisi</value>
           </text>
           <text id="/data/results_pass_group/res_pass_banner:label">
-            <value>TÈS DEPISTAJ REYISI: Vizyon ak Aparans Je nan Limit Nòmal yo</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;TÈS DEPISTAJ REYISI: Vizyon ak Aparans Je nan Limit Nòmal yo&lt;/div&gt;</value>
           </text>
           <text id="/data/results_pass_group/res_pass_counseling:label">
-            <value>Timoun nan satisfè papòt akite vizyèl li yo (Distans &gt;= 6/12 nan chak je pou laj 3-5 an) epi pa gen okenn drapo wouj oswa anomali ekstèn ki te obsève. Konseye paran/gadyen an sou swivi woutin, ijyèn je (lave men, evite fwote je), ak evalyasyon rapid si sentòm yo parèt.</value>
+            <value>Timoun nan satisfè papòt akwite vizyèl li yo (Distans &gt;= 6/12 nan chak je pou laj 3-5 an) epi pa gen okenn siy danje oswa anomali ekstèn ki te obsève. Konseye paran/gadyen an sou swivi woutin, ijyèn je (lave men, evite fwote je), ak evalyasyon rapid si sentòm yo parèt.</value>
           </text>
         </translation>
       </itext>
@@ -545,7 +545,7 @@
             <ext_red_conjunctiva tag="hidden"/>
             <ext_red_conjunctiva_label/>
             <ext_red_puffiness_around_eyes tag="hidden"/>
-            <ext_red_puffiness_around_eyes_label/>
+            <ext_red_puffiness_around_eyes_label tag="hidden"/>
             <ext_hazy_cornea tag="hidden"/>
             <ext_hazy_cornea_label/>
             <ext_unequal_alignment tag="hidden"/>

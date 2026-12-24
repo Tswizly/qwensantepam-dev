@@ -49,37 +49,37 @@ Count every item on your shelf and enter the number of units. Do this when your 
           </text>
           <text id="/data/card_1/card_1_text:label">
             <value>L'application suit les médicaments de votre zone. Votre superviseur s'en sert pour vous réapprovisionner avant la rupture. Cela ne marche que si vos comptages sont justes.</value>
-            <value form="image">jr://images/card_1.png</value>
+            <value form="image">jr://images/card_1_fr.png</value>
           </text>
           <text id="/data/card_2:label">
             <value>Comptage des stocks</value>
           </text>
           <text id="/data/card_2/card_2_text:label">
-            <value>Ouvrez **Contacts**, puis votre zone. Touchez **+** et choisissez **Comptage des stocks**.
+            <value>Ouvrez **Contacts**, puis votre zone (par exemple *Territory 1's Nurse 1 Zone*). Touchez **+** et choisissez **Comptage des stocks**.
 
 Comptez chaque produit sur votre étagère et saisissez le nombre d'unités. Faites-le quand votre superviseur le demande.</value>
-            <value form="image">jr://images/card_2.png</value>
+            <value form="image">jr://images/card_2_fr.png</value>
           </text>
           <text id="/data/card_3:label">
             <value>Les médicaments que vous donnez</value>
           </text>
           <text id="/data/card_3/card_3_text:label">
             <value>Chaque médicament confirmé sur un résumé est retiré automatiquement de votre stock. Ne confirmez que ce que vous avez vraiment donné, sinon votre stock sera faux.</value>
-            <value form="image">jr://images/card_3.png</value>
+            <value form="image">jr://images/card_3_fr.png</value>
           </text>
           <text id="/data/card_4:label">
             <value>Commander</value>
           </text>
           <text id="/data/card_4/card_4_text:label">
-            <value>Depuis votre zone, touchez **+** et choisissez **Stock Order**. Saisissez ce dont vous avez besoin. Votre superviseur reçoit une tâche pour vous l'envoyer.</value>
-            <value form="image">jr://images/card_4.png</value>
+            <value>Depuis votre zone, touchez **+** et choisissez **Commande de stock**. Saisissez ce dont vous avez besoin. Votre superviseur reçoit une tâche pour vous l'envoyer.</value>
+            <value form="image">jr://images/card_4_fr.png</value>
           </text>
           <text id="/data/card_5:label">
             <value>À la réception du stock</value>
           </text>
           <text id="/data/card_5/card_5_text:label">
             <value>Une tâche **Stock reçu** apparaît quand votre superviseur envoie des médicaments. Comptez ce qui est vraiment arrivé et saisissez ce nombre, même s'il diffère de l'envoi. Votre superviseur devra régler toute différence.</value>
-            <value form="image">jr://images/card_5.png</value>
+            <value form="image">jr://images/card_5_fr.png</value>
           </text>
         </translation>
         <translation lang="ht">
@@ -88,55 +88,55 @@ Comptez chaque produit sur votre étagère et saisissez le nombre d'unités. Fai
           </text>
           <text id="/data/card_1/card_1_text:label">
             <value>Aplikasyon an swiv medikaman ki nan zòn ou. Sipèvizè w sèvi ak sa pou voye plis anvan ou fini. Sa mache sèlman si kantite ou konte yo kòrèk.</value>
-            <value form="image">jr://images/card_1.png</value>
+            <value form="image">jr://images/card_1_fr.png</value>
           </text>
           <text id="/data/card_2:label">
             <value>Konte Stok</value>
           </text>
           <text id="/data/card_2/card_2_text:label">
-            <value>Louvri **People**, apre sa zòn ou. Peze **+** epi chwazi **Konte Stok**.
+            <value>Louvri **Moun**, apre sa zòn ou (pa egzanp *Territory 1's Nurse 1 Zone*). Peze **+** epi chwazi **Konte Stok**.
 
 Konte chak pwodui ki sou etajè w epi antre kantite inite yo. Fè sa lè sipèvizè w mande w.</value>
-            <value form="image">jr://images/card_2.png</value>
+            <value form="image">jr://images/card_2_fr.png</value>
           </text>
           <text id="/data/card_3:label">
             <value>Medikaman ou bay</value>
           </text>
           <text id="/data/card_3/card_3_text:label">
             <value>Chak medikaman ou konfime sou yon rezime soti otomatikman nan stòk ou. Konfime sèlman sa ou bay vre, sinon stòk ou ap fo.</value>
-            <value form="image">jr://images/card_3.png</value>
+            <value form="image">jr://images/card_3_fr.png</value>
           </text>
           <text id="/data/card_4:label">
             <value>Kòmande plis</value>
           </text>
           <text id="/data/card_4/card_4_text:label">
-            <value>Nan zòn ou, peze **+** epi chwazi **Stock Order**. Antre sa ou bezwen. Sipèvizè w ap resevwa yon travay pou voye l ba ou.</value>
-            <value form="image">jr://images/card_4.png</value>
+            <value>Nan zòn ou, peze **+** epi chwazi **Kòmand Stòk**. Antre sa ou bezwen. Sipèvizè w ap resevwa yon travay pou voye l ba ou.</value>
+            <value form="image">jr://images/card_4_fr.png</value>
           </text>
           <text id="/data/card_5:label">
             <value>Lè stòk la rive</value>
           </text>
           <text id="/data/card_5/card_5_text:label">
             <value>Yon travay **Stòk resevwa** parèt lè sipèvizè w voye medikaman. Konte sa ki rive vre epi antre kantite sa a, menm si li diferan de sa yo te voye a. Sipèvizè w ap gen pou rezoud nenpòt diferans.</value>
-            <value form="image">jr://images/card_5.png</value>
+            <value form="image">jr://images/card_5_fr.png</value>
           </text>
         </translation>
       </itext>
       <instance>
         <data id="training:stock_nurse" version="2026122002" prefix="J1!training:stock_nurse!" delimiter="#">
-          <card_1>
+          <card_1 tag="hidden">
             <card_1_text/>
           </card_1>
-          <card_2>
+          <card_2 tag="hidden">
             <card_2_text/>
           </card_2>
-          <card_3>
+          <card_3 tag="hidden">
             <card_3_text/>
           </card_3>
-          <card_4>
+          <card_4 tag="hidden">
             <card_4_text/>
           </card_4>
-          <card_5>
+          <card_5 tag="hidden">
             <card_5_text/>
           </card_5>
           <meta tag="hidden">

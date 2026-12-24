@@ -96,10 +96,10 @@
             <value>Stroke Assessment</value>
           </text>
           <text id="/data/stroke_assessment_group/stroke_warning:label">
-            <value><output value=" /data/patient_name "/> has had a previous stroke.</value>
+            <value> &lt;div style="margin-left:-2rem"&gt;<output value=" /data/patient_name "/> has had a previous stroke.&lt;/div&gt;</value>
           </text>
           <text id="/data/stroke_assessment_group/hypertensive_warning:label">
-            <value><output value=" /data/patient_name "/> is hypertensive.</value>
+            <value> &lt;div style="margin-left:-2rem"&gt;<output value=" /data/patient_name "/> is hypertensive.&lt;/div&gt;</value>
           </text>
           <text id="/data/stroke_assessment_group/stroke_danger_signs:label">
             <value>List of stroke danger signs</value>
@@ -120,7 +120,7 @@
             <value>Results</value>
           </text>
           <text id="/data/results_group/res_transient_ischemic_attack:label">
-            <value>Transient Ischemic Attack</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Transient Ischemic Attack&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_transient_ischemic_attack_action:label">
             <value>The patient may have had a transient ischemic attack.
@@ -131,13 +131,13 @@ Protocol:
 - Refer</value>
           </text>
           <text id="/data/results_group/res_stroke:label">
-            <value>Stroke</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Stroke&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_stroke_action:label">
             <value>The patient has had a stroke. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/results_group/res_old_stroke:label">
-            <value>Old Stroke</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Old Stroke&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_old_stroke_action:label">
             <value>The patient has had a stroke at some point. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
@@ -146,7 +146,7 @@ Protocol:
             <value>No Results</value>
           </text>
           <text id="/data/null_results_group/res_null:label">
-            <value>No conditions were met. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;No problem found by this form. Submit it, then continue with the next task.&lt;/div&gt;</value>
           </text>
         </translation>
         <translation lang="fr">
@@ -235,10 +235,10 @@ Protocol:
             <value>Évaluation de l'AVC</value>
           </text>
           <text id="/data/stroke_assessment_group/stroke_warning:label">
-            <value> Le patient <output value=" /data/patient_name "/> a déjà subi un AVC.</value>
+            <value> &lt;div style="margin-left:-2rem"&gt;Le patient <output value=" /data/patient_name "/> a déjà subi un AVC.&lt;/div&gt;</value>
           </text>
           <text id="/data/stroke_assessment_group/hypertensive_warning:label">
-            <value><output value=" /data/patient_name "/> est hypertendu.</value>
+            <value> &lt;div style="margin-left:-2rem"&gt;<output value=" /data/patient_name "/> est hypertendu.&lt;/div&gt;</value>
           </text>
           <text id="/data/stroke_assessment_group/stroke_danger_signs:label">
             <value>Liste des signes de danger d'un AVC</value>
@@ -259,36 +259,32 @@ Protocol:
             <value>Résultats</value>
           </text>
           <text id="/data/results_group/res_transient_ischemic_attack:label">
-            <value>Accident ischémique transitoire</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Accident ischémique transitoire&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_transient_ischemic_attack_action:label">
             <value>Le patient a peut-être présenté un accident ischémique transitoire.
-
 Protocole :
-
 - Contrôler la tension artérielle
-
 - Traiter l'hypertension
-
-- Orienter vers un spécialiste</value>
+- Référer</value>
           </text>
           <text id="/data/results_group/res_stroke:label">
-            <value>AVC</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;AVC&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_stroke_action:label">
-            <value>Le patient a subi un AVC. Veuillez soumettre le formulaire et compléter le bilan de santé, puis passer au formulaire récapitulatif des traitements médicamenteux et des consultations.</value>
+            <value>Le patient a subi un AVC. Veuillez soumettre le formulaire et terminer l'examen, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
           </text>
           <text id="/data/results_group/res_old_stroke:label">
-            <value>Ancien AVC</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Ancien AVC&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_old_stroke_action:label">
-            <value>Le patient a déjà subi un AVC. Veuillez soumettre le formulaire et compléter l'examen médical, puis passer au formulaire récapitulatif des traitements médicamenteux et des consultations.</value>
+            <value>Le patient a déjà subi un AVC. Veuillez soumettre le formulaire et terminer l'examen, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
           </text>
           <text id="/data/null_results_group:label">
             <value>Aucun résultat</value>
           </text>
           <text id="/data/null_results_group/res_null:label">
-            <value>Aucune condition n'a été remplie. Veuillez soumettre le formulaire et compléter le bilan de santé, puis passer au formulaire récapitulatif des procédures médicales et de consultation.</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Aucun problème trouvé par ce formulaire. Soumettez-le, puis passez à la tâche suivante.&lt;/div&gt;</value>
           </text>
           <text id="/data/inputs/contact/chronic_stroke:label">
             <value>-</value>
@@ -383,10 +379,10 @@ Protocole :
             <value>Evalyasyon konjesyon serebral</value>
           </text>
           <text id="/data/stroke_assessment_group/stroke_warning:label">
-            <value><output value=" /data/patient_name "/> te deja fè yon konjesyon serebral (AVC).</value>
+            <value> &lt;div style="margin-left:-2rem"&gt;<output value=" /data/patient_name "/> te deja fè yon konjesyon serebral (AVC).&lt;/div&gt;</value>
           </text>
           <text id="/data/stroke_assessment_group/hypertensive_warning:label">
-            <value><output value=" /data/patient_name "/> gen tansyon wo.</value>
+            <value> &lt;div style="margin-left:-2rem"&gt;<output value=" /data/patient_name "/> gen tansyon wo.&lt;/div&gt;</value>
           </text>
           <text id="/data/stroke_assessment_group/stroke_danger_signs:label">
             <value>Lis siy danje konjesyon serebral</value>
@@ -407,7 +403,7 @@ Protocole :
             <value>Rezilta</value>
           </text>
           <text id="/data/results_group/res_transient_ischemic_attack:label">
-            <value>Aksidan iskemi tranzitwa</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Aksidan iskemi tranzitwa&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_transient_ischemic_attack_action:label">
             <value>Pasyan an te ka fè yon atak ischemik pasajè.
@@ -418,13 +414,13 @@ Pwotokòl:
 - Refere</value>
           </text>
           <text id="/data/results_group/res_stroke:label">
-            <value>Konjesyon serebral</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Konjesyon serebral&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_stroke_action:label">
             <value>Pasyan an te fè yon konjesyon serebral. Soumèt fòm lan epi konplete egzamen medikal la, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
           </text>
           <text id="/data/results_group/res_old_stroke:label">
-            <value>Ansyen konjesyon serebral</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Ansyen konjesyon serebral&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_old_stroke_action:label">
             <value>Pasyan an te fè yon konjesyon serebral nan yon moman. Soumèt fòm lan epi ranpli egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy.</value>
@@ -433,7 +429,7 @@ Pwotokòl:
             <value>Pa gen rezilta</value>
           </text>
           <text id="/data/null_results_group/res_null:label">
-            <value>Pa gen okenn kondisyon ki te ranpli. Soumèt fòm lan epi konplete egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Fòm sa a pa jwenn okenn pwoblèm. Soumèt li, epi kontinye ak pwochen travay la.&lt;/div&gt;</value>
           </text>
           <text id="/data/inputs/contact/chronic_stroke:label">
             <value>-</value>

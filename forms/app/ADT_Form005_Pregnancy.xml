@@ -183,13 +183,13 @@
             <value>Results</value>
           </text>
           <text id="/data/results_group/res_gestational_hypertension_no_serious:label">
-            <value>Gestational Hypertension</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Gestational Hypertension&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_gestational_hypertension_no_serious_action:label">
             <value>The woman has gestational hypertension with no severe warning signs. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/results_group/res_gestational_hypertension_serious:label">
-            <value>Gestational Hypertension</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Gestational Hypertension&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_gestational_hypertesnion_serious_action:label">
             <value>The woman has gestational hypertension with a severe warning sign. 
@@ -199,7 +199,7 @@ Procedure:
 - Refer immediately to hospital</value>
           </text>
           <text id="/data/results_group/res_pre_eclampsia:label">
-            <value>Pre-Eclampsia</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Pre-Eclampsia&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_pre_eclampsia_action:label">
             <value>The woman may have pre-eclampsia. 
@@ -209,7 +209,7 @@ Procedure:
 - Immediately refer to hospital</value>
           </text>
           <text id="/data/results_group/res_genitourinary_infections:label">
-            <value>Genitourinary Infections</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Genitourinary Infections&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_genitourinary_infections_action:label">
             <value>The woman may have a genitourinary infection.
@@ -219,7 +219,7 @@ Procedure:
 - Amoxicillin 500 mg, 3 times/day for 7 days</value>
           </text>
           <text id="/data/results_group/res_threatened_miscarriage_less20:label">
-            <value>Threatened Miscarriage</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Threatened Miscarriage&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_threatened_miscarriage_less20_action:label">
             <value>The woman may be having a threatened miscarriage.
@@ -229,7 +229,7 @@ Procedure:
 - Refer to hospital immediately</value>
           </text>
           <text id="/data/results_group/res_threatened_miscarriage_greater20:label">
-            <value>Threatened Miscarriage</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Threatened Miscarriage&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_threatened_miscarriage_greater20_action:label">
             <value>The woman may be having a threatened miscarriage. 
@@ -243,7 +243,7 @@ Procedure:
             <value>No Results</value>
           </text>
           <text id="/data/null_results_group/null_results_note:label">
-            <value>No conditions were met. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;No problem found by this form. Submit it, then continue with the next task.&lt;/div&gt;</value>
           </text>
         </translation>
         <translation lang="fr">
@@ -377,7 +377,7 @@ Procedure:
             <value>La date et l'heure ne peuvent pas être dans le futur.</value>
           </text>
           <text id="/data/perform_followup_group/confirm_pregnancy_duration_menstruation:label">
-            <value>Quel était le dernier jour des dernières menstruations de la femme ? En cas de doute, laissez vide ou devinez au mieux.</value>
+            <value>Quel était le dernier jour des dernières règles de la femme ? En cas de doute, laissez vide ou estimez au mieux.</value>
           </text>
           <text id="/data/perform_followup_group/confirm_pregnancy_duration_menstruation:hint">
             <value>En cas de doute, entrez la durée approximative dans la question suivante.</value>
@@ -425,25 +425,22 @@ Procedure:
             <value>Résultats</value>
           </text>
           <text id="/data/results_group/res_gestational_hypertension_no_serious:label">
-            <value>Hypertension gestationnelle</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Hypertension gestationnelle&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_gestational_hypertension_no_serious_action:label">
-            <value>La patiente présente une hypertension gestationnelle sans signes avant-coureurs graves. Veuillez soumettre le formulaire et compléter l'examen, puis passer au formulaire récapitulatif des traitements médicamenteux et des consultations.</value>
+            <value>La patiente présente une hypertension gestationnelle sans signes avant-coureurs graves. Veuillez soumettre le formulaire et terminer l'examen, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
           </text>
           <text id="/data/results_group/res_gestational_hypertension_serious:label">
-            <value>Hypertension gestationnelle</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Hypertension gestationnelle&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_gestational_hypertesnion_serious_action:label">
-            <value>La patiente présente une hypertension gestationnelle avec signes d'alerte sévères.
-
+            <value>La patiente présente une hypertension gestationnelle avec un signe d'alerte sévère.
 Procédure :
-
-- Administration immédiate de 20 mg de nifédipine.
-
-- Transfert immédiat à l'hôpital.</value>
+- Nifédipine 20 mg, un comprimé donné sur place
+- Référer immédiatement à l'hôpital</value>
           </text>
           <text id="/data/results_group/res_pre_eclampsia:label">
-            <value>Pré-éclampsie</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Pré-éclampsie&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_pre_eclampsia_action:label">
             <value>La patiente présente peut-être une prééclampsie.
@@ -455,7 +452,7 @@ Procédure :
 - Transfert immédiat à l'hôpital</value>
           </text>
           <text id="/data/results_group/res_genitourinary_infections:label">
-            <value>Infections génito-urinaires</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Infections génito-urinaires&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_genitourinary_infections_action:label">
             <value>La patiente pourrait présenter une infection génito-urinaire.
@@ -466,36 +463,29 @@ Procédure :
 - Amoxicilline 500 mg, 3 fois par jour pendant 7 jours</value>
           </text>
           <text id="/data/results_group/res_threatened_miscarriage_less20:label">
-            <value>Menace de fausse couche</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Menace de fausse couche&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_threatened_miscarriage_less20_action:label">
-            <value>La femme présente un risque de fausse couche.
-
-Conduite à tenir :
-
-- Administrer 500 mg de paracétamol immédiatement
-
-- Consulter un médecin pour une hospitalisation immédiate</value>
+            <value>La femme pourrait présenter une menace de fausse couche.
+Procédure :
+- Paracétamol 500 mg sur place
+- Référer immédiatement à l'hôpital</value>
           </text>
           <text id="/data/results_group/res_threatened_miscarriage_greater20:label">
-            <value>Menace de fausse couche</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Menace de fausse couche&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_threatened_miscarriage_greater20_action:label">
-            <value>La femme présente un risque de fausse couche.
-
+            <value>La femme pourrait présenter une menace de fausse couche.
 Procédure :
-
 - Nifédipine 20 mg
-
 - Paracétamol 500 mg
-
-- Consultation médicale immédiate.</value>
+- Référer immédiatement à l'hôpital.</value>
           </text>
           <text id="/data/null_results_group:label">
             <value>Aucun résultat</value>
           </text>
           <text id="/data/null_results_group/null_results_note:label">
-            <value>Aucune condition n'a été remplie. Veuillez soumettre le formulaire et compléter le bilan de santé, puis passer au formulaire récapitulatif des procédures médicales et de consultation.</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Aucun problème trouvé par ce formulaire. Soumettez-le, puis passez à la tâche suivante.&lt;/div&gt;</value>
           </text>
         </translation>
         <translation lang="ht">
@@ -518,7 +508,7 @@ Procédure :
             <value>Grate nan vajen</value>
           </text>
           <text id="concerning_pregnancy_symptoms-2">
-            <value>Ekolman nan vajen</value>
+            <value>Ekoulman nan vajen</value>
           </text>
           <text id="concerning_pregnancy_symptoms-3">
             <value>Tès globil blan pozitif nan pipi</value>
@@ -677,23 +667,22 @@ Procédure :
             <value>Rezilta</value>
           </text>
           <text id="/data/results_group/res_gestational_hypertension_no_serious:label">
-            <value>Tansyon wo jestasyonèl</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Tansyon wo jestasyonèl&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_gestational_hypertension_no_serious_action:label">
             <value>Fanm nan gen tansyon wo jèstasyonèl san okenn siy avètisman grav. Soumèt fòm lan epi ranpli egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy.</value>
           </text>
           <text id="/data/results_group/res_gestational_hypertension_serious:label">
-            <value>Tansyon wo jestasyonèl</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Tansyon wo jestasyonèl&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_gestational_hypertesnion_serious_action:label">
             <value>Fanm nan gen tansyon wo jestasyonèl ak yon siy avètisman grav.
-
 Pwosedi:
-- 20 mg Nifedipine bay imedyatman
-- Voye tibebe a lopital imedyatman</value>
+- Nifedipine 20 mg, yon grenn bay sou plas
+- Voye fanm nan lopital imedyatman</value>
           </text>
           <text id="/data/results_group/res_pre_eclampsia:label">
-            <value>Pre-eklanpsi</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Pre-eklanpsi&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_pre_eclampsia_action:label">
             <value>Fanm nan ka gen preeklanpsi.
@@ -703,7 +692,7 @@ Pwosedi:
 - Voye l lopital imedyatman</value>
           </text>
           <text id="/data/results_group/res_genitourinary_infections:label">
-            <value>Enfeksyon jenitourinè</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Enfeksyon jenitourinè&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_genitourinary_infections_action:label">
             <value>Fanm nan ka gen yon enfeksyon jenito-urinè.
@@ -713,31 +702,29 @@ Pwosedi:
 - Amoksisilin 500 mg, 3 fwa/jou pandan 7 jou</value>
           </text>
           <text id="/data/results_group/res_threatened_miscarriage_less20:label">
-            <value>Menase foskouch</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Menase foskouch&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_threatened_miscarriage_less20_action:label">
-            <value>Fanm nan menase fè foskouch.
-
+            <value>Fanm nan ka gen yon menas foskouch.
 Pwosedi:
-- Parasetamol 500 mg touswit
-- Voye lopital imedyatman</value>
+- Parasetamol 500 mg sou plas
+- Voye fanm nan lopital imedyatman</value>
           </text>
           <text id="/data/results_group/res_threatened_miscarriage_greater20:label">
-            <value>Menase foskouch</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Menase foskouch&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_threatened_miscarriage_greater20_action:label">
-            <value>Fanm nan menase fè foskouch.
-
+            <value>Fanm nan ka gen yon menas foskouch.
 Pwosedi:
 - Nifedipin 20mg
 - Parasetamol 500mg
-- Voye lopital imedyatman.</value>
+- Voye fanm nan lopital imedyatman.</value>
           </text>
           <text id="/data/null_results_group:label">
             <value>Pa gen rezilta</value>
           </text>
           <text id="/data/null_results_group/null_results_note:label">
-            <value>Pa gen okenn kondisyon ki te ranpli. Soumèt fòm lan epi konplete egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Fòm sa a pa jwenn okenn pwoblèm. Soumèt li, epi kontinye ak pwochen travay la.&lt;/div&gt;</value>
           </text>
         </translation>
       </itext>

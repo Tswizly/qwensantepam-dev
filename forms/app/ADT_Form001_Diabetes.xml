@@ -120,7 +120,7 @@
             <value>Results</value>
           </text>
           <text id="/data/results_group/res_hypoglycemia:label">
-            <value>Critically Low Blood Sugar</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Critically Low Blood Sugar&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_hypoglycemia_action:label">
             <value> The patient's blood sugar is critically low (under <output value=" /data/low_blood_sugar_limit "/> mg/dL).
@@ -132,13 +132,13 @@ Procedure:
             <value>Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/results_group/res_hyperglycemia_mild:label">
-            <value>Hyperglycemia</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Hyperglycemia&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_hyperglycemia_mild_declaration:label">
             <value>The patient is hyperglycemic. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/results_group/res_hyperglycemia_moderate:label">
-            <value>Diabetes - Hyperglycemia</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Diabetes - Hyperglycemia&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_hyperglycemia_moderate_declaration:label">
             <value>The patient has diabetes. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
@@ -147,7 +147,7 @@ Procedure:
             <value>The patient's blood sugar is in the diabetic range. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/results_group/res_hyperglycemia_severe:label">
-            <value>Diabetes - Hyperglycemia</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Diabetes - Hyperglycemia&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_hyperglycemia_severe_declaration:label">
             <value>The patient has diabetes and extreme hyperglycemia.</value>
@@ -163,7 +163,7 @@ Procedure:
             <value>No Results</value>
           </text>
           <text id="/data/null_results_group/null_results_group_note:label">
-            <value>No conditions were met. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;No problem found by this form. Submit it, then continue with the next task.&lt;/div&gt;</value>
           </text>
         </translation>
         <translation lang="fr">
@@ -261,7 +261,7 @@ Procedure:
             <value>Ne peut pas être supérieur à 999</value>
           </text>
           <text id="/data/diabetes_checkup_group/blood_glucose:label">
-            <value>Valeur de la glycémie mesurée par test de glycémie capillaire chez les diabétiques (mg/dL) :</value>
+            <value>Valeur de la glycémie mesurée par piqûre au doigt (mg/dL) :</value>
           </text>
           <text id="/data/diabetes_checkup_group/patient_takes_medicine:label">
             <value>Le patient prend-il actuellement de la metformine ?</value>
@@ -273,7 +273,7 @@ Procedure:
             <value>Résultats</value>
           </text>
           <text id="/data/results_group/res_hypoglycemia:label">
-            <value>Glycémie dangereusement basse</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Glycémie dangereusement basse&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_hypoglycemia_action:label">
             <value> La glycémie du patient est dangereusement basse (moins de <output value=" /data/low_blood_sugar_limit "/> mg/dL).
@@ -282,25 +282,25 @@ Procédure :
 - Donner du sucre au patient immédiatement</value>
           </text>
           <text id="/data/results_group/res_hypoglycemia_submit:label">
-            <value>Veuillez soumettre le formulaire et terminer le bilan, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
+            <value>Veuillez soumettre le formulaire et terminer l'examen, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
           </text>
           <text id="/data/results_group/res_hyperglycemia_mild:label">
-            <value>Hyperglycémie</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Hyperglycémie&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_hyperglycemia_mild_declaration:label">
-            <value>Le patient présente une hyperglycémie. Veuillez soumettre le formulaire et compléter le bilan de santé, puis passer au formulaire récapitulatif des médicaments et des consultations.</value>
+            <value>Le patient présente une hyperglycémie. Veuillez soumettre le formulaire et terminer l'examen, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
           </text>
           <text id="/data/results_group/res_hyperglycemia_moderate:label">
-            <value>Diabète - Hyperglycémie</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Diabète - Hyperglycémie&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_hyperglycemia_moderate_declaration:label">
-            <value>Le patient est diabétique. Veuillez soumettre le formulaire et compléter le bilan de santé, puis passer au formulaire récapitulatif des médicaments et des consultations.</value>
+            <value>Le patient est diabétique. Veuillez soumettre le formulaire et terminer l'examen, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
           </text>
           <text id="/data/results_group/res_hyperglycemia_moderate_declaration_diabetic:label">
-            <value>La glycémie du patient se situe dans la plage diabétique. Veuillez soumettre le formulaire et compléter le bilan de santé, puis passer au formulaire récapitulatif des prescriptions et des consultations.</value>
+            <value>La glycémie du patient se situe dans la plage diabétique. Veuillez soumettre le formulaire et terminer l'examen, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
           </text>
           <text id="/data/results_group/res_hyperglycemia_severe:label">
-            <value>Diabète - Hyperglycémie</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Diabète - Hyperglycémie&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_hyperglycemia_severe_declaration:label">
             <value>Le patient est diabétique et présente une hyperglycémie extrême.</value>
@@ -316,7 +316,7 @@ Procédure :
             <value>Aucun résultat</value>
           </text>
           <text id="/data/null_results_group/null_results_group_note:label">
-            <value>Aucune condition n'a été remplie. Veuillez soumettre le formulaire et compléter le bilan de santé, puis passer au formulaire récapitulatif des procédures médicales et de consultation.</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Aucun problème trouvé par ce formulaire. Soumettez-le, puis passez à la tâche suivante.&lt;/div&gt;</value>
           </text>
           <text id="/data/inputs/source:label">
             <value>-</value>
@@ -339,7 +339,7 @@ Procédure :
             <value>Li parèt fatige oswa letarji</value>
           </text>
           <text id="diabetes_symptoms-1">
-            <value>Pèdi pwa ki gen eksperyans</value>
+            <value>Pèdi pwa</value>
           </text>
           <text id="diabetes_symptoms-2">
             <value>Pipi souvan</value>
@@ -435,7 +435,7 @@ Procédure :
             <value>Rezilta</value>
           </text>
           <text id="/data/results_group/res_hypoglycemia:label">
-            <value>Sik nan san an twò ba anpil</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Sik nan san an twò ba anpil&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_hypoglycemia_action:label">
             <value> Sik nan san pasyan an twò ba anpil (mwens pase <output value=" /data/low_blood_sugar_limit "/> mg/dL).
@@ -447,13 +447,13 @@ Pwosedi:
             <value>Soumèt fòm nan epi fini egzamen an, answit kontinye ak fòm rezime a pou medikaman ak konsèy yo.</value>
           </text>
           <text id="/data/results_group/res_hyperglycemia_mild:label">
-            <value>Iperglisemi</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Iperglisemi&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_hyperglycemia_mild_declaration:label">
             <value>Pasyan an gen ipèglisemi. Soumèt fòm lan epi konplete egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
           </text>
           <text id="/data/results_group/res_hyperglycemia_moderate:label">
-            <value>Dyabèt - Iperglisemi</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Dyabèt - Iperglisemi&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_hyperglycemia_moderate_declaration:label">
             <value>Pasyan an gen dyabèt. Soumèt fòm lan epi konplete egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
@@ -462,7 +462,7 @@ Pwosedi:
             <value>Sik nan san pasyan an nan limit dyabetik la. Soumèt fòm lan epi konplete egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
           </text>
           <text id="/data/results_group/res_hyperglycemia_severe:label">
-            <value>Dyabèt - Iperglisemi</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Dyabèt - Iperglisemi&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_hyperglycemia_severe_declaration:label">
             <value>Pasyan an gen dyabèt ak iperglisemi ekstrèm.</value>
@@ -478,7 +478,7 @@ Pwosedi:
             <value>Pa gen rezilta</value>
           </text>
           <text id="/data/null_results_group/null_results_group_note:label">
-            <value>Pa gen okenn kondisyon ki te ranpli. Soumèt fòm lan epi konplete egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Fòm sa a pa jwenn okenn pwoblèm. Soumèt li, epi kontinye ak pwochen travay la.&lt;/div&gt;</value>
           </text>
           <text id="/data/inputs/source:label">
             <value>-</value>

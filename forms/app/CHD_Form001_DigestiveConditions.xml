@@ -153,70 +153,70 @@
             <value>Results</value>
           </text>
           <text id="/data/results_group/res_severe_dehydration:label">
-            <value>Severe Dehydration</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Severe Dehydration&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_severe_dehydration_action:label">
             <value>The child has severe dehydration. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/results_group/res_some_dehydration:label">
-            <value>Some Dehydration</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Some Dehydration&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_some_dehydration_action:label">
             <value>The child is dehydrated. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/results_group/res_no_dehydration:label">
-            <value>No Dehydration</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;No Dehydration&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_no_dehydration_action:label">
             <value>The child does not have severe dehydration. Submit the form and complete the checkup, then proceed to the summary form for medicine and preventative counseling procedures.</value>
           </text>
           <text id="/data/results_group/res_persistent_diarrhea:label">
-            <value>Persistent Diarrhea</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Persistent Diarrhea&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_persistent_diarrhea_action:label">
             <value>The child has persistent diarrhea. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/results_group/res_dysentery:label">
-            <value>Dysentery</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Dysentery&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_dysentery_action:label">
             <value>The child may have dysentery. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/results_group/res_gastritis:label">
-            <value>Gastritis</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Gastritis&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_gastritis_action:label">
             <value>The child may have Gastritis. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/results_group/res_cholera:label">
-            <value>Risk of Cholera</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Risk of Cholera&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_cholera_action:label">
             <value>If you are in an area with Cholera, the child may have Cholera. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/results_group/res_infant_severe_dehydration:label">
-            <value>Severe Dehydration</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Severe Dehydration&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_infant_severe_dehydration_action:label">
             <value>The young infant has severe dehydration. Place Levin tube and use syringe to give ORS. Refer URGENTLY to hospital with the mother giving frequent sips of ORS on the way. Keep infant warm.</value>
           </text>
           <text id="/data/results_group/res_infant_some_dehydration:label">
-            <value>Some Dehydration</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Some Dehydration&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_infant_some_dehydration_action:label">
             <value>The young infant has some dehydration. Advise the mother to continue breastfeeding. Give ORS with a small spoon or dropper if necessary. If infant has another severe classification, refer URGENTLY to hospital. Advise mother when to go to hospital immediately. Follow up in 2 days if no improvement.</value>
           </text>
           <text id="/data/results_group/res_infant_no_dehydration:label">
-            <value>No Dehydration</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;No Dehydration&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_infant_no_dehydration_action:label">
             <value>The young infant has diarrhea with no dehydration. Give breastmilk and ORS to treat diarrhea at home. Advise mother to continue frequent breastfeeding and advise when to go to the hospital immediately.</value>
           </text>
           <text id="/data/null_results_group:label">
-            <value>No Conditions Met</value>
+            <value>No Problem Found</value>
           </text>
           <text id="/data/null_results_group/null_results_note:label">
-            <value>No conditions were met. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;No problem found by this form. Submit it, then continue with the next task.&lt;/div&gt;</value>
           </text>
         </translation>
         <translation lang="fr">
@@ -350,7 +350,7 @@
             <value>Le jeune nourrisson a-t-il la diarrhée (selles fréquentes et liquides) ?</value>
           </text>
           <text id="/data/digestive_checkup_group/infant_diarrhea:hint">
-            <value>La diarrhée correspond à des selles fréquentes et liquides. Les selles semi-solides d'un bébé allaité ne sont pas une diarrhée.</value>
+            <value>La diarrhée, c'est lorsque les selles ont changé par rapport à l'habitude et sont fréquentes et liquides. Les selles semi-solides fréquentes d'un bébé allaité ne sont pas une diarrhée.</value>
           </text>
           <text id="/data/digestive_checkup_group/infant_movement:label">
             <value>Quel est l'état général et le mouvement du nourrisson ?</value>
@@ -368,70 +368,70 @@
             <value>Résultats</value>
           </text>
           <text id="/data/results_group/res_severe_dehydration:label">
-            <value>Déshydratation sévère</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Déshydratation sévère&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_severe_dehydration_action:label">
-            <value>L'enfant présente une déshydratation sévère. Veuillez soumettre le formulaire et compléter l'examen médical, puis passer au formulaire récapitulatif des prescriptions et des consultations.</value>
+            <value>L'enfant présente une déshydratation sévère. Veuillez soumettre le formulaire et terminer l'examen, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
           </text>
           <text id="/data/results_group/res_some_dehydration:label">
-            <value>Déshydratation partielle</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Déshydratation modérée&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_some_dehydration_action:label">
-            <value>L'enfant est déshydraté. Veuillez soumettre le formulaire et compléter l'examen médical, puis passer au formulaire récapitulatif des traitements médicamenteux et des consultations.</value>
+            <value>L'enfant est déshydraté. Veuillez soumettre le formulaire et terminer l'examen, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
           </text>
           <text id="/data/results_group/res_no_dehydration:label">
-            <value>Pas de déshydratation</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Pas de déshydratation&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_no_dehydration_action:label">
-            <value>L'enfant ne présente pas de déshydratation sévère. Veuillez soumettre le formulaire et compléter l'examen médical, puis passer au formulaire récapitulatif des médicaments et des conseils préventifs.</value>
+            <value>L'enfant ne présente pas de déshydratation sévère. Veuillez soumettre le formulaire et terminer l'examen, puis passer au formulaire récapitulatif pour les médicaments et les conseils préventifs.</value>
           </text>
           <text id="/data/results_group/res_persistent_diarrhea:label">
-            <value>Diarrhée persistante</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Diarrhée persistante&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_persistent_diarrhea_action:label">
-            <value>L'enfant souffre de diarrhée persistante. Veuillez soumettre le formulaire et compléter le bilan de santé, puis passer au formulaire récapitulatif des traitements médicamenteux et des consultations.</value>
+            <value>L'enfant souffre de diarrhée persistante. Veuillez soumettre le formulaire et terminer l'examen, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
           </text>
           <text id="/data/results_group/res_dysentery:label">
-            <value>Dysenterie</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Dysenterie&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_dysentery_action:label">
-            <value>L'enfant pourrait souffrir de dysenterie. Veuillez soumettre le formulaire et compléter l'examen médical, puis passer au formulaire récapitulatif des traitements et des consultations.</value>
+            <value>L'enfant pourrait souffrir de dysenterie. Veuillez soumettre le formulaire et terminer l'examen, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
           </text>
           <text id="/data/results_group/res_gastritis:label">
-            <value>Gastrite</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Gastrite&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_gastritis_action:label">
-            <value>L'enfant pourrait souffrir de gastrite. Veuillez soumettre le formulaire et compléter l'examen, puis passer au formulaire récapitulatif des traitements médicamenteux et des consultations.</value>
+            <value>L'enfant pourrait souffrir de gastrite. Veuillez soumettre le formulaire et terminer l'examen, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
           </text>
           <text id="/data/results_group/res_cholera:label">
-            <value>Risque de choléra</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Risque de choléra&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_cholera_action:label">
-            <value>Si vous vous trouvez dans une zone touchée par le choléra, l'enfant pourrait être atteint de cette maladie. Veuillez remplir le formulaire et compléter l'examen médical, puis passer au formulaire récapitulatif des traitements et des consultations.</value>
+            <value>Si vous vous trouvez dans une zone touchée par le choléra, l'enfant pourrait être atteint de cette maladie. Veuillez soumettre le formulaire et terminer l'examen, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
           </text>
           <text id="/data/results_group/res_infant_severe_dehydration:label">
-            <value>Déshydratation sévère</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Déshydratation sévère&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_infant_severe_dehydration_action:label">
             <value>Le jeune nourrisson présente une déshydratation sévère. Placer une sonde de Levin et utiliser une seringue pour donner des SRO. Référer D'URGENCE à l'hôpital avec la mère donnant de fréquentes gorgées de SRO en cours de route. Garder le nourrisson au chaud.</value>
           </text>
           <text id="/data/results_group/res_infant_some_dehydration:label">
-            <value>Déshydratation modérée</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Déshydratation modérée&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_infant_some_dehydration_action:label">
-            <value>Le jeune nourrisson présente une déshydratation modérée. Conseiller à la mère de continuer l'allaitement. Donner des SRO avec une petite cuillère ou un compte-gouttes si nécessaire. Conseiller quand aller immédiatement à l'hôpital. Suivi dans 2 jours en l'absence d'amélioration.</value>
+            <value>Le jeune nourrisson présente une certaine déshydratation. Conseiller à la mère de continuer l'allaitement. Donner des SRO avec une petite cuillère ou un compte-gouttes si nécessaire. Si le nourrisson a une autre classification sévère, référer D'URGENCE à l'hôpital. Expliquer à la mère quand aller immédiatement à l'hôpital. Suivi dans 2 jours en l'absence d'amélioration.</value>
           </text>
           <text id="/data/results_group/res_infant_no_dehydration:label">
-            <value>Pas de déshydratation</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Pas de déshydratation&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_infant_no_dehydration_action:label">
             <value>Le jeune nourrisson présente une diarrhée sans déshydratation. Donner du lait maternel et des SRO pour traiter la diarrhée à domicile. Conseiller de continuer l'allaitement fréquent et quand aller immédiatement à l'hôpital.</value>
           </text>
           <text id="/data/null_results_group:label">
-            <value>Aucune Condition Remplie</value>
+            <value>Aucun problème trouvé</value>
           </text>
           <text id="/data/null_results_group/null_results_note:label">
-            <value>Aucune condition n'a été remplie. Veuillez soumettre le formulaire et compléter le bilan de santé, puis passer au formulaire récapitulatif des procédures médicales et de consultation.</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Aucun problème trouvé par ce formulaire. Soumettez-le, puis passez à la tâche suivante.&lt;/div&gt;</value>
           </text>
         </translation>
         <translation lang="ht">
@@ -565,7 +565,7 @@
             <value>Èske ti bebe a gen dyare (poupou likid ki souvan) ?</value>
           </text>
           <text id="/data/digestive_checkup_group/infant_diarrhea:hint">
-            <value>Dyare se lè poupou a chanje e li vin souvan epi dlo. Poupou nòmal yon ti bebe k ap bwè tete pa dyare.</value>
+            <value>Dyare se lè poupou a chanje parapò ak jan li konn ye epi li vin souvan epi likid. Poupou mou ki souvan lakay yon ti bebe k ap bwè tete pa dyare.</value>
           </text>
           <text id="/data/digestive_checkup_group/infant_movement:label">
             <value>Ki jan eta jeneral ak mouvman ti bebe a ye?</value>
@@ -583,70 +583,70 @@
             <value>Rezilta</value>
           </text>
           <text id="/data/results_group/res_severe_dehydration:label">
-            <value>Dezidratasyon grav</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Dezidratasyon grav&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_severe_dehydration_action:label">
             <value>Timoun nan gen yon gwo dezidratasyon. Soumèt fòm lan epi konplete egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
           </text>
           <text id="/data/results_group/res_some_dehydration:label">
-            <value>Kèk dezidratasyon</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Kèk dezidratasyon&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_some_dehydration_action:label">
             <value>Timoun nan dezidrate. Soumèt fòm lan epi konplete egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
           </text>
           <text id="/data/results_group/res_no_dehydration:label">
-            <value>Pa gen dezidratasyon</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Pa gen dezidratasyon&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_no_dehydration_action:label">
             <value>Timoun nan pa gen dezidratasyon grav. Soumèt fòm lan epi ranpli egzamen medikal la, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy prevantif.</value>
           </text>
           <text id="/data/results_group/res_persistent_diarrhea:label">
-            <value>Dyare pèsistan</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Dyare pèsistan&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_persistent_diarrhea_action:label">
             <value>Timoun nan gen dyare ki pèsiste. Soumèt fòm lan epi konplete egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
           </text>
           <text id="/data/results_group/res_dysentery:label">
-            <value>Disantri</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Disantri&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_dysentery_action:label">
             <value>Timoun nan ka gen disantri. Soumèt fòm lan epi ranpli egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
           </text>
           <text id="/data/results_group/res_gastritis:label">
-            <value>Gastrit</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Gastrit&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_gastritis_action:label">
             <value>Timoun nan ka gen gastrit. Soumèt fòm lan epi ranpli egzamen medikal la, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
           </text>
           <text id="/data/results_group/res_cholera:label">
-            <value>Risk pou pran kolera</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Risk pou pran kolera&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_cholera_action:label">
             <value>Si w nan yon zòn ki gen kolera, timoun nan ka gen kolera. Soumèt fòm lan epi ranpli egzamen medikal la, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
           </text>
           <text id="/data/results_group/res_infant_severe_dehydration:label">
-            <value>Dezidratasyon grav</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Dezidratasyon grav&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_infant_severe_dehydration_action:label">
             <value>Ti bebe a gen yon dezidratasyon grav. Mete yon tib Levin epi sèvi ak yon sereng pou bay SRO. Refere LOPITAL AN IJANS ak manman an k ap bay ti gout SRO sou wout la. Kenbe ti bebe a cho.</value>
           </text>
           <text id="/data/results_group/res_infant_some_dehydration:label">
-            <value>Kèk dezidratasyon</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Kèk dezidratasyon&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_infant_some_dehydration_action:label">
-            <value>Ti bebe a gen kèk dezidratasyon. Konsèye manman an pou l kontinye bay tete. Bay SRO avèk yon ti kiyè oswa yon goutè si sa nesesè. Konsèye manman an ki lè pou l ale lopital touswit. Fè swivi nan 2 jou si pa gen amelyorasyon.</value>
+            <value>Ti bebe a gen kèk dezidratasyon. Konseye manman an pou l kontinye bay tete. Bay SRO avèk yon ti kiyè oswa yon goutè si sa nesesè. Si ti bebe a gen yon lòt klasifikasyon grav, refere l AN IJANS nan lopital. Konseye manman an ki lè pou l ale lopital touswit. Fè swivi nan 2 jou si pa gen amelyorasyon.</value>
           </text>
           <text id="/data/results_group/res_infant_no_dehydration:label">
-            <value>Pa gen dezidratasyon</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Pa gen dezidratasyon&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_infant_no_dehydration_action:label">
             <value>Ti bebe a gen dyare san dezidratasyon. Bay lèt tete ak SRO pou trete dyare a lakay. Konsèye manman an kontinye bay tete souvan epi ki lè pou li ale lopital imedyatman.</value>
           </text>
           <text id="/data/null_results_group:label">
-            <value>Pa Gen Okenn Kondisyon Ki Ranpli</value>
+            <value>Pa gen pwoblèm ki jwenn</value>
           </text>
           <text id="/data/null_results_group/null_results_note:label">
-            <value>Pa gen okenn kondisyon ki te ranpli. Soumèt fòm lan epi konplete egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Fòm sa a pa jwenn okenn pwoblèm. Soumèt li, epi kontinye ak pwochen travay la.&lt;/div&gt;</value>
           </text>
         </translation>
       </itext>

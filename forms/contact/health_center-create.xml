@@ -1,7 +1,7 @@
 <?xml version="1.0"?>
 <h:html xmlns="http://www.w3.org/2002/xforms" xmlns:h="http://www.w3.org/1999/xhtml" xmlns:ev="http://www.w3.org/2001/xml-events" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms" xmlns:odk="http://www.opendatakit.org/xforms" xmlns:cht="https://communityhealthtoolkit.org">
   <h:head>
-    <h:title>New Area</h:title>
+    <h:title>New Territory</h:title>
     <model odk:xforms-version="1.0.0">
       <itext>
         <translation lang="en">
@@ -146,13 +146,13 @@ DOB Calendar: <output value=" /data/contact/ephemeral_dob/dob_calendar "/>
 DOB ISO: <output value=" /data/contact/ephemeral_dob/dob_iso "/></value>
           </text>
           <text id="/data/contact/phone:jr:constraintMsg">
-            <value>Please enter a valid local number, or use the standard international format, which includes a plus sign (+) and country code. For example: +254712345678</value>
+            <value>This number is not valid or is already used by another person in the app. Enter a different number, with the country code. For example: +509 3412 3456</value>
           </text>
           <text id="/data/contact/phone:label">
             <value>Phone Number</value>
           </text>
           <text id="/data/contact/phone_alternate:jr:constraintMsg">
-            <value>Please enter a valid local number, or use the standard international format, which includes a plus sign (+) and country code. For example: +254712345678</value>
+            <value>This number is not valid or is already used by another person in the app. Enter a different number, with the country code. For example: +509 3412 3456</value>
           </text>
           <text id="/data/contact/phone_alternate:label">
             <value>Alternate Phone Number</value>
@@ -205,7 +205,7 @@ DOB ISO: <output value=" /data/contact/ephemeral_dob/dob_iso "/></value>
             <value>Sélectionner une personne existante</value>
           </text>
           <text id="contact-2">
-            <value>Sauter cette section</value>
+            <value>Sauter cette étape</value>
           </text>
           <text id="select_dob_method-0">
             <value>Date de naissance inconnue</value>
@@ -232,22 +232,22 @@ DOB ISO: <output value=" /data/contact/ephemeral_dob/dob_iso "/></value>
             <value>Oui</value>
           </text>
           <text id="yes_no_generated_name-1">
-            <value>Non, je veux nommer ça manuellement</value>
+            <value>Non, je veux le nommer manuellement</value>
           </text>
           <text id="place_type-0">
-            <value>District</value>
+            <value>Département du pays</value>
           </text>
           <text id="place_type-1">
-            <value>Centre de santé</value>
+            <value>Région du superviseur</value>
           </text>
           <text id="place_type-2">
-            <value>Zone</value>
+            <value>Zone infirmière</value>
           </text>
           <text id="generated_name-0">
-            <value> District de <output value=" /data/init/contact_name "/></value>
+            <value> Département de <output value=" /data/init/contact_name "/></value>
           </text>
           <text id="generated_name-1">
-            <value> Centre de santé de <output value=" /data/init/contact_name "/></value>
+            <value> Région de <output value=" /data/init/contact_name "/></value>
           </text>
           <text id="generated_name-2">
             <value> Zone de <output value=" /data/init/contact_name "/></value>
@@ -256,10 +256,10 @@ DOB ISO: <output value=" /data/contact/ephemeral_dob/dob_iso "/></value>
             <value>Nom</value>
           </text>
           <text id="/data/init/create_new_person:label">
-            <value>Contact primaire</value>
+            <value>Définir le contact principal</value>
           </text>
           <text id="/data/init/select_person:label">
-            <value>Choisissez le contact primaire</value>
+            <value>Sélectionnez le contact principal</value>
           </text>
           <text id="/data/init/custom_place_name_label_translator:label">
             <value>Libellé du nom du lieu</value>
@@ -268,7 +268,7 @@ DOB ISO: <output value=" /data/contact/ephemeral_dob/dob_iso "/></value>
             <value><output value=" /data/init/custom_place_name_label "/></value>
           </text>
           <text id="/data/init/place_type:label">
-            <value>Nom de l'endroit</value>
+            <value>Entrez le nom de ce lieu</value>
           </text>
           <text id="/data/init/generated_name:label">
             <value>Nom généré</value>
@@ -277,7 +277,7 @@ DOB ISO: <output value=" /data/contact/ephemeral_dob/dob_iso "/></value>
             <value>Nouvelle personne</value>
           </text>
           <text id="/data/contact/name:label">
-            <value>Nom</value>
+            <value>Nom complet</value>
           </text>
           <text id="/data/contact/short_name:jr:constraintMsg">
             <value>Le nom court ne peut pas dépasser 10 caractères.</value>
@@ -327,16 +327,16 @@ DOB Calendrier: <output value=" /data/contact/ephemeral_dob/dob_calendar "/>
 DOB ISO: <output value=" /data/contact/ephemeral_dob/dob_iso "/></value>
           </text>
           <text id="/data/contact/phone:jr:constraintMsg">
-            <value>Veuillez saisir un numéro local valide ou utiliser le format international standard, qui comprend un signe plus (+) et l'indicatif du pays. Par exemple : +254712345678</value>
+            <value>Ce numéro n'est pas valide ou est déjà utilisé par une autre personne dans l'application. Saisissez un autre numéro, avec l'indicatif du pays. Par exemple : +509 3412 3456</value>
           </text>
           <text id="/data/contact/phone:label">
-            <value>Téléphone</value>
+            <value>Numéro de téléphone</value>
           </text>
           <text id="/data/contact/phone_alternate:jr:constraintMsg">
-            <value>Veuillez saisir un numéro local valide ou utiliser le format international standard, qui comprend un signe plus (+) et l'indicatif du pays. Par exemple : +254712345678</value>
+            <value>Ce numéro n'est pas valide ou est déjà utilisé par une autre personne dans l'application. Saisissez un autre numéro, avec l'indicatif du pays. Par exemple : +509 3412 3456</value>
           </text>
           <text id="/data/contact/phone_alternate:label">
-            <value>Téléphone alternatif</value>
+            <value>Autre numéro de téléphone</value>
           </text>
           <text id="/data/contact/sex:label">
             <value>Sexe</value>
@@ -354,7 +354,7 @@ DOB ISO: <output value=" /data/contact/ephemeral_dob/dob_iso "/></value>
             <value>Notes</value>
           </text>
           <text id="/data/health_center/is_name_generated:label">
-            <value> Voulez-vous nommer l'endroit: "<output value=" /data/init/generated_name_translation "/>"?</value>
+            <value> Voulez-vous nommer le lieu d'après le contact principal : « <output value=" /data/init/generated_name_translation "/> » ?</value>
           </text>
           <text id="/data/health_center/name:label">
             <value>Nom</value>
@@ -386,7 +386,7 @@ DOB ISO: <output value=" /data/contact/ephemeral_dob/dob_iso "/></value>
             <value>Chwazi yon moun ki egziste deja</value>
           </text>
           <text id="contact-2">
-            <value>Sote seksyon sa a</value>
+            <value>Sote etap sa a</value>
           </text>
           <text id="select_dob_method-0">
             <value>Dat nesans pa konnen</value>
@@ -416,19 +416,19 @@ DOB ISO: <output value=" /data/contact/ephemeral_dob/dob_iso "/></value>
             <value>Non, mwen vle nommen l alamen</value>
           </text>
           <text id="place_type-0">
-            <value>Distri</value>
+            <value>Depatman peyi a</value>
           </text>
           <text id="place_type-1">
-            <value>Sant sante</value>
+            <value>Rejyon sipèvizè</value>
           </text>
           <text id="place_type-2">
-            <value>Zòn</value>
+            <value>Zòn enfimyè</value>
           </text>
           <text id="generated_name-0">
-            <value> Distri <output value=" /data/init/contact_name "/></value>
+            <value> Depatman <output value=" /data/init/contact_name "/></value>
           </text>
           <text id="generated_name-1">
-            <value> Sant sante <output value=" /data/init/contact_name "/></value>
+            <value> Rejyon <output value=" /data/init/contact_name "/></value>
           </text>
           <text id="generated_name-2">
             <value> Zòn <output value=" /data/init/contact_name "/></value>
@@ -437,7 +437,7 @@ DOB ISO: <output value=" /data/contact/ephemeral_dob/dob_iso "/></value>
             <value>Non</value>
           </text>
           <text id="/data/init/create_new_person:label">
-            <value>Kontak prensipal</value>
+            <value>Mete kontak prensipal la</value>
           </text>
           <text id="/data/init/select_person:label">
             <value>Chwazi kontak prensipal la</value>
@@ -449,7 +449,7 @@ DOB ISO: <output value=" /data/contact/ephemeral_dob/dob_iso "/></value>
             <value><output value=" /data/init/custom_place_name_label "/></value>
           </text>
           <text id="/data/init/place_type:label">
-            <value>Non kote a</value>
+            <value>Antre non kote sa a</value>
           </text>
           <text id="/data/init/generated_name:label">
             <value>Non ki jenere</value>
@@ -508,13 +508,13 @@ DOB Kalandriye: <output value=" /data/contact/ephemeral_dob/dob_calendar "/>
 DOB ISO: <output value=" /data/contact/ephemeral_dob/dob_iso "/></value>
           </text>
           <text id="/data/contact/phone:jr:constraintMsg">
-            <value>Tanpri antre yon nimewo lokal ki valab, oubyen itilize fòma entènasyonal estanda a, ki gen ladan yon siy plis (+) ak kòd peyi a. Pa egzanp: +254712345678</value>
+            <value>Nimewo sa a pa valab oswa yon lòt moun deja itilize li nan aplikasyon an. Antre yon lòt nimewo, ak kòd peyi a. Pa egzanp: +509 3412 3456</value>
           </text>
           <text id="/data/contact/phone:label">
             <value>Nimewo telefòn</value>
           </text>
           <text id="/data/contact/phone_alternate:jr:constraintMsg">
-            <value>Tanpri antre yon nimewo lokal ki valab, oubyen itilize fòma entènasyonal estanda a, ki gen ladan yon siy plis (+) ak kòd peyi a. Pa egzanp: +254712345678</value>
+            <value>Nimewo sa a pa valab oswa yon lòt moun deja itilize li nan aplikasyon an. Antre yon lòt nimewo, ak kòd peyi a. Pa egzanp: +509 3412 3456</value>
           </text>
           <text id="/data/contact/phone_alternate:label">
             <value>Lòt nimewo telefòn</value>
@@ -535,7 +535,7 @@ DOB ISO: <output value=" /data/contact/ephemeral_dob/dob_iso "/></value>
             <value>Nòt</value>
           </text>
           <text id="/data/health_center/is_name_generated:label">
-            <value> Èske ou ta renmen bay kote a non: "<output value=" /data/init/generated_name_translation "/>"?</value>
+            <value> Èske ou ta renmen bay kote a non kontak prensipal la: "<output value=" /data/init/generated_name_translation "/>"?</value>
           </text>
           <text id="/data/health_center/name:label">
             <value>Non</value>

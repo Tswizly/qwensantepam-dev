@@ -123,19 +123,19 @@
             <value>Results</value>
           </text>
           <text id="/data/results_group/res_uti:label">
-            <value>Urinary Tract Infection</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Urinary Tract Infection&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_uti_action:label">
             <value>The patient may have a urinary tract infection. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/results_group/res_std_discharge:label">
-            <value>Risk of STD (Discharge)</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Risk of STD (Discharge)&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_std_discharge_action:label">
             <value>The patient has a risk of STD. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/results_group/res_std_ulcer:label">
-            <value>Risk of STD (Ulcer)</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Risk of STD (Ulcer)&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_std_ulcer_action:label">
             <value>The patient has a genital ulcer and is at risk of syphilis. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
@@ -144,7 +144,7 @@
             <value>No Results</value>
           </text>
           <text id="/data/null_results_group/null_results_note:label">
-            <value>No conditions were met. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;No problem found by this form. Submit it, then continue with the next task.&lt;/div&gt;</value>
           </text>
         </translation>
         <translation lang="fr">
@@ -233,7 +233,7 @@
             <value>Téléphone de l'infirmière</value>
           </text>
           <text id="/data/female_uti_std_group:label">
-            <value>IVU et MST féminines</value>
+            <value>Infections urinaires et IST chez la femme</value>
           </text>
           <text id="/data/female_uti_std_group/urination_qualifiers_f:label">
             <value>Le patient présente-t-il l'un des symptômes suivants ?</value>
@@ -248,7 +248,7 @@
             <value>La femme présente-t-elle l'un des symptômes suivants ?</value>
           </text>
           <text id="/data/male_uti_std_group:label">
-            <value>IVU et MST masculines</value>
+            <value>Infections urinaires et IST chez l'homme</value>
           </text>
           <text id="/data/male_uti_std_group/urination_qualifiers_m:label">
             <value>Le patient présente-t-il l'un des symptômes suivants ?</value>
@@ -266,28 +266,28 @@
             <value>Résultats</value>
           </text>
           <text id="/data/results_group/res_uti:label">
-            <value>Infection des voies urinaires</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Infection des voies urinaires&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_uti_action:label">
-            <value>Le patient pourrait souffrir d'une infection urinaire. Veuillez soumettre le formulaire et compléter l'examen, puis passer au formulaire récapitulatif des médicaments et des consultations.</value>
+            <value>Le patient pourrait souffrir d'une infection urinaire. Veuillez soumettre le formulaire et terminer l'examen, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
           </text>
           <text id="/data/results_group/res_std_discharge:label">
-            <value>Risque de MST (Écoulement)</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Risque d'IST (Écoulement)&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_std_discharge_action:label">
-            <value>Le patient présente un risque d'IST. Veuillez soumettre le formulaire et compléter le bilan de santé, puis passer au formulaire récapitulatif des traitements et des consultations.</value>
+            <value>Le patient présente un risque d'IST. Veuillez soumettre le formulaire et terminer l'examen, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
           </text>
           <text id="/data/results_group/res_std_ulcer:label">
-            <value>Risque de MST (Ulcère)</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Risque d'IST (Ulcère)&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_std_ulcer_action:label">
-            <value>Le patient présente un risque d'ulcère et de syphilis. Veuillez soumettre le formulaire et compléter l'examen médical, puis passer au formulaire récapitulatif des traitements médicamenteux et des consultations.</value>
+            <value>Le patient présente un risque d'ulcère et de syphilis. Veuillez soumettre le formulaire et terminer l'examen, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
           </text>
           <text id="/data/null_results_group:label">
             <value>Aucun résultat</value>
           </text>
           <text id="/data/null_results_group/null_results_note:label">
-            <value>Aucune condition n'a été remplie. Veuillez soumettre le formulaire et compléter le bilan de santé, puis passer au formulaire récapitulatif des procédures médicales et de consultation.</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Aucun problème trouvé par ce formulaire. Soumettez-le, puis passez à la tâche suivante.&lt;/div&gt;</value>
           </text>
         </translation>
         <translation lang="ht">
@@ -409,19 +409,19 @@
             <value>Rezilta</value>
           </text>
           <text id="/data/results_group/res_uti:label">
-            <value>Enfeksyon nan pipi</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Enfeksyon nan pipi&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_uti_action:label">
             <value>Pasyan an ka gen yon enfeksyon nan aparèy urinè. Soumèt fòm lan epi konplete egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy.</value>
           </text>
           <text id="/data/results_group/res_std_discharge:label">
-            <value>Risk MST (Ekoulman)</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Risk MST (Ekoulman)&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_std_discharge_action:label">
             <value>Pasyan an gen yon risk pou l pran yon MST. Soumèt fòm lan epi konplete egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
           </text>
           <text id="/data/results_group/res_std_ulcer:label">
-            <value>Risk MST (Ilsè)</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Risk MST (Ilsè)&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_std_ulcer_action:label">
             <value>Pasyan an gen yon risk pou li gen ilsè oswa sifilis. Soumèt fòm lan epi ranpli egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
@@ -430,7 +430,7 @@
             <value>Pa gen rezilta</value>
           </text>
           <text id="/data/null_results_group/null_results_note:label">
-            <value>Pa gen okenn kondisyon ki te ranpli. Soumèt fòm lan epi konplete egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Fòm sa a pa jwenn okenn pwoblèm. Soumèt li, epi kontinye ak pwochen travay la.&lt;/div&gt;</value>
           </text>
         </translation>
       </itext>

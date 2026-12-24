@@ -1,29 +1,40 @@
-// function provides person ID, date as ID type. Targets count the number of unique ID types, so by adding the date, 
-//   patients cannot be double counted in the same day, allowing for accidental submissions, or re-evaluation without, 
-//   messing up the calculation of how many interactions the nurse has charged for 
+// targets.js
+// Targets tab for nurses, and the supervisor's aggregate page (Analytics > Target aggregates).
+// Every target with `aggregate: true` appears on the supervisor's page with one row per nurse.
+//
+// Billing: total_monthly_assessments counts one visit per patient per day (see getDailyPersonId),
+// so a duplicate or corrected summary on the same day is not charged twice.
 
-function getDailyPersonId(contact, report) {
-  // Resolve the patient/subject ID from the report or contact hierarchy
-  const personId =
-    (report && report.fields && report.fields.patient_id) ||
-    (contact && contact.contact && contact.contact._id) ||
-    (contact && contact._id) ||
-    'unknown_person';
+const {
+  SUMMARY_FORMS,
+  TRIAGE_FORMS,
+  CONDITIONS,
+  hasCondition,
+  isUrgentReferral,
+  summaryFiledAfter,
+  isLatestTriage,
+  getDailyPersonId,
+} = require('./supervisor-extras');
 
-  // Format reported_date (epoch ms or ISO string) as YYYY-MM-DD in the device's local time.
-  // (toISOString() would cut the day at midnight UTC, which is 7 or 8 PM in Haiti.)
-  const rawDate = report && report.reported_date;
-  const pad = n => (n < 10 ? `0${n}` : `${n}`);
-  const dateObj = rawDate ? new Date(rawDate) : new Date();
-  const dayKey = Number.isNaN(dateObj.getTime())
-    ? 'unknown_date'
-    : `${dateObj.getFullYear()}-${pad(dateObj.getMonth() + 1)}-${pad(dateObj.getDate())}`;
-
-  return `${personId}~${dayKey}`;
-}
+// One count-target per condition: unique patients this month who had it on a summary.
+const conditionTargets = Object.keys(CONDITIONS).map(key => ({
+  id: `condition_${key}`,
+  translation_key: CONDITIONS[key].translation_key,
+  type: 'count',
+  icon: CONDITIONS[key].icon,
+  goal: -1,
+  appliesTo: 'reports',
+  appliesToType: SUMMARY_FORMS,
+  appliesIf: (contact, report) => hasCondition(key, report),
+  idType: 'contact',
+  date: 'reported',
+  aggregate: true,
+}));
 
 module.exports = [
-  // 1. Assessment & Utilization Volume
+  // ----------------------------------------------------
+  // 1. Visits (billing). Supervisor sees one row per nurse.
+  // ----------------------------------------------------
   {
     id: 'total_monthly_assessments',
     translation_key: 'targets.assessments.total',
@@ -31,9 +42,24 @@ module.exports = [
     icon: 'icon-healthcare-diagnosis',
     goal: -1,
     appliesTo: 'reports',
-    appliesToType: ['CHD_Form009_Summary', 'YAA_Form009_Summary', 'ADT_Form014_Summary', 'ELD_Form012_Summary'],
+    appliesToType: SUMMARY_FORMS,
     idType: getDailyPersonId,
-    date: 'reported'
+    date: 'reported',
+    aggregate: true,
+  },
+  {
+    // Triage done but no summary yet: unfinished care, and a visit that is not counted for billing.
+    id: 'open_visits',
+    translation_key: 'targets.visits.open',
+    type: 'count',
+    icon: 'icon-healthcare-warning@2x',
+    goal: -1,
+    appliesTo: 'reports',
+    appliesToType: TRIAGE_FORMS,
+    appliesIf: (contact, report) => isLatestTriage(contact, report) && !summaryFiledAfter(contact, report),
+    idType: 'report',
+    date: 'reported',
+    aggregate: true,
   },
   {
     id: 'assessments_chd',
@@ -86,7 +112,7 @@ module.exports = [
     icon: 'icon-people-woman',
     goal: -1,
     appliesTo: 'reports',
-    appliesToType: ['CHD_Form009_Summary', 'YAA_Form009_Summary', 'ADT_Form014_Summary', 'ELD_Form012_Summary'],
+    appliesToType: SUMMARY_FORMS,
     date: 'reported',
     idType: getDailyPersonId,
     appliesIf: function(contact, report) {
@@ -100,11 +126,46 @@ module.exports = [
     icon: 'icon-people-man',
     goal: -1,
     appliesTo: 'reports',
-    appliesToType: ['CHD_Form009_Summary', 'YAA_Form009_Summary', 'ADT_Form014_Summary', 'ELD_Form012_Summary'],
+    appliesToType: SUMMARY_FORMS,
     date: 'reported',
     idType: getDailyPersonId,
     appliesIf: function(contact, report) {
       return report.fields && report.fields.patient_sex === 'male';
     }
-  }
+  },
+
+  // ----------------------------------------------------
+  // 2. Quality signals (percent of this month's summaries)
+  // ----------------------------------------------------
+  {
+    id: 'positive_condition_rate',
+    translation_key: 'targets.condition.positive_rate',
+    type: 'percent',
+    icon: 'icon-healthcare-assessment',
+    goal: -1,
+    appliesTo: 'reports',
+    appliesToType: SUMMARY_FORMS,
+    idType: 'report',
+    date: 'reported',
+    passesIf: (contact, report) => !!(report.fields && report.fields.has_positive_condition === 'true'),
+    aggregate: true,
+  },
+  {
+    id: 'urgent_referral_rate',
+    translation_key: 'targets.referrals.urgent_rate',
+    type: 'percent',
+    icon: 'icon-ANC-danger-sign@2x',
+    goal: -1,
+    appliesTo: 'reports',
+    appliesToType: SUMMARY_FORMS,
+    idType: 'report',
+    date: 'reported',
+    passesIf: (contact, report) => isUrgentReferral(report),
+    aggregate: true,
+  },
+
+  // ----------------------------------------------------
+  // 3. Disease counts (unique patients this month)
+  // ----------------------------------------------------
+  ...conditionTargets,
 ];

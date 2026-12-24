@@ -132,19 +132,19 @@
             <value>Results</value>
           </text>
           <text id="/data/results_group/res_gastritis:label">
-            <value>Gastritis</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Gastritis&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_gastritis_action:label">
             <value>The youth has gastritis. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/results_group/res_dehydration:label">
-            <value>Dehydration</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Dehydration&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_dehydration_action:label">
             <value>The youth is dehydrated. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/results_group/res_dysentery:label">
-            <value>Bacterial or parasitic dysentery</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Bacterial or parasitic dysentery&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_dysentery_action:label">
             <value>The youth has dysentery. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
@@ -153,7 +153,7 @@
             <value>No Results</value>
           </text>
           <text id="/data/null_results_group/null_results_note:label">
-            <value>No conditions were met. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;No problem found by this form. Submit it, then continue with the next task.&lt;/div&gt;</value>
           </text>
         </translation>
         <translation lang="fr">
@@ -254,7 +254,7 @@
             <value>Évaluation digestive</value>
           </text>
           <text id="/data/digestive_assessment_group/diarrhea:label">
-            <value>Les jeunes ont-ils la diarrhée ?</value>
+            <value>Le jeune a-t-il la diarrhée ?</value>
           </text>
           <text id="/data/digestive_assessment_group/diarrhea_duration:label">
             <value>Depuis combien de temps le jeune souffre-t-il de diarrhée ?</value>
@@ -263,49 +263,49 @@
             <value>Combien de fois par jour le jeune va-t-il à la selle ?</value>
           </text>
           <text id="/data/digestive_assessment_group/diarrhea_color:label">
-            <value>De quelle couleur est le tabouret ?</value>
+            <value>Quelle est la couleur des selles ?</value>
           </text>
           <text id="/data/digestive_assessment_group/diarrhea_blood:label">
-            <value>Y a-t-il du sang dans les selles du jeune homme ?</value>
+            <value>Y a-t-il du sang dans les selles du jeune ?</value>
           </text>
           <text id="/data/digestive_assessment_group/vomiting_repeatedly:label">
             <value>Le jeune vomit-il à répétition ?</value>
           </text>
           <text id="/data/digestive_assessment_group/physical_demeanor:label">
-            <value>Quel est l'aspect physique du jeune homme ?</value>
+            <value>Quel est l'aspect physique du jeune ?</value>
           </text>
           <text id="/data/digestive_assessment_group/skin_pinch:label">
             <value>Après avoir été pincée, la peau de l'abdomen reprend-elle sa forme normalement, lentement ou très lentement ?</value>
           </text>
           <text id="/data/digestive_assessment_group/sunken_eyes:label">
-            <value>Le jeune homme a-t-il les yeux cernés ?</value>
+            <value>Le jeune a-t-il les yeux enfoncés ?</value>
           </text>
           <text id="/data/results_group:label">
             <value>Résultats</value>
           </text>
           <text id="/data/results_group/res_gastritis:label">
-            <value>Gastrite</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Gastrite&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_gastritis_action:label">
-            <value>Le jeune homme souffre de gastrite. Veuillez soumettre le formulaire et compléter le bilan de santé, puis passer au formulaire récapitulatif des traitements médicamenteux et des consultations.</value>
+            <value>Le jeune souffre de gastrite. Veuillez soumettre le formulaire et terminer l'examen, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
           </text>
           <text id="/data/results_group/res_dehydration:label">
-            <value>Déshydratation</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Déshydratation&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_dehydration_action:label">
-            <value>Le jeune est déshydraté. Veuillez soumettre le formulaire et compléter le bilan de santé, puis passer au formulaire récapitulatif des traitements et des consultations.</value>
+            <value>Le jeune est déshydraté. Veuillez soumettre le formulaire et terminer l'examen, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
           </text>
           <text id="/data/results_group/res_dysentery:label">
-            <value>Dysentérite bactérienne ou parasitaire</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Dysenterie bactérienne ou parasitaire&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_dysentery_action:label">
-            <value>Le jeune homme souffre de dysenterie. Veuillez remplir le formulaire et compléter l'examen médical, puis passer au formulaire récapitulatif des procédures de traitement et de consultation.</value>
+            <value>Le jeune souffre de dysenterie. Veuillez soumettre le formulaire et terminer l'examen, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
           </text>
           <text id="/data/null_results_group:label">
             <value>Aucun résultat</value>
           </text>
           <text id="/data/null_results_group/null_results_note:label">
-            <value>Aucune condition n'a été remplie. Veuillez soumettre le formulaire et compléter le bilan de santé, puis passer au formulaire récapitulatif des procédures médicales et de consultation.</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Aucun problème trouvé par ce formulaire. Soumettez-le, puis passez à la tâche suivante.&lt;/div&gt;</value>
           </text>
         </translation>
         <translation lang="ht">
@@ -409,7 +409,7 @@
             <value>Èske jèn nan gen dyare?</value>
           </text>
           <text id="/data/digestive_assessment_group/diarrhea_duration:label">
-            <value>Depi konbyen tan jèn gason an gen dyare?</value>
+            <value>Depi konbyen tan jèn nan gen dyare?</value>
           </text>
           <text id="/data/digestive_assessment_group/diarrhea_frequency:label">
             <value>Konbyen fwa jèn nan kaka pa jou?</value>
@@ -418,37 +418,37 @@
             <value>Ki koulè poupou a?</value>
           </text>
           <text id="/data/digestive_assessment_group/diarrhea_blood:label">
-            <value>Èske gen san nan poupou jèn gason an?</value>
+            <value>Èske gen san nan poupou jèn nan?</value>
           </text>
           <text id="/data/digestive_assessment_group/vomiting_repeatedly:label">
             <value>Èske jèn nan ap vomi plizyè fwa?</value>
           </text>
           <text id="/data/digestive_assessment_group/physical_demeanor:label">
-            <value>Ki jan jèn gason an ye nan konpòtman fizik li?</value>
+            <value>Ki jan jèn nan ye nan kò li?</value>
           </text>
           <text id="/data/digestive_assessment_group/skin_pinch:label">
-            <value>Apre yo fin pense w, èske po nan vant lan remonte regilyèman, dousman, oswa trè dousman?</value>
+            <value>Apre yo fin zongle li, èske po vant la tounen nòmal, dousman, oswa trè dousman?</value>
           </text>
           <text id="/data/digestive_assessment_group/sunken_eyes:label">
-            <value>Èske jèn gason an gen je l' twou nan fon?</value>
+            <value>Èske jèn nan gen je fon?</value>
           </text>
           <text id="/data/results_group:label">
             <value>Rezilta yo</value>
           </text>
           <text id="/data/results_group/res_gastritis:label">
-            <value>Gastrit</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Gastrit&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_gastritis_action:label">
             <value>Jèn nan gen gastrit. Soumèt fòm lan epi ranpli egzamen medikal la, answit ale nan fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
           </text>
           <text id="/data/results_group/res_dehydration:label">
-            <value>Dezidratasyon</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Dezidratasyon&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_dehydration_action:label">
             <value>Jèn nan dezidrate. Soumèt fòm lan epi ranpli egzamen an, answit ale nan fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
           </text>
           <text id="/data/results_group/res_dysentery:label">
-            <value>Disantri bakteri oswa parazit</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Disantri bakteri oswa parazit&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_dysentery_action:label">
             <value>Jèn nan gen disantri. Soumèt fòm lan epi ranpli egzamen an, answit ale nan fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
@@ -457,7 +457,7 @@
             <value>Pa gen rezilta</value>
           </text>
           <text id="/data/null_results_group/null_results_note:label">
-            <value>Pa gen okenn kondisyon ki te ranpli. Soumèt fòm lan epi konplete egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Fòm sa a pa jwenn okenn pwoblèm. Soumèt li, epi kontinye ak pwochen travay la.&lt;/div&gt;</value>
           </text>
         </translation>
       </itext>

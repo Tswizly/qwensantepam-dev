@@ -417,7 +417,7 @@
             <value>Final Submission</value>
           </text>
           <text id="/data/submission_group/submit_instruction_header:label">
-            <value>Complete Elderly Assessment Form</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Complete Elderly Assessment Form&lt;/div&gt;</value>
           </text>
           <text id="/data/submission_group/submit_instruction_body:label">
             <value>Please review all recorded symptoms and elderly patient findings. Enter any additional clinical notes below, then submit for clinical review.</value>
@@ -560,7 +560,7 @@
             <value>Autre problème musculo-squelettique ou osseux</value>
           </text>
           <text id="symptoms_derm-0">
-            <value>Plaie chronique, escarre de décubitus ou ulcère (&gt; 2 semaines)</value>
+            <value>Plaie chronique qui ne guérit pas, ulcère ou escarre (plaie de lit)</value>
           </text>
           <text id="symptoms_derm-1">
             <value>Éruption cutanée inexpliquée, prurit ou urticaire généralisée</value>
@@ -578,7 +578,7 @@
             <value>Incapacité d'uriner / globe vésical du bas-ventre (rétention urinaire)</value>
           </text>
           <text id="symptoms_gu-1">
-            <value>Jet faible, dysurie ou mictions nocturnes fréquentes (prostate)</value>
+            <value>Jet faible, efforts pour uriner ou mictions nocturnes fréquentes (prostatite / HBP)</value>
           </text>
           <text id="symptoms_gu-2">
             <value>Fuites urinaires involontaires ou impériosité (incontinence)</value>
@@ -679,6 +679,12 @@
           <text id="/data/inputs/contact/_id:label">
             <value>Quel est le nom du patient ?</value>
           </text>
+          <text id="/data/inputs/contact/sex:label">
+            <value>Sexe</value>
+          </text>
+          <text id="/data/inputs/contact/parent/parent/contact/phone:label">
+            <value>Téléphone de l'infirmière</value>
+          </text>
           <text id="/data/general_assessment_group:label">
             <value>Évaluation des symptômes gériatriques non classés</value>
           </text>
@@ -749,7 +755,7 @@
             <value>Symptômes de santé mentale et cognitifs spécifiques :</value>
           </text>
           <text id="/data/general_assessment_group/symptoms_mental_health:hint">
-            <value>Sélectionnez tous les symptômes signalés ou observés (ex. confusion, signes démentiels, anxiété)</value>
+            <value>Sélectionnez tous les symptômes signalés ou observés (ex. confusion, signes démentiels, anxiété, dépression)</value>
           </text>
           <text id="/data/general_assessment_group/symptoms_constitutional:label">
             <value>Symptômes généraux / constitutionnels spécifiques :</value>
@@ -761,7 +767,7 @@
             <value>Décrivez le symptôme ou la plainte non répertorié(e) en détail :</value>
           </text>
           <text id="/data/general_assessment_group/other_symptom_description:hint">
-            <value>Fournissez des précisions sur le mode de début et les caractéristiques</value>
+            <value>Fournissez des précisions sur le mode de début, les facteurs déclenchants et les caractéristiques</value>
           </text>
           <text id="/data/general_assessment_group/symptom_duration:label">
             <value>Durée des symptômes actuels :</value>
@@ -791,7 +797,7 @@
             <value>Précisez les médicaments ou remèdes pris :</value>
           </text>
           <text id="/data/general_assessment_group/medication_details:hint">
-            <value>Notez les noms, posologie et durée des traitements</value>
+            <value>Notez les noms, la posologie et la durée des traitements si vous les connaissez</value>
           </text>
           <text id="/data/general_assessment_group/chronic_condition_history:label">
             <value>Le patient a-t-il des antécédents de maladies chroniques connues ?</value>
@@ -809,7 +815,7 @@
             <value>Soumission finale</value>
           </text>
           <text id="/data/submission_group/submit_instruction_header:label">
-            <value>Finaliser le formulaire d'évaluation gériatrique</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Finaliser le formulaire d'évaluation gériatrique&lt;/div&gt;</value>
           </text>
           <text id="/data/submission_group/submit_instruction_body:label">
             <value>Veuillez vérifier tous les symptômes notés chez le patient âgé. Notez vos observations cliniques ci-dessous, puis soumettez pour révision clinique.</value>
@@ -818,7 +824,7 @@
             <value>Notes cliniques pour examen :</value>
           </text>
           <text id="/data/submission_group/submission_clinical_note:hint">
-            <value>Consignez les observations détaillées, statut de mobilité ou signes d'examen pour revue</value>
+            <value>Consignez les observations détaillées, les inquiétudes de l'aidant, la mobilité ou les signes d'examen pour la revue du projet pilote</value>
           </text>
           <text id="/data/inputs/source:label">
             <value>-</value>
@@ -841,16 +847,10 @@
           <text id="/data/inputs/contact/date_of_birth:label">
             <value>-</value>
           </text>
-          <text id="/data/inputs/contact/sex:label">
-            <value>-</value>
-          </text>
           <text id="/data/inputs/contact/parent/_id:label">
             <value>-</value>
           </text>
           <text id="/data/inputs/contact/parent/parent/contact/nurse_name:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact/parent/parent/contact/phone:label">
             <value>-</value>
           </text>
         </translation>
@@ -985,7 +985,7 @@
             <value>Lòt pwoblèm nan zo, jwenti oswa misk</value>
           </text>
           <text id="symptoms_derm-0">
-            <value>Maleng, blesi ki pa vle geri oswa blesi paske li kouche twòp</value>
+            <value>Maleng kwonik ki pa vle geri, ilsè, oswa blesi paske li kouche twòp</value>
           </text>
           <text id="symptoms_derm-1">
             <value>Gratèl, tach oswa bouton sou tout kò a san rezon</value>
@@ -1003,7 +1003,7 @@
             <value>Pa ka pipi ditou / anba vant plen ak pipi ki bloke (glòb)</value>
           </text>
           <text id="symptoms_gu-1">
-            <value>Pipi k ap koule fèb, fòse pou pipi, leve pipi plizyè fwa nan nwit</value>
+            <value>Pipi k ap koule fèb, fòse pou pipi, oswa leve pipi plizyè fwa nan nwit (prostatit / pwostat ki gwo)</value>
           </text>
           <text id="symptoms_gu-2">
             <value>Pipi k ap sove san kontwòl oswa anvi pipi touswit</value>
@@ -1033,7 +1033,7 @@
             <value>Lòt pwoblèm zòrèy, nen, gòj oswa dan</value>
           </text>
           <text id="symptoms_eye-0">
-            <value>Je k ap twoub, katarak oswa difikilte pou wè klè</value>
+            <value>Je k ap vin twoub, wè tankou nan nyaj, oswa pèdi vizyon (katarak / glokòm)</value>
           </text>
           <text id="symptoms_eye-1">
             <value>Je wouj ki pa pase oswa je k ap fè dlo/sekresyon</value>
@@ -1103,6 +1103,12 @@
           </text>
           <text id="/data/inputs/contact/_id:label">
             <value>Ki non pasyan an?</value>
+          </text>
+          <text id="/data/inputs/contact/sex:label">
+            <value>Sèks</value>
+          </text>
+          <text id="/data/inputs/contact/parent/parent/contact/phone:label">
+            <value>Telefòn enfimyè</value>
           </text>
           <text id="/data/general_assessment_group:label">
             <value>Evalyasyon sentòm granmoun aje ki pa nan lis la</value>
@@ -1186,7 +1192,7 @@
             <value>Dekri lòt sentòm oswa plent ki pa nan lis la an detay :</value>
           </text>
           <text id="/data/general_assessment_group/other_symptom_description:hint">
-            <value>Bay tout detay sou ki jan sa kòmanse ak ki jan sa manifeste</value>
+            <value>Bay tout detay sou ki jan sa kòmanse, sa ki deklanche l, ak ki jan sa manifeste</value>
           </text>
           <text id="/data/general_assessment_group/symptom_duration:label">
             <value>Konbyen tan sentòm sa yo genyen depi yo kòmanse :</value>
@@ -1216,7 +1222,7 @@
             <value>Presize ki medikaman oswa remèd pasyan an pran :</value>
           </text>
           <text id="/data/general_assessment_group/medication_details:hint">
-            <value>Ekri non medikaman yo ak konbyen tan li genyen l ap pran yo</value>
+            <value>Ekri non medikaman yo, dòz yo ak konbyen tan pasyan an genyen l ap pran yo, si ou konnen</value>
           </text>
           <text id="/data/general_assessment_group/chronic_condition_history:label">
             <value>Èske pasyan an gen lòt maladi kwonik li konnen li genyen ?</value>
@@ -1234,7 +1240,7 @@
             <value>Soumèt fòm nan</value>
           </text>
           <text id="/data/submission_group/submit_instruction_header:label">
-            <value>Konplete fòm evalyasyon granmoun aje a</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Konplete fòm evalyasyon granmoun aje a&lt;/div&gt;</value>
           </text>
           <text id="/data/submission_group/submit_instruction_body:label">
             <value>Tanpri verifye tout sentòm ak obsèvasyon ou te note pou granmoun aje a. Ekri nòt klinik ou yo anba a epi klike sou soumèt pou revizyon doktè.</value>
@@ -1243,7 +1249,7 @@
             <value>Nòt klinik pou revizyon :</value>
           </text>
           <text id="/data/submission_group/submission_clinical_note:hint">
-            <value>Mete detay sou sa w remake, kapasite deplasman li, oswa obsèvasyon klinik pou etid sa a</value>
+            <value>Ekri obsèvasyon an detay, enkyetid moun k ap pran swen l, kapasite deplasman li, oswa sa ou jwenn nan egzamen an pou revizyon pwojè pilòt la</value>
           </text>
           <text id="/data/inputs/source:label">
             <value>-</value>
@@ -1266,16 +1272,10 @@
           <text id="/data/inputs/contact/date_of_birth:label">
             <value>-</value>
           </text>
-          <text id="/data/inputs/contact/sex:label">
-            <value>-</value>
-          </text>
           <text id="/data/inputs/contact/parent/_id:label">
             <value>-</value>
           </text>
           <text id="/data/inputs/contact/parent/parent/contact/nurse_name:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact/parent/parent/contact/phone:label">
             <value>-</value>
           </text>
         </translation>

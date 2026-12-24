@@ -161,10 +161,10 @@
             <value>Sélectionnez le contact primaire</value>
           </text>
           <text id="/data/district_hospital/is_name_generated:label">
-            <value> Voulez-vous nommer l'endroit: "<output value=" /data/district_hospital/generated_name "/>"?</value>
+            <value> Voulez-vous nommer le lieu d'après le contact principal : « <output value=" /data/district_hospital/generated_name "/> » ?</value>
           </text>
           <text id="/data/district_hospital/name:label">
-            <value> Nom pour <output value=" /data/init/place_type_translation "/></value>
+            <value> Nom de ce lieu (<output value=" /data/init/place_type_translation "/>)</value>
           </text>
           <text id="/data/district_hospital/external_id:label">
             <value>Code externe</value>

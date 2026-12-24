@@ -114,25 +114,25 @@
             <value>Results</value>
           </text>
           <text id="/data/results_group/res_flu_like_syndrome:label">
-            <value>Flu-like Syndrome</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Flu-like Syndrome&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_flu_like_syndrome_action:label">
             <value>The youth has flu-like syndrome. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/results_group/res_pneumonia_pink:label">
-            <value>Severe Pneumonia</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Severe Pneumonia&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_pneumonia_pink_action:label">
             <value>The youth has severe pneumonia. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/results_group/res_pneumonia_yellow:label">
-            <value>Pneumonia</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Pneumonia&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_pneumonia_yellow_action:label">
             <value>The youth has pneumonia. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/results_group/res_tonsillitis:label">
-            <value>Tonsillitis</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Tonsillitis&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_tonsillitis_action:label">
             <value>The youth has tonsillitis. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
@@ -141,7 +141,7 @@
             <value>No Results</value>
           </text>
           <text id="/data/null_results_group/res_null:label">
-            <value>No conditions were met. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;No problem found by this form. Submit it, then continue with the next task.&lt;/div&gt;</value>
           </text>
         </translation>
         <translation lang="fr">
@@ -169,11 +169,17 @@
           <text id="/data/inputs/contact/_id:label">
             <value>Quel est le nom du patient ?</value>
           </text>
+          <text id="/data/inputs/contact/sex:label">
+            <value>Sexe</value>
+          </text>
+          <text id="/data/inputs/contact/parent/parent/contact/phone:label">
+            <value>Téléphone de l'infirmière</value>
+          </text>
           <text id="/data/respiratory_assessment:label">
             <value>Évaluation respiratoire</value>
           </text>
           <text id="/data/respiratory_assessment/fever_presence:label">
-            <value>Le jeune homme a-t-il de la fièvre ?</value>
+            <value>Le jeune a-t-il de la fièvre ?</value>
           </text>
           <text id="/data/respiratory_assessment/patient_temperature:jr:constraintMsg">
             <value>Doit être compris entre 30 et 45</value>
@@ -206,49 +212,49 @@
             <value>Parmi les signes de toux suivants, lesquels le jeune présente-t-il, le cas échéant ?</value>
           </text>
           <text id="/data/respiratory_assessment/runny_nose:label">
-            <value>Le jeune homme a-t-il le nez qui coule ?</value>
+            <value>Le jeune a-t-il le nez qui coule ?</value>
           </text>
           <text id="/data/respiratory_assessment/poor_appetite:label">
-            <value>Les jeunes ont-ils peu d'appétit ?</value>
+            <value>Le jeune a-t-il peu d'appétit ?</value>
           </text>
           <text id="/data/respiratory_assessment/sore_throat:label">
             <value>Le jeune a-t-il mal à la gorge ?</value>
           </text>
           <text id="/data/respiratory_assessment/throat_appearance:label">
-            <value>La gorge est-elle rouge, gonflée et recouverte de pus ?</value>
+            <value>La gorge est-elle rouge, gonflée ou recouverte de pus ?</value>
           </text>
           <text id="/data/results_group:label">
             <value>Résultats</value>
           </text>
           <text id="/data/results_group/res_flu_like_syndrome:label">
-            <value>Syndrome grippal</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Syndrome grippal&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_flu_like_syndrome_action:label">
-            <value>Le jeune présente des symptômes grippaux. Veuillez soumettre le formulaire et compléter le bilan de santé, puis passer au formulaire récapitulatif des procédures de traitement et de consultation.</value>
+            <value>Le jeune présente des symptômes grippaux. Veuillez soumettre le formulaire et terminer l'examen, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
           </text>
           <text id="/data/results_group/res_pneumonia_pink:label">
-            <value>Pneumonie grave</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Pneumonie grave&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_pneumonia_pink_action:label">
-            <value>Le jeune souffre d'une pneumonie grave. Veuillez soumettre le formulaire et compléter le bilan de santé, puis passer au formulaire récapitulatif des traitements et des consultations.</value>
+            <value>Le jeune souffre d'une pneumonie grave. Veuillez soumettre le formulaire et terminer l'examen, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
           </text>
           <text id="/data/results_group/res_pneumonia_yellow:label">
-            <value>Pneumonie</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Pneumonie&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_pneumonia_yellow_action:label">
-            <value>Le jeune souffre d'une pneumonie. Veuillez soumettre le formulaire et compléter le bilan de santé, puis passer au formulaire récapitulatif des traitements et des consultations.</value>
+            <value>Le jeune souffre d'une pneumonie. Veuillez soumettre le formulaire et terminer l'examen, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
           </text>
           <text id="/data/results_group/res_tonsillitis:label">
-            <value>Amygdalite</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Amygdalite&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_tonsillitis_action:label">
-            <value>Le jeune souffre d'une angine. Veuillez remplir le formulaire et compléter le bilan de santé, puis passer au formulaire récapitulatif des traitements et des consultations.</value>
+            <value>Le jeune souffre d'une angine. Veuillez soumettre le formulaire et terminer l'examen, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
           </text>
           <text id="/data/null_results_group:label">
             <value>Aucun résultat</value>
           </text>
           <text id="/data/null_results_group/res_null:label">
-            <value>Aucune condition n'a été remplie. Veuillez soumettre le formulaire et compléter le bilan de santé, puis passer au formulaire récapitulatif des procédures médicales et de consultation.</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Aucun problème trouvé par ce formulaire. Soumettez-le, puis passez à la tâche suivante.&lt;/div&gt;</value>
           </text>
           <text id="/data/inputs/source:label">
             <value>-</value>
@@ -271,16 +277,10 @@
           <text id="/data/inputs/contact/date_of_birth:label">
             <value>-</value>
           </text>
-          <text id="/data/inputs/contact/sex:label">
-            <value>-</value>
-          </text>
           <text id="/data/inputs/contact/parent/_id:label">
             <value>-</value>
           </text>
           <text id="/data/inputs/contact/parent/parent/contact/nurse_name:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact/parent/parent/contact/phone:label">
             <value>-</value>
           </text>
         </translation>
@@ -309,11 +309,17 @@
           <text id="/data/inputs/contact/_id:label">
             <value>Ki non pasyan an?</value>
           </text>
+          <text id="/data/inputs/contact/sex:label">
+            <value>Sèks</value>
+          </text>
+          <text id="/data/inputs/contact/parent/parent/contact/phone:label">
+            <value>Telefòn enfimyè</value>
+          </text>
           <text id="/data/respiratory_assessment:label">
             <value>Evalyasyon respiratwa</value>
           </text>
           <text id="/data/respiratory_assessment/fever_presence:label">
-            <value>Èske jèn gason an gen lafyèv?</value>
+            <value>Èske jèn nan gen lafyèv?</value>
           </text>
           <text id="/data/respiratory_assessment/patient_temperature:jr:constraintMsg">
             <value>Dwe ant 30 ak 45</value>
@@ -340,19 +346,19 @@
             <value>Èske jèn nan ap touse oswa li gen difikilte pou l respire?</value>
           </text>
           <text id="/data/respiratory_assessment/cough_duration:label">
-            <value>Konbyen tan jèn gason an genyen depi l ap touse, an jou?</value>
+            <value>Konbyen tan jèn nan genyen depi l ap touse, an jou?</value>
           </text>
           <text id="/data/respiratory_assessment/cough_danger_signs:label">
             <value>Kilès nan siy danje tous sa yo jèn nan montre, si genyen?</value>
           </text>
           <text id="/data/respiratory_assessment/runny_nose:label">
-            <value>Èske jèn gason an gen nen k ap koule?</value>
+            <value>Èske jèn nan gen nen k ap koule?</value>
           </text>
           <text id="/data/respiratory_assessment/poor_appetite:label">
             <value>Èske jèn nan pa gen anpil apeti?</value>
           </text>
           <text id="/data/respiratory_assessment/sore_throat:label">
-            <value>Èske jèn gason an gen malgòj?</value>
+            <value>Èske jèn nan gen malgòj?</value>
           </text>
           <text id="/data/respiratory_assessment/throat_appearance:label">
             <value>Èske gòj la parèt wouj, anfle, oswa kouvri ak pi?</value>
@@ -361,25 +367,25 @@
             <value>Rezilta yo</value>
           </text>
           <text id="/data/results_group/res_flu_like_syndrome:label">
-            <value>Sendwòm grip la</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Sendwòm grip la&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_flu_like_syndrome_action:label">
             <value>Jèn nan gen sendwòm grip la. Soumèt fòm lan epi ranpli egzamen an, answit ale nan fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
           </text>
           <text id="/data/results_group/res_pneumonia_pink:label">
-            <value>Nemoni grav</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Nemoni grav&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_pneumonia_pink_action:label">
             <value>Jèn nan gen yon nemoni grav. Soumèt fòm lan epi ranpli egzamen medikal la, answit ale nan fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
           </text>
           <text id="/data/results_group/res_pneumonia_yellow:label">
-            <value>Nemoni</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Nemoni&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_pneumonia_yellow_action:label">
             <value>Jèn nan gen nemoni. Soumèt fòm lan epi konplete egzamen medikal la, answit ale nan fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
           </text>
           <text id="/data/results_group/res_tonsillitis:label">
-            <value>Tonsilit</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Amigdalit&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_tonsillitis_action:label">
             <value>Jèn nan gen amigdalit. Soumèt fòm lan epi ranpli egzamen an, answit ale nan fòm rezime a pou medikaman ak pwosedi konsèy.</value>
@@ -388,7 +394,7 @@
             <value>Pa gen rezilta</value>
           </text>
           <text id="/data/null_results_group/res_null:label">
-            <value>Pa gen okenn kondisyon ki te ranpli. Soumèt fòm lan epi konplete egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Fòm sa a pa jwenn okenn pwoblèm. Soumèt li, epi kontinye ak pwochen travay la.&lt;/div&gt;</value>
           </text>
           <text id="/data/inputs/source:label">
             <value>-</value>
@@ -411,16 +417,10 @@
           <text id="/data/inputs/contact/date_of_birth:label">
             <value>-</value>
           </text>
-          <text id="/data/inputs/contact/sex:label">
-            <value>-</value>
-          </text>
           <text id="/data/inputs/contact/parent/_id:label">
             <value>-</value>
           </text>
           <text id="/data/inputs/contact/parent/parent/contact/nurse_name:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact/parent/parent/contact/phone:label">
             <value>-</value>
           </text>
         </translation>

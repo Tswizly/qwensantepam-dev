@@ -66,19 +66,19 @@
             <value>&lt;h4 style="text-align:center;"&gt;To finish, be sure to click the Submit button.</value>
           </text>
           <text id="/data/group_review/r_summary_details:label">
-            <value>Patient Details</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Patient Details&lt;/div&gt;</value>
           </text>
           <text id="/data/group_review/r_patient_details:label">
             <value><output value=" /data/patient_display_name "/> <output value=" /data/group_review/c_patient_age "/></value>
           </text>
           <text id="/data/group_review/r_key_instruction:label">
-            <value>Important Information</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Important Information&lt;/div&gt;</value>
           </text>
           <text id="/data/group_review/blank_note:label">
             <value>Note</value>
           </text>
           <text id="/data/group_review/r_undo_confirm:label">
-            <value> Submitting this form will undo the death report for <output value=" /data/patient_display_name "/> and allow follow-ups to resume.</value>
+            <value> &lt;div style="margin-left:-2rem"&gt;Submitting this form will undo the death report for <output value=" /data/patient_display_name "/> and allow follow-ups to resume.&lt;/div&gt;</value>
           </text>
         </translation>
         <translation lang="fr">
@@ -140,22 +140,22 @@
             <value>Résumé</value>
           </text>
           <text id="/data/group_review/submit:label">
-            <value>#### Pour terminer, n'oubliez pas de cliquer sur le bouton Soumettre.</value>
+            <value>&lt;h4 style="text-align:center;"&gt;Pour terminer, n'oubliez pas de cliquer sur le bouton Soumettre.</value>
           </text>
           <text id="/data/group_review/r_summary_details:label">
-            <value>Détails du patient</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Détails du patient&lt;/div&gt;</value>
           </text>
           <text id="/data/group_review/r_patient_details:label">
             <value><output value=" /data/patient_display_name "/> <output value=" /data/group_review/c_patient_age "/></value>
           </text>
           <text id="/data/group_review/r_key_instruction:label">
-            <value>Informations importantes</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Informations importantes&lt;/div&gt;</value>
           </text>
           <text id="/data/group_review/blank_note:label">
             <value>Note</value>
           </text>
           <text id="/data/group_review/r_undo_confirm:label">
-            <value> La soumission de ce formulaire annulera le rapport de décès pour <output value=" /data/patient_display_name "/> et permettra la reprise des suivis.</value>
+            <value> &lt;div style="margin-left:-2rem"&gt;La soumission de ce formulaire annulera le rapport de décès pour <output value=" /data/patient_display_name "/> et permettra la reprise des suivis.&lt;/div&gt;</value>
           </text>
         </translation>
         <translation lang="ht">
@@ -217,22 +217,22 @@
             <value>Rezime</value>
           </text>
           <text id="/data/group_review/submit:label">
-            <value>#### Pou fini, asire w ou klike sou bouton Soumèt la.</value>
+            <value>&lt;h4 style="text-align:center;"&gt;Pou fini, asire w ou klike sou bouton Soumèt la.</value>
           </text>
           <text id="/data/group_review/r_summary_details:label">
-            <value>Detay Pasyan an</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Detay Pasyan an&lt;/div&gt;</value>
           </text>
           <text id="/data/group_review/r_patient_details:label">
             <value><output value=" /data/patient_display_name "/> <output value=" /data/group_review/c_patient_age "/></value>
           </text>
           <text id="/data/group_review/r_key_instruction:label">
-            <value>Enfòmasyon enpòtan</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Enfòmasyon enpòtan&lt;/div&gt;</value>
           </text>
           <text id="/data/group_review/blank_note:label">
             <value>Nòt</value>
           </text>
           <text id="/data/group_review/r_undo_confirm:label">
-            <value> Soumèt fòm sa a ap anile rapò lanmò pou <output value=" /data/patient_display_name "/> epi pèmèt swivi yo rekòmanse.</value>
+            <value> &lt;div style="margin-left:-2rem"&gt;Soumèt fòm sa a ap anile rapò lanmò pou <output value=" /data/patient_display_name "/> epi pèmèt swivi yo rekòmanse.&lt;/div&gt;</value>
           </text>
         </translation>
       </itext>
@@ -247,8 +247,8 @@
                 <message/>
               </location>
             </meta>
-            <source>user</source>
-            <source_id/>
+            <source tag="hidden">user</source>
+            <source_id tag="hidden"/>
             <user>
               <contact_id/>
               <parent>
@@ -274,19 +274,19 @@
               </parent>
             </contact>
           </inputs>
-          <source>user</source>
-          <source_id/>
+          <source tag="hidden">user</source>
+          <source_id tag="hidden"/>
           <patient_uuid tag="hidden"/>
           <patient_id tag="hidden"/>
           <patient_name tag="hidden"/>
           <patient_short_name tag="hidden"/>
           <patient_display_name tag="hidden"/>
-          <patient_sex/>
-          <patient_date_of_birth>0</patient_date_of_birth>
+          <patient_sex tag="hidden"/>
+          <patient_date_of_birth tag="hidden">0</patient_date_of_birth>
           <patient_age_in_years tag="hidden">0</patient_age_in_years>
           <patient_age_in_months tag="hidden">0</patient_age_in_months>
           <patient_age_in_days tag="hidden"/>
-          <patient_age_in_weeks/>
+          <patient_age_in_weeks tag="hidden"/>
           <undo>
             <undo_information/>
           </undo>

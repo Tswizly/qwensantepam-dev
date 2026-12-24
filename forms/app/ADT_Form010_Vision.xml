@@ -150,7 +150,7 @@
             <value>Results - Referral Required</value>
           </text>
           <text id="/data/results_refer_group/res_refer_banner:label">
-            <value>REFERRAL REQUIRED: Comprehensive Eye Examination Needed</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;REFERRAL REQUIRED: Comprehensive Eye Examination Needed&lt;/div&gt;</value>
           </text>
           <text id="/data/results_refer_group/res_refer_pain:label">
             <value>• Ocular Pain / Discomfort reported by patient.</value>
@@ -177,7 +177,7 @@
             <value>Results - Screening Passed</value>
           </text>
           <text id="/data/results_pass_group/res_pass_banner:label">
-            <value>SCREENING PASSED: Vision Within Normal Limits</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;SCREENING PASSED: Vision Within Normal Limits&lt;/div&gt;</value>
           </text>
           <text id="/data/results_pass_group/res_pass_counseling:label">
             <value>Patient meets visual acuity thresholds (Distance &gt;= 6/12, Near &gt;= N6) and no red flags or external abnormalities were observed. Counsel on regular follow-up checks, eye hygiene, and advising immediate consultation if vision changes occur.</value>
@@ -222,6 +222,12 @@
           </text>
           <text id="/data/inputs/contact/_id:label">
             <value>Quel est le nom du patient ?</value>
+          </text>
+          <text id="/data/inputs/contact/sex:label">
+            <value>Sexe</value>
+          </text>
+          <text id="/data/inputs/contact/parent/parent/contact/phone:label">
+            <value>Téléphone de l'infirmière</value>
           </text>
           <text id="/data/case_history_group:label">
             <value>Histoire clinique</value>
@@ -296,7 +302,7 @@
             <value>Résultats - Référence requise</value>
           </text>
           <text id="/data/results_refer_group/res_refer_banner:label">
-            <value>RÉFÉRENCE REQUISE : Examen oculaire complet nécessaire</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;RÉFÉRENCE REQUISE : Examen oculaire complet nécessaire&lt;/div&gt;</value>
           </text>
           <text id="/data/results_refer_group/res_refer_pain:label">
             <value>• Douleur ou gêne oculaire signalée par le patient.</value>
@@ -317,16 +323,16 @@
             <value>• Anomalies oculaires externes détectées lors de l'examen sous lumière ambiante.</value>
           </text>
           <text id="/data/results_refer_group/res_refer_protocol:label">
-            <value>Protocole : Référer le patient à un optométriste, une infirmière ophtalmique ou un ophtalmologiste dans les 30 jours. Remplir la fiche de référence et conseiller sur l'hygiène oculaire.</value>
+            <value>Protocole : Référer le patient à un optométriste, une infirmière ophtalmique ou un ophtalmologiste dans les 30 jours. Remplir la fiche de référence, expliquer les résultats au patient et donner des conseils sur l'hygiène des mains et des yeux.</value>
           </text>
           <text id="/data/results_pass_group:label">
             <value>Résultats - Dépistage réussi</value>
           </text>
           <text id="/data/results_pass_group/res_pass_banner:label">
-            <value>DÉPISTAGE RÉUSSI : Vision dans les limites normales</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;DÉPISTAGE RÉUSSI : Vision dans les limites normales&lt;/div&gt;</value>
           </text>
           <text id="/data/results_pass_group/res_pass_counseling:label">
-            <value>Le patient atteint les seuils d'acuité visuelle (Loin &gt;= 6/12, Près &gt;= N6) sans anomalie externe. Conseillez un suivi régulier, l'hygiène des yeux, et de consulter rapidement en cas de changement visuel.</value>
+            <value>Le patient atteint les seuils d'acuité visuelle (Loin &gt;= 6/12, Près &gt;= N6) et aucun signe d'alerte ni anomalie externe n'a été observé. Conseillez un suivi régulier, l'hygiène des yeux, et de consulter immédiatement si la vision change.</value>
           </text>
           <text id="/data/inputs/source:label">
             <value>-</value>
@@ -349,16 +355,10 @@
           <text id="/data/inputs/contact/date_of_birth:label">
             <value>-</value>
           </text>
-          <text id="/data/inputs/contact/sex:label">
-            <value>-</value>
-          </text>
           <text id="/data/inputs/contact/parent/_id:label">
             <value>-</value>
           </text>
           <text id="/data/inputs/contact/parent/parent/contact/nurse_name:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact/parent/parent/contact/phone:label">
             <value>-</value>
           </text>
         </translation>
@@ -401,6 +401,12 @@
           </text>
           <text id="/data/inputs/contact/_id:label">
             <value>Ki non pasyan an?</value>
+          </text>
+          <text id="/data/inputs/contact/sex:label">
+            <value>Sèks</value>
+          </text>
+          <text id="/data/inputs/contact/parent/parent/contact/phone:label">
+            <value>Telefòn enfimyè</value>
           </text>
           <text id="/data/case_history_group:label">
             <value>Istwa pasyan an</value>
@@ -475,7 +481,7 @@
             <value>Rezilta - Referans obligatwa</value>
           </text>
           <text id="/data/results_refer_group/res_refer_banner:label">
-            <value>REFERANS OBLIGATWA: Egzamen je konplè nesesè</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;REFERANS OBLIGATWA: Egzamen je konplè nesesè&lt;/div&gt;</value>
           </text>
           <text id="/data/results_refer_group/res_refer_pain:label">
             <value>• Pasyan an rapòte doulè oswa malèz nan je.</value>
@@ -496,16 +502,16 @@
             <value>• Pwoblèm ekstèn nan je yo detekte pandan egzamen anba limyè anbyan.</value>
           </text>
           <text id="/data/results_refer_group/res_refer_protocol:label">
-            <value>Pwotokòl: Voye pasyan an wè yon optometris, enfimyè je, oswa doktè je nan 30 jou. Ranpli fòm referans lan epi bay konsèy sou ijyèn je ak lave men.</value>
+            <value>Pwotokòl: Voye pasyan an wè yon optometris, enfimyè je, oswa doktè je nan 30 jou. Ranpli fòm referans lan, eksplike pasyan an sa ou jwenn, epi bay konsèy sou ijyèn men ak je.</value>
           </text>
           <text id="/data/results_pass_group:label">
             <value>Rezilta - Depistaj reyisi</value>
           </text>
           <text id="/data/results_pass_group/res_pass_banner:label">
-            <value>DEPISTAJ REYISI: Vizyon nòmal pou laj la</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;DEPISTAJ REYISI: Vizyon nan limit nòmal yo&lt;/div&gt;</value>
           </text>
           <text id="/data/results_pass_group/res_pass_counseling:label">
-            <value>Pasyan an rive nan nivo klere vizyèl nòmal (Lwen &gt;= 6/12, Pre &gt;= N6) san okenn pwoblèm ekstèn. Bay konsèy pou tcheke je regilyèman, kenbe bon ijyèn, epi vin konsilte touswit si vizyon an ta chanje.</value>
+            <value>Pasyan an rive nan nivo klere vizyèl ki nesesè yo (Lwen &gt;= 6/12, Pre &gt;= N6) epi pa gen okenn siy danje ni pwoblèm ekstèn ki te obsève. Bay konsèy pou tcheke je regilyèman, kenbe bon ijyèn je, epi vin konsilte touswit si vizyon an ta chanje.</value>
           </text>
           <text id="/data/inputs/source:label">
             <value>-</value>
@@ -528,16 +534,10 @@
           <text id="/data/inputs/contact/date_of_birth:label">
             <value>-</value>
           </text>
-          <text id="/data/inputs/contact/sex:label">
-            <value>-</value>
-          </text>
           <text id="/data/inputs/contact/parent/_id:label">
             <value>-</value>
           </text>
           <text id="/data/inputs/contact/parent/parent/contact/nurse_name:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact/parent/parent/contact/phone:label">
             <value>-</value>
           </text>
         </translation>
@@ -607,7 +607,7 @@
             <eye_medications_label/>
           </case_history_group>
           <screen_visual_acuity tag="hidden"/>
-          <screen_visual_acuity_label/>
+          <screen_visual_acuity_label tag="hidden"/>
           <distance_va_group>
             <distance_va_note tag="hidden"/>
             <va_distance_right tag="hidden"/>

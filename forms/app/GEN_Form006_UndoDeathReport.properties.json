@@ -18,5 +18,12 @@
     "person": true,
     "place": false,
     "expression": "!summary.alive"
-  }
-}
+  },
+  "hidden_fields": [
+    "patient_age_in_weeks",
+    "patient_date_of_birth",
+    "patient_sex",
+    "source",
+    "source_id"
+  ]
+}

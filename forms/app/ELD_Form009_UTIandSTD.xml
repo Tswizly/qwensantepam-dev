@@ -120,25 +120,25 @@
             <value>Results</value>
           </text>
           <text id="/data/results_group/res_uti:label">
-            <value>Urinary Tract Infection</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Urinary Tract Infection&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_uti_action:label">
             <value>The patient may have a Urinary Tract Infection. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/results_group/res_std_discharge:label">
-            <value>STD - Syndromic treatment (discharge)</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;STD - Syndromic treatment (discharge)&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_std_discharge_action:label">
             <value>The patient may have an STD. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/results_group/res_std_ulcer:label">
-            <value>Risk of Syphilis / STD (Ulcer)</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Risk of Syphilis / STD (Ulcer)&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_std_ulcer_action:label">
             <value>The patient may have Syphilis or another STD. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/results_group/res_prostate_concerns:label">
-            <value>Prostatitis / Urinary Retention</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Prostatitis / Urinary Retention&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_prostate_concerns_action:label">
             <value>The patient may have prostatitis or urinary retention. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
@@ -147,7 +147,7 @@
             <value>No Action Required</value>
           </text>
           <text id="/data/null_results_group/null_results_note:label">
-            <value>No conditions were met. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;No problem found by this form. Submit it, then continue with the next task.&lt;/div&gt;</value>
           </text>
         </translation>
         <translation lang="fr">
@@ -191,10 +191,10 @@
             <value>Infection Urinaire</value>
           </text>
           <text id="followed_up_conditions-1">
-            <value>MST (Écoulement)</value>
+            <value>IST (Écoulement)</value>
           </text>
           <text id="followed_up_conditions-2">
-            <value>Syphilis/MST (Ulcère)</value>
+            <value>Syphilis/IST (Ulcère)</value>
           </text>
           <text id="followed_up_conditions-3">
             <value>Prostatite/Rétention Urinaire</value>
@@ -230,7 +230,7 @@
             <value>Téléphone de l'infirmière</value>
           </text>
           <text id="/data/uti_std_assessment:label">
-            <value>Évaluation des infections urinaires et MST</value>
+            <value>Évaluation des infections urinaires et IST</value>
           </text>
           <text id="/data/uti_std_assessment/urination_qualifiers:label">
             <value>Décrire les symptômes urinaires</value>
@@ -254,34 +254,34 @@
             <value>Résultats</value>
           </text>
           <text id="/data/results_group/res_uti:label">
-            <value>Infection des voies urinaires</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Infection des voies urinaires&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_uti_action:label">
-            <value>Le patient pourrait souffrir d'une infection urinaire. Veuillez soumettre le formulaire et compléter l'examen, puis passer au formulaire récapitulatif des médicaments et des consultations.</value>
+            <value>Le patient pourrait souffrir d'une infection urinaire. Veuillez soumettre le formulaire et terminer l'examen, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
           </text>
           <text id="/data/results_group/res_std_discharge:label">
-            <value>MST - Traitement syndromique (sortie)</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;IST - Traitement syndromique (écoulement)&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_std_discharge_action:label">
-            <value>Le patient pourrait être atteint d'une IST. Veuillez soumettre le formulaire et compléter l'examen médical, puis passer au formulaire récapitulatif des traitements médicamenteux et des consultations.</value>
+            <value>Le patient pourrait être atteint d'une IST. Veuillez soumettre le formulaire et terminer l'examen, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
           </text>
           <text id="/data/results_group/res_std_ulcer:label">
-            <value>Risque de syphilis / MST (ulcère)</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Risque de syphilis / IST (ulcère)&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_std_ulcer_action:label">
-            <value>Le patient peut être atteint de syphilis ou d'une autre IST. Veuillez soumettre le formulaire et compléter l'examen médical, puis passer au formulaire récapitulatif des traitements médicamenteux et des consultations.</value>
+            <value>Le patient peut être atteint de syphilis ou d'une autre IST. Veuillez soumettre le formulaire et terminer l'examen, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
           </text>
           <text id="/data/results_group/res_prostate_concerns:label">
-            <value>Prostatite / Rétention urinaire</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Prostatite / Rétention urinaire&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_prostate_concerns_action:label">
-            <value>Le patient peut souffrir de prostatite ou de rétention urinaire. Veuillez soumettre le formulaire et compléter l'examen, puis passer au formulaire récapitulatif des prescriptions et des consultations.</value>
+            <value>Le patient peut souffrir de prostatite ou de rétention urinaire. Veuillez soumettre le formulaire et terminer l'examen, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
           </text>
           <text id="/data/null_results_group:label">
             <value>Aucune action requise</value>
           </text>
           <text id="/data/null_results_group/null_results_note:label">
-            <value>Aucune condition n'a été remplie. Veuillez soumettre le formulaire et compléter le bilan de santé, puis passer au formulaire récapitulatif des procédures médicales et de consultation.</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Aucun problème trouvé par ce formulaire. Soumettez-le, puis passez à la tâche suivante.&lt;/div&gt;</value>
           </text>
           <text id="/data/inputs/source:label">
             <value>-</value>
@@ -325,19 +325,19 @@
             <value>Pwoblèm pipi</value>
           </text>
           <text id="discharge_qualifiers-0">
-            <value>Ekouleman fonse</value>
+            <value>Ekoulman fonse</value>
           </text>
           <text id="discharge_qualifiers-1">
-            <value>Plis ekouleman pase nòmal</value>
+            <value>Plis ekoulman pase nòmal</value>
           </text>
           <text id="discharge_qualifiers-2">
-            <value>Ekouleman santi move</value>
+            <value>Ekoulman santi move</value>
           </text>
           <text id="followed_up_conditions-0">
             <value>Enfeksyon Pipi</value>
           </text>
           <text id="followed_up_conditions-1">
-            <value>MST (Ekouleman)</value>
+            <value>MST (Ekoulman)</value>
           </text>
           <text id="followed_up_conditions-2">
             <value>Sifilis/MST (Ilsè)</value>
@@ -400,25 +400,25 @@
             <value>Rezilta</value>
           </text>
           <text id="/data/results_group/res_uti:label">
-            <value>Enfeksyon nan aparèy urinè</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Enfeksyon nan aparèy urinè&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_uti_action:label">
             <value>Pasyan an ka gen yon enfeksyon nan aparèy urinè a. Soumèt fòm lan epi ranpli egzamen medikal la, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
           </text>
           <text id="/data/results_group/res_std_discharge:label">
-            <value>MST - Tretman sendwòmik (egzeyat)</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;MST - Tretman sendwòmik (ekoulman)&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_std_discharge_action:label">
             <value>Pasyan an ka gen yon MST. Soumèt fòm lan epi konplete egzamen medikal la, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
           </text>
           <text id="/data/results_group/res_std_ulcer:label">
-            <value>Risk pou sifilis / MST (ilsè)</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Risk pou sifilis / MST (ilsè)&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_std_ulcer_action:label">
             <value>Pasyan an ka gen sifilis oswa yon lòt MST. Soumèt fòm lan epi ranpli egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy.</value>
           </text>
           <text id="/data/results_group/res_prostate_concerns:label">
-            <value>Prostatit / Retansyon urin</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Prostatit / Retansyon urin&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_prostate_concerns_action:label">
             <value>Pasyan an ka gen prostatit oswa retansyon urin. Soumèt fòm lan epi ranpli egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy.</value>
@@ -427,7 +427,7 @@
             <value>Pa gen aksyon ki nesesè</value>
           </text>
           <text id="/data/null_results_group/null_results_note:label">
-            <value>Pa gen okenn kondisyon ki te ranpli. Soumèt fòm lan epi konplete egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Fòm sa a pa jwenn okenn pwoblèm. Soumèt li, epi kontinye ak pwochen travay la.&lt;/div&gt;</value>
           </text>
           <text id="/data/inputs/source:label">
             <value>-</value>

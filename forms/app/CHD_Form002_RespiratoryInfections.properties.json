@@ -18,5 +18,8 @@
     "person": false,
     "place": false,
     "expression": "ageInYears(contact) >= 0 && ageInYears(contact) <= 5"
-  }
-}
+  },
+  "hidden_fields": [
+    "nebulizer_instructions_note"
+  ]
+}

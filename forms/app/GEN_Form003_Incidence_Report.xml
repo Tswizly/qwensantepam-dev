@@ -505,6 +505,12 @@
           <text id="/data/inputs/contact/_id:label">
             <value>Quel est le nom du patient ?</value>
           </text>
+          <text id="/data/inputs/contact/sex:label">
+            <value>Sexe</value>
+          </text>
+          <text id="/data/inputs/contact/parent/parent/contact/phone:label">
+            <value>Téléphone de l'infirmière</value>
+          </text>
           <text id="/data/incidence_report:label">
             <value>Rapport d'incident</value>
           </text>
@@ -569,7 +575,7 @@
             <value>Facteurs contributifs (météo, foule, éclairage, panne de matériel)</value>
           </text>
           <text id="/data/incidence_report/environmental_contributing_factors:hint">
-            <value>Notez les conditions qui ont contribué à l'incident</value>
+            <value>Notez les conditions physiques ou la situation qui ont contribué à l'incident</value>
           </text>
           <text id="/data/incidence_report/persons_involved:label">
             <value>Qui a été directement impliqué ou affecté ?</value>
@@ -685,16 +691,10 @@
           <text id="/data/inputs/contact/date_of_birth:label">
             <value>-</value>
           </text>
-          <text id="/data/inputs/contact/sex:label">
-            <value>-</value>
-          </text>
           <text id="/data/inputs/contact/parent/_id:label">
             <value>-</value>
           </text>
           <text id="/data/inputs/contact/parent/parent/contact/nurse_name:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact/parent/parent/contact/phone:label">
             <value>-</value>
           </text>
         </translation>
@@ -852,6 +852,12 @@
           <text id="/data/inputs/contact/_id:label">
             <value>Ki non pasyan an?</value>
           </text>
+          <text id="/data/inputs/contact/sex:label">
+            <value>Sèks</value>
+          </text>
+          <text id="/data/inputs/contact/parent/parent/contact/phone:label">
+            <value>Telefòn enfimyè</value>
+          </text>
           <text id="/data/incidence_report:label">
             <value>Rapò ensidan</value>
           </text>
@@ -916,7 +922,7 @@
             <value>Faktè ki kontribye (kondisyon meteyo, foul moun, limyè, pann materyèl)</value>
           </text>
           <text id="/data/incidence_report/environmental_contributing_factors:hint">
-            <value>Note kondisyon ki te kontribye nan ensidan an</value>
+            <value>Note nenpòt sitiyasyon oswa kondisyon fizik ki te kontribye nan ensidan an</value>
           </text>
           <text id="/data/incidence_report/persons_involved:label">
             <value>Ki moun ki te enplike dirèkteman oswa ki te afekte?</value>
@@ -1032,16 +1038,10 @@
           <text id="/data/inputs/contact/date_of_birth:label">
             <value>-</value>
           </text>
-          <text id="/data/inputs/contact/sex:label">
-            <value>-</value>
-          </text>
           <text id="/data/inputs/contact/parent/_id:label">
             <value>-</value>
           </text>
           <text id="/data/inputs/contact/parent/parent/contact/nurse_name:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact/parent/parent/contact/phone:label">
             <value>-</value>
           </text>
         </translation>

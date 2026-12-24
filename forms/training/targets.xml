@@ -18,7 +18,9 @@
           <text id="/data/card_2/card_2_text:label">
             <value>- **Total Monthly Assessments**
 - Child (under 5), Youth (6 to 17), Adult (18 to 64) and Elderly (65 and over) assessments
-- Female and male assessments</value>
+- Female and male assessments
+- Patients with each condition, such as malaria or hypertension
+- Visits still open: triage done, no final summary yet</value>
             <value form="image">jr://images/card_2.png</value>
           </text>
           <text id="/data/card_3:label">
@@ -52,7 +54,9 @@ The same patient counts once per day, so submitting a summary twice by mistake d
           <text id="/data/card_2/card_2_text:label">
             <value>- **Total des évaluations mensuelles**
 - Évaluations des enfants (moins de 5 ans), des jeunes (6 à 17 ans), des adultes (18 à 64 ans) et des personnes âgées (65 ans et plus)
-- Évaluations des femmes et des hommes</value>
+- Évaluations des femmes et des hommes
+- Patients par maladie, par exemple paludisme ou hypertension
+- Visites encore ouvertes : triage fait, pas encore de résumé final</value>
             <value form="image">jr://images/card_2.png</value>
           </text>
           <text id="/data/card_3:label">
@@ -86,7 +90,9 @@ Un même patient compte une fois par jour : envoyer un résumé deux fois par er
           <text id="/data/card_2/card_2_text:label">
             <value>- **Total evalyasyon mansyèl yo**
 - Evalyasyon timoun (mwens pase 5 an), jèn (6 a 17 an), granmoun (18 a 64 an) ak granmoun aje (65 an oswa plis)
-- Evalyasyon fi ak gason</value>
+- Evalyasyon fi ak gason
+- Pasyan pou chak maladi, tankou malarya oswa tansyon wo
+- Vizit ki poko fini: triyaj fèt, poko gen rezime final</value>
             <value form="image">jr://images/card_2.png</value>
           </text>
           <text id="/data/card_3:label">
@@ -102,23 +108,23 @@ Menm pasyan an konte yon sèl fwa pa jou, kidonk si ou voye yon rezime de fwa pa
             <value>Kenbe chif ou yo kòrèk</value>
           </text>
           <text id="/data/card_4/card_4_text:label">
-            <value>Si kantite a sanble ba, gade nan **Tasks** si gen rezime ou poko fini. Senkronize telefòn ou souvan pou sipèvizè w ka wè travay ou.</value>
+            <value>Si kantite a sanble ba, gade nan **Travay** si gen rezime ou poko fini. Senkronize telefòn ou souvan pou sipèvizè w ka wè travay ou.</value>
             <value form="image">jr://images/card_4.png</value>
           </text>
         </translation>
       </itext>
       <instance>
         <data id="training:targets" version="2026122002" prefix="J1!training:targets!" delimiter="#">
-          <card_1>
+          <card_1 tag="hidden">
             <card_1_text/>
           </card_1>
-          <card_2>
+          <card_2 tag="hidden">
             <card_2_text/>
           </card_2>
-          <card_3>
+          <card_3 tag="hidden">
             <card_3_text/>
           </card_3>
-          <card_4>
+          <card_4 tag="hidden">
             <card_4_text/>
           </card_4>
           <meta tag="hidden">

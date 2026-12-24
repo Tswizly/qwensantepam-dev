@@ -398,7 +398,7 @@
             <value>Commencer le triage</value>
           </text>
           <text id="triage_choice-1">
-            <value>Sélectionner manuellement les formulaires d'état de santé</value>
+            <value>Sélectionner manuellement les formulaires de condition</value>
           </text>
           <text id="forms_youth-0">
             <value>Dépistage de l'anémie</value>
@@ -506,7 +506,7 @@
             <value>Pression artérielle systolique</value>
           </text>
           <text id="/data/emergency_triage_group/bp_systolic:hint">
-            <value>Uniquement nécessaire en cas de signes d'affection rénale tels que ballonnements et arrêt de la miction.</value>
+            <value>Uniquement nécessaire en cas de signes d'affection rénale, tels que gonflement et arrêt des urines</value>
           </text>
           <text id="/data/emergency_triage_group/bp_diastolic:jr:constraintMsg">
             <value>Doit être compris entre 40 et 300 mmHg</value>
@@ -515,7 +515,7 @@
             <value>Pression artérielle diastolique</value>
           </text>
           <text id="/data/emergency_triage_group/bp_diastolic:hint">
-            <value>Uniquement nécessaire en cas de signes d'affection rénale tels que ballonnements et arrêt de la miction.</value>
+            <value>Uniquement nécessaire en cas de signes d'affection rénale, tels que gonflement et arrêt des urines</value>
           </text>
           <text id="/data/emergency_triage_summary:label">
             <value>Résumé du triage d'urgence</value>
@@ -539,7 +539,7 @@
             <value>- Malnutrition aiguë compliquée : (À FAIRE : Quelle action recommander dans ce cas ?)</value>
           </text>
           <text id="/data/emergency_triage_summary/treatment_bloated_extremities:label">
-            <value>- Enfant ballonné / Inflammation des membres inférieurs / Anurie : (À FAIRE : Quelle action recommander dans ce cas ?)</value>
+            <value>- Enfant gonflé / Membres inférieurs enflammés / Anurie : (À FAIRE : Quelle action recommander dans ce cas ?)</value>
           </text>
           <text id="/data/vitals_general_group:label">
             <value>Signes vitaux et évaluation générale</value>
@@ -611,7 +611,7 @@
             <value>- Formulaire Affections digestives</value>
           </text>
           <text id="/data/next_steps_group/note_fever_exception:label">
-            <value>Il n'existe actuellement aucun formulaire spécifique pour la fièvre ou le paludisme chez l'enfant. Veuillez remplir le formulaire manuel et sélectionner « Affections respiratoires », « Affections digestives » ou « Autre », selon ce qui correspond le mieux aux autres symptômes de l'enfant.</value>
+            <value>Il n'existe actuellement aucun formulaire Fièvre ou Paludisme pour les enfants. Utilisez la sélection manuelle des formulaires pour remplir « Affections respiratoires », « Affections digestives » ou « Autre », selon ce qui correspond le mieux aux autres symptômes de l'enfant.</value>
           </text>
           <text id="/data/next_steps_group/note_hypertension:label">
             <value>- Formulaire Hypertension</value>
@@ -664,19 +664,19 @@
             <value>Difikilte pou respire grav (detrès respiratwa)</value>
           </text>
           <text id="emergency_symptoms-2">
-            <value>Chanjman nan eta konsyans, kriz kourbasyon, timoun k ap plenn</value>
+            <value>Chanjman nan eta konsyans, kriz konvilsyon, timoun k ap plenn</value>
           </text>
           <text id="emergency_symptoms-3">
             <value>Malnitrisyon egi konplike</value>
           </text>
           <text id="emergency_symptoms-4">
-            <value>Manm anba gonfle, anflame, tansyon wo, pa pipi depi plis pase 48 èdtan</value>
+            <value>Janm anfle, anflame, tansyon wo, pa pipi depi plis pase 48 èdtan</value>
           </text>
           <text id="general_symptoms_child-0">
             <value>Dyare, vomisman, kè plen, oswa doulè nan vant</value>
           </text>
           <text id="general_symptoms_child-1">
-            <value>Tous, souf kout oswa difikilte pou respire</value>
+            <value>Tous, respirasyon k ap sifle, oswa difikilte pou respire</value>
           </text>
           <text id="general_symptoms_child-2">
             <value>Bouton sou po, gratèl, blesi oswa chanjman nan koulè po a</value>
@@ -685,7 +685,7 @@
             <value>Koupi, grafouyen, boule, oswa blesi ki pa geri</value>
           </text>
           <text id="general_symptoms_child-4">
-            <value>Vizyon twoub, pèdi zye/vizyon, oswa doulè nan je</value>
+            <value>Vizyon twoub, pèdi vizyon, oswa doulè nan je</value>
           </text>
           <text id="general_symptoms_child-5">
             <value>Malnitrisyon, anemi, pèdi pwa oswa po pal</value>
@@ -697,13 +697,13 @@
             <value>Dyare, vomisman, kè plen, oswa doulè nan vant</value>
           </text>
           <text id="general_symptoms_youth-1">
-            <value>Tous, souf kout oswa difikilte pou respire</value>
+            <value>Tous, respirasyon k ap sifle, oswa difikilte pou respire</value>
           </text>
           <text id="general_symptoms_youth-2">
             <value>Bouton sou po, gratèl, blesi oswa chanjman nan koulè po a</value>
           </text>
           <text id="general_symptoms_youth-3">
-            <value>Vizyon twoub, pèdi zye/vizyon, oswa doulè nan je</value>
+            <value>Vizyon twoub, pèdi vizyon, oswa doulè nan je</value>
           </text>
           <text id="general_symptoms_youth-4">
             <value>Doulè lè w ap pipi, ekoulman ki pa nòmal, oswa maleng nan pati prive</value>
@@ -727,40 +727,40 @@
             <value>Depistaj anemi</value>
           </text>
           <text id="forms_youth-1">
-            <value>Dépistage des troubles digestifs</value>
+            <value>Depistaj pwoblèm dijestif</value>
           </text>
           <text id="forms_youth-2">
-            <value>Dépistage des affections respiratoires</value>
+            <value>Depistaj pwoblèm respiratwa</value>
           </text>
           <text id="forms_youth-3">
-            <value>Dépistage des affections cutanées</value>
+            <value>Depistaj pwoblèm po</value>
           </text>
           <text id="forms_youth-4">
             <value>Depistaj vizyèl</value>
           </text>
           <text id="forms_youth-5">
-            <value>Dépistage des infections urinaires et des IST</value>
+            <value>Depistaj enfeksyon nan pipi ak MST</value>
           </text>
           <text id="forms_youth-6">
-            <value>Swen jwèt yo</value>
+            <value>Swen blesi</value>
           </text>
           <text id="forms_youth-7">
             <value>Depistaj lòt kondisyon</value>
           </text>
           <text id="forms_child-0">
-            <value>Dépistage de l'anémie et de la malnutrition</value>
+            <value>Depistaj anemi ak malnitrisyon</value>
           </text>
           <text id="forms_child-1">
-            <value>Dépistage des troubles digestifs</value>
+            <value>Depistaj pwoblèm dijestif</value>
           </text>
           <text id="forms_child-2">
-            <value>Dépistage des affections respiratoires</value>
+            <value>Depistaj pwoblèm respiratwa</value>
           </text>
           <text id="forms_child-3">
-            <value>Dépistage des affections cutanées</value>
+            <value>Depistaj pwoblèm po</value>
           </text>
           <text id="forms_child-4">
-            <value>Swen jwèt yo</value>
+            <value>Swen blesi</value>
           </text>
           <text id="forms_child-5">
             <value>Depistaj vizyèl</value>
@@ -811,10 +811,10 @@
             <value>Nimewo telefòn enfimyè/enfimye a</value>
           </text>
           <text id="/data/intake_mode:label">
-            <value>Èske ou ta renmen kòmanse triyaj oswa chwazi fòmilè kondisyon yo alamen?</value>
+            <value>Èske ou ta renmen kòmanse triyaj oswa chwazi fòmilè kondisyon yo alamen pou ranpli?</value>
           </text>
           <text id="/data/emergency_triage_group:label">
-            <value>Triyaj Dijans</value>
+            <value>Triyaj ijans</value>
           </text>
           <text id="/data/emergency_triage_group/has_emergency_symptoms:label">
             <value>Èske gen nenpòt sentòm ijans ki prezan ?</value>
@@ -829,7 +829,7 @@
             <value>Tansyon sistolik</value>
           </text>
           <text id="/data/emergency_triage_group/bp_systolic:hint">
-            <value>Se sèlman nesesè si gen siy yon pwoblèm ren tankou gonfleman ak sispann pipi.</value>
+            <value>Li nesesè sèlman si gen siy yon pwoblèm ren tankou anfle ak pa pipi ankò</value>
           </text>
           <text id="/data/emergency_triage_group/bp_diastolic:jr:constraintMsg">
             <value>Dwe ant 40 ak 300 mmHg</value>
@@ -838,10 +838,10 @@
             <value>Tansyon dyastolik</value>
           </text>
           <text id="/data/emergency_triage_group/bp_diastolic:hint">
-            <value>Se sèlman nesesè si gen siy yon pwoblèm ren tankou gonfleman ak sispann pipi.</value>
+            <value>Li nesesè sèlman si gen siy yon pwoblèm ren tankou anfle ak pa pipi ankò</value>
           </text>
           <text id="/data/emergency_triage_summary:label">
-            <value>Rezime Triyaj Dijans</value>
+            <value>Rezime triyaj ijans</value>
           </text>
           <text id="/data/emergency_triage_summary/emergency_header:label">
             <value>Ijans ! Refere pasyan an imedyatman.</value>
@@ -862,7 +862,7 @@
             <value>- Malnitrisyon egi konplike: (POU FÈ: Ki aksyon ki nesesè pou rekòmande isit la)</value>
           </text>
           <text id="/data/emergency_triage_summary/treatment_bloated_extremities:label">
-            <value>- Timoun ki gonfle / Manm anba ki anfle / Anuri: (POU FÈ: Ki aksyon ki nesesè pou rekòmande isit la)</value>
+            <value>- Timoun ki anfle / Janm anflame / Aniri: (POU FÈ: Ki aksyon ki nesesè pou rekòmande isit la)</value>
           </text>
           <text id="/data/vitals_general_group:label">
             <value>Siy Vital ak Evalyasyon Jeneral</value>
@@ -883,7 +883,7 @@
             <value>Dwe ant 50 ak 100 %</value>
           </text>
           <text id="/data/vitals_general_group/pulse_ox:label">
-            <value>Sitiyasyon oksijèn (SpO2)</value>
+            <value>Saturasyon oksijèn (SpO2)</value>
           </text>
           <text id="/data/vitals_general_group/respiratory_rate:label">
             <value>Frekans respiratwa</value>
@@ -904,10 +904,10 @@
             <value>Chwazi Fòmilè yo</value>
           </text>
           <text id="/data/select_form/forms_youths:label">
-            <value>Tanpri chwazi nan lis la anba fòm yo, pa bezwen pasyan an :</value>
+            <value>Tanpri chwazi nan lis ki anba a tout fòm pasyan an bezwen:</value>
           </text>
           <text id="/data/select_form/forms_children:label">
-            <value>Tanpri chwazi nan lis la anba fòm yo, pa bezwen pasyan an :</value>
+            <value>Tanpri chwazi nan lis ki anba a tout fòm pasyan an bezwen:</value>
           </text>
           <text id="/data/child_assessment:label">
             <value>Evalyasyon Timoun</value>
@@ -919,7 +919,7 @@
             <value>Èske timoun nan pran tout vaksen li dwe pran yo ?</value>
           </text>
           <text id="/data/child_assessment/received_albendazole:label">
-            <value>Èske timoun nan te resevwa Albendazòl (degouman) ?</value>
+            <value>Èske timoun nan te resevwa Albendazòl (medikaman pou vè) ?</value>
           </text>
           <text id="/data/child_assessment/received_vitamin_a:label">
             <value>Èske timoun nan te resevwa Vitamin A ?</value>
@@ -934,7 +934,7 @@
             <value>- Fòmilè Pwoblèm Dijestif</value>
           </text>
           <text id="/data/next_steps_group/note_fever_exception:label">
-            <value>Kounye a pa gen okenn fòm pou lafyèv oswa malarya pou timoun. Tanpri ranpli fòm manyèl la epi chwazi pou Kondisyon Respiratwa, Kondisyon Dijestif, oswa Lòt, selon sa ki pi byen adapte ak lòt sentòm timoun nan.</value>
+            <value>Kounye a pa gen okenn fòm Lafyèv oswa Malarya pou timoun. Tanpri sèvi ak chwa fòm alamen an pou ranpli Kondisyon Respiratwa, Kondisyon Dijestif, oswa Lòt, selon sa ki pi byen koresponn ak lòt sentòm timoun nan.</value>
           </text>
           <text id="/data/next_steps_group/note_hypertension:label">
             <value>- Fòmilè Tansyon Wo</value>
@@ -949,10 +949,10 @@
             <value>- Fòmilè Pwoblèm Po</value>
           </text>
           <text id="/data/next_steps_group/note_stroke:label">
-            <value>- Fòmilè Kriz Apopleksi (AVC)</value>
+            <value>- Fòmilè Konjesyon Serebral (AVC)</value>
           </text>
           <text id="/data/next_steps_group/note_uti_std:label">
-            <value>- Fòmilè Enfeksyon nan Pipi ak Maladi Transmèt Seksyèlman (IST)</value>
+            <value>- Fòmilè Enfeksyon nan Pipi ak MST</value>
           </text>
           <text id="/data/next_steps_group/note_wound:label">
             <value>- Fòmilè Blesi ak Maleng</value>

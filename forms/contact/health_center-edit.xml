@@ -1,7 +1,7 @@
 <?xml version="1.0"?>
 <h:html xmlns="http://www.w3.org/2002/xforms" xmlns:h="http://www.w3.org/1999/xhtml" xmlns:ev="http://www.w3.org/2001/xml-events" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms" xmlns:odk="http://www.opendatakit.org/xforms">
   <h:head>
-    <h:title>Edit Area</h:title>
+    <h:title>Edit Territory</h:title>
     <model odk:xforms-version="1.0.0">
       <itext>
         <translation lang="en">
@@ -155,16 +155,16 @@
             <value> Zone de <output value=" /data/health_center/contact/contact_name "/></value>
           </text>
           <text id="/data/health_center/contact/_id:label">
-            <value>Contact primaire</value>
+            <value>Contact principal</value>
           </text>
           <text id="/data/health_center/contact/_id:hint">
-            <value>Sélectionnez le contact primaire</value>
+            <value>Sélectionnez le contact principal</value>
           </text>
           <text id="/data/health_center/is_name_generated:label">
-            <value> Voulez-vous nommer l'endroit: "<output value=" /data/health_center/generated_name "/>"?</value>
+            <value> Voulez-vous nommer le lieu d'après le contact principal : « <output value=" /data/health_center/generated_name "/> » ?</value>
           </text>
           <text id="/data/health_center/name:label">
-            <value> Nom pour <output value=" /data/init/place_type_translation "/></value>
+            <value> Nom de ce lieu (<output value=" /data/init/place_type_translation "/>)</value>
           </text>
           <text id="/data/health_center/external_id:label">
             <value>Code externe</value>
@@ -253,7 +253,7 @@
             <value> Èske w ta renmen bay kote a non kontak prensipal la: "<output value=" /data/health_center/generated_name "/>"?</value>
           </text>
           <text id="/data/health_center/name:label">
-            <value> Non pou <output value=" /data/init/place_type_translation "/></value>
+            <value> Non <output value=" /data/init/place_type_translation "/> sa a</value>
           </text>
           <text id="/data/health_center/external_id:label">
             <value>Kòd ekstèn</value>

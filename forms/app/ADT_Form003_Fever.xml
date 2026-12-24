@@ -141,7 +141,7 @@
             <value>Results</value>
           </text>
           <text id="/data/results_group/res_malaria_severe:label">
-            <value>Malaria with Danger Signs</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Malaria with Danger Signs&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_malaria_severe_action:label">
             <value>The patient has tested positive for malaria and has a danger sign.
@@ -152,25 +152,25 @@ Procedure:
 Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/results_group/res_malaria_positive:label">
-            <value>Malaria</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Malaria&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_malaria_positive_action:label">
             <value>The patient has tested positive for Malaria. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/results_group/res_malaria_negative:label">
-            <value>Negative for Malaria</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Negative for Malaria&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_malaria_negative_action:label">
             <value>The patient has tested negative for Malaria. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/results_group/res_malaria_unclear:label">
-            <value>Unclear Malaria Test</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Unclear Malaria Test&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_malaria_unclear_action:label">
             <value>The malaria test result is unclear, so malaria is not confirmed. Repeat the test with a new kit if you can. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/results_group/res_malaria_not_tested:label">
-            <value>Malaria Not Tested</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Malaria Not Tested&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_malaria_not_tested_action:label">
             <value>The patient has symptoms of malaria but was not tested, so malaria is not confirmed. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
@@ -179,7 +179,7 @@ Submit the form and complete the checkup, then proceed to the summary form for m
             <value>No Results</value>
           </text>
           <text id="/data/null_results_group/null_results_group_note:label">
-            <value>No conditions were met. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;No problem found by this form. Submit it, then continue with the next task.&lt;/div&gt;</value>
           </text>
           <text id="/data/actions_confirmation:label">
             <value>Actions</value>
@@ -328,7 +328,7 @@ Submit the form and complete the checkup, then proceed to the summary form for m
             <value>Résultats</value>
           </text>
           <text id="/data/results_group/res_malaria_severe:label">
-            <value>Paludisme avec signes de danger</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Paludisme avec signes de danger&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_malaria_severe_action:label">
             <value>Le patient a été testé positif au paludisme et présente un signe de danger.
@@ -336,37 +336,37 @@ Submit the form and complete the checkup, then proceed to the summary form for m
 Procédure :
 - Référence urgente
 
-Veuillez soumettre le formulaire et terminer le bilan, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
+Veuillez soumettre le formulaire et terminer l'examen, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
           </text>
           <text id="/data/results_group/res_malaria_positive:label">
-            <value>Paludisme</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Paludisme&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_malaria_positive_action:label">
-            <value>Le patient a été testé positif au paludisme. Veuillez soumettre le formulaire et compléter l'examen médical, puis passer au formulaire récapitulatif des traitements et des consultations.</value>
+            <value>Le patient a été testé positif au paludisme. Veuillez soumettre le formulaire et terminer l'examen, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
           </text>
           <text id="/data/results_group/res_malaria_negative:label">
-            <value>Négatif pour le paludisme</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Négatif pour le paludisme&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_malaria_negative_action:label">
-            <value>Le patient a été testé négatif au paludisme. Veuillez soumettre le formulaire et compléter l'examen médical, puis passer au formulaire récapitulatif des traitements médicamenteux et des consultations.</value>
+            <value>Le patient a été testé négatif au paludisme. Veuillez soumettre le formulaire et terminer l'examen, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
           </text>
           <text id="/data/results_group/res_malaria_unclear:label">
-            <value>Test de paludisme non concluant</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Test de paludisme non concluant&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_malaria_unclear_action:label">
-            <value>Le résultat du test de paludisme n'est pas clair : le paludisme n'est pas confirmé. Refaites le test avec un nouveau kit si possible. Veuillez soumettre le formulaire et terminer le bilan, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
+            <value>Le résultat du test de paludisme n'est pas clair : le paludisme n'est pas confirmé. Refaites le test avec un nouveau kit si possible. Veuillez soumettre le formulaire et terminer l'examen, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
           </text>
           <text id="/data/results_group/res_malaria_not_tested:label">
-            <value>Paludisme non testé</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Paludisme non testé&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_malaria_not_tested_action:label">
-            <value>Le patient présente des symptômes de paludisme mais n'a pas été testé : le paludisme n'est pas confirmé. Veuillez soumettre le formulaire et terminer le bilan, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
+            <value>Le patient présente des symptômes de paludisme mais n'a pas été testé : le paludisme n'est pas confirmé. Veuillez soumettre le formulaire et terminer l'examen, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
           </text>
           <text id="/data/null_results_group:label">
             <value>Aucun résultat</value>
           </text>
           <text id="/data/null_results_group/null_results_group_note:label">
-            <value>Aucune condition n'a été remplie. Veuillez soumettre le formulaire et compléter le bilan de santé, puis passer au formulaire récapitulatif des procédures médicales et de consultation.</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Aucun problème trouvé par ce formulaire. Soumettez-le, puis passez à la tâche suivante.&lt;/div&gt;</value>
           </text>
           <text id="/data/actions_confirmation:label">
             <value>Actions</value>
@@ -515,7 +515,7 @@ Veuillez soumettre le formulaire et terminer le bilan, puis passer au formulaire
             <value>Rezilta</value>
           </text>
           <text id="/data/results_group/res_malaria_severe:label">
-            <value>Malarya ak siy danje</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Malarya ak siy danje&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_malaria_severe_action:label">
             <value>Tès malarya pasyan an pozitif epi li gen yon siy danje.
@@ -526,25 +526,25 @@ Pwosedi:
 Soumèt fòm nan epi fini egzamen an, answit kontinye ak fòm rezime a pou medikaman ak konsèy yo.</value>
           </text>
           <text id="/data/results_group/res_malaria_positive:label">
-            <value>Malarya</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Malarya&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_malaria_positive_action:label">
             <value>Pasyan an teste pozitif pou malarya. Soumèt fòm lan epi ranpli egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy.</value>
           </text>
           <text id="/data/results_group/res_malaria_negative:label">
-            <value>Negatif pou malarya</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Negatif pou malarya&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_malaria_negative_action:label">
             <value>Pasyan an fè tès negatif pou malarya. Soumèt fòm lan epi ranpli egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
           </text>
           <text id="/data/results_group/res_malaria_unclear:label">
-            <value>Tès malarya pa klè</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Tès malarya pa klè&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_malaria_unclear_action:label">
             <value>Rezilta tès malarya a pa klè, kidonk malarya pa konfime. Refè tès la ak yon nouvo kit si ou kapab. Soumèt fòm nan epi fini egzamen an, answit kontinye ak fòm rezime a pou medikaman ak konsèy yo.</value>
           </text>
           <text id="/data/results_group/res_malaria_not_tested:label">
-            <value>Malarya pa teste</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Malarya pa teste&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_malaria_not_tested_action:label">
             <value>Pasyan an gen sentòm malarya men li pa t teste, kidonk malarya pa konfime. Soumèt fòm nan epi fini egzamen an, answit kontinye ak fòm rezime a pou medikaman ak konsèy yo.</value>
@@ -553,7 +553,7 @@ Soumèt fòm nan epi fini egzamen an, answit kontinye ak fòm rezime a pou medik
             <value>Pa gen rezilta</value>
           </text>
           <text id="/data/null_results_group/null_results_group_note:label">
-            <value>Pa gen okenn kondisyon ki te ranpli. Soumèt fòm lan epi konplete egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Fòm sa a pa jwenn okenn pwoblèm. Soumèt li, epi kontinye ak pwochen travay la.&lt;/div&gt;</value>
           </text>
           <text id="/data/actions_confirmation:label">
             <value>Aksyon</value>

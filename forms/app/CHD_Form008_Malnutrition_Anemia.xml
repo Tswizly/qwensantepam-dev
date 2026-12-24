@@ -81,19 +81,19 @@
             <value>Results</value>
           </text>
           <text id="/data/results_group/res_severe_malnutrition_anemia:label">
-            <value>Moderate or Severe Acute Malnutrition with Anemia</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Moderate or Severe Acute Malnutrition with Anemia&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_severe_malnutrition_anemia_action:label">
             <value>The child may have moderate or severe acute malnutrition with anemia. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/results_group/res_severe_anemia:label">
-            <value>Severe Anemia</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Severe Anemia&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_severe_anemia_action:label">
             <value>The child may have severe anemia. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/results_group/res_moderate_anemia:label">
-            <value>Moderate Anemia</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Moderate Anemia&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_moderate_anemia_action:label">
             <value>The child may have moderate anemia. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
@@ -102,7 +102,7 @@
             <value>No Results</value>
           </text>
           <text id="/data/null_results_group/res_null_results:label">
-            <value>No conditions were met. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
+            <value>No problem found by this form. Submit it, then continue with the next task.</value>
           </text>
         </translation>
         <translation lang="fr">
@@ -119,7 +119,7 @@
             <value>Teint pâle</value>
           </text>
           <text id="anemia_symptoms-4">
-            <value>Sclérotique / sclérotique claire</value>
+            <value>Sclère pâle / claire</value>
           </text>
           <text id="muac_result-0">
             <value>PB jaune/rouge</value>
@@ -173,7 +173,7 @@
             <value>Bilan de malnutrition et d'anémie</value>
           </text>
           <text id="/data/malnutrition_anemia_checkup_group/anemia_symptoms:label">
-            <value>On examine la couleur de la conjonctive et de la peau, ainsi que d'autres symptômes d'anémie. Parmi les symptômes suivants, lesquels l'enfant présente-t-il ?</value>
+            <value>Examinez la couleur de la conjonctive et de la peau, ainsi que d'autres symptômes d'anémie. Parmi les symptômes suivants, lesquels l'enfant présente-t-il ?</value>
           </text>
           <text id="/data/malnutrition_anemia_checkup_group/muac_result:label">
             <value>Utiliser la bande MUAC et enregistrer le résultat.</value>
@@ -182,28 +182,28 @@
             <value>Résultats</value>
           </text>
           <text id="/data/results_group/res_severe_malnutrition_anemia:label">
-            <value>Malnutrition aiguë modérée ou sévère avec anémie</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Malnutrition aiguë modérée ou sévère avec anémie&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_severe_malnutrition_anemia_action:label">
-            <value>L'enfant peut présenter une malnutrition aiguë modérée ou sévère avec anémie. Veuillez soumettre le formulaire et compléter l'examen médical, puis passer au formulaire récapitulatif des traitements médicamenteux et des consultations.</value>
+            <value>L'enfant peut présenter une malnutrition aiguë modérée ou sévère avec anémie. Veuillez soumettre le formulaire et terminer l'examen, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
           </text>
           <text id="/data/results_group/res_severe_anemia:label">
-            <value>Anémie sévère</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Anémie sévère&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_severe_anemia_action:label">
-            <value>L'enfant pourrait souffrir d'anémie sévère. Veuillez soumettre le formulaire et compléter l'examen médical, puis passer au formulaire récapitulatif des traitements médicamenteux et des consultations.</value>
+            <value>L'enfant pourrait souffrir d'anémie sévère. Veuillez soumettre le formulaire et terminer l'examen, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
           </text>
           <text id="/data/results_group/res_moderate_anemia:label">
-            <value>Anémie modérée</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Anémie modérée&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_moderate_anemia_action:label">
-            <value>L'enfant présente peut-être une anémie modérée. Veuillez soumettre le formulaire et compléter l'examen médical, puis passer au formulaire récapitulatif des traitements médicamenteux et des consultations.</value>
+            <value>L'enfant présente peut-être une anémie modérée. Veuillez soumettre le formulaire et terminer l'examen, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
           </text>
           <text id="/data/null_results_group:label">
             <value>Aucun résultat</value>
           </text>
           <text id="/data/null_results_group/res_null_results:label">
-            <value>Aucune condition n'a été remplie. Veuillez soumettre le formulaire et compléter le bilan de santé, puis passer au formulaire récapitulatif des procédures médicales et de consultation.</value>
+            <value>Aucun problème trouvé par ce formulaire. Soumettez-le, puis passez à la tâche suivante.</value>
           </text>
         </translation>
         <translation lang="ht">
@@ -220,7 +220,7 @@
             <value>Po pal</value>
           </text>
           <text id="anemia_symptoms-4">
-            <value>Blan je a / blan je a klè</value>
+            <value>Blan je pal / klè</value>
           </text>
           <text id="muac_result-0">
             <value>MUAC jòn/wouj</value>
@@ -283,19 +283,19 @@
             <value>Rezilta yo</value>
           </text>
           <text id="/data/results_group/res_severe_malnutrition_anemia:label">
-            <value>Malnitrisyon egi modere oswa grav ak anemi</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Malnitrisyon egi modere oswa grav ak anemi&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_severe_malnutrition_anemia_action:label">
             <value>Timoun nan ka gen malnitrisyon modere oswa grav egi ak anemi. Soumèt fòm lan epi ranpli egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy.</value>
           </text>
           <text id="/data/results_group/res_severe_anemia:label">
-            <value>Anemi grav</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Anemi grav&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_severe_anemia_action:label">
             <value>Timoun nan ka gen anemi grav. Soumèt fòm lan epi ranpli egzamen medikal la, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
           </text>
           <text id="/data/results_group/res_moderate_anemia:label">
-            <value>Anemi modere</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Anemi modere&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_moderate_anemia_action:label">
             <value>Timoun nan ka gen anemi modere. Soumèt fòm lan epi ranpli egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
@@ -304,7 +304,7 @@
             <value>Pa gen rezilta</value>
           </text>
           <text id="/data/null_results_group/res_null_results:label">
-            <value>Pa gen okenn kondisyon ki te ranpli. Soumèt fòm lan epi konplete egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
+            <value>Fòm sa a pa jwenn okenn pwoblèm. Soumèt li, epi kontinye ak pwochen travay la.</value>
           </text>
         </translation>
       </itext>

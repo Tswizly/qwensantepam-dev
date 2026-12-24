@@ -114,7 +114,7 @@
             <value>Hypertension Assessment</value>
           </text>
           <text id="/data/hypertension_assessment_group/known_hypertensive_note:label">
-            <value><output value=" /data/patient_name "/> has been diagnosed with hypertension before.</value>
+            <value> &lt;div style="margin-left:-2rem"&gt;<output value=" /data/patient_name "/> has been diagnosed with hypertension before.&lt;/div&gt;</value>
           </text>
           <text id="/data/hypertension_assessment_group/danger_signs:label">
             <value>Danger signs</value>
@@ -156,7 +156,7 @@
             <value>Results</value>
           </text>
           <text id="/data/results_group/res_hypertensive_urgency:label">
-            <value>Hypertensive Urgency</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Hypertensive Urgency&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_hypertensive_urgency_action:label">
             <value>The patient could have hypertensive urgency. 
@@ -166,19 +166,19 @@ Procedure:
 - Refer immediately to hospital</value>
           </text>
           <text id="/data/results_group/res_hypertension_grade_1:label">
-            <value>Hypertension Grade 1</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Hypertension Grade 1&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_hypertension_grade_1_action:label">
             <value>The patient has Grade 1 Hypertension. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/results_group/res_hypertension_grade_2:label">
-            <value>Hypertension Grade 2</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Hypertension Grade 2&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_hypertension_grade_2_action:label">
             <value>The patient has Grade 2 Hypertension. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/results_group/res_hypertension_grade_3:label">
-            <value>Hypertension Grade 3</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Hypertension Grade 3&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_hypertension_grade_3_action:label">
             <value>The patient has Grade 3 Hypertension.
@@ -190,7 +190,7 @@ Procedure:
             <value>No Results</value>
           </text>
           <text id="/data/null_results_group/null_results_note:label">
-            <value>No conditions were met. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;No problem found by this form. Submit it, then continue with the next task.&lt;/div&gt;</value>
           </text>
         </translation>
         <translation lang="fr">
@@ -303,7 +303,7 @@ Procedure:
             <value>Évaluation de l'hypertension</value>
           </text>
           <text id="/data/hypertension_assessment_group/known_hypertensive_note:label">
-            <value><output value=" /data/patient_name "/> a déjà reçu un diagnostic d'hypertension.</value>
+            <value> &lt;div style="margin-left:-2rem"&gt;<output value=" /data/patient_name "/> a déjà reçu un diagnostic d'hypertension.&lt;/div&gt;</value>
           </text>
           <text id="/data/hypertension_assessment_group/danger_signs:label">
             <value>Signes de danger</value>
@@ -345,31 +345,28 @@ Procedure:
             <value>Résultats</value>
           </text>
           <text id="/data/results_group/res_hypertensive_urgency:label">
-            <value>Urgence hypertensive</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Urgence hypertensive&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_hypertensive_urgency_action:label">
-            <value>Le patient pourrait présenter une crise hypertensive.
-
+            <value>Le patient pourrait présenter une urgence hypertensive.
 Procédure :
-
-- Nifédipine 10 mg à libération rapide, sublinguale
-
-- Consultation hospitalière immédiate</value>
+- Nifédipine 10 mg à libération rapide, sous la langue
+- Référer immédiatement à l'hôpital</value>
           </text>
           <text id="/data/results_group/res_hypertension_grade_1:label">
-            <value>Hypertension de grade 1</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Hypertension de grade 1&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_hypertension_grade_1_action:label">
-            <value>Le patient présente une hypertension de grade 1. Veuillez soumettre le formulaire et compléter l'examen, puis passer au formulaire récapitulatif des traitements médicamenteux et des consultations.</value>
+            <value>Le patient présente une hypertension de grade 1. Veuillez soumettre le formulaire et terminer l'examen, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
           </text>
           <text id="/data/results_group/res_hypertension_grade_2:label">
-            <value>Hypertension de grade 2</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Hypertension de grade 2&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_hypertension_grade_2_action:label">
-            <value>Le patient présente une hypertension de grade 2. Veuillez soumettre le formulaire et compléter l'examen, puis passer au formulaire récapitulatif des traitements médicamenteux et des consultations.</value>
+            <value>Le patient présente une hypertension de grade 2. Veuillez soumettre le formulaire et terminer l'examen, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
           </text>
           <text id="/data/results_group/res_hypertension_grade_3:label">
-            <value>Hypertension de grade 3</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Hypertension de grade 3&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_hypertension_grade_3_action:label">
             <value>Le patient présente une hypertension de grade 3.
@@ -382,7 +379,7 @@ Procédure :
             <value>Aucun Résultat</value>
           </text>
           <text id="/data/null_results_group/null_results_note:label">
-            <value>Aucune condition n'a été remplie. Veuillez soumettre le formulaire et compléter le bilan de santé, puis passer au formulaire récapitulatif des procédures médicales et de consultation.</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Aucun problème trouvé par ce formulaire. Soumettez-le, puis passez à la tâche suivante.&lt;/div&gt;</value>
           </text>
         </translation>
         <translation lang="ht">
@@ -495,7 +492,7 @@ Procédure :
             <value>Evalyasyon Tansyon Wo</value>
           </text>
           <text id="/data/hypertension_assessment_group/known_hypertensive_note:label">
-            <value><output value=" /data/patient_name "/> te deja gen dyagnostik tansyon wo.</value>
+            <value> &lt;div style="margin-left:-2rem"&gt;<output value=" /data/patient_name "/> te deja gen dyagnostik tansyon wo.&lt;/div&gt;</value>
           </text>
           <text id="/data/hypertension_assessment_group/danger_signs:label">
             <value>Siy danje</value>
@@ -537,29 +534,28 @@ Procédure :
             <value>Rezilta</value>
           </text>
           <text id="/data/results_group/res_hypertensive_urgency:label">
-            <value>Ijans Ipertansif</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Ijans Ipertansif&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_hypertensive_urgency_action:label">
-            <value>Pasyan an ka gen tansyon wo.
-
+            <value>Pasyan an ka gen yon ijans tansyon wo.
 Pwosedi:
-- Nifedipin 10 mg lage rapid anba lang lan
-- Voye lopital imedyatman</value>
+- Nifedipin 10 mg liberasyon rapid anba lang lan
+- Voye pasyan an lopital imedyatman</value>
           </text>
           <text id="/data/results_group/res_hypertension_grade_1:label">
-            <value>Tansyon wo nivo 1</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Tansyon wo nivo 1&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_hypertension_grade_1_action:label">
             <value>Pasyan an gen tansyon wo nivo 1. Soumèt fòm lan epi ranpli egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy.</value>
           </text>
           <text id="/data/results_group/res_hypertension_grade_2:label">
-            <value>Tansyon wo nivo 2</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Tansyon wo nivo 2&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_hypertension_grade_2_action:label">
             <value>Pasyan an gen tansyon wo nivo 2. Soumèt fòm lan epi ranpli egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy.</value>
           </text>
           <text id="/data/results_group/res_hypertension_grade_3:label">
-            <value>Tansyon wo nivo 3</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Tansyon wo nivo 3&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_hypertension_grade_3_action:label">
             <value>Pasyan an gen tansyon wo nivo 3.
@@ -571,7 +567,7 @@ Pwosedi:
             <value>Pa Gen Rezilta</value>
           </text>
           <text id="/data/null_results_group/null_results_note:label">
-            <value>Pa gen okenn kondisyon ki te ranpli. Soumèt fòm lan epi konplete egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Fòm sa a pa jwenn okenn pwoblèm. Soumèt li, epi kontinye ak pwochen travay la.&lt;/div&gt;</value>
           </text>
         </translation>
       </itext>
@@ -626,8 +622,8 @@ Pwosedi:
           <patient_age_in_months tag="hidden"/>
           <patient_age_in_days tag="hidden"/>
           <patient_age_in_weeks tag="hidden"/>
-          <_triage_bp_systolic/>
-          <_triage_bp_diastolic/>
+          <_triage_bp_systolic tag="hidden"/>
+          <_triage_bp_diastolic tag="hidden"/>
           <form_purpose_group tag="hidden">
             <form_purpose tag="hidden"/>
           </form_purpose_group>

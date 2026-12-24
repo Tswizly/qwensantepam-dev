@@ -222,13 +222,13 @@
             <value>Results</value>
           </text>
           <text id="/data/results_group/res_gastritis_serious:label">
-            <value>Gastritis / Ulcer</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Gastritis / Ulcer&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_gastritis_serious_declaration:label">
             <value>The patient may have gastritis or an ulcer. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/results_group/res_gastritis_not_serious:label">
-            <value>Gastritis / Ulcer</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Gastritis / Ulcer&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_gastritis_not_serious_declaration:label">
             <value>The patient may have gastritis or an ulcer.</value>
@@ -246,31 +246,31 @@
             <value>Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/results_group/res_risk_of_cholera:label">
-            <value>Risk of Cholera</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Risk of Cholera&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_risk_of_cholera_declaration:label">
             <value>If you are in an area with suspected Cholera, the patient may have Cholera. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/results_group/res_acute_diarrhea:label">
-            <value>Acute Diarrhea</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Acute Diarrhea&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_acute_diarrhea_declaration:label">
             <value>The patient has acute diarrhea. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/results_group/res_bloody_diarrhea:label">
-            <value>Bloody Diarrhea (Possible Dysentery)</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Bloody Diarrhea (Possible Dysentery)&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_bloody_diarrhea_declaration:label">
             <value>The patient has bloody diarrhea and may have dysentery. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/results_group/res_amoeba_giardia:label">
-            <value>Possible Amoeba or Giardia Infection</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Possible Amoeba or Giardia Infection&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_amoeba_giardia_declaration:label">
             <value>The patient has a possible amoeba or giardia infection. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
           </text>
           <text id="/data/results_group/res_appendicitis_cholecystitis:label">
-            <value>Risk of Appendicitis, Cholecystitis or other</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Risk of Appendicitis, Cholecystitis or other&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_appendicitis_cholecystitis_declaration:label">
             <value>The patient has a risk of appendicitis, cholecystitis or other acute condition.</value>
@@ -283,7 +283,7 @@
             <value>No Results</value>
           </text>
           <text id="/data/null_results_group/res_no_conditions:label">
-            <value>No conditions were met. Submit the form and complete the checkup, then proceed to the summary form for medicine and counseling procedures.</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;No problem found by this form. Submit it, then continue with the next task.&lt;/div&gt;</value>
           </text>
         </translation>
         <translation lang="fr">
@@ -399,21 +399,27 @@
             <value>ID Parent</value>
           </text>
           <text id="/data/inputs/contact/_id:label">
-            <value>Nom</value>
+            <value>Quel est le nom du patient ?</value>
           </text>
           <text id="/data/inputs/contact/name:label">
-            <value>Nom court</value>
+            <value>Nom</value>
           </text>
           <text id="/data/inputs/contact/short_name:label">
-            <value>ID du patient</value>
+            <value>Nom court</value>
           </text>
           <text id="/data/inputs/contact/patient_id:label">
-            <value>Date de naissance</value>
+            <value>ID du patient</value>
           </text>
           <text id="/data/inputs/contact/date_of_birth:label">
+            <value>Date de naissance</value>
+          </text>
+          <text id="/data/inputs/contact/sex:label">
             <value>Sexe</value>
           </text>
           <text id="/data/inputs/contact/parent/parent/contact/nurse_name:label">
+            <value>Nom de l'infirmière</value>
+          </text>
+          <text id="/data/inputs/contact/parent/parent/contact/phone:label">
             <value>Téléphone de l'infirmière</value>
           </text>
           <text id="/data/digestive_conditions_group:label">
@@ -495,13 +501,13 @@
             <value>Résultats</value>
           </text>
           <text id="/data/results_group/res_gastritis_serious:label">
-            <value>Gastrite / Ulcère</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Gastrite / Ulcère&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_gastritis_serious_declaration:label">
-            <value>Le patient peut souffrir de gastrite ou d'ulcère. Veuillez soumettre le formulaire et compléter l'examen, puis passer au formulaire récapitulatif des médicaments et des consultations.</value>
+            <value>Le patient peut souffrir de gastrite ou d'ulcère. Veuillez soumettre le formulaire et terminer l'examen, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
           </text>
           <text id="/data/results_group/res_gastritis_not_serious:label">
-            <value>Gastrite / Ulcère</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Gastrite / Ulcère&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_gastritis_not_serious_declaration:label">
             <value>Le patient peut souffrir de gastrite ou d'un ulcère.</value>
@@ -519,31 +525,31 @@
             <value>Soumettez le formulaire et complétez le bilan de santé, puis passez au formulaire récapitulatif des procédures médicales et de consultation.</value>
           </text>
           <text id="/data/results_group/res_risk_of_cholera:label">
-            <value>Risque de Choléra</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Risque de Choléra&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_risk_of_cholera_declaration:label">
-            <value>Si vous vous trouvez dans une zone où le choléra est suspecté, le patient pourrait être atteint de la maladie. Veuillez soumettre le formulaire et compléter l'examen médical, puis passer au formulaire récapitulatif des procédures de traitement et de consultation.</value>
+            <value>Si vous vous trouvez dans une zone où le choléra est suspecté, le patient pourrait être atteint de la maladie. Veuillez soumettre le formulaire et terminer l'examen, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
           </text>
           <text id="/data/results_group/res_acute_diarrhea:label">
-            <value>Diarrhée Aiguë</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Diarrhée Aiguë&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_acute_diarrhea_declaration:label">
-            <value>Le patient présente une diarrhée aiguë. Veuillez soumettre le formulaire et compléter l'examen, puis passer au formulaire récapitulatif des médicaments et des conseils.</value>
+            <value>Le patient présente une diarrhée aiguë. Veuillez soumettre le formulaire et terminer l'examen, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
           </text>
           <text id="/data/results_group/res_bloody_diarrhea:label">
-            <value>Diarrhée sanglante (dysenterie possible)</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Diarrhée sanglante (dysenterie possible)&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_bloody_diarrhea_declaration:label">
-            <value>Le patient a une diarrhée sanglante et pourrait avoir une dysenterie. Veuillez soumettre le formulaire et terminer le bilan, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
+            <value>Le patient a une diarrhée sanglante et pourrait avoir une dysenterie. Veuillez soumettre le formulaire et terminer l'examen, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
           </text>
           <text id="/data/results_group/res_amoeba_giardia:label">
-            <value>Infection Possible à Amibe ou Giardia</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Infection Possible à Amibe ou Giardia&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_amoeba_giardia_declaration:label">
-            <value>Le patient présente une possible infection amibienne ou à Giardia. Veuillez soumettre le formulaire et compléter l'examen, puis passer au formulaire récapitulatif des traitements et des consultations.</value>
+            <value>Le patient présente une possible infection amibienne ou à Giardia. Veuillez soumettre le formulaire et terminer l'examen, puis passer au formulaire récapitulatif pour les médicaments et les conseils.</value>
           </text>
           <text id="/data/results_group/res_appendicitis_cholecystitis:label">
-            <value>Risque d'appendicite, de cholécystite ou autre</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Risque d'appendicite, de cholécystite ou autre&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_appendicitis_cholecystitis_declaration:label">
             <value>Le patient présente un risque d'appendicite, de cholécystite ou d'autre affection aiguë.</value>
@@ -556,15 +562,9 @@
             <value>Aucun résultat</value>
           </text>
           <text id="/data/null_results_group/res_no_conditions:label">
-            <value>Aucune condition n'a été remplie. Veuillez soumettre le formulaire et compléter le bilan de santé, puis passer au formulaire récapitulatif des procédures médicales et de consultation.</value>
-          </text>
-          <text id="/data/inputs/contact/sex:label">
-            <value>-</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Aucun problème trouvé par ce formulaire. Soumettez-le, puis passez à la tâche suivante.&lt;/div&gt;</value>
           </text>
           <text id="/data/inputs/contact/parent/_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact/parent/parent/contact/phone:label">
             <value>-</value>
           </text>
         </translation>
@@ -681,21 +681,27 @@
             <value>ID Paran</value>
           </text>
           <text id="/data/inputs/contact/_id:label">
-            <value>Non</value>
+            <value>Ki non pasyan an?</value>
           </text>
           <text id="/data/inputs/contact/name:label">
-            <value>Ti non</value>
+            <value>Non</value>
           </text>
           <text id="/data/inputs/contact/short_name:label">
-            <value>ID pasyan</value>
+            <value>Ti non</value>
           </text>
           <text id="/data/inputs/contact/patient_id:label">
-            <value>Dat nesans</value>
+            <value>ID pasyan</value>
           </text>
           <text id="/data/inputs/contact/date_of_birth:label">
+            <value>Dat nesans</value>
+          </text>
+          <text id="/data/inputs/contact/sex:label">
             <value>Sèks</value>
           </text>
           <text id="/data/inputs/contact/parent/parent/contact/nurse_name:label">
+            <value>Non enfimyè</value>
+          </text>
+          <text id="/data/inputs/contact/parent/parent/contact/phone:label">
             <value>Telefòn enfimyè</value>
           </text>
           <text id="/data/digestive_conditions_group:label">
@@ -777,13 +783,13 @@
             <value>Rezilta</value>
           </text>
           <text id="/data/results_group/res_gastritis_serious:label">
-            <value>Gastrit / Ilsè</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Gastrit / Ilsè&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_gastritis_serious_declaration:label">
             <value>Pasyan an ka gen gastrit oswa yon ilsè. Soumèt fòm lan epi ranpli egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy.</value>
           </text>
           <text id="/data/results_group/res_gastritis_not_serious:label">
-            <value>Gastrit / Ilsè</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Gastrit / Ilsè&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_gastritis_not_serious_declaration:label">
             <value>Pasyan an ka gen gastrit oswa yon ilsè.</value>
@@ -801,52 +807,46 @@
             <value>Soumèt fòm lan epi konplete tchèkòp la, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
           </text>
           <text id="/data/results_group/res_risk_of_cholera:label">
-            <value>Risk Kolera</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Risk Kolera&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_risk_of_cholera_declaration:label">
             <value>Si w nan yon zòn kote yo sispèk ou gen Kolera, pasyan an ka gen Kolera. Soumèt fòm lan epi ranpli egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
           </text>
           <text id="/data/results_group/res_acute_diarrhea:label">
-            <value>Dyare Egi</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Dyare Egi&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_acute_diarrhea_declaration:label">
             <value>Pasyan an gen dyare egi. Soumèt fòm lan epi konplete egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
           </text>
           <text id="/data/results_group/res_bloody_diarrhea:label">
-            <value>Dyare ak san (posib disantri)</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Dyare ak san (posib disantri)&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_bloody_diarrhea_declaration:label">
             <value>Pasyan an gen dyare ak san epi li ka gen disantri. Soumèt fòm nan epi fini egzamen an, answit kontinye ak fòm rezime a pou medikaman ak konsèy yo.</value>
           </text>
           <text id="/data/results_group/res_amoeba_giardia:label">
-            <value>Enfeksyon Amib oswa Giardia Posib</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Enfeksyon Amib oswa Giardia Posib&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_amoeba_giardia_declaration:label">
             <value>Pasyan an gen yon posib enfeksyon amib oswa giardia. Soumèt fòm lan epi konplete egzamen medikal la, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
           </text>
           <text id="/data/results_group/res_appendicitis_cholecystitis:label">
-            <value>Risk apendisit, kolesistit oswa lòt</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Risk apendisit, kolesistit oswa lòt&lt;/div&gt;</value>
           </text>
           <text id="/data/results_group/res_appendicitis_cholecystitis_declaration:label">
             <value>Pasyan an gen risk apendisit, kolesistit oswa lòt kondisyon grav.</value>
           </text>
           <text id="/data/results_group/res_appendicitis_cholecystitis_protocol:label">
             <value>Pwotokòl:
-- Voye l nan sant sante ijan</value>
+- Referans ijan</value>
           </text>
           <text id="/data/null_results_group:label">
             <value>Pa gen rezilta</value>
           </text>
           <text id="/data/null_results_group/res_no_conditions:label">
-            <value>Pa gen okenn kondisyon ki te ranpli. Soumèt fòm lan epi konplete egzamen an, answit kontinye ak fòm rezime a pou medikaman ak pwosedi konsèy yo.</value>
-          </text>
-          <text id="/data/inputs/contact/sex:label">
-            <value>-</value>
+            <value>&lt;div style="margin-left:-2rem"&gt;Fòm sa a pa jwenn okenn pwoblèm. Soumèt li, epi kontinye ak pwochen travay la.&lt;/div&gt;</value>
           </text>
           <text id="/data/inputs/contact/parent/_id:label">
-            <value>-</value>
-          </text>
-          <text id="/data/inputs/contact/parent/parent/contact/phone:label">
             <value>-</value>
           </text>
         </translation>

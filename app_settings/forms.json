@@ -1,1 +1,58 @@
-{}
+{
+  "training:patient_profile_cards": {
+    "meta": {
+      "code": "training:patient_profile_cards",
+      "translation_key": "training.patient_profile_cards.title",
+      "icon": "icon-household-education"
+    },
+    "fields": {}
+  },
+  "training:stock_nurse": {
+    "meta": {
+      "code": "training:stock_nurse",
+      "translation_key": "training.stock_nurse.title",
+      "icon": "icon-household-education"
+    },
+    "fields": {}
+  },
+  "training:stock_supervisor": {
+    "meta": {
+      "code": "training:stock_supervisor",
+      "translation_key": "training.stock_supervisor.title",
+      "icon": "icon-household-education"
+    },
+    "fields": {}
+  },
+  "training:targets": {
+    "meta": {
+      "code": "training:targets",
+      "translation_key": "training.targets.title",
+      "icon": "icon-household-education"
+    },
+    "fields": {}
+  },
+  "training:tasks_and_forms": {
+    "meta": {
+      "code": "training:tasks_and_forms",
+      "translation_key": "training.tasks_and_forms.title",
+      "icon": "icon-household-education"
+    },
+    "fields": {}
+  },
+  "training:visit_flow": {
+    "meta": {
+      "code": "training:visit_flow",
+      "translation_key": "training.visit_flow.title",
+      "icon": "icon-household-education"
+    },
+    "fields": {}
+  },
+  "prescription_summary": {
+    "meta": {
+      "code": "prescription_summary",
+      "translation_key": "prescription_summary.title",
+      "icon": "icon-healthcare-medicine"
+    },
+    "fields": {}
+  }
+}
