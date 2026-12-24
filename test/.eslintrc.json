@@ -1,0 +1,5 @@
+{
+  "env": { "node": true, "mocha": true, "es2020": true },
+  "parserOptions": { "ecmaVersion": 2020 },
+  "globals": { "document": "readonly" }
+}

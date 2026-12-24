@@ -1,0 +1,331 @@
+
+  <model xmlns:odk="http://www.opendatakit.org/xforms" odk:xforms-version="1.0.0">
+    <instance>
+        <data xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms" id="TRI_Form002_Child_Triage" version="20261124212039" prefix="J1!TRI_Form002_Child_Triage!" delimiter="#">
+          <inputs>
+            <meta>
+              <location>
+                <lat/>
+                <long/>
+                <error/>
+                <message/>
+              </location>
+            </meta>
+            <source>user</source>
+            <source_id/>
+            <user>
+              <contact_id/>
+              <parent>
+                <_id/>
+              </parent>
+            </user>
+            <contact>
+              <_id/>
+              <name/>
+              <short_name/>
+              <patient_id/>
+              <date_of_birth>0</date_of_birth>
+              <sex/>
+              <parent>
+                <_id/>
+                <parent>
+                  <contact>
+                    <nurse_name/>
+                    <phone/>
+                  </contact>
+                </parent>
+              </parent>
+            </contact>
+          </inputs>
+          <source tag="hidden"/>
+          <source_id tag="hidden"/>
+          <patient_uuid tag="hidden"/>
+          <patient_id tag="hidden"/>
+          <patient_name tag="hidden"/>
+          <patient_short_name tag="hidden"/>
+          <patient_sex tag="hidden"/>
+          <patient_date_of_birth tag="hidden"/>
+          <patient_age_in_years tag="hidden"/>
+          <patient_age_in_months tag="hidden"/>
+          <patient_age_in_days tag="hidden"/>
+          <patient_age_in_weeks tag="hidden"/>
+          <intake_mode/>
+          <emergency_triage_group>
+            <has_emergency_symptoms tag="hidden"/>
+            <has_emergency_symptoms_label/>
+            <emergency_symptoms tag="hidden"/>
+            <emergency_symptoms_label/>
+            <bp_systolic/>
+            <bp_diastolic/>
+          </emergency_triage_group>
+          <emergency_triage_summary tag="hidden">
+            <emergency_header/>
+            <emergency_subheader/>
+            <treatment_severe_dehydration/>
+            <treatment_respiratory_distress/>
+            <treatment_altered_consciousness/>
+            <treatment_acute_malnutrition/>
+            <treatment_bloated_extremities/>
+          </emergency_triage_summary>
+          <vitals_general_group>
+            <weight/>
+            <height/>
+            <temperature/>
+            <pulse_ox/>
+            <respiratory_rate/>
+            <heart_rate/>
+            <pregnancy_status tag="hidden"/>
+            <pregnancy_status_label/>
+            <general_symptoms_youths tag="hidden"/>
+            <general_symptoms_youths_label/>
+            <general_symptoms_children tag="hidden"/>
+            <general_symptoms_children_label/>
+          </vitals_general_group>
+          <select_form>
+            <forms_youths tag="hidden"/>
+            <forms_youths_label/>
+            <forms_children tag="hidden"/>
+            <forms_children_label/>
+          </select_form>
+          <child_assessment>
+            <vaccination_card tag="hidden"/>
+            <vaccination_card_label/>
+            <vaccinated_expected tag="hidden"/>
+            <vaccinated_expected_label/>
+            <received_albendazole tag="hidden"/>
+            <received_albendazole_label/>
+            <received_vitamin_a tag="hidden"/>
+            <received_vitamin_a_label/>
+          </child_assessment>
+          <route_digestive tag="hidden"/>
+          <route_fever tag="hidden"/>
+          <route_hypertension tag="hidden"/>
+          <route_pregnancy tag="hidden"/>
+          <route_respiratory tag="hidden"/>
+          <route_skin tag="hidden"/>
+          <route_stroke tag="hidden"/>
+          <route_uti_std tag="hidden"/>
+          <route_wound tag="hidden"/>
+          <route_vision tag="hidden"/>
+          <route_diabetes tag="hidden"/>
+          <route_anemia_malnutrition tag="hidden"/>
+          <route_other tag="hidden"/>
+          <_has_emergency_symptoms tag="hidden"/>
+          <_emergency_dehydration tag="hidden"/>
+          <_emergency_respiratory_distress tag="hidden"/>
+          <_emergency_altered_consciousness tag="hidden"/>
+          <_emergency_acute_malnutrition tag="hidden"/>
+          <_emergency_bloated_extremities tag="hidden"/>
+          <_needs_vitamin_a tag="hidden"/>
+          <_needs_albendazole tag="hidden"/>
+          <_vaccinated_as_expected tag="hidden"/>
+          <next_steps_group tag="hidden">
+            <note_diabetes/>
+            <note_digestive/>
+            <note_fever_exception/>
+            <note_hypertension/>
+            <note_pregnancy/>
+            <note_respiratory/>
+            <note_skin/>
+            <note_stroke/>
+            <note_uti_std/>
+            <note_wound/>
+            <note_vision/>
+            <note_anemia_malnutrition/>
+            <note_other/>
+            <note_tasks_will_appear/>
+            <note_no_forms/>
+          </next_steps_group>
+          <meta tag="hidden">
+            <instanceID/>
+          </meta>
+        </data>
+      </instance>
+    <instance id="contact-summary"/>
+    <instance id="user-contact-summary"/>
+    <instance id="yes_no">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>yes_no-0</itextId>
+            <name>yes</name>
+          </item>
+          <item>
+            <itextId>yes_no-1</itextId>
+            <name>no</name>
+          </item>
+        </root>
+      </instance>
+    <instance id="emergency_symptoms">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>emergency_symptoms-0</itextId>
+            <name>severe_dehydration</name>
+          </item>
+          <item>
+            <itextId>emergency_symptoms-1</itextId>
+            <name>respiratory_distress</name>
+          </item>
+          <item>
+            <itextId>emergency_symptoms-2</itextId>
+            <name>altered_consciousness_convulsions</name>
+          </item>
+          <item>
+            <itextId>emergency_symptoms-3</itextId>
+            <name>complicated_acute_malnutrition</name>
+          </item>
+          <item>
+            <itextId>emergency_symptoms-4</itextId>
+            <name>bloated_inflamed_extremities_anuria</name>
+          </item>
+        </root>
+      </instance>
+    <instance id="general_symptoms_child">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>general_symptoms_child-0</itextId>
+            <name>chd_digestive</name>
+          </item>
+          <item>
+            <itextId>general_symptoms_child-1</itextId>
+            <name>chd_respiratory</name>
+          </item>
+          <item>
+            <itextId>general_symptoms_child-2</itextId>
+            <name>chd_skin</name>
+          </item>
+          <item>
+            <itextId>general_symptoms_child-3</itextId>
+            <name>chd_wound</name>
+          </item>
+          <item>
+            <itextId>general_symptoms_child-4</itextId>
+            <name>chd_vision</name>
+          </item>
+          <item>
+            <itextId>general_symptoms_child-5</itextId>
+            <name>chd_malnutrition_anemia</name>
+          </item>
+          <item>
+            <itextId>general_symptoms_child-6</itextId>
+            <name>chd_other</name>
+          </item>
+        </root>
+      </instance>
+    <instance id="general_symptoms_youth">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>general_symptoms_youth-0</itextId>
+            <name>yaa_digestive</name>
+          </item>
+          <item>
+            <itextId>general_symptoms_youth-1</itextId>
+            <name>yaa_respiratory</name>
+          </item>
+          <item>
+            <itextId>general_symptoms_youth-2</itextId>
+            <name>yaa_skin</name>
+          </item>
+          <item>
+            <itextId>general_symptoms_youth-3</itextId>
+            <name>yaa_vision</name>
+          </item>
+          <item>
+            <itextId>general_symptoms_youth-4</itextId>
+            <name>yaa_uti</name>
+          </item>
+          <item>
+            <itextId>general_symptoms_youth-5</itextId>
+            <name>yaa_wound</name>
+          </item>
+          <item>
+            <itextId>general_symptoms_youth-6</itextId>
+            <name>yaa_malnutrition_anemia</name>
+          </item>
+          <item>
+            <itextId>general_symptoms_youth-7</itextId>
+            <name>yaa_other</name>
+          </item>
+        </root>
+      </instance>
+    <instance id="triage_choice">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>triage_choice-0</itextId>
+            <name>triage</name>
+          </item>
+          <item>
+            <itextId>triage_choice-1</itextId>
+            <name>manual_select</name>
+          </item>
+        </root>
+      </instance>
+    <instance id="forms_youth">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>forms_youth-0</itextId>
+            <name>yaa_anemia</name>
+          </item>
+          <item>
+            <itextId>forms_youth-1</itextId>
+            <name>yaa_digestive</name>
+          </item>
+          <item>
+            <itextId>forms_youth-2</itextId>
+            <name>yaa_respiratory</name>
+          </item>
+          <item>
+            <itextId>forms_youth-3</itextId>
+            <name>yaa_skin</name>
+          </item>
+          <item>
+            <itextId>forms_youth-4</itextId>
+            <name>yaa_vision</name>
+          </item>
+          <item>
+            <itextId>forms_youth-5</itextId>
+            <name>yaa_uti</name>
+          </item>
+          <item>
+            <itextId>forms_youth-6</itextId>
+            <name>yaa_wound</name>
+          </item>
+          <item>
+            <itextId>forms_youth-7</itextId>
+            <name>yaa_other</name>
+          </item>
+        </root>
+      </instance>
+    <instance id="forms_child">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>forms_child-0</itextId>
+            <name>chd_anemia</name>
+          </item>
+          <item>
+            <itextId>forms_child-1</itextId>
+            <name>chd_digestive</name>
+          </item>
+          <item>
+            <itextId>forms_child-2</itextId>
+            <name>chd_respiratory</name>
+          </item>
+          <item>
+            <itextId>forms_child-3</itextId>
+            <name>chd_skin</name>
+          </item>
+          <item>
+            <itextId>forms_child-4</itextId>
+            <name>chd_wound</name>
+          </item>
+          <item>
+            <itextId>forms_child-5</itextId>
+            <name>chd_vision</name>
+          </item>
+          <item>
+            <itextId>forms_child-6</itextId>
+            <name>chd_other</name>
+          </item>
+        </root>
+      </instance>
+  </model>
+

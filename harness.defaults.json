@@ -1,1 +1,153 @@
-{}
+{
+  "coreVersion": "4.11.0",
+  "user": "nurse_user",
+  "userRoles": [
+    "nurse"
+  ],
+  "subject": "adult_patient",
+  "content": {
+    "source": "task"
+  },
+  "docs": [
+    {
+      "_id": "facility",
+      "type": "district_hospital",
+      "name": "Test Health Facility"
+    },
+    {
+      "_id": "area",
+      "type": "health_center",
+      "name": "Test Area",
+      "parent": {
+        "_id": "facility"
+      }
+    },
+    {
+      "_id": "zone",
+      "type": "clinic",
+      "name": "Test Nurse Zone",
+      "contact": {
+        "_id": "nurse_user"
+      },
+      "parent": {
+        "_id": "area",
+        "parent": {
+          "_id": "facility"
+        }
+      }
+    },
+    {
+      "_id": "nurse_user",
+      "type": "person",
+      "name": "Test Nurse",
+      "date_of_birth": "1980-01-01",
+      "sex": "female",
+      "phone": "+50900000000",
+      "parent": {
+        "_id": "zone",
+        "parent": {
+          "_id": "area",
+          "parent": {
+            "_id": "facility"
+          }
+        }
+      }
+    },
+    {
+      "_id": "che_user",
+      "type": "person",
+      "name": "Test CHE",
+      "date_of_birth": "1995-01-01",
+      "sex": "female",
+      "parent": {
+        "_id": "zone",
+        "parent": {
+          "_id": "area",
+          "parent": {
+            "_id": "facility"
+          }
+        }
+      }
+    },
+    {
+      "_id": "child_patient",
+      "type": "person",
+      "name": "Child Patient",
+      "date_of_birth": "2023-01-01",
+      "sex": "female",
+      "parent": {
+        "_id": "zone",
+        "parent": {
+          "_id": "area",
+          "parent": {
+            "_id": "facility"
+          }
+        }
+      }
+    },
+    {
+      "_id": "youth_patient",
+      "type": "person",
+      "name": "Youth Patient",
+      "date_of_birth": "2013-01-01",
+      "sex": "female",
+      "parent": {
+        "_id": "zone",
+        "parent": {
+          "_id": "area",
+          "parent": {
+            "_id": "facility"
+          }
+        }
+      }
+    },
+    {
+      "_id": "adult_patient",
+      "type": "person",
+      "name": "Adult Patient",
+      "date_of_birth": "1990-01-01",
+      "sex": "male",
+      "parent": {
+        "_id": "zone",
+        "parent": {
+          "_id": "area",
+          "parent": {
+            "_id": "facility"
+          }
+        }
+      }
+    },
+    {
+      "_id": "adult_female_patient",
+      "type": "person",
+      "name": "Adult Female Patient",
+      "date_of_birth": "1995-01-01",
+      "sex": "female",
+      "parent": {
+        "_id": "zone",
+        "parent": {
+          "_id": "area",
+          "parent": {
+            "_id": "facility"
+          }
+        }
+      }
+    },
+    {
+      "_id": "elderly_patient",
+      "type": "person",
+      "name": "Elderly Patient",
+      "date_of_birth": "1955-01-01",
+      "sex": "female",
+      "parent": {
+        "_id": "zone",
+        "parent": {
+          "_id": "area",
+          "parent": {
+            "_id": "facility"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -46,7 +46,7 @@ The same patient counts once per day, so submitting a summary twice by mistake d
           </text>
           <text id="/data/card_1/card_1_text:label">
             <value>Ouvrez **Analyse**. Vous y voyez combien de bilans de santé vous avez terminés ce mois-ci.</value>
-            <value form="image">jr://images/card_1.png</value>
+            <value form="image">jr://images/card_1_fr.png</value>
           </text>
           <text id="/data/card_2:label">
             <value>Ce qui est compté</value>
@@ -57,7 +57,7 @@ The same patient counts once per day, so submitting a summary twice by mistake d
 - Évaluations des femmes et des hommes
 - Patients par maladie, par exemple paludisme ou hypertension
 - Visites encore ouvertes : triage fait, pas encore de résumé final</value>
-            <value form="image">jr://images/card_2.png</value>
+            <value form="image">jr://images/card_2_fr.png</value>
           </text>
           <text id="/data/card_3:label">
             <value>Comment une visite compte</value>
@@ -66,14 +66,14 @@ The same patient counts once per day, so submitting a summary twice by mistake d
             <value>Une visite compte quand son **résumé final** est envoyé. Le triage et les formulaires de condition seuls ne comptent pas.
 
 Un même patient compte une fois par jour : envoyer un résumé deux fois par erreur ne double pas votre chiffre. Un patient vu deux jours différents compte deux fois.</value>
-            <value form="image">jr://images/card_3.png</value>
+            <value form="image">jr://images/card_3_fr.png</value>
           </text>
           <text id="/data/card_4:label">
             <value>Gardez des chiffres justes</value>
           </text>
           <text id="/data/card_4/card_4_text:label">
             <value>Si votre chiffre semble bas, vérifiez dans **Tâches** les résumés non terminés. Synchronisez souvent votre téléphone pour que votre superviseur voie votre travail.</value>
-            <value form="image">jr://images/card_4.png</value>
+            <value form="image">jr://images/card_4_fr.png</value>
           </text>
         </translation>
         <translation lang="ht">
@@ -82,7 +82,7 @@ Un même patient compte une fois par jour : envoyer un résumé deux fois par er
           </text>
           <text id="/data/card_1/card_1_text:label">
             <value>Louvri **Analytics**. Li montre konbyen tchèkòp ou fini mwa sa a.</value>
-            <value form="image">jr://images/card_1.png</value>
+            <value form="image">jr://images/card_1_fr.png</value>
           </text>
           <text id="/data/card_2:label">
             <value>Sa yo konte</value>
@@ -93,7 +93,7 @@ Un même patient compte une fois par jour : envoyer un résumé deux fois par er
 - Evalyasyon fi ak gason
 - Pasyan pou chak maladi, tankou malarya oswa tansyon wo
 - Vizit ki poko fini: triyaj fèt, poko gen rezime final</value>
-            <value form="image">jr://images/card_2.png</value>
+            <value form="image">jr://images/card_2_fr.png</value>
           </text>
           <text id="/data/card_3:label">
             <value>Kijan yon vizit konte</value>
@@ -102,14 +102,14 @@ Un même patient compte une fois par jour : envoyer un résumé deux fois par er
             <value>Yon vizit konte lè ou voye **rezime final** li. Triyaj ak fòm pwoblèm yo pou kont yo pa konte.
 
 Menm pasyan an konte yon sèl fwa pa jou, kidonk si ou voye yon rezime de fwa pa erè, kantite a pa double. Yon pasyan ou wè de jou diferan konte de fwa.</value>
-            <value form="image">jr://images/card_3.png</value>
+            <value form="image">jr://images/card_3_fr.png</value>
           </text>
           <text id="/data/card_4:label">
             <value>Kenbe chif ou yo kòrèk</value>
           </text>
           <text id="/data/card_4/card_4_text:label">
             <value>Si kantite a sanble ba, gade nan **Travay** si gen rezime ou poko fini. Senkronize telefòn ou souvan pou sipèvizè w ka wè travay ou.</value>
-            <value form="image">jr://images/card_4.png</value>
+            <value form="image">jr://images/card_4_fr.png</value>
           </text>
         </translation>
       </itext>

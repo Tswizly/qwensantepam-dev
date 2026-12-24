@@ -1,0 +1,516 @@
+
+  <model xmlns:odk="http://www.opendatakit.org/xforms" odk:xforms-version="1.0.0">
+    <instance>
+        <data xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms" id="ELD_Form013_Other" version="20261111161627" prefix="J1!ELD_Form013_Other!" delimiter="#">
+          <inputs>
+            <meta>
+              <location>
+                <lat/>
+                <long/>
+                <error/>
+                <message/>
+              </location>
+            </meta>
+            <source>user</source>
+            <source_id/>
+            <user>
+              <contact_id/>
+              <parent>
+                <_id/>
+              </parent>
+              <facility_id/>
+            </user>
+            <contact>
+              <_id/>
+              <name/>
+              <short_name/>
+              <patient_id/>
+              <date_of_birth>0</date_of_birth>
+              <sex/>
+              <parent>
+                <_id/>
+                <parent>
+                  <contact>
+                    <nurse_name/>
+                    <phone/>
+                  </contact>
+                </parent>
+              </parent>
+            </contact>
+          </inputs>
+          <source tag="hidden"/>
+          <source_id tag="hidden"/>
+          <patient_uuid tag="hidden"/>
+          <patient_id tag="hidden"/>
+          <patient_name tag="hidden"/>
+          <patient_short_name tag="hidden"/>
+          <patient_sex tag="hidden"/>
+          <patient_date_of_birth tag="hidden"/>
+          <patient_age_in_years tag="hidden"/>
+          <patient_age_in_months tag="hidden"/>
+          <patient_age_in_days tag="hidden"/>
+          <patient_age_in_weeks tag="hidden"/>
+          <general_assessment_group>
+            <general_assessment_intro tag="hidden"/>
+            <primary_body_system tag="hidden"/>
+            <primary_body_system_label/>
+            <symptoms_cardiovascular tag="hidden"/>
+            <symptoms_cardiovascular_label/>
+            <symptoms_respiratory tag="hidden"/>
+            <symptoms_respiratory_label/>
+            <symptoms_gastrointestinal tag="hidden"/>
+            <symptoms_gastrointestinal_label/>
+            <symptoms_neurological tag="hidden"/>
+            <symptoms_neurological_label/>
+            <symptoms_musculoskeletal tag="hidden"/>
+            <symptoms_musculoskeletal_label/>
+            <symptoms_dermatological tag="hidden"/>
+            <symptoms_dermatological_label/>
+            <symptoms_genitourinary tag="hidden"/>
+            <symptoms_genitourinary_label/>
+            <symptoms_ent_dental tag="hidden"/>
+            <symptoms_ent_dental_label/>
+            <symptoms_ophthalmologic tag="hidden"/>
+            <symptoms_ophthalmologic_label/>
+            <symptoms_mental_health tag="hidden"/>
+            <symptoms_mental_health_label/>
+            <symptoms_constitutional tag="hidden"/>
+            <symptoms_constitutional_label/>
+            <other_symptom_description/>
+            <symptom_duration tag="hidden"/>
+            <symptom_duration_label/>
+            <symptom_severity tag="hidden"/>
+            <symptom_severity_label/>
+            <prior_similar_episodes tag="hidden"/>
+            <prior_similar_episodes_label/>
+            <current_medications_taken tag="hidden"/>
+            <current_medications_taken_label/>
+            <medication_details/>
+            <chronic_condition_history tag="hidden"/>
+            <chronic_condition_history_label/>
+            <chronic_condition_details/>
+          </general_assessment_group>
+          <submission_group>
+            <submit_instruction_header tag="hidden"/>
+            <submit_instruction_body tag="hidden"/>
+            <submission_clinical_note/>
+          </submission_group>
+          <data tag="hidden">
+            <_primary_body_system tag="hidden"/>
+            <_other_symptom_duration tag="hidden"/>
+            <_symptom_severity tag="hidden"/>
+            <_prior_similar_episodes tag="hidden"/>
+            <_current_medications_taken tag="hidden"/>
+            <_medication_details tag="hidden"/>
+            <_chronic_condition_history tag="hidden"/>
+            <_chronic_condition_details tag="hidden"/>
+            <_other_symptom_description tag="hidden"/>
+            <_symptoms_cardiovascular tag="hidden"/>
+            <_symptoms_respiratory tag="hidden"/>
+            <_symptoms_gastrointestinal tag="hidden"/>
+            <_symptoms_neurological tag="hidden"/>
+            <_symptoms_musculoskeletal tag="hidden"/>
+            <_symptoms_dermatological tag="hidden"/>
+            <_symptoms_genitourinary tag="hidden"/>
+            <_symptoms_ent_dental tag="hidden"/>
+            <_symptoms_ophthalmologic tag="hidden"/>
+            <_symptoms_mental_health tag="hidden"/>
+            <_symptoms_constitutional tag="hidden"/>
+            <_screening_type tag="hidden"/>
+            <_primary_body_system_label tag="hidden"/>
+            <_symptom_severity_label tag="hidden"/>
+            <_prior_similar_episodes_label tag="hidden"/>
+            <_current_medications_taken_label tag="hidden"/>
+            <_chronic_condition_history_label tag="hidden"/>
+            <_other_symptom_duration_label tag="hidden"/>
+            <_specific_symptoms_label tag="hidden"/>
+          </data>
+          <meta tag="hidden">
+            <instanceID/>
+          </meta>
+        </data>
+      </instance>
+    <instance id="contact-summary"/>
+    <instance id="user-contact-summary"/>
+    <instance id="yes_no">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>yes_no-0</itextId>
+            <name>yes</name>
+          </item>
+          <item>
+            <itextId>yes_no-1</itextId>
+            <name>no</name>
+          </item>
+        </root>
+      </instance>
+    <instance id="body_system">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>body_system-0</itextId>
+            <name>cardiovascular</name>
+          </item>
+          <item>
+            <itextId>body_system-1</itextId>
+            <name>respiratory</name>
+          </item>
+          <item>
+            <itextId>body_system-2</itextId>
+            <name>gastrointestinal</name>
+          </item>
+          <item>
+            <itextId>body_system-3</itextId>
+            <name>neurological</name>
+          </item>
+          <item>
+            <itextId>body_system-4</itextId>
+            <name>musculoskeletal</name>
+          </item>
+          <item>
+            <itextId>body_system-5</itextId>
+            <name>dermatological</name>
+          </item>
+          <item>
+            <itextId>body_system-6</itextId>
+            <name>genitourinary</name>
+          </item>
+          <item>
+            <itextId>body_system-7</itextId>
+            <name>ent_dental</name>
+          </item>
+          <item>
+            <itextId>body_system-8</itextId>
+            <name>ophthalmologic</name>
+          </item>
+          <item>
+            <itextId>body_system-9</itextId>
+            <name>mental_health</name>
+          </item>
+          <item>
+            <itextId>body_system-10</itextId>
+            <name>constitutional</name>
+          </item>
+          <item>
+            <itextId>body_system-11</itextId>
+            <name>other</name>
+          </item>
+        </root>
+      </instance>
+    <instance id="symptoms_cardio">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>symptoms_cardio-0</itextId>
+            <name>palpitations</name>
+          </item>
+          <item>
+            <itextId>symptoms_cardio-1</itextId>
+            <name>leg_swelling</name>
+          </item>
+          <item>
+            <itextId>symptoms_cardio-2</itextId>
+            <name>dizziness_orthostatic</name>
+          </item>
+          <item>
+            <itextId>symptoms_cardio-3</itextId>
+            <name>intermittent_claudication</name>
+          </item>
+          <item>
+            <itextId>symptoms_cardio-4</itextId>
+            <name>cardiac_decompensation_signs</name>
+          </item>
+          <item>
+            <itextId>symptoms_cardio-5</itextId>
+            <name>cardio_other</name>
+          </item>
+        </root>
+      </instance>
+    <instance id="symptoms_resp">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>symptoms_resp-0</itextId>
+            <name>chronic_cough</name>
+          </item>
+          <item>
+            <itextId>symptoms_resp-1</itextId>
+            <name>hemoptysis</name>
+          </item>
+          <item>
+            <itextId>symptoms_resp-2</itextId>
+            <name>wheezing_stridor</name>
+          </item>
+          <item>
+            <itextId>symptoms_resp-3</itextId>
+            <name>chest_tightness</name>
+          </item>
+          <item>
+            <itextId>symptoms_resp-4</itextId>
+            <name>resp_other</name>
+          </item>
+        </root>
+      </instance>
+    <instance id="symptoms_gi">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>symptoms_gi-0</itextId>
+            <name>chronic_constipation</name>
+          </item>
+          <item>
+            <itextId>symptoms_gi-1</itextId>
+            <name>dysphagia</name>
+          </item>
+          <item>
+            <itextId>symptoms_gi-2</itextId>
+            <name>jaundice</name>
+          </item>
+          <item>
+            <itextId>symptoms_gi-3</itextId>
+            <name>hematochezia_melena</name>
+          </item>
+          <item>
+            <itextId>symptoms_gi-4</itextId>
+            <name>recurrent_nausea</name>
+          </item>
+          <item>
+            <itextId>symptoms_gi-5</itextId>
+            <name>gi_other</name>
+          </item>
+        </root>
+      </instance>
+    <instance id="symptoms_neuro">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>symptoms_neuro-0</itextId>
+            <name>chronic_headache</name>
+          </item>
+          <item>
+            <itextId>symptoms_neuro-1</itextId>
+            <name>numbness_tingling</name>
+          </item>
+          <item>
+            <itextId>symptoms_neuro-2</itextId>
+            <name>tremors</name>
+          </item>
+          <item>
+            <itextId>symptoms_neuro-3</itextId>
+            <name>frequent_dizziness</name>
+          </item>
+          <item>
+            <itextId>symptoms_neuro-4</itextId>
+            <name>stroke_sequelae</name>
+          </item>
+          <item>
+            <itextId>symptoms_neuro-5</itextId>
+            <name>neuro_other</name>
+          </item>
+        </root>
+      </instance>
+    <instance id="symptoms_msk">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>symptoms_msk-0</itextId>
+            <name>arthrosis_joint_pain</name>
+          </item>
+          <item>
+            <itextId>symptoms_msk-1</itextId>
+            <name>back_pain</name>
+          </item>
+          <item>
+            <itextId>symptoms_msk-2</itextId>
+            <name>joint_swelling</name>
+          </item>
+          <item>
+            <itextId>symptoms_msk-3</itextId>
+            <name>muscle_weakness</name>
+          </item>
+          <item>
+            <itextId>symptoms_msk-4</itextId>
+            <name>post_trauma_pain</name>
+          </item>
+          <item>
+            <itextId>symptoms_msk-5</itextId>
+            <name>msk_other</name>
+          </item>
+        </root>
+      </instance>
+    <instance id="symptoms_derm">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>symptoms_derm-0</itextId>
+            <name>nonhealing_ulcer</name>
+          </item>
+          <item>
+            <itextId>symptoms_derm-1</itextId>
+            <name>unexplained_rash</name>
+          </item>
+          <item>
+            <itextId>symptoms_derm-2</itextId>
+            <name>skin_pigmentation</name>
+          </item>
+          <item>
+            <itextId>symptoms_derm-3</itextId>
+            <name>alopecia</name>
+          </item>
+          <item>
+            <itextId>symptoms_derm-4</itextId>
+            <name>derm_other</name>
+          </item>
+        </root>
+      </instance>
+    <instance id="symptoms_gu">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>symptoms_gu-0</itextId>
+            <name>urinary_retention_globus</name>
+          </item>
+          <item>
+            <itextId>symptoms_gu-1</itextId>
+            <name>prostate_hesitancy</name>
+          </item>
+          <item>
+            <itextId>symptoms_gu-2</itextId>
+            <name>urinary_incontinence</name>
+          </item>
+          <item>
+            <itextId>symptoms_gu-3</itextId>
+            <name>pelvic_pain</name>
+          </item>
+          <item>
+            <itextId>symptoms_gu-4</itextId>
+            <name>scrotal_swelling</name>
+          </item>
+          <item>
+            <itextId>symptoms_gu-5</itextId>
+            <name>gu_other</name>
+          </item>
+        </root>
+      </instance>
+    <instance id="symptoms_ent">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>symptoms_ent-0</itextId>
+            <name>chronic_ear_discharge</name>
+          </item>
+          <item>
+            <itextId>symptoms_ent-1</itextId>
+            <name>hearing_loss_tinnitus</name>
+          </item>
+          <item>
+            <itextId>symptoms_ent-2</itextId>
+            <name>toothache_abscess</name>
+          </item>
+          <item>
+            <itextId>symptoms_ent-3</itextId>
+            <name>hoarseness</name>
+          </item>
+          <item>
+            <itextId>symptoms_ent-4</itextId>
+            <name>ent_other</name>
+          </item>
+        </root>
+      </instance>
+    <instance id="symptoms_eye">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>symptoms_eye-0</itextId>
+            <name>visual_impairment</name>
+          </item>
+          <item>
+            <itextId>symptoms_eye-1</itextId>
+            <name>eye_redness_discharge</name>
+          </item>
+          <item>
+            <itextId>symptoms_eye-2</itextId>
+            <name>photophobia_pain</name>
+          </item>
+          <item>
+            <itextId>symptoms_eye-3</itextId>
+            <name>eye_other</name>
+          </item>
+        </root>
+      </instance>
+    <instance id="symptoms_mental">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>symptoms_mental-0</itextId>
+            <name>cognitive_changes</name>
+          </item>
+          <item>
+            <itextId>symptoms_mental-1</itextId>
+            <name>persistent_sadness</name>
+          </item>
+          <item>
+            <itextId>symptoms_mental-2</itextId>
+            <name>severe_anxiety</name>
+          </item>
+          <item>
+            <itextId>symptoms_mental-3</itextId>
+            <name>insomnia</name>
+          </item>
+          <item>
+            <itextId>symptoms_mental-4</itextId>
+            <name>mental_other</name>
+          </item>
+        </root>
+      </instance>
+    <instance id="symptoms_general">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>symptoms_general-0</itextId>
+            <name>unexplained_fatigue</name>
+          </item>
+          <item>
+            <itextId>symptoms_general-1</itextId>
+            <name>unexplained_weightloss</name>
+          </item>
+          <item>
+            <itextId>symptoms_general-2</itextId>
+            <name>swollen_lymph_nodes</name>
+          </item>
+          <item>
+            <itextId>symptoms_general-3</itextId>
+            <name>chronic_lowgrade_fever</name>
+          </item>
+          <item>
+            <itextId>symptoms_general-4</itextId>
+            <name>general_other</name>
+          </item>
+        </root>
+      </instance>
+    <instance id="symptom_duration">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>symptom_duration-0</itextId>
+            <name>less_than_1_week</name>
+          </item>
+          <item>
+            <itextId>symptom_duration-1</itextId>
+            <name>1_to_4_weeks</name>
+          </item>
+          <item>
+            <itextId>symptom_duration-2</itextId>
+            <name>1_to_3_months</name>
+          </item>
+          <item>
+            <itextId>symptom_duration-3</itextId>
+            <name>more_than_3_months</name>
+          </item>
+        </root>
+      </instance>
+    <instance id="symptom_severity">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>symptom_severity-0</itextId>
+            <name>mild</name>
+          </item>
+          <item>
+            <itextId>symptom_severity-1</itextId>
+            <name>moderate</name>
+          </item>
+          <item>
+            <itextId>symptom_severity-2</itextId>
+            <name>severe</name>
+          </item>
+        </root>
+      </instance>
+  </model>
+

@@ -1,0 +1,154 @@
+
+  <model xmlns:odk="http://www.opendatakit.org/xforms" odk:xforms-version="1.0.0">
+    <instance>
+        <data xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms" id="CHD_Form004_Vision" version="20261111155332" prefix="J1!CHD_Form004_Vision!" delimiter="#">
+          <inputs>
+            <meta>
+              <location>
+                <lat/>
+                <long/>
+                <error/>
+                <message/>
+              </location>
+            </meta>
+            <source>user</source>
+            <source_id/>
+            <user>
+              <contact_id/>
+              <parent>
+                <_id/>
+              </parent>
+            </user>
+            <contact>
+              <_id/>
+              <name/>
+              <short_name/>
+              <patient_id/>
+              <date_of_birth>0</date_of_birth>
+              <sex/>
+              <parent>
+                <_id/>
+                <parent>
+                  <contact>
+                    <nurse_name/>
+                    <phone/>
+                  </contact>
+                </parent>
+              </parent>
+            </contact>
+          </inputs>
+          <source tag="hidden"/>
+          <source_id tag="hidden"/>
+          <patient_uuid tag="hidden"/>
+          <patient_id tag="hidden"/>
+          <patient_name tag="hidden"/>
+          <patient_short_name tag="hidden"/>
+          <patient_sex tag="hidden"/>
+          <patient_date_of_birth tag="hidden"/>
+          <patient_age_in_years tag="hidden"/>
+          <patient_age_in_months tag="hidden"/>
+          <patient_age_in_days tag="hidden"/>
+          <patient_age_in_weeks tag="hidden"/>
+          <case_history_group>
+            <history_premature tag="hidden"/>
+            <history_premature_label/>
+            <history_low_birth_weight tag="hidden"/>
+            <history_low_birth_weight_label/>
+            <history_birth_defects tag="hidden"/>
+            <history_birth_defects_label/>
+            <history_parent_concerns tag="hidden"/>
+            <history_parent_concerns_label/>
+            <history_eye_pain tag="hidden"/>
+            <history_eye_pain_label/>
+            <history_diabetes tag="hidden"/>
+            <history_diabetes_label/>
+          </case_history_group>
+          <screen_visual_acuity/>
+          <distance_va_group>
+            <distance_va_note tag="hidden"/>
+            <va_distance_right tag="hidden"/>
+            <va_distance_right_label/>
+            <va_distance_left tag="hidden"/>
+            <va_distance_left_label/>
+          </distance_va_group>
+          <external_eye_group>
+            <external_eye_note tag="hidden"/>
+            <ext_crust_pus tag="hidden"/>
+            <ext_crust_pus_label/>
+            <ext_swelling tag="hidden"/>
+            <ext_swelling_label/>
+            <ext_abnormal_eyelashes tag="hidden"/>
+            <ext_abnormal_eyelashes_label/>
+            <ext_excessive_watering tag="hidden"/>
+            <ext_excessive_watering_label/>
+            <ext_red_conjunctiva tag="hidden"/>
+            <ext_red_conjunctiva_label/>
+            <ext_red_puffiness_around_eyes tag="hidden"/>
+            <ext_red_puffiness_around_eyes_label/>
+            <ext_hazy_cornea tag="hidden"/>
+            <ext_hazy_cornea_label/>
+            <ext_unequal_alignment tag="hidden"/>
+            <ext_unequal_alignment_label/>
+          </external_eye_group>
+          <calc_refer_history tag="hidden"/>
+          <calc_refer_va tag="hidden"/>
+          <calc_refer_external tag="hidden"/>
+          <calc_vision_referral tag="hidden"/>
+          <calc_vision_pass tag="hidden"/>
+          <results_refer_group tag="hidden">
+            <res_refer_banner/>
+            <res_refer_history/>
+            <res_refer_pain/>
+            <res_refer_va/>
+            <res_refer_external/>
+            <res_refer_protocol/>
+          </results_refer_group>
+          <results_pass_group tag="hidden">
+            <res_pass_banner/>
+            <res_pass_counseling/>
+          </results_pass_group>
+          <data tag="hidden">
+            <_screening_result/>
+            <_referral_reason_history/>
+            <_referral_reason_va/>
+            <_referral_reason_external/>
+            <_va_distance_right/>
+            <_va_distance_left/>
+            <_has_parent_concerns/>
+            <_has_birth_defects/>
+            <_va_distance_right_label tag="hidden"/>
+            <_va_distance_left_label tag="hidden"/>
+          </data>
+          <meta tag="hidden">
+            <instanceID/>
+          </meta>
+        </data>
+      </instance>
+    <instance id="contact-summary"/>
+    <instance id="user-contact-summary"/>
+    <instance id="yes_no">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>yes_no-0</itextId>
+            <name>yes</name>
+          </item>
+          <item>
+            <itextId>yes_no-1</itextId>
+            <name>no</name>
+          </item>
+        </root>
+      </instance>
+    <instance id="va_distance">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>va_distance-0</itextId>
+            <name>pass</name>
+          </item>
+          <item>
+            <itextId>va_distance-1</itextId>
+            <name>fail</name>
+          </item>
+        </root>
+      </instance>
+  </model>
+

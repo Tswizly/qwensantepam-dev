@@ -1,0 +1,168 @@
+
+  <model xmlns:odk="http://www.opendatakit.org/xforms" odk:xforms-version="1.0.0">
+    <instance>
+        <data xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms" id="SUP_Form001_Followup" version="2026122001" prefix="J1!SUP_Form001_Followup!" delimiter="#">
+          <inputs>
+            <meta>
+              <location>
+                <lat/>
+                <long/>
+                <error/>
+                <message/>
+              </location>
+            </meta>
+            <source>user</source>
+            <source_id/>
+            <alert_type/>
+            <source_report_id/>
+            <source_form/>
+            <source_date/>
+            <alert_details/>
+            <contact>
+              <_id/>
+              <name/>
+              <patient_id/>
+              <parent>
+                <_id/>
+              </parent>
+            </contact>
+          </inputs>
+          <patient_uuid/>
+          <patient_id/>
+          <patient_name/>
+          <place_id/>
+          <followup_alert_type/>
+          <followup_source_report_id/>
+          <followup_source_form/>
+          <followup_source_date/>
+          <followup_alert_details/>
+          <followup>
+            <n_alert_incident/>
+            <n_alert_death/>
+            <n_alert_undo_death/>
+            <n_alert_urgent_referral/>
+            <n_alert_notifiable_disease/>
+            <n_alert_open_visit/>
+            <spoke_with_nurse/>
+            <contact_method/>
+            <referral_outcome/>
+            <authority_notified/>
+            <death_confirmed/>
+            <actions_taken/>
+            <actions_other/>
+            <status/>
+            <notes/>
+          </followup>
+          <meta tag="hidden">
+            <instanceID/>
+          </meta>
+        </data>
+      </instance>
+    <instance id="contact-summary"/>
+    <instance id="user-contact-summary"/>
+    <instance id="yes_no">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>yes_no-0</itextId>
+            <name>yes</name>
+          </item>
+          <item>
+            <itextId>yes_no-1</itextId>
+            <name>no</name>
+          </item>
+        </root>
+      </instance>
+    <instance id="contact_method">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>contact_method-0</itextId>
+            <name>phone</name>
+          </item>
+          <item>
+            <itextId>contact_method-1</itextId>
+            <name>message</name>
+          </item>
+          <item>
+            <itextId>contact_method-2</itextId>
+            <name>in_person</name>
+          </item>
+        </root>
+      </instance>
+    <instance id="referral_outcome">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>referral_outcome-0</itextId>
+            <name>reached</name>
+          </item>
+          <item>
+            <itextId>referral_outcome-1</itextId>
+            <name>not_reached</name>
+          </item>
+          <item>
+            <itextId>referral_outcome-2</itextId>
+            <name>refused</name>
+          </item>
+          <item>
+            <itextId>referral_outcome-3</itextId>
+            <name>died</name>
+          </item>
+          <item>
+            <itextId>referral_outcome-4</itextId>
+            <name>unknown</name>
+          </item>
+        </root>
+      </instance>
+    <instance id="actions_taken">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>actions_taken-0</itextId>
+            <name>reviewed</name>
+          </item>
+          <item>
+            <itextId>actions_taken-1</itextId>
+            <name>visited</name>
+          </item>
+          <item>
+            <itextId>actions_taken-2</itextId>
+            <name>support</name>
+          </item>
+          <item>
+            <itextId>actions_taken-3</itextId>
+            <name>contacted_patient</name>
+          </item>
+          <item>
+            <itextId>actions_taken-4</itextId>
+            <name>notified_authority</name>
+          </item>
+          <item>
+            <itextId>actions_taken-5</itextId>
+            <name>corrected_record</name>
+          </item>
+          <item>
+            <itextId>actions_taken-6</itextId>
+            <name>escalated</name>
+          </item>
+          <item>
+            <itextId>actions_taken-7</itextId>
+            <name>other</name>
+          </item>
+        </root>
+      </instance>
+    <instance id="followup_status">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>followup_status-0</itextId>
+            <name>resolved</name>
+          </item>
+          <item>
+            <itextId>followup_status-1</itextId>
+            <name>ongoing</name>
+          </item>
+          <item>
+            <itextId>followup_status-2</itextId>
+            <name>escalated</name>
+          </item>
+        </root>
+      </instance>
+  </model>
+

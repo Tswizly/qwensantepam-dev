@@ -1,0 +1,23 @@
+
+  <model xmlns:odk="http://www.opendatakit.org/xforms" odk:xforms-version="1.0.0">
+    <instance>
+        <data xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms" id="training:targets" version="2026122002" prefix="J1!training:targets!" delimiter="#">
+          <card_1>
+            <card_1_text/>
+          </card_1>
+          <card_2>
+            <card_2_text/>
+          </card_2>
+          <card_3>
+            <card_3_text/>
+          </card_3>
+          <card_4>
+            <card_4_text/>
+          </card_4>
+          <meta tag="hidden">
+            <instanceID/>
+          </meta>
+        </data>
+      </instance>
+  </model>
+

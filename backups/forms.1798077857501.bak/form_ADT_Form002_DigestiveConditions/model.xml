@@ -1,0 +1,310 @@
+
+  <model xmlns:odk="http://www.opendatakit.org/xforms" odk:xforms-version="1.0.0">
+    <instance>
+        <data xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms" id="ADT_Form002_DigestiveConditions" version="20261124193705" prefix="J1!ADT_Form002_DigestiveConditions!" delimiter="#">
+          <inputs tag="hidden">
+            <source>user</source>
+            <source_id/>
+            <user tag="hidden">
+              <contact_id/>
+              <parent tag="hidden">
+                <_id/>
+              </parent>
+              <facility_id/>
+            </user>
+            <contact>
+              <_id tag="hidden"/>
+              <name/>
+              <short_name tag="hidden"/>
+              <patient_id tag="hidden"/>
+              <date_of_birth>0</date_of_birth>
+              <sex/>
+              <parent tag="hidden">
+                <_id/>
+                <parent tag="hidden">
+                  <contact tag="hidden">
+                    <nurse_name/>
+                    <phone/>
+                  </contact>
+                </parent>
+              </parent>
+            </contact>
+          </inputs>
+          <source tag="hidden"/>
+          <source_id tag="hidden"/>
+          <patient_uuid tag="hidden"/>
+          <patient_id tag="hidden"/>
+          <patient_name tag="hidden"/>
+          <patient_short_name tag="hidden"/>
+          <patient_sex tag="hidden"/>
+          <patient_date_of_birth tag="hidden"/>
+          <patient_age_in_years tag="hidden"/>
+          <patient_age_in_months tag="hidden"/>
+          <patient_age_in_days tag="hidden"/>
+          <patient_age_in_weeks tag="hidden"/>
+          <digestive_conditions_group>
+            <stool_consistency tag="hidden"/>
+            <stool_consistency_label/>
+            <stool_color tag="hidden"/>
+            <stool_color_label/>
+            <suspect_blood tag="hidden"/>
+            <suspect_blood_label/>
+            <mucus_in_stool tag="hidden"/>
+            <mucus_in_stool_label/>
+            <stool_frequency tag="hidden"/>
+            <stool_frequency_label/>
+            <time_of_last_stool/>
+            <stool_symptom_duration/>
+            <nausea tag="hidden"/>
+            <nausea_label/>
+            <tenesmus tag="hidden"/>
+            <tenesmus_label/>
+            <vomiting tag="hidden"/>
+            <vomiting_label/>
+            <epigastric_pain tag="hidden"/>
+            <epigastric_pain_label/>
+            <pain_qualifiers tag="hidden"/>
+            <pain_qualifiers_label/>
+            <fever tag="hidden">no</fever>
+            <fever_label/>
+            <temperature/>
+            <fever_duration/>
+            <reflux tag="hidden">no</reflux>
+            <reflux_label/>
+            <reflux_frequency tag="hidden">no</reflux_frequency>
+            <reflux_frequency_label/>
+            <weight_loss tag="hidden">no</weight_loss>
+            <weight_loss_label/>
+            <abdomin_descriptors tag="hidden"/>
+            <abdomin_descriptors_label/>
+          </digestive_conditions_group>
+          <calc_gastritis_serious tag="hidden"/>
+          <calc_gastritis_not_serious tag="hidden"/>
+          <calc_risk_of_cholera tag="hidden"/>
+          <calc_acute_diarrhea tag="hidden"/>
+          <calc_bloody_diarrhea tag="hidden"/>
+          <calc_amoeba_giardia tag="hidden"/>
+          <calc_risk_appendicitis_cholecystitis tag="hidden"/>
+          <results_group tag="hidden">
+            <res_gastritis_serious/>
+            <res_gastritis_serious_declaration/>
+            <res_gastritis_not_serious/>
+            <res_gastritis_not_serious_declaration/>
+            <res_gastritis_not_serious_recurrance/>
+            <res_gastritis_not_serious_hpylori_possible/>
+            <res_gastritis_not_serious_hpylori_result/>
+            <res_gastritis_not_serious_second_declaration/>
+            <res_risk_of_cholera/>
+            <res_risk_of_cholera_declaration/>
+            <res_acute_diarrhea/>
+            <res_acute_diarrhea_declaration/>
+            <res_bloody_diarrhea tag="hidden"/>
+            <res_bloody_diarrhea_declaration tag="hidden"/>
+            <res_amoeba_giardia/>
+            <res_amoeba_giardia_declaration/>
+            <res_appendicitis_cholecystitis/>
+            <res_appendicitis_cholecystitis_declaration/>
+            <res_appendicitis_cholecystitis_protocol/>
+          </results_group>
+          <null_results_group tag="hidden">
+            <res_no_conditions/>
+          </null_results_group>
+          <data tag="hidden">
+            <_stool_consistency/>
+            <_stool_color/>
+            <_result_gastritis_serious/>
+            <_result_gastritis_not_serious/>
+            <_result_risk_of_cholera/>
+            <_result_acute_diarrhea/>
+            <_result_bloody_diarrhea tag="hidden"/>
+            <_result_amoeba_giardia/>
+            <_result_appendicitis_cholecystitis/>
+            <_suspect_blood/>
+            <_mucus_in_stool/>
+            <_stool_frequency/>
+            <_time_of_last_stool/>
+            <_stool_symptom_duration/>
+            <_nausea/>
+            <_tenesmus/>
+            <_vomiting/>
+            <_epigastric_pain/>
+            <_pain_qualifiers/>
+            <_fever/>
+            <_temperature/>
+            <_fever_duration/>
+            <_reflux/>
+            <_reflux_frequency/>
+            <_weight_loss/>
+            <_abdomin_descriptors/>
+            <_h_pylori_rapid_test_used/>
+            <_h_pylori_rapid_test_result/>
+          </data>
+          <meta tag="hidden">
+            <instanceID/>
+          </meta>
+        </data>
+      </instance>
+    <instance id="contact-summary"/>
+    <instance id="user-contact-summary"/>
+    <instance id="yes_no">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>yes_no-0</itextId>
+            <name>yes</name>
+          </item>
+          <item>
+            <itextId>yes_no-1</itextId>
+            <name>no</name>
+          </item>
+        </root>
+      </instance>
+    <instance id="stool_consistency">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>stool_consistency-0</itextId>
+            <name>watery</name>
+          </item>
+          <item>
+            <itextId>stool_consistency-1</itextId>
+            <name>regular</name>
+          </item>
+          <item>
+            <itextId>stool_consistency-2</itextId>
+            <name>hard</name>
+          </item>
+        </root>
+      </instance>
+    <instance id="stool_color">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>stool_color-0</itextId>
+            <name>greenish</name>
+          </item>
+          <item>
+            <itextId>stool_color-1</itextId>
+            <name>red</name>
+          </item>
+          <item>
+            <itextId>stool_color-2</itextId>
+            <name>blackish</name>
+          </item>
+          <item>
+            <itextId>stool_color-3</itextId>
+            <name>yellowish</name>
+          </item>
+          <item>
+            <itextId>stool_color-4</itextId>
+            <name>gray_or_white</name>
+          </item>
+        </root>
+      </instance>
+    <instance id="stool_frequency">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>stool_frequency-0</itextId>
+            <name>very_frequent</name>
+          </item>
+          <item>
+            <itextId>stool_frequency-1</itextId>
+            <name>regular_frequent</name>
+          </item>
+          <item>
+            <itextId>stool_frequency-2</itextId>
+            <name>regular_constipated</name>
+          </item>
+          <item>
+            <itextId>stool_frequency-3</itextId>
+            <name>very_constipated</name>
+          </item>
+        </root>
+      </instance>
+    <instance id="pain_qualifiers">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>pain_qualifiers-0</itextId>
+            <name>worse_at_night</name>
+          </item>
+          <item>
+            <itextId>pain_qualifiers-1</itextId>
+            <name>worse_in_the_morning</name>
+          </item>
+          <item>
+            <itextId>pain_qualifiers-2</itextId>
+            <name>better_after_eating</name>
+          </item>
+          <item>
+            <itextId>pain_qualifiers-3</itextId>
+            <name>worse_after_eating</name>
+          </item>
+          <item>
+            <itextId>pain_qualifiers-4</itextId>
+            <name>cramping_pains</name>
+          </item>
+          <item>
+            <itextId>pain_qualifiers-5</itextId>
+            <name>stabbing_pains</name>
+          </item>
+        </root>
+      </instance>
+    <instance id="abdomin_descriptors">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>abdomin_descriptors-0</itextId>
+            <name>hard</name>
+          </item>
+          <item>
+            <itextId>abdomin_descriptors-1</itextId>
+            <name>painful_to_touch</name>
+          </item>
+          <item>
+            <itextId>abdomin_descriptors-2</itextId>
+            <name>distended</name>
+          </item>
+        </root>
+      </instance>
+    <instance id="followed_up_conditions">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>followed_up_conditions-0</itextId>
+            <name>gastritis_serious</name>
+          </item>
+          <item>
+            <itextId>followed_up_conditions-1</itextId>
+            <name>gastritis_not_serious</name>
+          </item>
+          <item>
+            <itextId>followed_up_conditions-2</itextId>
+            <name>risk_of_cholera</name>
+          </item>
+          <item>
+            <itextId>followed_up_conditions-3</itextId>
+            <name>acute_diarrhea</name>
+          </item>
+          <item>
+            <itextId>followed_up_conditions-4</itextId>
+            <name>amoeba_giardia</name>
+          </item>
+          <item>
+            <itextId>followed_up_conditions-5</itextId>
+            <name>appendicitis_cholecystitis</name>
+          </item>
+        </root>
+      </instance>
+    <instance id="h_pylori_rapid_test">
+        <root xmlns:jr="http://openrosa.org/javarosa" xmlns:orx="http://openrosa.org/xforms">
+          <item>
+            <itextId>h_pylori_rapid_test-0</itextId>
+            <name>positive</name>
+          </item>
+          <item>
+            <itextId>h_pylori_rapid_test-1</itextId>
+            <name>negative</name>
+          </item>
+          <item>
+            <itextId>h_pylori_rapid_test-2</itextId>
+            <name>uncertain</name>
+          </item>
+        </root>
+      </instance>
+  </model>
+

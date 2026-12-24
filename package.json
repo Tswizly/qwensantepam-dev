@@ -1,6 +1,18 @@
 {
+  "scripts": {
+    "test": "npm run compile-forms && npm run compile-app-settings && npm run unittest",
+    "compile-app-settings": "npx cht --no-check compile-app-settings",
+    "compile-forms": "npx cht --no-check convert-app-forms convert-contact-forms",
+    "unittest": "mocha test/**/*.spec.js --timeout 20000",
+    "known-issues": "mocha test/known-issues/*.known-issue.js --timeout 20000"
+  },
   "dependencies": {
     "@medic/cht-stock-monitoring-workflow": "^1.2.2",
     "cht-nootils": "^4.2.0"
+  },
+  "devDependencies": {
+    "chai": "^4.5.0",
+    "cht-conf-test-harness": "^5.0.4",
+    "mocha": "^10.8.2"
   }
 }
