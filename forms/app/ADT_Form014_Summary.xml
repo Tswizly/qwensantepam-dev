@@ -438,7 +438,7 @@
             <value> &lt;div style="margin-left:-2rem"&gt;Adult Health Checkup Summary for <output value=" /data/patient_name "/>&lt;/div&gt;</value>
           </text>
           <text id="/data/summary_header/summary_instructions:label">
-            <value>Clinical Findings &amp; Recommended Actions</value>
+            <value>Clinical Findings &amp; Recommended Actions&lt;style&gt;.question-label h4,.question-label h5,.question-label h6{display:block;margin:14px 0 10px !important;padding:7px 12px !important;font-size:17px !important;font-weight:bold !important;line-height:1.3;color:#1f2d3a !important;text-align:left;border-left:5px solid}.question-label h4{background:#dcebf7;border-color:#2a7ab8}.question-label h5{background:#e3f1e4;border-color:#4c9a56}.question-label h6{background:#ececec;border-color:#8a8a8a}.question-label h4::before,.question-label h5::before,.question-label h6::before{display:none !important}.or .question-label ul{margin:0 !important;padding:0 0 0 24px !important}.or .question-label ul li{list-style:disc outside !important;margin:0 0 9px !important;padding:0 !important;line-height:1.4}.or .question-label li span{line-height:1.4}&lt;/style&gt;</value>
           </text>
           <text id="/data/summary_header/res_urgent_ref:label">
             <value>&lt;div style="margin-left:-2rem"&gt;Urgent / Emergency Referral Required&lt;/div&gt;</value>
@@ -747,12 +747,14 @@
             <value>Pre-Eclampsia</value>
           </text>
           <text id="/data/grp_pre_eclampsia/pre_eclampsia_protocol:label">
-            <value>Protocol: 
+            <value>#### Protocol:
+
 - Administer **Nifedipine 20mg** immediately
 - Refer immediately to the hospital</value>
           </text>
           <text id="/data/grp_pre_eclampsia/pre_eclampsia_counseling:label">
-            <value>Counseling: 
+            <value>##### Counseling:
+
 - (TODO counseling not provided in care protocols - added as placeholder for nurse feedback)</value>
           </text>
           <text id="/data/grp_pre_eclampsia/pre_eclampsia_notification:label">
@@ -777,13 +779,15 @@
             <value>Threatened Miscarriage (&gt;20 wks)</value>
           </text>
           <text id="/data/grp_threatened_miscarriage_gt20/miscarriage_gt20_protocol:label">
-            <value>Protocol: 
+            <value>#### Protocol:
+
 - Administer **1 Nifedipine 20mg** immediately
 - Administer **1 Paracetamol 500mg** immediately
 - Immediate hospital referral.</value>
           </text>
           <text id="/data/grp_threatened_miscarriage_gt20/miscarriage_gt20_counseling:label">
-            <value>Counseling: 
+            <value>##### Counseling:
+
 - (TODO counseling not provided in care protocols - added as placeholder for nurse feedback)</value>
           </text>
           <text id="/data/grp_threatened_miscarriage_gt20/miscarriage_gt20_notification:label">
@@ -811,12 +815,14 @@
             <value>Threatened Miscarriage (&lt;20 wks)</value>
           </text>
           <text id="/data/grp_threatened_miscarriage_lt20/miscarriage_lt20_protocol:label">
-            <value>Protocol: 
+            <value>#### Protocol:
+
 - Administer **1 Paracetamol 500mg** immediately
 - Refer to the hospital immediately</value>
           </text>
           <text id="/data/grp_threatened_miscarriage_lt20/miscarriage_lt20_counseling:label">
-            <value>Counseling: 
+            <value>##### Counseling:
+
 - (TODO counseling not provided in care protocols - added as placeholder for nurse feedback)</value>
           </text>
           <text id="/data/grp_threatened_miscarriage_lt20/miscarriage_lt20_notification:label">
@@ -841,12 +847,14 @@
             <value>Gestational Hypertension (Severe)</value>
           </text>
           <text id="/data/grp_gestational_htn_sev/gest_htn_sev_protocol:label">
-            <value>Protocol: 
+            <value>#### Protocol:
+
 - Administer **1 Nifedipine 20mg** immediately
 - Refer to hospital immediately</value>
           </text>
           <text id="/data/grp_gestational_htn_sev/gest_htn_sev_counseling:label">
-            <value>Counseling: 
+            <value>##### Counseling:
+
 - (TODO counseling not provided in care protocols - added as placeholder for nurse feedback)</value>
           </text>
           <text id="/data/grp_gestational_htn_sev/gest_htn_sev_notification:label">
@@ -871,11 +879,13 @@
             <value>Genitourinary Infection in Pregnancy</value>
           </text>
           <text id="/data/grp_preg_uti/preg_uti_protocol:label">
-            <value>Protocol: 
+            <value>#### Protocol:
+
 - Distribute **21 Amoxicillin 500mg** to be taken 3 times/day for 7 days</value>
           </text>
           <text id="/data/grp_preg_uti/preg_uti_counseling:label">
-            <value>Counseling: 
+            <value>##### Counseling:
+
 - Provide hygiene counseling</value>
           </text>
           <text id="/data/grp_preg_uti/preg_uti_notification:label">
@@ -900,12 +910,14 @@
             <value>Hypertensive Urgency</value>
           </text>
           <text id="/data/grp_htn_urgency/htn_urgency_protocol:label">
-            <value>Protocol: 
+            <value>#### Protocol:
+
 - Administer **1 Nifedipine 10mg Rapid Release** sublingually
 - Immediate hospital referral</value>
           </text>
           <text id="/data/grp_htn_urgency/htn_urgency_counseling:label">
-            <value>Counseling: 
+            <value>##### Counseling:
+
 - (TODO counseling not provided in care protocols - added as placeholder for nurse feedback)</value>
           </text>
           <text id="/data/grp_htn_urgency/htn_urgency_notification:label">
@@ -930,11 +942,13 @@
             <value>Hypertension Grade 3</value>
           </text>
           <text id="/data/grp_htn_grade_3/htn_g3_protocol:label">
-            <value>Protocol: 
+            <value>#### Protocol:
+
 - Refer immediately</value>
           </text>
           <text id="/data/grp_htn_grade_3/htn_g3_counseling:label">
-            <value>Counseling: 
+            <value>##### Counseling:
+
 - (TODO counseling not provided in care protocols - added as placeholder for nurse feedback)</value>
           </text>
           <text id="/data/grp_htn_grade_3/htn_g3_notification:label">
@@ -950,13 +964,15 @@
             <value>Active Stroke</value>
           </text>
           <text id="/data/grp_stroke_active/stroke_protocol:label">
-            <value>Protocol: 
+            <value>#### Protocol:
+
 - Control Blood Pressure
 - Treat Hypertension
 - Refer immediately</value>
           </text>
           <text id="/data/grp_stroke_active/stroke_counseling:label">
-            <value>Counseling: 
+            <value>##### Counseling:
+
 - (TODO counseling not provided in care protocols - added as placeholder for nurse feedback)</value>
           </text>
           <text id="/data/grp_stroke_active/stroke_notification:label">
@@ -972,13 +988,15 @@
             <value>Transient Ischemic Attack (TIA)</value>
           </text>
           <text id="/data/grp_tia/tia_protocol:label">
-            <value>Protocol: 
+            <value>#### Protocol:
+
 - Control blood pressure
 - Treat hypertension
 - Urgent referral to hospital specialist</value>
           </text>
           <text id="/data/grp_tia/tia_counseling:label">
-            <value>Counseling: 
+            <value>##### Counseling:
+
 - (TODO counseling not provided in care protocols - added as placeholder for nurse feedback)</value>
           </text>
           <text id="/data/grp_tia/tia_notification:label">
@@ -994,11 +1012,13 @@
             <value>Critically Low Blood Sugar</value>
           </text>
           <text id="/data/grp_hypoglycemia/hypoglycemia_protocol:label">
-            <value>Protocol: 
+            <value>#### Protocol:
+
 - Give the patient some sugar now</value>
           </text>
           <text id="/data/grp_hypoglycemia/hypoglycemia_counseling:label">
-            <value>Counseling: 
+            <value>##### Counseling:
+
 - (TODO counseling not provided in care protocols - added as placeholder for nurse feedback)</value>
           </text>
           <text id="/data/grp_hypoglycemia/hypoglycemia_notification:label">
@@ -1029,11 +1049,13 @@
             <value>Diabetes - Severe Hyperglycemia</value>
           </text>
           <text id="/data/grp_diabetes_severe/diabetes_sev_protocol:label">
-            <value>Protocol: 
+            <value>#### Protocol:
+
 - Refer immediately</value>
           </text>
           <text id="/data/grp_diabetes_severe/diabetes_sev_counseling:label">
-            <value>Counseling: 
+            <value>##### Counseling:
+
 - (TODO counseling not provided in care protocols - added as placeholder for nurse feedback)</value>
           </text>
           <text id="/data/grp_diabetes_severe/diabetes_sev_notification:label">
@@ -1061,11 +1083,13 @@
             <value>Risk of Appendicitis / Cholecystitis</value>
           </text>
           <text id="/data/grp_appendicitis/appendicitis_protocol:label">
-            <value>Protocol: 
+            <value>#### Protocol:
+
 - Refer to hospital immediately</value>
           </text>
           <text id="/data/grp_appendicitis/appendicitis_counseling:label">
-            <value>Counseling: 
+            <value>##### Counseling:
+
 - (TODO counseling not provided in care protocols - added as placeholder for nurse feedback)</value>
           </text>
           <text id="/data/grp_appendicitis/appendicitis_notification:label">
@@ -1081,12 +1105,14 @@
             <value>Risk of Cholera</value>
           </text>
           <text id="/data/grp_cholera/cholera_protocol:label">
-            <value>Protocol: 
+            <value>#### Protocol:
+
 - Start IV Ringer's Lactate if severely dehydrated
 - Refer to hospital or cholera treatment center prepared with ORS</value>
           </text>
           <text id="/data/grp_cholera/cholera_counseling:label">
-            <value>Counseling: 
+            <value>##### Counseling:
+
 - (TODO counseling not provided in care protocols - added as placeholder for nurse feedback)</value>
           </text>
           <text id="/data/grp_cholera/cholera_notification:label">
@@ -1102,14 +1128,16 @@
             <value>Gastritis / Ulcer (Severe)</value>
           </text>
           <text id="/data/grp_gastritis_serious/gastritis_sev_protocol:label">
-            <value>Protocol: 
+            <value>#### Protocol:
+
 - Administer **Litacid gel 20cc**
-- Administer **1 Omeprazole 40mg IM** 
-- Administer **1 Buscopan 20mg IM** 
+- Administer **1 Omeprazole 40mg IM**
+- Administer **1 Buscopan 20mg IM**
 - Refer patient</value>
           </text>
           <text id="/data/grp_gastritis_serious/gastritis_sev_counseling:label">
-            <value>Counseling: 
+            <value>##### Counseling:
+
 - (TODO counseling not provided in care protocols - added as placeholder for nurse feedback)</value>
           </text>
           <text id="/data/grp_gastritis_serious/gastritis_sev_notification:label">
@@ -1140,12 +1168,14 @@
             <value>Bloody Diarrhea (Possible Dysentery)</value>
           </text>
           <text id="/data/grp_bloody_diarrhea/bloody_diarrhea_protocol:label">
-            <value>Protocol: 
+            <value>#### Protocol:
+
 - Administer **1 ORS packet** for rehydration
 - (TODO antibiotic treatment for dysentery is not in the adult care protocols - added as placeholder for clinical feedback)</value>
           </text>
           <text id="/data/grp_bloody_diarrhea/bloody_diarrhea_counseling:label">
-            <value>Counseling: 
+            <value>##### Counseling:
+
 - Maintain hydration with plenty of clean treated fluids
 - Go to the hospital if condition does not improve within 48 hours
 - Wash hands with soap and water after defecation and before eating</value>
@@ -1169,12 +1199,14 @@
             <value>Risk of Tuberculosis</value>
           </text>
           <text id="/data/grp_tuberculosis/tb_protocol:label">
-            <value>Protocol: 
+            <value>#### Protocol:
+
 - Refer for diagnosis and treatment
 - Inform and motivate patient that TB treatment is completely free</value>
           </text>
           <text id="/data/grp_tuberculosis/tb_counseling:label">
-            <value>Counseling: 
+            <value>##### Counseling:
+
 - (TODO counseling not provided in care protocols - added as placeholder for nurse feedback)</value>
           </text>
           <text id="/data/grp_tuberculosis/tb_notification:label">
@@ -1193,12 +1225,14 @@
             <value>The patient has danger signs. REFER URGENTLY to the hospital.</value>
           </text>
           <text id="/data/grp_malaria_pos/malaria_pos_protocol:label">
-            <value>Protocol: 
+            <value>#### Protocol:
+
 - Distribute **10 Chloroquine 150mg tablets** to be taken as follows: 4 tabs on day 1, 3 tabs on day 2, 3 tabs on day 3</value>
           </text>
           <text id="/data/grp_malaria_pos/malaria_pos_counseling:label">
-            <value>Counseling: 
-- Counsel the patient to drink lots of fluids 
+            <value>##### Counseling:
+
+- Counsel the patient to drink lots of fluids
 - Counsel the patient to look out for danger signs such as alteration of consciousness, respiratory distress, or abdominal pain
 - If patient notices any danger signs, go to the hospital</value>
           </text>
@@ -1224,12 +1258,14 @@
             <value>Gestational Hypertension (Mild)</value>
           </text>
           <text id="/data/grp_gestational_htn_mild/gest_htn_mild_protocol:label">
-            <value>Protocol: 
+            <value>#### Protocol:
+
 - Distribute **30 Nifedipine 20mg** to be taken once daily
 - Refer to regular prenatal clinic</value>
           </text>
           <text id="/data/grp_gestational_htn_mild/gest_htn_mild_counseling:label">
-            <value>Counseling: 
+            <value>##### Counseling:
+
 - Inform the patient to not wait too long to go to the prenatal clinic
 - Inform the patient to reduce salt consumption</value>
           </text>
@@ -1255,12 +1291,14 @@
             <value>Hypertension Grade 2</value>
           </text>
           <text id="/data/grp_htn_grade_2/htn_g2_protocol:label">
-            <value>Protocol: 
+            <value>#### Protocol:
+
 - Distribute **30 Hydrochlorothiazide 25mg** to be taken every morning
 - Distribute **60 Enalapril 10mg** to be taken twice daily</value>
           </text>
           <text id="/data/grp_htn_grade_2/htn_g2_counseling:label">
-            <value>Counseling: 
+            <value>##### Counseling:
+
 - Go to hospital if danger signs occur: blurry vision, headache, neck stiffness, or difficulty speaking
 - Healthy diet: reduce salt, reduce fried food, and eat more fruits and vegetables
 - Counsel on the need to never stop taking the medication
@@ -1291,11 +1329,13 @@
             <value>Hypertension Grade 1</value>
           </text>
           <text id="/data/grp_htn_grade_1/htn_g1_protocol:label">
-            <value>Protocol: 
+            <value>#### Protocol:
+
 - Distribute **30 Hydrochlorothiazide 25mg** to be taken every morning</value>
           </text>
           <text id="/data/grp_htn_grade_1/htn_g1_counseling:label">
-            <value>Counseling: 
+            <value>##### Counseling:
+
 - Go to hospital if danger signs occur: blurry vision, headache, neck stiffness, or difficulty speaking
 - Healthy diet: reduce salt, reduce fried food, and eat more fruits and vegetables
 - Counsel on the need to never stop taking the medication
@@ -1323,11 +1363,13 @@
             <value>Old / Prior Stroke</value>
           </text>
           <text id="/data/grp_old_stroke/old_stroke_protocol:label">
-            <value>Protocol: 
+            <value>#### Protocol:
+
 - Treat hypertension to prevent new strokes</value>
           </text>
           <text id="/data/grp_old_stroke/old_stroke_counseling:label">
-            <value>Counseling: 
+            <value>##### Counseling:
+
 - Counsel on mobilization and need for regular gentle physical exercise</value>
           </text>
           <text id="/data/grp_old_stroke/old_stroke_notification:label">
@@ -1343,19 +1385,22 @@
             <value>Diabetes - Hyperglycemia</value>
           </text>
           <text id="/data/grp_diabetes_mod/diabetes_mod_protocol1:label">
-            <value>Protocol: 
-- **Metformin 500mg** with breakfast for 1 week. Repeat blood glucose in 1-2 weeks. 
+            <value>#### Protocol:
+
+- **Metformin 500mg** with breakfast for 1 week. Repeat blood glucose in 1-2 weeks.
 - Distribute **7 Metformin 500mg**</value>
           </text>
           <text id="/data/grp_diabetes_mod/diabetes_mod_protocol2:label">
             <value> Patient currently takes <output value=" /data/_metformin_dosage "/>. If well tolerated, the patient may now begin taking 500mg twice daily with meals. Will you be giving the patient Metformin 500mg?</value>
           </text>
           <text id="/data/grp_diabetes_mod/diabetes_mod_protocol2_1:label">
-            <value>Protocol: 
+            <value>#### Protocol:
+
 - Distribute **60 Metformin 500mg** to be taken twice daily with meals</value>
           </text>
           <text id="/data/grp_diabetes_mod/diabetes_mod_protocol2_2:label">
-            <value>Protocol: 
+            <value>#### Protocol:
+
 - Do not distribute any medication
 - Provide counseling</value>
           </text>
@@ -1363,37 +1408,43 @@
             <value> Patient currently takes <output value=" /data/_metformin_dosage "/>. If glycemic control is inadequate, it is advised to increase dosage by 500mg/day as tolerated. Would you like to increase their dosage?</value>
           </text>
           <text id="/data/grp_diabetes_mod/diabetes_mod_protocol3_1:label">
-            <value>Protocol: 
+            <value>#### Protocol:
+
 - Distribute **90 Metformin 500mg** to be taken 750mg twice daily with meals</value>
           </text>
           <text id="/data/grp_diabetes_mod/diabetes_mod_protocol3_2:label">
-            <value>Protocol: 
+            <value>#### Protocol:
+
 - Distribute **60 Metformin 500mg** to be taken twice daily with meals</value>
           </text>
           <text id="/data/grp_diabetes_mod/diabetes_mod_protocol4:label">
             <value> Patient currently takes <output value=" /data/_metformin_dosage "/>. Today's results indicate glycemic control remains inadequate. It is advised to increase dosage by 500mg/day as tolerated. Would you like to increase their dosage?</value>
           </text>
           <text id="/data/grp_diabetes_mod/diabetes_mod_protocol4_1:label">
-            <value>Protocol: 
+            <value>#### Protocol:
+
 - Distribute **120 Metformin 500mg** to be taken 1000mg twice daily with meals</value>
           </text>
           <text id="/data/grp_diabetes_mod/diabetes_mod_protocol4_2:label">
-            <value>Protocol: 
+            <value>#### Protocol:
+
 - Distribute **90 Metformin 500mg** to be taken 750mg twice daily with meals</value>
           </text>
           <text id="/data/grp_diabetes_mod/diabetes_mod_protocol5:label">
-            <value> Patient currently takes <output value=" /data/_metformin_dosage "/>. This is the maximum dosage. 
-Protocol: 
+            <value> Patient currently takes <output value=" /data/_metformin_dosage "/>. This is the maximum dosage.
+#### Protocol:
+
 - Distribute **120 Metformin 500mg**</value>
           </text>
           <text id="/data/grp_diabetes_mod/diabetes_mod_counseling:label">
-            <value>Counseling: 
+            <value>##### Counseling:
+
 - Eat regular meals and avoid skipping meals
-- Reduce foods and drinks with added sugar, including soft drinks, sweetened juices, candies, cakes, and pastries 
+- Reduce foods and drinks with added sugar, including soft drinks, sweetened juices, candies, cakes, and pastries
 - Limit large portions of rice, bread, pasta, and other refined starches
 - Choose whole grains, beans, vegetables, and fresh fruit
 - Include lean protein (beans, fish, eggs, poultry) with meals
-- Avoid excessive fried and fatty foods 
+- Avoid excessive fried and fatty foods
 - Advise patient to return for a blood glucose test in 1-2 weeks. Inform patient to not eat before coming.</value>
           </text>
           <text id="/data/grp_diabetes_mod/diabetes_mod_notification:label">
@@ -1430,19 +1481,21 @@ Protocol:
             <value>Mild Hyperglycemia</value>
           </text>
           <text id="/data/grp_diabetes_mild/diabetes_mild_protocol:label">
-            <value>Protocol: 
+            <value>#### Protocol:
+
 - Explain that blood sugar is higher than normal but not dangerously high
 - Return for repeat blood glucose test in 2-4 weeks to confirm
 - Inform patient to not eat before repeating blood glucose test</value>
           </text>
           <text id="/data/grp_diabetes_mild/diabetes_mild_counseling:label">
-            <value>Counseling: 
+            <value>##### Counseling:
+
 - Eat regular meals and avoid skipping meals
-- Reduce foods and drinks with added sugar, including soft drinks, sweetened juices, candies, cakes, and pastries 
+- Reduce foods and drinks with added sugar, including soft drinks, sweetened juices, candies, cakes, and pastries
 - Limit large portions of rice, bread, pasta, and other refined starches
 - Choose whole grains, beans, vegetables, and fresh fruit
 - Include lean protein (beans, fish, eggs, poultry) with meals
-- Avoid excessive fried and fatty foods 
+- Avoid excessive fried and fatty foods
 - Advise patient to return for a blood glucose test in 1-2 weeks. Inform patient to not eat before coming.</value>
           </text>
           <text id="/data/grp_diabetes_mild/diabetes_mild_notification:label">
@@ -1470,26 +1523,30 @@ Protocol:
             <value>Gastritis / Ulcer</value>
           </text>
           <text id="/data/grp_gastritis_mild/gastritis_mild_protocol_negative_pylori:label">
-            <value>Protocol: 
-- Distribute **28 Omeprazole 20mg** to be taken twice daily for 14 days 
+            <value>#### Protocol:
+
+- Distribute **28 Omeprazole 20mg** to be taken twice daily for 14 days
 - Distribute **20cc Litacid gel** to be taken 30 min after meals.</value>
           </text>
           <text id="/data/grp_gastritis_mild/gastritis_mild_protocol_positive_pylori:label">
-            <value>Protocol: 
-- Distribute **28 Omeprazole 20mg** to be taken twice daily for 14 days 
-- Distribute **20cc Litacid gel** to be taken 30 min after meals. 
+            <value>#### Protocol:
+
+- Distribute **28 Omeprazole 20mg** to be taken twice daily for 14 days
+- Distribute **20cc Litacid gel** to be taken 30 min after meals.
 - Distribute **42 Amoxicillin 500mg** to be taken 3 times per day for 14 days
 - Distribute **42 Metronidazole 500mg** to be taken 3 times per day for 14 days</value>
           </text>
           <text id="/data/grp_gastritis_mild/gastritis_mild_counseling_hpylori_negative:label">
-            <value>Counseling:
+            <value>##### Counseling:
+
 - Dietary Advice: No spices, avoid fried foods and foods that trigger symptoms, carbonated drinks, coffee and salty food, eat frequent small meals, no meals after 6:00pm, drink plenty of fluids even when no appetite</value>
           </text>
           <text id="/data/grp_gastritis_mild/gastritis_mild_counseling_hpylori_positive:label">
-            <value>Counseling:
+            <value>##### Counseling:
+
 - Dietary Advice: No spices, avoid fried foods and foods that trigger symptoms, carbonated drinks, coffee and salty food, eat frequent small meals, no meals after 6:00pm, drink plenty of fluids even when no appetite
-- Warn patient that they will have to finish the full treatment or the problem will come back 
-- Warn the patient they may have nausea. To reduce it take with a meal, and drink plenty of fluids 
+- Warn patient that they will have to finish the full treatment or the problem will come back
+- Warn the patient they may have nausea. To reduce it take with a meal, and drink plenty of fluids
 - Inform patient to NEVER drink alcohol (beer, rum, any alcoholic beverage) when on these drugs</value>
           </text>
           <text id="/data/grp_gastritis_mild/gastritis_mild_notification:label">
@@ -1532,12 +1589,14 @@ Protocol:
             <value>Possible Amoeba or Giardia Infection</value>
           </text>
           <text id="/data/grp_amoeba_giardia/amoeba_protocol:label">
-            <value>Protocol: 
+            <value>#### Protocol:
+
 - If available, distribute **12 Tinidazole 500mg** to be taken 4 tablets once a day for 3 days
 - If Tinidazole is not available, distribute **15 Metronidazole 500mg** to be taken 3 times daily for 5 days</value>
           </text>
           <text id="/data/grp_amoeba_giardia/amoeba_counseling:label">
-            <value>Counseling: 
+            <value>##### Counseling:
+
 - (TODO counseling not provided in care protocols - added as placeholder for nurse feedback)</value>
           </text>
           <text id="/data/grp_amoeba_giardia/amoeba_notification:label">
@@ -1568,11 +1627,13 @@ Protocol:
             <value>Acute Diarrhea</value>
           </text>
           <text id="/data/grp_acute_diarrhea/diarrhea_protocol:label">
-            <value>Protocol: 
+            <value>#### Protocol:
+
 - Administer **ORS**</value>
           </text>
           <text id="/data/grp_acute_diarrhea/diarrhea_counseling:label">
-            <value>Counseling: 
+            <value>##### Counseling:
+
 - (TODO counseling not provided in care protocols - added as placeholder for nurse feedback)</value>
           </text>
           <text id="/data/grp_acute_diarrhea/diarrhea_notification:label">
@@ -1597,13 +1658,15 @@ Protocol:
             <value>Asthma</value>
           </text>
           <text id="/data/grp_asthma/asthma_protocol:label">
-            <value>Protocol: 
+            <value>#### Protocol:
+
 - Administer Nebulizer for immediate treatment
 - Administer **1 Dexamethasone IM 8mg**
 - Distribute **14 Salbutamol 4mg tablets** to be taken 2 times per day for 7 days</value>
           </text>
           <text id="/data/grp_asthma/asthma_counseling:label">
-            <value>Counseling: 
+            <value>##### Counseling:
+
 - If the condition does not improve after two days, go to the hospital</value>
           </text>
           <text id="/data/grp_asthma/asthma_notification:label">
@@ -1631,11 +1694,13 @@ Protocol:
             <value>Risk of Pneumonia</value>
           </text>
           <text id="/data/grp_pneumonia/pneumonia_protocol:label">
-            <value>Protocol: 
+            <value>#### Protocol:
+
 - Distribute **15 amoxicillin 500mg tablets** to be taken 3 times per day for 5 days</value>
           </text>
           <text id="/data/grp_pneumonia/pneumonia_counseling:label">
-            <value>Counseling: 
+            <value>##### Counseling:
+
 - Counsel patient to take full 5-day antibiotic course even if feeling better
 - Counsel patient to go to hospital if no improvement after two days</value>
           </text>
@@ -1661,11 +1726,13 @@ Protocol:
             <value>Flu-Like Syndrome</value>
           </text>
           <text id="/data/grp_flu_like/flu_protocol:label">
-            <value>Protocol: 
+            <value>#### Protocol:
+
 - (TODO: Flu-like syndrome not included in adult care protocols)</value>
           </text>
           <text id="/data/grp_flu_like/flu_counseling:label">
-            <value>Counseling: 
+            <value>##### Counseling:
+
 - (TODO counseling not provided in care protocols - added as placeholder for nurse feedback)</value>
           </text>
           <text id="/data/grp_flu_like/flu_notification:label">
@@ -1684,12 +1751,14 @@ Protocol:
             <value>The patient's malaria test was unclear. Repeat the test if you can.</value>
           </text>
           <text id="/data/grp_malaria_neg/malaria_neg_protocol:label">
-            <value>Protocol: 
+            <value>#### Protocol:
+
 - Distribute **18 Paracetamol 500mg tablets** to be taken as 1-2 tablets 3 times per day for 3 days</value>
           </text>
           <text id="/data/grp_malaria_neg/malaria_neg_counseling:label">
-            <value>Counseling: 
-- Counsel the patient to drink lots of fluids 
+            <value>##### Counseling:
+
+- Counsel the patient to drink lots of fluids
 - Counsel the patient to look out for danger signs such as alteration of consciousness, respiratory distress, or abdominal pain
 - If patient notices any danger signs, go to the hospital</value>
           </text>
@@ -1718,12 +1787,14 @@ Protocol:
             <value>Risk of STD (Ulcer / Syphilis)</value>
           </text>
           <text id="/data/grp_std_ulcer/std_ulcer_protocol:label">
-            <value>Protocol: 
+            <value>#### Protocol:
+
 - Administer **1 Benzathine Penicillin 2.4 million units IM single dose** (give slowly!)
 - Treat all sexual partners</value>
           </text>
           <text id="/data/grp_std_ulcer/std_ulcer_counseling:label">
-            <value>Counseling: 
+            <value>##### Counseling:
+
 - Provide counseling on condom use
 - Ensure all sexual partners receive treatment</value>
           </text>
@@ -1749,13 +1820,15 @@ Protocol:
             <value>Risk of STD (Discharge)</value>
           </text>
           <text id="/data/grp_std_discharge/std_disc_protocol:label">
-            <value>Protocol: 
+            <value>#### Protocol:
+
 - Distribute **6 Ciprofloxacin 500mg** to be taken twice daily for 3 days
 - Distribute **28 Doxycycline 100mg** to be taken twice daily for 14 days
 - Treat all sexual partners</value>
           </text>
           <text id="/data/grp_std_discharge/std_disc_counseling:label">
-            <value>Counseling: 
+            <value>##### Counseling:
+
 - Provide counseling on condom use
 - Ensure all sexual partners receive treatment</value>
           </text>
@@ -1790,12 +1863,14 @@ Protocol:
             <value>Urinary Tract Infection</value>
           </text>
           <text id="/data/grp_uti/uti_protocol:label">
-            <value>Protocol: 
+            <value>#### Protocol:
+
 - Distribute **21 Ciprofloxacin 500mg** to be taken 3 times daily for 7 days
 - Encourage high fluid intake</value>
           </text>
           <text id="/data/grp_uti/uti_counseling:label">
-            <value>Counseling: 
+            <value>##### Counseling:
+
 - Counsel patient to drink plenty of clean treated water daily
 - Counsel patient to practice personal hygiene with clean water and wear loose underwear washed regularly
 - Ensure the patient understands to take the full treatment even when feeling better
@@ -1829,14 +1904,16 @@ Protocol:
             <value>Impetigo or Folliculitis</value>
           </text>
           <text id="/data/grp_impetigo/impetigo_protocol:label">
-            <value>Protocol: 
+            <value>#### Protocol:
+
 - Clean sores with antiseptic
 - Drain pus if fluctuant
-- If &gt;4cm sores, red streaks, tender nodes, or multiple abscesses for 5 or more days, distribute (and start immediately) **40 tablets of Cloxacillin 500mg** to be taken 2 tablets 4 times daily (every 6 hours) for 5 days. 
+- If &gt;4cm sores, red streaks, tender nodes, or multiple abscesses for 5 or more days, distribute (and start immediately) **40 tablets of Cloxacillin 500mg** to be taken 2 tablets 4 times daily (every 6 hours) for 5 days.
 - Apply antibiotic cream / triple antibiotic ointment</value>
           </text>
           <text id="/data/grp_impetigo/impetigo_counseling:label">
-            <value>Counseling: 
+            <value>##### Counseling:
+
 - (TODO counseling not provided in care protocols - added as placeholder for nurse feedback)</value>
           </text>
           <text id="/data/grp_impetigo/impetigo_notification:label">
@@ -1867,13 +1944,15 @@ Protocol:
             <value>Scabies</value>
           </text>
           <text id="/data/grp_scabies/scabies_protocol:label">
-            <value>Protocol: 
+            <value>#### Protocol:
+
 - Apply **calamine lotion** to treat itching
 - Distribute **1 bottle 25% topical Benzyl Benzoate** to be applied at night, repeat for 3 days after washing
 - If it appears infected (red, warm, pus) distribute **40 Cloxacillin 500mg** to be taken 2 tablets 4 times daily (every 6 hours) for 5 days</value>
           </text>
           <text id="/data/grp_scabies/scabies_counseling:label">
-            <value>Counseling: 
+            <value>##### Counseling:
+
 - Counsel patient to treat everyone in the household who is affected
 - Counsel hygiene measures such as washing bed linen and clothes with warm water and dry in the sun and wash affected persons</value>
           </text>
@@ -1908,14 +1987,16 @@ Protocol:
             <value>Ringworm (Tinea)</value>
           </text>
           <text id="/data/grp_ringworm/ringworm_protocol:label">
-            <value>Protocol: 
+            <value>#### Protocol:
+
 - Distribute **1 bottle Ketoconazole cream**
 - If extensive, give **84 griseofulvin tablets 125mg** to be taken with a fatty meal, 2 tablets once a day for 6 weeks
 - If in hair, shave hair
 - If it appears infected (red, warm, pus) distribute **40 Cloxacillin 500mg** to be taken 2 tablets 4 times daily (every 6 hours) for 5 days</value>
           </text>
           <text id="/data/grp_ringworm/ringworm_counseling:label">
-            <value>Counseling: 
+            <value>##### Counseling:
+
 - (TODO counseling not provided in care protocols - added as placeholder for nurse feedback)</value>
           </text>
           <text id="/data/grp_ringworm/ringworm_notification:label">
@@ -1958,11 +2039,13 @@ Protocol:
             <value>Moderate Anemia</value>
           </text>
           <text id="/data/grp_moderate_anemia/anemia_protocol:label">
-            <value>Protocol: 
+            <value>#### Protocol:
+
 - Distribute **14 iron folic acid tablets** to be taken 1 per day for 14 days</value>
           </text>
           <text id="/data/grp_moderate_anemia/anemia_counseling:label">
-            <value>Counseling: 
+            <value>##### Counseling:
+
 - Provide dietary counseling on iron-rich foods such as green leaves (moringa, lyann panye, boujon manyok, boujon pwa), fruits, grated carrots and red beet</value>
           </text>
           <text id="/data/grp_moderate_anemia/anemia_notification:label">
@@ -1987,7 +2070,8 @@ Protocol:
             <value>Vision Referral</value>
           </text>
           <text id="/data/grp_vision_refer/vision_refer_protocol:label">
-            <value>Protocol:
+            <value>#### Protocol:
+
 - Refer patient to specialized eye care clinic or ophthalmology service.
 - Provide counseling on eye protection and hygiene.</value>
           </text>
@@ -1995,7 +2079,8 @@ Protocol:
             <value>The patient requires Vision Referral</value>
           </text>
           <text id="/data/grp_vision_refer/vision_refer_findings:label">
-            <value> Vision Screening Findings:
+            <value> ###### Vision Screening Findings:
+
 - Screening Result: Referral Needed
 - Eye Pain: <output value=" /data/_eye_pain_label "/>
 - Blurred Vision: <output value=" /data/_blurred_vision_label "/>
@@ -2009,7 +2094,8 @@ Protocol:
 - Cloudy Cornea: <output value=" /data/_ext_hazy_cornea_label "/></value>
           </text>
           <text id="/data/grp_vision_refer/vision_refer_va:label">
-            <value> Visual acuity:
+            <value> ###### Visual acuity:
+
 - Right eye, distance: <output value=" /data/_va_distance_right_label "/>
 - Left eye, distance: <output value=" /data/_va_distance_left_label "/>
 - Near: <output value=" /data/_va_near_both_label "/></value>
@@ -2042,7 +2128,8 @@ Protocol:
             <value>Wound Care</value>
           </text>
           <text id="/data/grp_wound/wound_protocol:label">
-            <value>Protocol:
+            <value>#### Protocol:
+
 - Clean wound with antiseptic solution and apply sterile dressing.
 - Administer analgesics and antibiotics as indicated by clinical protocol.
 - Refer immediately if severe infection, active heavy bleeding, or deep tissue involvement.</value>
@@ -2051,7 +2138,8 @@ Protocol:
             <value>The patient has a Wound Assessment recorded</value>
           </text>
           <text id="/data/grp_wound/wound_findings:label">
-            <value> Wound Assessment Findings:
+            <value> ###### Wound Assessment Findings:
+
 - Body Part: <output value=" /data/_body_part_label "/>
 - Wound Type: <output value=" /data/_wound_types_label "/>
 - Severity: <output value=" /data/_severity_level_label "/>
@@ -2070,7 +2158,8 @@ Protocol:
             <value>Other Unclassified Symptoms</value>
           </text>
           <text id="/data/grp_other_symptoms/other_symptoms_protocol:label">
-            <value>Protocol:
+            <value>#### Protocol:
+
 - Evaluate presenting symptoms, monitor vital signs if necessary.
 - Provide targeted symptom relief, lifestyle advice, or refer to specialist as required.</value>
           </text>
@@ -2078,7 +2167,8 @@ Protocol:
             <value>The patient has Other Unclassified Symptoms recorded</value>
           </text>
           <text id="/data/grp_other_symptoms/other_symptoms_findings:label">
-            <value> Other Symptoms Findings:
+            <value> ###### Other Symptoms Findings:
+
 - Primary Body System: <output value=" /data/_primary_body_system_label "/>
 - Severity: <output value=" /data/_symptom_severity_label "/>
 - Duration: <output value=" /data/_other_symptom_duration_label "/>
@@ -2129,9 +2219,10 @@ Protocol:
             <value>Select Paracetamol or Iron and Folic Acid if needed.</value>
           </text>
           <text id="/data/grp_additional_prescriptions/additional_med_protocol:label">
-            <value>Protocol: 
+            <value>#### Protocol:
+
 - Distribute **28 paracetamol 500mg** to be taken 1-2 tablets every 6-8 hours as needed.
-OR 
+**OR**
 - Distribute **14 Iron + Folic Acid tablet** to be taken 1 daily for 14 days.</value>
           </text>
           <text id="/data/grp_additional_prescriptions/confirm_paracetamol_500mg_additional:label">
@@ -2311,7 +2402,7 @@ OR
             <value> &lt;div style="margin-left:-2rem"&gt;Résumé du bilan de santé pour adultes de <output value=" /data/patient_name "/>&lt;/div&gt;</value>
           </text>
           <text id="/data/summary_header/summary_instructions:label">
-            <value>Constatations cliniques et actions recommandées</value>
+            <value>Constatations cliniques et actions recommandées&lt;style&gt;.question-label h4,.question-label h5,.question-label h6{display:block;margin:14px 0 10px !important;padding:7px 12px !important;font-size:17px !important;font-weight:bold !important;line-height:1.3;color:#1f2d3a !important;text-align:left;border-left:5px solid}.question-label h4{background:#dcebf7;border-color:#2a7ab8}.question-label h5{background:#e3f1e4;border-color:#4c9a56}.question-label h6{background:#ececec;border-color:#8a8a8a}.question-label h4::before,.question-label h5::before,.question-label h6::before{display:none !important}.or .question-label ul{margin:0 !important;padding:0 0 0 24px !important}.or .question-label ul li{list-style:disc outside !important;margin:0 0 9px !important;padding:0 !important;line-height:1.4}.or .question-label li span{line-height:1.4}&lt;/style&gt;</value>
           </text>
           <text id="/data/summary_header/res_urgent_ref:label">
             <value>&lt;div style="margin-left:-2rem"&gt;Orientation urgente/en urgence requise&lt;/div&gt;</value>
@@ -2620,12 +2711,14 @@ OR
             <value>Pré-éclampsie</value>
           </text>
           <text id="/data/grp_pre_eclampsia/pre_eclampsia_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
+
 - Administrer immédiatement **20 mg de nifédipine**
 - Référer immédiatement à l'hôpital</value>
           </text>
           <text id="/data/grp_pre_eclampsia/pre_eclampsia_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
+
 - (À FAIRE : conseils non fournis dans les protocoles de soins ; ajouté en attendant les commentaires des infirmières)</value>
           </text>
           <text id="/data/grp_pre_eclampsia/pre_eclampsia_notification:label">
@@ -2650,16 +2743,15 @@ OR
             <value>Menace de fausse couche (&gt;20 semaines)</value>
           </text>
           <text id="/data/grp_threatened_miscarriage_gt20/miscarriage_gt20_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
 
 - Administrer immédiatement **1 comprimé de nifédipine 20 mg**
-
 - Administrer immédiatement **1 comprimé de paracétamol 500 mg**
-
 - Orientation immédiate vers un hôpital.</value>
           </text>
           <text id="/data/grp_threatened_miscarriage_gt20/miscarriage_gt20_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
+
 - (À FAIRE : conseils non fournis dans les protocoles de soins ; ajouté en attendant les commentaires des infirmières)</value>
           </text>
           <text id="/data/grp_threatened_miscarriage_gt20/miscarriage_gt20_notification:label">
@@ -2687,12 +2779,14 @@ OR
             <value>Menace de fausse couche (&lt;20 semaines)</value>
           </text>
           <text id="/data/grp_threatened_miscarriage_lt20/miscarriage_lt20_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
+
 - Administrer immédiatement **1 comprimé de paracétamol 500 mg**
 - Référer immédiatement à l'hôpital</value>
           </text>
           <text id="/data/grp_threatened_miscarriage_lt20/miscarriage_lt20_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
+
 - (À FAIRE : conseils non fournis dans les protocoles de soins ; ajouté en attendant les commentaires des infirmières)</value>
           </text>
           <text id="/data/grp_threatened_miscarriage_lt20/miscarriage_lt20_notification:label">
@@ -2717,12 +2811,14 @@ OR
             <value>Hypertension gestationnelle (sévère)</value>
           </text>
           <text id="/data/grp_gestational_htn_sev/gest_htn_sev_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
+
 - Administrer immédiatement **1 comprimé de nifédipine 20 mg**
 - Référer immédiatement à l'hôpital</value>
           </text>
           <text id="/data/grp_gestational_htn_sev/gest_htn_sev_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
+
 - (À FAIRE : conseils non fournis dans les protocoles de soins ; ajouté en attendant les commentaires des infirmières)</value>
           </text>
           <text id="/data/grp_gestational_htn_sev/gest_htn_sev_notification:label">
@@ -2747,12 +2843,12 @@ OR
             <value>Infection génito-urinaire pendant la grossesse</value>
           </text>
           <text id="/data/grp_preg_uti/preg_uti_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
 
-Distribuer **21 comprimés d'amoxicilline 500 mg** à prendre 3 fois par jour pendant 7 jours</value>
+- Distribuer **21 comprimés d'amoxicilline 500 mg** à prendre 3 fois par jour pendant 7 jours</value>
           </text>
           <text id="/data/grp_preg_uti/preg_uti_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
 
 - Fournir des conseils en matière d'hygiène</value>
           </text>
@@ -2778,12 +2874,14 @@ Distribuer **21 comprimés d'amoxicilline 500 mg** à prendre 3 fois par jour pe
             <value>Urgence hypertensive</value>
           </text>
           <text id="/data/grp_htn_urgency/htn_urgency_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
+
 - Administrer **1 comprimé de nifédipine à libération rapide de 10 mg** par voie sublinguale
 - Référence immédiate à l'hôpital</value>
           </text>
           <text id="/data/grp_htn_urgency/htn_urgency_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
+
 - (À FAIRE : conseils non fournis dans les protocoles de soins ; ajouté en attendant les commentaires des infirmières)</value>
           </text>
           <text id="/data/grp_htn_urgency/htn_urgency_notification:label">
@@ -2808,11 +2906,13 @@ Distribuer **21 comprimés d'amoxicilline 500 mg** à prendre 3 fois par jour pe
             <value>Hypertension de grade 3</value>
           </text>
           <text id="/data/grp_htn_grade_3/htn_g3_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
+
 - Référer immédiatement</value>
           </text>
           <text id="/data/grp_htn_grade_3/htn_g3_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
+
 - (À FAIRE : conseils non fournis dans les protocoles de soins ; ajouté en attendant les commentaires des infirmières)</value>
           </text>
           <text id="/data/grp_htn_grade_3/htn_g3_notification:label">
@@ -2828,13 +2928,15 @@ Distribuer **21 comprimés d'amoxicilline 500 mg** à prendre 3 fois par jour pe
             <value>AVC actif</value>
           </text>
           <text id="/data/grp_stroke_active/stroke_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
+
 - Contrôler la pression artérielle
 - Traiter l'hypertension
 - Référer immédiatement</value>
           </text>
           <text id="/data/grp_stroke_active/stroke_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
+
 - (À FAIRE : conseils non fournis dans les protocoles de soins ; ajouté en attendant les commentaires des infirmières)</value>
           </text>
           <text id="/data/grp_stroke_active/stroke_notification:label">
@@ -2850,14 +2952,15 @@ Distribuer **21 comprimés d'amoxicilline 500 mg** à prendre 3 fois par jour pe
             <value>Accident ischémique transitoire (AIT)</value>
           </text>
           <text id="/data/grp_tia/tia_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
 
 - Contrôler la tension artérielle
 - Traiter l'hypertension
 - Orientation urgente vers un spécialiste hospitalier</value>
           </text>
           <text id="/data/grp_tia/tia_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
+
 - (À FAIRE : conseils non fournis dans les protocoles de soins ; ajouté en attendant les commentaires des infirmières)</value>
           </text>
           <text id="/data/grp_tia/tia_notification:label">
@@ -2873,11 +2976,13 @@ Distribuer **21 comprimés d'amoxicilline 500 mg** à prendre 3 fois par jour pe
             <value>Glycémie dangereusement basse</value>
           </text>
           <text id="/data/grp_hypoglycemia/hypoglycemia_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
+
 - Donner du sucre au patient immédiatement</value>
           </text>
           <text id="/data/grp_hypoglycemia/hypoglycemia_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
+
 - (À FAIRE : conseils non fournis dans les protocoles de soins ; ajouté en attendant les commentaires des infirmières)</value>
           </text>
           <text id="/data/grp_hypoglycemia/hypoglycemia_notification:label">
@@ -2908,12 +3013,13 @@ Distribuer **21 comprimés d'amoxicilline 500 mg** à prendre 3 fois par jour pe
             <value>Diabète - Hyperglycémie sévère</value>
           </text>
           <text id="/data/grp_diabetes_severe/diabetes_sev_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
 
 - Consulter immédiatement</value>
           </text>
           <text id="/data/grp_diabetes_severe/diabetes_sev_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
+
 - (À FAIRE : conseils non fournis dans les protocoles de soins ; ajouté en attendant les commentaires des infirmières)</value>
           </text>
           <text id="/data/grp_diabetes_severe/diabetes_sev_notification:label">
@@ -2941,12 +3047,13 @@ Distribuer **21 comprimés d'amoxicilline 500 mg** à prendre 3 fois par jour pe
             <value>Risque d'appendicite / cholécystite</value>
           </text>
           <text id="/data/grp_appendicitis/appendicitis_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
 
 - Transférer immédiatement à l'hôpital</value>
           </text>
           <text id="/data/grp_appendicitis/appendicitis_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
+
 - (À FAIRE : conseils non fournis dans les protocoles de soins ; ajouté en attendant les commentaires des infirmières)</value>
           </text>
           <text id="/data/grp_appendicitis/appendicitis_notification:label">
@@ -2962,12 +3069,14 @@ Distribuer **21 comprimés d'amoxicilline 500 mg** à prendre 3 fois par jour pe
             <value>Risque de choléra</value>
           </text>
           <text id="/data/grp_cholera/cholera_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
+
 - Commencer du Ringer lactate par voie intraveineuse en cas de déshydratation sévère.
 - Référer à un hôpital ou à un centre de traitement du choléra disposant de SRO.</value>
           </text>
           <text id="/data/grp_cholera/cholera_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
+
 - (À FAIRE : conseils non fournis dans les protocoles de soins ; ajouté en attendant les commentaires des infirmières)</value>
           </text>
           <text id="/data/grp_cholera/cholera_notification:label">
@@ -2983,14 +3092,16 @@ Distribuer **21 comprimés d'amoxicilline 500 mg** à prendre 3 fois par jour pe
             <value>Gastrite / Ulcère (Sévère)</value>
           </text>
           <text id="/data/grp_gastritis_serious/gastritis_sev_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
+
 - Administrer **20 ml de gel de Litacid**
 - Administrer **1 injection d'oméprazole 40 mg** par voie intramusculaire
 - Administrer **1 injection de Buscopan 20 mg** par voie intramusculaire
 - Référer le patient</value>
           </text>
           <text id="/data/grp_gastritis_serious/gastritis_sev_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
+
 - (À FAIRE : conseils non fournis dans les protocoles de soins ; ajouté en attendant les commentaires des infirmières)</value>
           </text>
           <text id="/data/grp_gastritis_serious/gastritis_sev_notification:label">
@@ -3021,12 +3132,14 @@ Distribuer **21 comprimés d'amoxicilline 500 mg** à prendre 3 fois par jour pe
             <value>Diarrhée sanglante (dysenterie possible)</value>
           </text>
           <text id="/data/grp_bloody_diarrhea/bloody_diarrhea_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
+
 - Administrer **1 sachet de SRO** pour la réhydratation
 - (À FAIRE : le traitement antibiotique de la dysenterie ne figure pas dans les protocoles de soins pour adultes ; ajouté en attendant un avis clinique)</value>
           </text>
           <text id="/data/grp_bloody_diarrhea/bloody_diarrhea_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
+
 - Bien s'hydrater avec des liquides propres et traités
 - Aller à l'hôpital si l'état ne s'améliore pas dans les 48 heures
 - Se laver les mains à l'eau et au savon après la selle et avant de manger</value>
@@ -3050,12 +3163,14 @@ Distribuer **21 comprimés d'amoxicilline 500 mg** à prendre 3 fois par jour pe
             <value>Risque de tuberculose</value>
           </text>
           <text id="/data/grp_tuberculosis/tb_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
+
 - Référer pour le diagnostic et le traitement
 - Informer et motiver le patient : le traitement de la tuberculose est entièrement gratuit</value>
           </text>
           <text id="/data/grp_tuberculosis/tb_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
+
 - (À FAIRE : conseils non fournis dans les protocoles de soins ; ajouté en attendant les commentaires des infirmières)</value>
           </text>
           <text id="/data/grp_tuberculosis/tb_notification:label">
@@ -3074,17 +3189,15 @@ Distribuer **21 comprimés d'amoxicilline 500 mg** à prendre 3 fois par jour pe
             <value>Le patient présente des signes de danger. RÉFÉRER D'URGENCE à l'hôpital.</value>
           </text>
           <text id="/data/grp_malaria_pos/malaria_pos_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
 
 - Distribuer **10 comprimés de chloroquine à 150 mg**, à prendre comme suit : 4 comprimés le jour 1, 3 comprimés le jour 2 et 3 comprimés le jour 3.</value>
           </text>
           <text id="/data/grp_malaria_pos/malaria_pos_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
 
 - Conseillez au patient de boire beaucoup de liquides.
-
 - Conseillez au patient de surveiller les signes de danger tels qu'une altération de la conscience, une détresse respiratoire ou des douleurs abdominales.
-
 - Si le patient remarque l'un de ces signes de danger, rendez-vous à l'hôpital.</value>
           </text>
           <text id="/data/grp_malaria_pos/malaria_pos_notification:label">
@@ -3109,12 +3222,14 @@ Distribuer **21 comprimés d'amoxicilline 500 mg** à prendre 3 fois par jour pe
             <value>Hypertension gestationnelle (légère)</value>
           </text>
           <text id="/data/grp_gestational_htn_mild/gest_htn_mild_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
+
 - Distribuer **30 comprimés de nifédipine 20 mg** à prendre une fois par jour.
 - Référer la patiente à sa consultation prénatale habituelle.</value>
           </text>
           <text id="/data/grp_gestational_htn_mild/gest_htn_mild_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
+
 - Dire à la patiente de ne pas trop attendre pour se rendre à la consultation prénatale.
 - Dire à la patiente de réduire sa consommation de sel.</value>
           </text>
@@ -3140,14 +3255,14 @@ Distribuer **21 comprimés d'amoxicilline 500 mg** à prendre 3 fois par jour pe
             <value>Hypertension de grade 2</value>
           </text>
           <text id="/data/grp_htn_grade_2/htn_g2_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
 
 - Distribuer **30 comprimés d'hydrochlorothiazide 25 mg** à prendre chaque matin.
-
 - Distribuer **60 comprimés d'énalapril 10 mg** à prendre deux fois par jour.</value>
           </text>
           <text id="/data/grp_htn_grade_2/htn_g2_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
+
 - Aller à l'hôpital en cas de signes de danger : vision trouble, maux de tête, raideur de la nuque ou difficulté à parler.
 - Alimentation saine : réduire le sel et les aliments frits, et manger plus de fruits et de légumes.
 - Insister sur la nécessité de ne jamais arrêter de prendre le médicament.
@@ -3178,12 +3293,13 @@ Distribuer **21 comprimés d'amoxicilline 500 mg** à prendre 3 fois par jour pe
             <value>Hypertension de grade 1</value>
           </text>
           <text id="/data/grp_htn_grade_1/htn_g1_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
 
 - Distribuer **30 comprimés d'hydrochlorothiazide 25 mg** à prendre chaque matin.</value>
           </text>
           <text id="/data/grp_htn_grade_1/htn_g1_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
+
 - Aller à l'hôpital en cas de signes de danger : vision trouble, maux de tête, raideur de la nuque ou difficulté à parler.
 - Alimentation saine : réduire le sel et les aliments frits, et manger plus de fruits et de légumes.
 - Insister sur la nécessité de ne jamais arrêter de prendre le médicament.
@@ -3211,12 +3327,12 @@ Distribuer **21 comprimés d'amoxicilline 500 mg** à prendre 3 fois par jour pe
             <value>AVC ancien / antérieur</value>
           </text>
           <text id="/data/grp_old_stroke/old_stroke_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
 
 - Traiter l'hypertension pour prévenir les nouveaux AVC</value>
           </text>
           <text id="/data/grp_old_stroke/old_stroke_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
 
 - Conseils sur la mobilisation et la nécessité d'une activité physique douce et régulière</value>
           </text>
@@ -3233,7 +3349,8 @@ Distribuer **21 comprimés d'amoxicilline 500 mg** à prendre 3 fois par jour pe
             <value>Diabète - Hyperglycémie</value>
           </text>
           <text id="/data/grp_diabetes_mod/diabetes_mod_protocol1:label">
-            <value>Protocole :
+            <value>#### Protocole :
+
 - **Metformine 500 mg** au petit-déjeuner pendant 1 semaine. Contrôler à nouveau la glycémie dans 1 à 2 semaines.
 - Distribuer **7 comprimés de metformine 500 mg**</value>
           </text>
@@ -3241,12 +3358,13 @@ Distribuer **21 comprimés d'amoxicilline 500 mg** à prendre 3 fois par jour pe
             <value> Le patient prend actuellement <output value=" /data/_metformin_dosage "/>. Si le traitement est bien toléré, il pourra commencer à prendre 500 mg deux fois par jour, au moment des repas. Administrerez-vous 500 mg de metformine au patient ?</value>
           </text>
           <text id="/data/grp_diabetes_mod/diabetes_mod_protocol2_1:label">
-            <value>Protocole :
+            <value>#### Protocole :
 
 - Distribuer **60 comprimés de metformine 500 mg** à prendre deux fois par jour, au moment des repas.</value>
           </text>
           <text id="/data/grp_diabetes_mod/diabetes_mod_protocol2_2:label">
-            <value>Protocole : 
+            <value>#### Protocole :
+
 - Ne distribuez aucun médicament
 - Donnez des conseils</value>
           </text>
@@ -3254,12 +3372,12 @@ Distribuer **21 comprimés d'amoxicilline 500 mg** à prendre 3 fois par jour pe
             <value> Le patient prend actuellement <output value=" /data/_metformin_dosage "/>. Si le contrôle glycémique est insuffisant, il est conseillé d'augmenter la posologie de 500 mg/jour en fonction de la tolérance. Souhaitez-vous augmenter sa posologie ?</value>
           </text>
           <text id="/data/grp_diabetes_mod/diabetes_mod_protocol3_1:label">
-            <value>Protocole :
+            <value>#### Protocole :
 
 - Distribuer **90 comprimés de metformine 500 mg**, à prendre à raison de 750 mg deux fois par jour, au moment des repas.</value>
           </text>
           <text id="/data/grp_diabetes_mod/diabetes_mod_protocol3_2:label">
-            <value>Protocole :
+            <value>#### Protocole :
 
 - Distribuer **60 comprimés de metformine 500 mg** à prendre deux fois par jour, au moment des repas.</value>
           </text>
@@ -3267,37 +3385,30 @@ Distribuer **21 comprimés d'amoxicilline 500 mg** à prendre 3 fois par jour pe
             <value> Le patient prend actuellement <output value=" /data/_metformin_dosage "/>. Les résultats d'aujourd'hui indiquent que le contrôle glycémique reste insuffisant ; il est conseillé d'augmenter la posologie de 500 mg/jour, selon la tolérance. Souhaitez-vous augmenter sa posologie ?</value>
           </text>
           <text id="/data/grp_diabetes_mod/diabetes_mod_protocol4_1:label">
-            <value>Protocole :
+            <value>#### Protocole :
 
 - Distribuer **120 comprimés de metformine à 500 mg**, à prendre à raison de 1 000 mg deux fois par jour, au moment des repas.</value>
           </text>
           <text id="/data/grp_diabetes_mod/diabetes_mod_protocol4_2:label">
-            <value>Protocole :
+            <value>#### Protocole :
 
 - Distribuer **90 comprimés de metformine 500 mg**, à prendre à raison de 750 mg deux fois par jour, au moment des repas.</value>
           </text>
           <text id="/data/grp_diabetes_mod/diabetes_mod_protocol5:label">
             <value> Le patient prend actuellement <output value=" /data/_metformin_dosage "/>. Il s'agit de la dose maximale.
-
-Protocole :
+#### Protocole :
 
 - Distribuer **120 comprimés de metformine 500 mg**</value>
           </text>
           <text id="/data/grp_diabetes_mod/diabetes_mod_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
 
 - Prenez des repas réguliers et évitez de sauter des repas.
-
 - Réduisez votre consommation d'aliments et de boissons contenant du sucre ajouté, notamment les sodas, les jus sucrés, les bonbons, les gâteaux et les pâtisseries.
-
 - Limitez les portions importantes de riz, de pain, de pâtes et autres féculents raffinés.
-
 - Privilégiez les céréales complètes, les légumineuses, les légumes et les fruits frais.
-
 - Intégrez des protéines maigres (légumineuses, poisson, œufs, volaille) à vos repas.
-
 - Évitez les aliments frits et gras en excès.
-
 - Conseillez au patient de revenir pour un test de glycémie dans 1 à 2 semaines. Précisez-lui de ne pas manger avant ce rendez-vous.</value>
           </text>
           <text id="/data/grp_diabetes_mod/diabetes_mod_notification:label">
@@ -3334,26 +3445,21 @@ Protocole :
             <value>Hyperglycémie légère</value>
           </text>
           <text id="/data/grp_diabetes_mild/diabetes_mild_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
+
 - Expliquer que la glycémie est plus élevée que la normale, mais pas dangereusement élevée.
 - Revenir pour un nouveau test de glycémie dans 2 à 4 semaines afin de confirmer.
 - Informer le patient qu'il ne doit pas manger avant le nouveau test de glycémie.</value>
           </text>
           <text id="/data/grp_diabetes_mild/diabetes_mild_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
 
 - Prenez des repas réguliers et évitez de sauter des repas.
-
 - Réduisez votre consommation d'aliments et de boissons contenant du sucre ajouté, notamment les sodas, les jus sucrés, les bonbons, les gâteaux et les pâtisseries.
-
 - Limitez les portions importantes de riz, de pain, de pâtes et autres féculents raffinés.
-
 - Privilégiez les céréales complètes, les légumineuses, les légumes et les fruits frais.
-
 - Intégrez des protéines maigres (légumineuses, poisson, œufs, volaille) à vos repas.
-
 - Évitez les aliments frits et gras en excès.
-
 - Conseillez au patient de revenir pour un test de glycémie dans 1 à 2 semaines. Précisez-lui de ne pas manger avant ce rendez-vous.</value>
           </text>
           <text id="/data/grp_diabetes_mild/diabetes_mild_notification:label">
@@ -3381,33 +3487,30 @@ Protocole :
             <value>Gastrite / Ulcère</value>
           </text>
           <text id="/data/grp_gastritis_mild/gastritis_mild_protocol_negative_pylori:label">
-            <value>Protocole :
+            <value>#### Protocole :
 
 - Distribuer **28 comprimés d'oméprazole 20 mg** à prendre deux fois par jour pendant 14 jours.
-
 - Distribuer **20 ml de gel Litacid** à ​​prendre 30 minutes après les repas.</value>
           </text>
           <text id="/data/grp_gastritis_mild/gastritis_mild_protocol_positive_pylori:label">
-            <value>Protocole :
+            <value>#### Protocole :
+
 - Distribuer **28 comprimés d'oméprazole 20 mg** à prendre deux fois par jour pendant 14 jours.
 - Distribuer **20 ml de gel Litacid** à prendre 30 minutes après les repas.
 - Distribuer **42 comprimés d'amoxicilline 500 mg** à prendre trois fois par jour pendant 14 jours.
 - Distribuer **42 comprimés de métronidazole 500 mg** à prendre trois fois par jour pendant 14 jours.</value>
           </text>
           <text id="/data/grp_gastritis_mild/gastritis_mild_counseling_hpylori_negative:label">
-            <value>Conseils :
+            <value>##### Conseils :
 
 - Conseils diététiques : Évitez les épices, les fritures et les aliments qui déclenchent des symptômes, les boissons gazeuses, le café et les aliments salés. Privilégiez les petits repas fréquents. Ne mangez pas après 18 h. Buvez beaucoup d'eau, même en l'absence d'appétit.</value>
           </text>
           <text id="/data/grp_gastritis_mild/gastritis_mild_counseling_hpylori_positive:label">
-            <value>Conseils :
+            <value>##### Conseils :
 
 - Conseils diététiques : Évitez les épices, les fritures et les aliments déclencheurs de symptômes, les boissons gazeuses, le café et les aliments salés. Privilégiez les petits repas fréquents et évitez de manger après 18 h. Buvez abondamment, même en cas de perte d'appétit.
-
 - Informez le patient qu'il devra suivre le traitement jusqu'au bout, sous peine de récidive.
-
 - Prévenez le patient qu'il peut avoir des nausées. Pour les atténuer, prenez le médicament pendant un repas et buvez beaucoup.
-
 - Informez le patient qu'il ne doit JAMAIS consommer d'alcool (bière, rhum, toute autre boisson alcoolisée) pendant la prise de ces médicaments.</value>
           </text>
           <text id="/data/grp_gastritis_mild/gastritis_mild_notification:label">
@@ -3450,12 +3553,14 @@ Protocole :
             <value>Infection possible à amibes ou à Giardia</value>
           </text>
           <text id="/data/grp_amoeba_giardia/amoeba_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
+
 - Si disponible, distribuer **12 comprimés de tinidazole 500 mg**, à raison de 4 comprimés une fois par jour pendant 3 jours.
 - Si le tinidazole n'est pas disponible, distribuer **15 comprimés de métronidazole 500 mg**, à raison de 1 comprimé trois fois par jour pendant 5 jours.</value>
           </text>
           <text id="/data/grp_amoeba_giardia/amoeba_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
+
 - (À FAIRE : conseils non fournis dans les protocoles de soins ; ajouté en attendant les commentaires des infirmières)</value>
           </text>
           <text id="/data/grp_amoeba_giardia/amoeba_notification:label">
@@ -3486,12 +3591,13 @@ Protocole :
             <value>Diarrhée aiguë</value>
           </text>
           <text id="/data/grp_acute_diarrhea/diarrhea_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
 
 - Administrer le **SRO**</value>
           </text>
           <text id="/data/grp_acute_diarrhea/diarrhea_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
+
 - (À FAIRE : conseils non fournis dans les protocoles de soins ; ajouté en attendant les commentaires des infirmières)</value>
           </text>
           <text id="/data/grp_acute_diarrhea/diarrhea_notification:label">
@@ -3516,14 +3622,14 @@ Protocole :
             <value>Asthme</value>
           </text>
           <text id="/data/grp_asthma/asthma_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
 
 - Administrer un nébuliseur pour un traitement immédiat
 - Administrer **1 injection intramusculaire de 8 mg de dexaméthasone**
 - Distribuer **14 comprimés de salbutamol à 4 mg**, à prendre 2 fois par jour pendant 7 jours</value>
           </text>
           <text id="/data/grp_asthma/asthma_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
 
 - Si l'état ne s'améliore pas après deux jours, rendez-vous à l'hôpital</value>
           </text>
@@ -3552,15 +3658,14 @@ Protocole :
             <value>Risque de pneumonie</value>
           </text>
           <text id="/data/grp_pneumonia/pneumonia_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
 
-Distribuer **15 comprimés d'amoxicilline 500 mg** à prendre 3 fois par jour pendant 5 jours</value>
+- Distribuer **15 comprimés d'amoxicilline 500 mg** à prendre 3 fois par jour pendant 5 jours</value>
           </text>
           <text id="/data/grp_pneumonia/pneumonia_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
 
 - Conseiller au patient de suivre le traitement antibiotique complet de 5 jours, même s'il se sent mieux.
-
 - Conseiller au patient de se rendre à l'hôpital si aucune amélioration n'est constatée après deux jours.</value>
           </text>
           <text id="/data/grp_pneumonia/pneumonia_notification:label">
@@ -3585,12 +3690,13 @@ Distribuer **15 comprimés d'amoxicilline 500 mg** à prendre 3 fois par jour pe
             <value>Syndrome grippal</value>
           </text>
           <text id="/data/grp_flu_like/flu_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
 
 - (À FAIRE : Le syndrome grippal n'est pas inclus dans les protocoles de soins pour adultes)</value>
           </text>
           <text id="/data/grp_flu_like/flu_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
+
 - (À FAIRE : conseils non fournis dans les protocoles de soins ; ajouté en attendant les commentaires des infirmières)</value>
           </text>
           <text id="/data/grp_flu_like/flu_notification:label">
@@ -3609,17 +3715,15 @@ Distribuer **15 comprimés d'amoxicilline 500 mg** à prendre 3 fois par jour pe
             <value>Le test de paludisme du patient n'est pas concluant. Refaites le test si possible.</value>
           </text>
           <text id="/data/grp_malaria_neg/malaria_neg_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
 
-Distribuer **18 comprimés de paracétamol 500 mg**, à prendre à raison de 1 à 2 comprimés 3 fois par jour pendant 3 jours.</value>
+- Distribuer **18 comprimés de paracétamol 500 mg**, à prendre à raison de 1 à 2 comprimés 3 fois par jour pendant 3 jours.</value>
           </text>
           <text id="/data/grp_malaria_neg/malaria_neg_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
 
 - Conseillez au patient de boire beaucoup de liquides.
-
 - Conseillez au patient de surveiller les signes de danger tels qu'une altération de la conscience, une détresse respiratoire ou des douleurs abdominales.
-
 - Si le patient remarque l'un de ces signes de danger, rendez-vous à l'hôpital.</value>
           </text>
           <text id="/data/grp_malaria_neg/malaria_neg_notification:label">
@@ -3647,14 +3751,13 @@ Distribuer **18 comprimés de paracétamol 500 mg**, à prendre à raison de 1 �
             <value>Risque d'IST (ulcère / syphilis)</value>
           </text>
           <text id="/data/grp_std_ulcer/std_ulcer_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
 
 - Administrer une **dose unique de 2,4 millions d'unités de pénicilline benzathine** par voie intramusculaire (à administrer lentement !)
-
 - Traiter tous les partenaires sexuels</value>
           </text>
           <text id="/data/grp_std_ulcer/std_ulcer_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
 
 - Fournir des conseils sur l'utilisation du préservatif
 - S'assurer que tous les partenaires sexuels reçoivent un traitement</value>
@@ -3681,16 +3784,14 @@ Distribuer **18 comprimés de paracétamol 500 mg**, à prendre à raison de 1 �
             <value>Risque d'IST (écoulement)</value>
           </text>
           <text id="/data/grp_std_discharge/std_disc_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
 
 - Distribuer **6 comprimés de ciprofloxacine 500 mg** à prendre deux fois par jour pendant 3 jours
-
 - Distribuer **28 comprimés de doxycycline 100 mg** à prendre deux fois par jour pendant 14 jours
-
 - Traiter tous les partenaires sexuels</value>
           </text>
           <text id="/data/grp_std_discharge/std_disc_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
 
 - Fournir des conseils sur l'utilisation du préservatif
 - S'assurer que tous les partenaires sexuels reçoivent un traitement</value>
@@ -3726,21 +3827,17 @@ Distribuer **18 comprimés de paracétamol 500 mg**, à prendre à raison de 1 �
             <value>Infection des voies urinaires</value>
           </text>
           <text id="/data/grp_uti/uti_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
 
 - Distribuer **21 comprimés de ciprofloxacine 500 mg** à prendre 3 fois par jour pendant 7 jours.
-
 - Encourager une hydratation abondante.</value>
           </text>
           <text id="/data/grp_uti/uti_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
 
 - Conseiller au patient de boire quotidiennement une grande quantité d'eau potable.
-
 - Conseiller au patient de maintenir une bonne hygiène personnelle avec de l'eau propre et de porter des sous-vêtements amples lavés régulièrement.
-
 - S'assurer que le patient comprend qu'il doit suivre le traitement jusqu'au bout, même s'il se sent mieux.
-
 - Informer le patient qu'en l'absence d'amélioration après 2 jours, il doit se rendre au centre de santé.</value>
           </text>
           <text id="/data/grp_uti/uti_notification:label">
@@ -3771,14 +3868,16 @@ Distribuer **18 comprimés de paracétamol 500 mg**, à prendre à raison de 1 �
             <value>Impétigo ou folliculite</value>
           </text>
           <text id="/data/grp_impetigo/impetigo_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
+
 - Nettoyer les plaies avec un antiseptique.
 - Drainer le pus si l'abcès est mou (fluctuant).
 - En cas de plaies de plus de 4 cm, de stries rouges, de ganglions douloureux ou d'abcès multiples depuis 5 jours ou plus, distribuer (et commencer immédiatement) **40 comprimés de cloxacilline 500 mg**, à raison de 2 comprimés 4 fois par jour (toutes les 6 heures) pendant 5 jours.
 - Appliquer une crème antibiotique ou une pommade triple antibiotique.</value>
           </text>
           <text id="/data/grp_impetigo/impetigo_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
+
 - (À FAIRE : conseils non fournis dans les protocoles de soins ; ajouté en attendant les commentaires des infirmières)</value>
           </text>
           <text id="/data/grp_impetigo/impetigo_notification:label">
@@ -3809,19 +3908,16 @@ Distribuer **18 comprimés de paracétamol 500 mg**, à prendre à raison de 1 �
             <value>Gale</value>
           </text>
           <text id="/data/grp_scabies/scabies_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
 
 - Appliquer de la **lotion à la calamine** pour soulager les démangeaisons.
-
 - Distribuer un **flacon de benzoate de benzyle topique à 25 %**, à appliquer le soir et à renouveler pendant 3 jours après lavage.
-
 - En cas d'infection (rougeur, chaleur, présence de pus), distribuer **40 comprimés de cloxacilline 500 mg**, à prendre 2 comprimés 4 fois par jour (toutes les 6 heures) pendant 5 jours.</value>
           </text>
           <text id="/data/grp_scabies/scabies_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
 
 - Conseiller au patient de traiter tous les membres de son foyer qui sont touchés.
-
 - Conseiller les mesures d'hygiène, comme laver le linge de lit et les vêtements à l'eau chaude, les faire sécher au soleil et laver les personnes touchées.</value>
           </text>
           <text id="/data/grp_scabies/scabies_notification:label">
@@ -3855,14 +3951,16 @@ Distribuer **18 comprimés de paracétamol 500 mg**, à prendre à raison de 1 �
             <value>Teigne (Tinea)</value>
           </text>
           <text id="/data/grp_ringworm/ringworm_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
+
 - Distribuer **1 flacon de crème de kétoconazole**.
 - En cas d'atteinte étendue, donner **84 comprimés de griséofulvine 125 mg**, à prendre avec un repas gras, 2 comprimés une fois par jour pendant 6 semaines.
 - En cas d'atteinte des cheveux, raser les cheveux.
 - Si la lésion semble infectée (rouge, chaude, pus), distribuer **40 comprimés de cloxacilline 500 mg**, à prendre 2 comprimés 4 fois par jour (toutes les 6 heures) pendant 5 jours.</value>
           </text>
           <text id="/data/grp_ringworm/ringworm_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
+
 - (À FAIRE : conseils non fournis dans les protocoles de soins ; ajouté en attendant les commentaires des infirmières)</value>
           </text>
           <text id="/data/grp_ringworm/ringworm_notification:label">
@@ -3905,12 +4003,12 @@ Distribuer **18 comprimés de paracétamol 500 mg**, à prendre à raison de 1 �
             <value>Anémie modérée</value>
           </text>
           <text id="/data/grp_moderate_anemia/anemia_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
 
 - Distribuer **14 comprimés de fer et d'acide folique**, à prendre à raison d'un comprimé par jour pendant 14 jours.</value>
           </text>
           <text id="/data/grp_moderate_anemia/anemia_counseling:label">
-            <value>Conseils diététiques :
+            <value>##### Conseils diététiques :
 
 - Fournir des conseils diététiques sur les aliments riches en fer tels que les légumes verts à feuilles (moringa, lyann panye, boujon manyok, boujon pwa), les fruits, les carottes râpées et la betterave rouge.</value>
           </text>
@@ -3936,7 +4034,8 @@ Distribuer **18 comprimés de paracétamol 500 mg**, à prendre à raison de 1 �
             <value>Orientation pour soins de la vue</value>
           </text>
           <text id="/data/grp_vision_refer/vision_refer_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
+
 - Référer le patient à une clinique ophtalmologique spécialisée ou à un service d'ophtalmologie.
 - Donner des conseils sur la protection et l'hygiène des yeux.</value>
           </text>
@@ -3944,7 +4043,8 @@ Distribuer **18 comprimés de paracétamol 500 mg**, à prendre à raison de 1 �
             <value>Le patient nécessite une orientation pour les soins de la vue</value>
           </text>
           <text id="/data/grp_vision_refer/vision_refer_findings:label">
-            <value> Résultats du dépistage visuel :
+            <value> ###### Résultats du dépistage visuel :
+
 - Résultat du dépistage : Référence nécessaire
 - Douleur oculaire : <output value=" /data/_eye_pain_label "/>
 - Vision floue : <output value=" /data/_blurred_vision_label "/>
@@ -3958,7 +4058,8 @@ Distribuer **18 comprimés de paracétamol 500 mg**, à prendre à raison de 1 �
 - Cornée trouble : <output value=" /data/_ext_hazy_cornea_label "/></value>
           </text>
           <text id="/data/grp_vision_refer/vision_refer_va:label">
-            <value> Acuité visuelle :
+            <value> ###### Acuité visuelle :
+
 - Œil droit, de loin: <output value=" /data/_va_distance_right_label "/>
 - Œil gauche, de loin: <output value=" /data/_va_distance_left_label "/>
 - De près: <output value=" /data/_va_near_both_label "/></value>
@@ -3991,7 +4092,8 @@ Distribuer **18 comprimés de paracétamol 500 mg**, à prendre à raison de 1 �
             <value>Soins des plaies</value>
           </text>
           <text id="/data/grp_wound/wound_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
+
 - Nettoyer la plaie avec une solution antiseptique et appliquer un pansement stérile.
 - Administrer des analgésiques et des antibiotiques selon le protocole clinique.
 - Référer immédiatement en cas d'infection grave, de saignement actif important ou d'atteinte des tissus profonds.</value>
@@ -4000,7 +4102,8 @@ Distribuer **18 comprimés de paracétamol 500 mg**, à prendre à raison de 1 �
             <value>Le patient présente une évaluation des plaies enregistrée</value>
           </text>
           <text id="/data/grp_wound/wound_findings:label">
-            <value> Résultats de l'évaluation de la plaie :
+            <value> ###### Résultats de l'évaluation de la plaie :
+
 - Partie du corps : <output value=" /data/_body_part_label "/>
 - Type de plaie : <output value=" /data/_wound_types_label "/>
 - Gravité : <output value=" /data/_severity_level_label "/>
@@ -4019,17 +4122,17 @@ Distribuer **18 comprimés de paracétamol 500 mg**, à prendre à raison de 1 �
             <value>Autres symptômes non classés</value>
           </text>
           <text id="/data/grp_other_symptoms/other_symptoms_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
 
 - Évaluer les symptômes présentés et surveiller les signes vitaux si nécessaire.
-
 - Apporter un soulagement ciblé des symptômes, des conseils sur le mode de vie ou orienter vers un spécialiste au besoin.</value>
           </text>
           <text id="/data/grp_other_symptoms/other_symptoms_notification:label">
             <value>Le patient présente d'autres symptômes non classés</value>
           </text>
           <text id="/data/grp_other_symptoms/other_symptoms_findings:label">
-            <value> Constatations sur les autres symptômes :
+            <value> ###### Constatations sur les autres symptômes :
+
 - Système corporel principal : <output value=" /data/_primary_body_system_label "/>
 - Gravité : <output value=" /data/_symptom_severity_label "/>
 - Durée : <output value=" /data/_other_symptom_duration_label "/>
@@ -4080,11 +4183,10 @@ Distribuer **18 comprimés de paracétamol 500 mg**, à prendre à raison de 1 �
             <value>Sélectionnez le paracétamol ou le fer et acide folique si nécessaire.</value>
           </text>
           <text id="/data/grp_additional_prescriptions/additional_med_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
 
 - Distribuer **28 comprimés de paracétamol 500 mg**, à prendre 1 à 2 comprimés toutes les 6 à 8 heures au besoin.
-
-OU
+**OU**
 - Distribuer **14 comprimés de fer et d'acide folique**, à prendre 1 par jour pendant 14 jours.</value>
           </text>
           <text id="/data/grp_additional_prescriptions/confirm_paracetamol_500mg_additional:label">
@@ -4558,7 +4660,7 @@ OU
             <value> &lt;div style="margin-left:-2rem"&gt;Rezime Tcheke Sante pou Adilt pou <output value=" /data/patient_name "/>&lt;/div&gt;</value>
           </text>
           <text id="/data/summary_header/summary_instructions:label">
-            <value>Rezilta Klinik ak Aksyon Rekòmande</value>
+            <value>Rezilta Klinik ak Aksyon Rekòmande&lt;style&gt;.question-label h4,.question-label h5,.question-label h6{display:block;margin:14px 0 10px !important;padding:7px 12px !important;font-size:17px !important;font-weight:bold !important;line-height:1.3;color:#1f2d3a !important;text-align:left;border-left:5px solid}.question-label h4{background:#dcebf7;border-color:#2a7ab8}.question-label h5{background:#e3f1e4;border-color:#4c9a56}.question-label h6{background:#ececec;border-color:#8a8a8a}.question-label h4::before,.question-label h5::before,.question-label h6::before{display:none !important}.or .question-label ul{margin:0 !important;padding:0 0 0 24px !important}.or .question-label ul li{list-style:disc outside !important;margin:0 0 9px !important;padding:0 !important;line-height:1.4}.or .question-label li span{line-height:1.4}&lt;/style&gt;</value>
           </text>
           <text id="/data/summary_header/res_urgent_ref:label">
             <value>&lt;div style="margin-left:-2rem"&gt;Referans Ijan/Ijans Obligatwa&lt;/div&gt;</value>
@@ -4867,12 +4969,14 @@ OU
             <value>Pre-eklanpsi</value>
           </text>
           <text id="/data/grp_pre_eclampsia/pre_eclampsia_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Administre **Nifedipine 20mg** imedyatman
 - Voye pasyan an lopital imedyatman</value>
           </text>
           <text id="/data/grp_pre_eclampsia/pre_eclampsia_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - (POU FÈ: konsèy yo pa nan pwotokòl swen yo - ajoute kòm espas vid pou kòmantè enfimyè yo)</value>
           </text>
           <text id="/data/grp_pre_eclampsia/pre_eclampsia_notification:label">
@@ -4897,13 +5001,15 @@ OU
             <value>Menas pou fè foskouch (&gt;20 semèn)</value>
           </text>
           <text id="/data/grp_threatened_miscarriage_gt20/miscarriage_gt20_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Bay **1 Nifedipine 20mg** imedyatman
 - Bay **1 Parasetamol 500mg** imedyatman
 - Referans lopital imedyat.</value>
           </text>
           <text id="/data/grp_threatened_miscarriage_gt20/miscarriage_gt20_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - (POU FÈ: konsèy yo pa nan pwotokòl swen yo - ajoute kòm espas vid pou kòmantè enfimyè yo)</value>
           </text>
           <text id="/data/grp_threatened_miscarriage_gt20/miscarriage_gt20_notification:label">
@@ -4931,12 +5037,14 @@ OU
             <value>Menas pou fè foskouch (&lt;20 semèn)</value>
           </text>
           <text id="/data/grp_threatened_miscarriage_lt20/miscarriage_lt20_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Administre **1 Parasetamol 500mg** imedyatman
 - Voye pasyan an lopital imedyatman</value>
           </text>
           <text id="/data/grp_threatened_miscarriage_lt20/miscarriage_lt20_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - (POU FÈ: konsèy yo pa nan pwotokòl swen yo - ajoute kòm espas vid pou kòmantè enfimyè yo)</value>
           </text>
           <text id="/data/grp_threatened_miscarriage_lt20/miscarriage_lt20_notification:label">
@@ -4961,12 +5069,14 @@ OU
             <value>Tansyon wo jestasyonèl (grav)</value>
           </text>
           <text id="/data/grp_gestational_htn_sev/gest_htn_sev_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Administre **1 Nifedipine 20mg** imedyatman
 - Voye pasyan an lopital imedyatman</value>
           </text>
           <text id="/data/grp_gestational_htn_sev/gest_htn_sev_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - (POU FÈ: konsèy yo pa nan pwotokòl swen yo - ajoute kòm espas vid pou kòmantè enfimyè yo)</value>
           </text>
           <text id="/data/grp_gestational_htn_sev/gest_htn_sev_notification:label">
@@ -4991,11 +5101,13 @@ OU
             <value>Enfeksyon jenitourinè pandan gwosès</value>
           </text>
           <text id="/data/grp_preg_uti/preg_uti_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Distribye **21 Amoksisilin 500mg** pou pran 3 fwa/jou pandan 7 jou.</value>
           </text>
           <text id="/data/grp_preg_uti/preg_uti_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - Bay konsèy sou ijyèn</value>
           </text>
           <text id="/data/grp_preg_uti/preg_uti_notification:label">
@@ -5020,12 +5132,14 @@ OU
             <value>Ijans Ipertansif</value>
           </text>
           <text id="/data/grp_htn_urgency/htn_urgency_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Administre **1 Nifedipine 10mg liberasyon rapid** anba lang lan
 - Referans lopital imedyat</value>
           </text>
           <text id="/data/grp_htn_urgency/htn_urgency_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - (POU FÈ: konsèy yo pa nan pwotokòl swen yo - ajoute kòm espas vid pou kòmantè enfimyè yo)</value>
           </text>
           <text id="/data/grp_htn_urgency/htn_urgency_notification:label">
@@ -5050,11 +5164,13 @@ OU
             <value>Tansyon wo nivo 3</value>
           </text>
           <text id="/data/grp_htn_grade_3/htn_g3_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Refere imedyatman</value>
           </text>
           <text id="/data/grp_htn_grade_3/htn_g3_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - (POU FÈ: konsèy yo pa nan pwotokòl swen yo - ajoute kòm espas vid pou kòmantè enfimyè yo)</value>
           </text>
           <text id="/data/grp_htn_grade_3/htn_g3_notification:label">
@@ -5070,13 +5186,15 @@ OU
             <value>Konjesyon Serebral Aktif</value>
           </text>
           <text id="/data/grp_stroke_active/stroke_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Kontwole tansyon
 - Trete tansyon wo
 - Refere imedyatman</value>
           </text>
           <text id="/data/grp_stroke_active/stroke_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - (POU FÈ: konsèy yo pa nan pwotokòl swen yo - ajoute kòm espas vid pou kòmantè enfimyè yo)</value>
           </text>
           <text id="/data/grp_stroke_active/stroke_notification:label">
@@ -5092,13 +5210,15 @@ OU
             <value>Atak Ischemik Tanporè (TIA)</value>
           </text>
           <text id="/data/grp_tia/tia_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Kontwole tansyon
 - Trete tansyon wo
 - Referans ijan bay yon espesyalis lopital</value>
           </text>
           <text id="/data/grp_tia/tia_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - (POU FÈ: konsèy yo pa nan pwotokòl swen yo - ajoute kòm espas vid pou kòmantè enfimyè yo)</value>
           </text>
           <text id="/data/grp_tia/tia_notification:label">
@@ -5114,11 +5234,13 @@ OU
             <value>Sik nan san an twò ba anpil</value>
           </text>
           <text id="/data/grp_hypoglycemia/hypoglycemia_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Bay pasyan an sik touswit</value>
           </text>
           <text id="/data/grp_hypoglycemia/hypoglycemia_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - (POU FÈ: konsèy yo pa nan pwotokòl swen yo - ajoute kòm espas vid pou kòmantè enfimyè yo)</value>
           </text>
           <text id="/data/grp_hypoglycemia/hypoglycemia_notification:label">
@@ -5149,11 +5271,13 @@ OU
             <value>Dyabèt - Ipèglisemi grav</value>
           </text>
           <text id="/data/grp_diabetes_severe/diabetes_sev_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Refere imedyatman</value>
           </text>
           <text id="/data/grp_diabetes_severe/diabetes_sev_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - (POU FÈ: konsèy yo pa nan pwotokòl swen yo - ajoute kòm espas vid pou kòmantè enfimyè yo)</value>
           </text>
           <text id="/data/grp_diabetes_severe/diabetes_sev_notification:label">
@@ -5181,11 +5305,13 @@ OU
             <value>Risk pou Apendisit / Kolesistit</value>
           </text>
           <text id="/data/grp_appendicitis/appendicitis_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Voye lopital imedyatman</value>
           </text>
           <text id="/data/grp_appendicitis/appendicitis_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - (POU FÈ: konsèy yo pa nan pwotokòl swen yo - ajoute kòm espas vid pou kòmantè enfimyè yo)</value>
           </text>
           <text id="/data/grp_appendicitis/appendicitis_notification:label">
@@ -5201,12 +5327,14 @@ OU
             <value>Risk pou pran kolera</value>
           </text>
           <text id="/data/grp_cholera/cholera_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Kòmanse IV Ringer's Lactate si dezidratasyon grav
 - Voye lopital la oswa nan yon sant tretman kolera ki prepare ak SRO</value>
           </text>
           <text id="/data/grp_cholera/cholera_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - (POU FÈ: konsèy yo pa nan pwotokòl swen yo - ajoute kòm espas vid pou kòmantè enfimyè yo)</value>
           </text>
           <text id="/data/grp_cholera/cholera_notification:label">
@@ -5222,14 +5350,16 @@ OU
             <value>Gastrit / Ilsè (Grav)</value>
           </text>
           <text id="/data/grp_gastritis_serious/gastritis_sev_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Administre **20cc jèl Litacid**
 - Administre **1 piki Omeprazole 40mg** nan misk (IM)
 - Administre **1 piki Buscopan 20mg** nan misk (IM)
 - Refere pasyan an</value>
           </text>
           <text id="/data/grp_gastritis_serious/gastritis_sev_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - (POU FÈ: konsèy yo pa nan pwotokòl swen yo - ajoute kòm espas vid pou kòmantè enfimyè yo)</value>
           </text>
           <text id="/data/grp_gastritis_serious/gastritis_sev_notification:label">
@@ -5260,12 +5390,14 @@ OU
             <value>Dyare ak san (posib disantri)</value>
           </text>
           <text id="/data/grp_bloody_diarrhea/bloody_diarrhea_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Bay **1 sachè SRO** pou reyidratasyon
 - (POU FÈ: tretman antibyotik pou disantri pa nan pwotokòl swen granmoun yo - ajoute kòm espas vid pou kòmantè klinik)</value>
           </text>
           <text id="/data/grp_bloody_diarrhea/bloody_diarrhea_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - Bwè anpil likid pwòp ki trete
 - Ale lopital si sa pa amelyore nan 48 èdtan
 - Lave men ak dlo ak savon apre twalèt ak anvan manje</value>
@@ -5289,12 +5421,14 @@ OU
             <value>Risk pou tibèkiloz</value>
           </text>
           <text id="/data/grp_tuberculosis/tb_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Referans pou dyagnostik ak tretman
 - Enfòme epi motive pasyan an ke tretman pou tibèkiloz la konplètman gratis</value>
           </text>
           <text id="/data/grp_tuberculosis/tb_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - (POU FÈ: konsèy yo pa nan pwotokòl swen yo - ajoute kòm espas vid pou kòmantè enfimyè yo)</value>
           </text>
           <text id="/data/grp_tuberculosis/tb_notification:label">
@@ -5313,11 +5447,13 @@ OU
             <value>Pasyan an gen siy danje. REFERE L IJAN nan lopital.</value>
           </text>
           <text id="/data/grp_malaria_pos/malaria_pos_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Distribye **10 grenn klorokin 150mg** pou pran jan sa a: 4 grenn nan premye jou a, 3 grenn nan dezyèm jou a, 3 grenn nan twazyèm jou a.</value>
           </text>
           <text id="/data/grp_malaria_pos/malaria_pos_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - Konseye pasyan an pou l bwè anpil likid
 - Konseye pasyan an pou l veye siy danje tankou chanjman konsyans, detrès respiratwa, oswa doulè nan vant
 - Si pasyan an remake nenpòt siy danje, ale lopital.</value>
@@ -5344,12 +5480,14 @@ OU
             <value>Tansyon wo jestasyonèl (lejè)</value>
           </text>
           <text id="/data/grp_gestational_htn_mild/gest_htn_mild_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Distribye **30 Nifedipine 20mg** pou pran yon fwa pa jou
 - Voye pasyan an nan klinik prenatal regilye a.</value>
           </text>
           <text id="/data/grp_gestational_htn_mild/gest_htn_mild_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - Enfòme pasyan an pou l pa tann twò lontan pou l ale nan klinik prenatal la
 - Enfòme pasyan an pou l diminye konsomasyon sèl la</value>
           </text>
@@ -5375,12 +5513,14 @@ OU
             <value>Tansyon wo nivo 2</value>
           </text>
           <text id="/data/grp_htn_grade_2/htn_g2_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Distribye **30 Idroklorotiyazid 25mg** pou pran chak maten
 - Distribye **60 Enalapril 10mg** pou pran de fwa pa jou</value>
           </text>
           <text id="/data/grp_htn_grade_2/htn_g2_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - Ale lopital si gen siy danje: vizyon twoub, maltèt, rèd nan kou, oswa difikilte pou pale.
 - Rejim alimantè ki an sante: diminye sèl, diminye manje fri, epi manje plis fwi ak legim.
 - Bay konsèy sou nesesite pou pa janm sispann pran medikaman an.
@@ -5411,11 +5551,13 @@ OU
             <value>Tansyon wo nivo 1</value>
           </text>
           <text id="/data/grp_htn_grade_1/htn_g1_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Distribye **30 Idroklorotiyazid 25mg** pou pran chak maten</value>
           </text>
           <text id="/data/grp_htn_grade_1/htn_g1_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - Ale lopital si gen siy danje: vizyon twoub, maltèt, rèd nan kou, oswa difikilte pou pale.
 - Rejim alimantè ki an sante: diminye sèl, diminye manje fri, epi manje plis fwi ak legim.
 - Bay konsèy sou nesesite pou pa janm sispann pran medikaman an.
@@ -5443,11 +5585,13 @@ OU
             <value>Ansyen / Anvan Aksidan Serebrovaskilè</value>
           </text>
           <text id="/data/grp_old_stroke/old_stroke_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Trete tansyon wo pou anpeche nouvo konjesyon serebral</value>
           </text>
           <text id="/data/grp_old_stroke/old_stroke_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - Konsèy sou mobilizasyon ak bezwen pou fè egzèsis fizik dou regilyèman</value>
           </text>
           <text id="/data/grp_old_stroke/old_stroke_notification:label">
@@ -5463,7 +5607,8 @@ OU
             <value>Dyabèt - Ipèglisemi</value>
           </text>
           <text id="/data/grp_diabetes_mod/diabetes_mod_protocol1:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - **Metformin 500mg** ak dejene pandan 1 semèn. Repete mezi glikoz nan san an nan 1-2 semèn.
 - Distribye **7 Metformin 500mg**</value>
           </text>
@@ -5471,11 +5616,13 @@ OU
             <value> Kounye a, pasyan an ap pran <output value=" /data/_metformin_dosage "/>. Si li byen tolere, pasyan an ka kòmanse pran 500mg de fwa pa jou avèk repa. Èske w ap bay pasyan an Metformin 500mg?</value>
           </text>
           <text id="/data/grp_diabetes_mod/diabetes_mod_protocol2_1:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Distribye **60 Metformin 500mg** pou pran de fwa pa jou avèk repa yo.</value>
           </text>
           <text id="/data/grp_diabetes_mod/diabetes_mod_protocol2_2:label">
-            <value>Pwotokòl: 
+            <value>#### Pwotokòl:
+
 - Pa distribye okenn medikaman
 - Bay konsèy</value>
           </text>
@@ -5483,31 +5630,37 @@ OU
             <value> Pasyan an ap pran <output value=" /data/_metformin_dosage "/> kounye a. Si kontwòl glisemi a pa ase, li rekòmande pou ogmante dòz la pa 500mg/jou jan li tolere. Èske ou ta renmen ogmante dòz li a?</value>
           </text>
           <text id="/data/grp_diabetes_mod/diabetes_mod_protocol3_1:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Distribye **90 Metformin 500mg** pou pran 750mg de fwa pa jou avèk repa yo.</value>
           </text>
           <text id="/data/grp_diabetes_mod/diabetes_mod_protocol3_2:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Distribye **60 Metformin 500mg** pou pran de fwa pa jou avèk repa yo.</value>
           </text>
           <text id="/data/grp_diabetes_mod/diabetes_mod_protocol4:label">
             <value> Pasyan an ap pran <output value=" /data/_metformin_dosage "/> kounye a. Rezilta jodi a yo endike kontwòl glisemi a rete ensifizan, yo konseye pou ogmante dòz la pa 500mg/jou jan yo tolere l. Èske ou ta renmen ogmante dòz yo a?</value>
           </text>
           <text id="/data/grp_diabetes_mod/diabetes_mod_protocol4_1:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Distribye **120 Metformin 500mg** pou pran 1000mg de fwa pa jou avèk repa yo.</value>
           </text>
           <text id="/data/grp_diabetes_mod/diabetes_mod_protocol4_2:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Distribye **90 Metformin 500mg** pou pran 750mg de fwa pa jou avèk repa yo.</value>
           </text>
           <text id="/data/grp_diabetes_mod/diabetes_mod_protocol5:label">
             <value> Pasyan an ap pran <output value=" /data/_metformin_dosage "/> kounye a. Sa a se dòz maksimòm nan.
-Pwotokòl:
+#### Pwotokòl:
+
 - Distribye **120 Metformin 500mg**</value>
           </text>
           <text id="/data/grp_diabetes_mod/diabetes_mod_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - Manje repa regilyèman epi evite sote repa
 - Diminye manje ak bwason ki gen sik ajoute, tankou bwason gazez, ji sikre, sirèt, gato, ak patisri
 - Limite gwo pòsyon diri, pen, pasta, ak lòt lanmidon rafine
@@ -5550,13 +5703,15 @@ Pwotokòl:
             <value>Ipèglisemi lejè</value>
           </text>
           <text id="/data/grp_diabetes_mild/diabetes_mild_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Eksplike ke sik nan san an pi wo pase nòmal men li pa wo nan yon nivo ki danjere.
 - Retounen pou yon lòt tès glikoz nan san nan 2-4 semèn pou konfime.
 - Enfòme pasyan an pou l pa manje anvan l repete tès glikoz nan san an.</value>
           </text>
           <text id="/data/grp_diabetes_mild/diabetes_mild_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - Manje repa regilyèman epi evite sote repa
 - Diminye manje ak bwason ki gen sik ajoute, tankou bwason gazez, ji sikre, sirèt, gato, ak patisri
 - Limite gwo pòsyon diri, pen, pasta, ak lòt lanmidon rafine
@@ -5590,23 +5745,27 @@ Pwotokòl:
             <value>Gastrit / Ilsè</value>
           </text>
           <text id="/data/grp_gastritis_mild/gastritis_mild_protocol_negative_pylori:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Distribye **28 Omeprazole 20mg** pou pran de fwa pa jou pandan 14 jou
 - Distribye **20cc jèl Litacid** pou pran 30 minit apre repa yo.</value>
           </text>
           <text id="/data/grp_gastritis_mild/gastritis_mild_protocol_positive_pylori:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Distribye **28 Omeprazole 20mg** pou pran de fwa pa jou pandan 14 jou
 - Distribye **20cc Litacid jèl** pou pran 30 minit apre repa yo.
 - Distribye **42 Amoksisilin 500mg** pou pran 3 fwa pa jou pandan 14 jou
 - Distribye **42 Metronidazole 500mg** pou pran 3 fwa pa jou pandan 14 jou</value>
           </text>
           <text id="/data/grp_gastritis_mild/gastritis_mild_counseling_hpylori_negative:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - Konsèy dyetetik: Pa gen epis, evite manje fri ak manje ki deklanche sentòm yo, bwason gazez, kafe ak manje sale, manje ti repa souvan, pa manje apre 6:00 PM, bwè anpil likid menm lè ou pa gen apeti.</value>
           </text>
           <text id="/data/grp_gastritis_mild/gastritis_mild_counseling_hpylori_positive:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - Konsèy dyetetik: Pa gen epis, evite manje fri ak manje ki deklanche sentòm yo, bwason gazez, kafe ak manje sale, manje ti repa souvan, pa manje apre 6:00 PM, bwè anpil likid menm lè ou pa gen apeti.
 - Avèti pasyan an ke l ap oblije fini tretman konplè a osinon pwoblèm nan ap retounen.
 - Avèti pasyan an ke li ka gen kè plen. Pou diminye sa, pran l pandan l ap manje, epi bwè anpil likid.
@@ -5652,12 +5811,14 @@ Pwotokòl:
             <value>Enfeksyon posib ak Ameba oswa Giardia</value>
           </text>
           <text id="/data/grp_amoeba_giardia/amoeba_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Si genyen, distribye **12 grenn Tinidazol 500mg** pou pran 4 grenn yon fwa pa jou pandan 3 jou
 - Si pa genyen Tinidazol, distribye **15 grenn Metronidazol 500mg** pou pran 1 grenn 3 fwa pa jou pandan 5 jou</value>
           </text>
           <text id="/data/grp_amoeba_giardia/amoeba_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - (POU FÈ: konsèy yo pa nan pwotokòl swen yo - ajoute kòm espas vid pou kòmantè enfimyè yo)</value>
           </text>
           <text id="/data/grp_amoeba_giardia/amoeba_notification:label">
@@ -5688,11 +5849,13 @@ Pwotokòl:
             <value>Dyare egi</value>
           </text>
           <text id="/data/grp_acute_diarrhea/diarrhea_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Administre **SRO**</value>
           </text>
           <text id="/data/grp_acute_diarrhea/diarrhea_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - (POU FÈ: konsèy yo pa nan pwotokòl swen yo - ajoute kòm espas vid pou kòmantè enfimyè yo)</value>
           </text>
           <text id="/data/grp_acute_diarrhea/diarrhea_notification:label">
@@ -5717,13 +5880,15 @@ Pwotokòl:
             <value>Asm</value>
           </text>
           <text id="/data/grp_asthma/asthma_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Administre yon nebulizatè pou tretman imedya
 - Administre **1 Dexamethasone IM 8mg**
 - Distribye **14 grenn Salbutamol 4mg** pou pran 2 fwa pa jou pandan 7 jou</value>
           </text>
           <text id="/data/grp_asthma/asthma_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - Si kondisyon an pa amelyore apre de jou, ale lopital.</value>
           </text>
           <text id="/data/grp_asthma/asthma_notification:label">
@@ -5751,11 +5916,13 @@ Pwotokòl:
             <value>Risk pou nemoni</value>
           </text>
           <text id="/data/grp_pneumonia/pneumonia_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Distribye **15 grenn amoksisilin 500mg** pou pran 3 fwa pa jou pandan 5 jou.</value>
           </text>
           <text id="/data/grp_pneumonia/pneumonia_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - Konseye pasyan an pou l pran tretman antibyotik 5 jou a nèt menm si l santi l pi byen
 - Konseye pasyan an pou l ale lopital si pa gen amelyorasyon apre de jou.</value>
           </text>
@@ -5781,11 +5948,13 @@ Pwotokòl:
             <value>Sendwòm grip la</value>
           </text>
           <text id="/data/grp_flu_like/flu_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - (TODO: Sendwòm grip la pa enkli nan pwotokòl swen pou granmoun)</value>
           </text>
           <text id="/data/grp_flu_like/flu_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - (POU FÈ: konsèy yo pa nan pwotokòl swen yo - ajoute kòm espas vid pou kòmantè enfimyè yo)</value>
           </text>
           <text id="/data/grp_flu_like/flu_notification:label">
@@ -5804,11 +5973,13 @@ Pwotokòl:
             <value>Tès malarya pasyan an pa klè. Refè tès la si ou kapab.</value>
           </text>
           <text id="/data/grp_malaria_neg/malaria_neg_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Distribye **18 grenn Parasetamol 500mg** pou pran 1-2 grenn 3 fwa pa jou pandan 3 jou.</value>
           </text>
           <text id="/data/grp_malaria_neg/malaria_neg_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - Konseye pasyan an pou l bwè anpil likid
 - Konseye pasyan an pou l veye siy danje tankou chanjman konsyans, detrès respiratwa, oswa doulè nan vant
 - Si pasyan an remake nenpòt siy danje, ale lopital.</value>
@@ -5838,12 +6009,14 @@ Pwotokòl:
             <value>Risk pou trape MST (Ilsè / Sifilis)</value>
           </text>
           <text id="/data/grp_std_ulcer/std_ulcer_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Administre **1 dòz 2.4 milyon inite Benzathine Penisilin IM** (bay dousman!)
 - Trete tout patnè seksyèl yo</value>
           </text>
           <text id="/data/grp_std_ulcer/std_ulcer_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - Bay konsèy sou itilizasyon kapòt
 - Asire w ke tout patnè seksyèl yo resevwa tretman</value>
           </text>
@@ -5869,13 +6042,15 @@ Pwotokòl:
             <value>Risk pou MST (ekoulman)</value>
           </text>
           <text id="/data/grp_std_discharge/std_disc_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Distribye **6 Siprofloksasin 500mg** pou pran de fwa pa jou pandan 3 jou
 - Distribye **28 Doksisiklin 100mg** pou pran de fwa pa jou pandan 14 jou
 - Trete tout patnè seksyèl yo</value>
           </text>
           <text id="/data/grp_std_discharge/std_disc_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - Bay konsèy sou itilizasyon kapòt
 - Asire w ke tout patnè seksyèl yo resevwa tretman</value>
           </text>
@@ -5910,12 +6085,14 @@ Pwotokòl:
             <value>Enfeksyon nan aparèy urinè</value>
           </text>
           <text id="/data/grp_uti/uti_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Distribye **21 Siprofloxacin 500mg** pou pran 3 fwa pa jou pandan 7 jou
 - Ankouraje konsomasyon anpil likid</value>
           </text>
           <text id="/data/grp_uti/uti_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - Konseye pasyan an pou l bwè anpil dlo pwòp trete chak jou
 - Konseye pasyan an pou l pratike ijyèn pèsonèl li avèk dlo pwòp epi mete kilòt ki lach epi lave regilyèman
 - Asire pasyan an konprann li dwe pran tout tretman an menm lè l santi l pi byen
@@ -5949,14 +6126,16 @@ Pwotokòl:
             <value>Enpetigo oswa Folikulit</value>
           </text>
           <text id="/data/grp_impetigo/impetigo_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Netwaye maleng yo ak yon antiseptik
 - Vide pi a si li mou (likid anba po a)
 - Si gen maleng ki pi gwo pase 4cm, tras wouj, gangliyon sansib, oswa plizyè absè pandan 5 jou oswa plis, distribye (epi kòmanse imedyatman) **40 grenn Cloxacillin 500mg** pou pran 2 grenn 4 fwa pa jou (chak 6 èdtan) pandan 5 jou.
 - Aplike krèm antibyotik / ponmad trip antibyotik</value>
           </text>
           <text id="/data/grp_impetigo/impetigo_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - (POU FÈ: konsèy yo pa nan pwotokòl swen yo - ajoute kòm espas vid pou kòmantè enfimyè yo)</value>
           </text>
           <text id="/data/grp_impetigo/impetigo_notification:label">
@@ -5987,13 +6166,15 @@ Pwotokòl:
             <value>Gal</value>
           </text>
           <text id="/data/grp_scabies/scabies_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Aplike **losyon kalamin** pou trete gratèl
 - Distribye **1 boutèy 25% Benzyl Benzoate** pou aplike lannwit, repete pandan 3 jou apre lave
 - Si li parèt enfekte (wouj, cho, pi) distribye **40 grenn Cloxacillin 500mg** pou pran 2 grenn 4 fwa pa jou (chak 6 èdtan) pandan 5 jou</value>
           </text>
           <text id="/data/grp_scabies/scabies_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - Konseye pasyan an pou l trete tout moun nan kay la ki afekte
 - Konseye mezi ijyèn tankou lave dra ak rad ak dlo tyèd epi seche yo nan solèy la epi lave moun ki afekte yo</value>
           </text>
@@ -6028,14 +6209,16 @@ Pwotokòl:
             <value>Vè anèl (Tinea)</value>
           </text>
           <text id="/data/grp_ringworm/ringworm_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Distribye **1 boutèy krèm Ketoconazole**
 - Si li gaye anpil, bay **84 grenn griseofulvin 125mg** pou pran ak yon repa ki gen grès, 2 grenn yon fwa pa jou pandan 6 semèn
 - Si li nan cheve, raze cheve a
 - Si li sanble enfekte (wouj, cho, pi) distribye **40 grenn Cloxacillin 500mg** pou pran 2 grenn 4 fwa pa jou (chak 6 èdtan) pandan 5 jou</value>
           </text>
           <text id="/data/grp_ringworm/ringworm_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - (POU FÈ: konsèy yo pa nan pwotokòl swen yo - ajoute kòm espas vid pou kòmantè enfimyè yo)</value>
           </text>
           <text id="/data/grp_ringworm/ringworm_notification:label">
@@ -6078,11 +6261,13 @@ Pwotokòl:
             <value>Anemi modere</value>
           </text>
           <text id="/data/grp_moderate_anemia/anemia_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Distribye **14 grenn fè ak asid folik** pou pran 1 pa jou pandan 14 jou.</value>
           </text>
           <text id="/data/grp_moderate_anemia/anemia_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - Bay konsèy dyetetik sou manje ki rich an fè tankou fèy vèt (moringa, lyann panye, boujon manyok, boujon pwa), fwi, kawòt gratine ak bètrav wouj.</value>
           </text>
           <text id="/data/grp_moderate_anemia/anemia_notification:label">
@@ -6107,7 +6292,8 @@ Pwotokòl:
             <value>Referans pou Swen Je</value>
           </text>
           <text id="/data/grp_vision_refer/vision_refer_protocol:label">
-            <value>Pwotokòl :
+            <value>#### Pwotokòl :
+
 - Refere pasyan an bay yon klinik espesyalize pou swen je oswa yon sèvis oftalmoloji.
 - Bay konsèy sou pwoteksyon je ak ijyèn.</value>
           </text>
@@ -6115,7 +6301,8 @@ Pwotokòl:
             <value>Pasyan an bezwen referans pou swen je</value>
           </text>
           <text id="/data/grp_vision_refer/vision_refer_findings:label">
-            <value> Rezilta depistaj je:
+            <value> ###### Rezilta depistaj je:
+
 - Rezilta depistaj la: Referans nesesè
 - Doulè nan je: <output value=" /data/_eye_pain_label "/>
 - Vizyon twoub: <output value=" /data/_blurred_vision_label "/>
@@ -6129,7 +6316,8 @@ Pwotokòl:
 - Kòne twoub: <output value=" /data/_ext_hazy_cornea_label "/></value>
           </text>
           <text id="/data/grp_vision_refer/vision_refer_va:label">
-            <value> Vizyon:
+            <value> ###### Vizyon:
+
 - Je dwat, lwen: <output value=" /data/_va_distance_right_label "/>
 - Je gòch, lwen: <output value=" /data/_va_distance_left_label "/>
 - Pre: <output value=" /data/_va_near_both_label "/></value>
@@ -6162,7 +6350,8 @@ Pwotokòl:
             <value>Swen Blesi</value>
           </text>
           <text id="/data/grp_wound/wound_protocol:label">
-            <value>Pwotokòl :
+            <value>#### Pwotokòl :
+
 - Netwaye blesi a ak solisyon antiseptik epi mete pansman esteril.
 - Bay kalman ak antibyotik dapre pwotokòl klinik la.
 - Refere imedyatman si gen enfeksyon grav, gwo senyen ki pa rete, oswa si tisi fon yo touche.</value>
@@ -6171,7 +6360,8 @@ Pwotokòl:
             <value>Pasyan an gen yon evalyasyon blesi anrejistre</value>
           </text>
           <text id="/data/grp_wound/wound_findings:label">
-            <value> Rezilta evalyasyon blesi a:
+            <value> ###### Rezilta evalyasyon blesi a:
+
 - Pati nan kò a: <output value=" /data/_body_part_label "/>
 - Kalite blesi: <output value=" /data/_wound_types_label "/>
 - Gravite: <output value=" /data/_severity_level_label "/>
@@ -6190,7 +6380,8 @@ Pwotokòl:
             <value>Lòt Sentòm ki pa Klase</value>
           </text>
           <text id="/data/grp_other_symptoms/other_symptoms_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Evalye sentòm ki parèt yo, kontwole siy vital yo si sa nesesè.
 - Bay soulajman sentòm espesifik, konsèy sou fason pou viv, oubyen refere pasyan an bay yon espesyalis jan sa nesesè.</value>
           </text>
@@ -6198,7 +6389,8 @@ Pwotokòl:
             <value>Pasyan an gen lòt sentòm ki pa klase anrejistre</value>
           </text>
           <text id="/data/grp_other_symptoms/other_symptoms_findings:label">
-            <value> Sa nou jwenn sou lòt sentòm yo:
+            <value> ###### Sa nou jwenn sou lòt sentòm yo:
+
 - Sistèm prensipal nan kò a: <output value=" /data/_primary_body_system_label "/>
 - Gravite: <output value=" /data/_symptom_severity_label "/>
 - Dire: <output value=" /data/_other_symptom_duration_label "/>
@@ -6249,10 +6441,10 @@ Pwotokòl:
             <value>Chwazi Parasetamol oswa Fè ak Asid Folik si sa nesesè.</value>
           </text>
           <text id="/data/grp_additional_prescriptions/additional_med_protocol:label">
-            <value>Pwotokòl:
-- Distribye **28 grenn parasetamol 500mg** pou pran 1-2 grenn chak 6-8 èdtan jan sa nesesè.
+            <value>#### Pwotokòl:
 
-OSWA
+- Distribye **28 grenn parasetamol 500mg** pou pran 1-2 grenn chak 6-8 èdtan jan sa nesesè.
+**OSWA**
 - Distribye **14 grenn Fè + Asid Folik** pou pran 1 chak jou pandan 14 jou.</value>
           </text>
           <text id="/data/grp_additional_prescriptions/confirm_paracetamol_500mg_additional:label">

@@ -336,7 +336,7 @@
             <value> &lt;div style="margin-left:-2rem"&gt;Youth Health Checkup Summary for <output value=" /data/patient_name "/>&lt;/div&gt;</value>
           </text>
           <text id="/data/summary_header/summary_instructions:label">
-            <value>Clinical Findings &amp; Recommended Actions</value>
+            <value>Clinical Findings &amp; Recommended Actions&lt;style&gt;.question-label h4,.question-label h5,.question-label h6{display:block;margin:14px 0 10px !important;padding:7px 12px !important;font-size:17px !important;font-weight:bold !important;line-height:1.3;color:#1f2d3a !important;text-align:left;border-left:5px solid}.question-label h4{background:#dcebf7;border-color:#2a7ab8}.question-label h5{background:#e3f1e4;border-color:#4c9a56}.question-label h6{background:#ececec;border-color:#8a8a8a}.question-label h4::before,.question-label h5::before,.question-label h6::before{display:none !important}.or .question-label ul{margin:0 !important;padding:0 0 0 24px !important}.or .question-label ul li{list-style:disc outside !important;margin:0 0 9px !important;padding:0 !important;line-height:1.4}.or .question-label li span{line-height:1.4}&lt;/style&gt;</value>
           </text>
           <text id="/data/summary_header/res_urgent_ref:label">
             <value>&lt;div style="margin-left:-2rem"&gt;Urgent / Emergency Referral Required&lt;/div&gt;</value>
@@ -570,12 +570,14 @@
             <value>Pre-Eclampsia</value>
           </text>
           <text id="/data/grp_pre_eclampsia/pre_eclampsia_protocol:label">
-            <value>Protocol: 
+            <value>#### Protocol:
+
 - Administer **Nifedipine 20mg** immediately
 - Refer immediately to the hospital</value>
           </text>
           <text id="/data/grp_pre_eclampsia/pre_eclampsia_counseling:label">
-            <value>Counseling: 
+            <value>##### Counseling:
+
 - (TODO counseling not provided in care protocols - added as placeholder for nurse feedback)</value>
           </text>
           <text id="/data/grp_pre_eclampsia/pre_eclampsia_notification:label">
@@ -597,13 +599,15 @@
             <value>Threatened Miscarriage (&gt;20 wks)</value>
           </text>
           <text id="/data/grp_threatened_miscarriage_gt20/miscarriage_gt20_protocol:label">
-            <value>Protocol: 
+            <value>#### Protocol:
+
 - Administer **1 Nifedipine 20mg** immediately
 - Administer **1 Paracetamol 500mg** immediately
 - Immediate hospital referral.</value>
           </text>
           <text id="/data/grp_threatened_miscarriage_gt20/miscarriage_gt20_counseling:label">
-            <value>Counseling: 
+            <value>##### Counseling:
+
 - (TODO counseling not provided in care protocols - added as placeholder for nurse feedback)</value>
           </text>
           <text id="/data/grp_threatened_miscarriage_gt20/miscarriage_gt20_notification:label">
@@ -628,12 +632,14 @@
             <value>Threatened Miscarriage (&lt;20 wks)</value>
           </text>
           <text id="/data/grp_threatened_miscarriage_lt20/miscarriage_lt20_protocol:label">
-            <value>Protocol: 
+            <value>#### Protocol:
+
 - Administer **1 Paracetamol 500mg** immediately
 - Refer to the hospital immediately</value>
           </text>
           <text id="/data/grp_threatened_miscarriage_lt20/miscarriage_lt20_counseling:label">
-            <value>Counseling: 
+            <value>##### Counseling:
+
 - (TODO counseling not provided in care protocols - added as placeholder for nurse feedback)</value>
           </text>
           <text id="/data/grp_threatened_miscarriage_lt20/miscarriage_lt20_notification:label">
@@ -655,12 +661,14 @@
             <value>Gestational Hypertension (Severe)</value>
           </text>
           <text id="/data/grp_gestational_htn_sev/gest_htn_sev_protocol:label">
-            <value>Protocol: 
+            <value>#### Protocol:
+
 - Administer **1 Nifedipine 20mg** immediately
 - Refer to hospital immediately</value>
           </text>
           <text id="/data/grp_gestational_htn_sev/gest_htn_sev_counseling:label">
-            <value>Counseling: 
+            <value>##### Counseling:
+
 - (TODO counseling not provided in care protocols - added as placeholder for nurse feedback)</value>
           </text>
           <text id="/data/grp_gestational_htn_sev/gest_htn_sev_notification:label">
@@ -682,11 +690,13 @@
             <value>Genitourinary Infection in Pregnancy</value>
           </text>
           <text id="/data/grp_preg_uti/preg_uti_protocol:label">
-            <value>Protocol: 
+            <value>#### Protocol:
+
 - Distribute **21 Amoxicillin 500mg** to be taken 3 times/day for 7 days</value>
           </text>
           <text id="/data/grp_preg_uti/preg_uti_counseling:label">
-            <value>Counseling: 
+            <value>##### Counseling:
+
 - Provide hygiene counseling</value>
           </text>
           <text id="/data/grp_preg_uti/preg_uti_notification:label">
@@ -708,12 +718,14 @@
             <value>Severe Pneumonia</value>
           </text>
           <text id="/data/grp_pneumonia_severe/pneu_sev_protocol:label">
-            <value>Protocol:
+            <value>#### Protocol:
+
 - Administer **Metamizol 500mg/mL IM injection** based on weight
 - Refer URGENTLY to hospital immediately</value>
           </text>
           <text id="/data/grp_pneumonia_severe/pneu_sev_counseling:label">
-            <value>Counseling:
+            <value>##### Counseling:
+
 - Warn parent that immediate hospital evaluation is critical for the child's life
 - Keep patient calm and warm during transport</value>
           </text>
@@ -736,13 +748,15 @@
             <value>Gastritis</value>
           </text>
           <text id="/data/grp_gastritis/gastritis_protocol:label">
-            <value>Protocol:
+            <value>#### Protocol:
+
 - Administer **1 ORS packet** for rehydration
 - Distribute **1 bottle Litacid Gel 20cc** (1-2 tbsp 3 times daily between meals and before bed)
 - Refer urgently if vomiting is intractable or contains blood</value>
           </text>
           <text id="/data/grp_gastritis/gastritis_counseling:label">
-            <value>Counseling:
+            <value>##### Counseling:
+
 - Eat frequent small meals; avoid spicy, fried, salty, or acidic foods
 - Wash hands with soap before meals and after latrine use
 - Return to clinic if symptoms worsen</value>
@@ -769,12 +783,14 @@
             <value>Risk of Glomerulonephritis</value>
           </text>
           <text id="/data/grp_glomerulonephritis/gn_protocol:label">
-            <value>Protocol:
+            <value>#### Protocol:
+
 - Administer **1 dose Furosemide 20mg IM/IV**
 - Refer IMMEDIATELY to the hospital</value>
           </text>
           <text id="/data/grp_glomerulonephritis/gn_counseling:label">
-            <value>Counseling:
+            <value>##### Counseling:
+
 - Explain urgency of hospital management due to kidney involvement and high blood pressure
 - Monitor urine output and edema</value>
           </text>
@@ -797,13 +813,15 @@
             <value>Risk of Syphilis (Genital Ulcer)</value>
           </text>
           <text id="/data/grp_syphilis/syphilis_protocol:label">
-            <value>Protocol:
+            <value>#### Protocol:
+
 - Administer **Benzathine Penicillin 2.4 MUI IM injection** (give slowly!)
 - Treat all sexual partners
 - Provide counseling on condom use</value>
           </text>
           <text id="/data/grp_syphilis/syphilis_counseling:label">
-            <value>Counseling:
+            <value>##### Counseling:
+
 - Practice safe sex and consistent condom use
 - Ensure all sexual partners receive full treatment to avoid reinfection</value>
           </text>
@@ -826,13 +844,15 @@
             <value>Risk of Other STD (Discharge)</value>
           </text>
           <text id="/data/grp_other_std/other_std_protocol:label">
-            <value>Protocol:
+            <value>#### Protocol:
+
 - Distribute **6 Ciprofloxacin 500mg tablets** to be taken twice daily for 3 days
 - Distribute **28 Doxycycline 100mg tablets** to be taken twice daily for 14 days
 - Treat all sexual partners</value>
           </text>
           <text id="/data/grp_other_std/other_std_counseling:label">
-            <value>Counseling:
+            <value>##### Counseling:
+
 - Strictly adhere to the full course of antibiotics
 - All sexual partners must be treated simultaneously
 - Use condoms consistently</value>
@@ -865,12 +885,14 @@
             <value>Gestational Hypertension (Mild)</value>
           </text>
           <text id="/data/grp_gestational_htn_mild/gest_htn_mild_protocol:label">
-            <value>Protocol: 
+            <value>#### Protocol:
+
 - Distribute **30 Nifedipine 20mg** to be taken once daily
 - Refer to regular prenatal clinic</value>
           </text>
           <text id="/data/grp_gestational_htn_mild/gest_htn_mild_counseling:label">
-            <value>Counseling: 
+            <value>##### Counseling:
+
 - Inform the patient to not wait too long to go to the prenatal clinic
 - Inform the patient to reduce salt consumption</value>
           </text>
@@ -893,12 +915,14 @@
             <value>Pneumonia</value>
           </text>
           <text id="/data/grp_pneumonia/pneu_yellow_protocol:label">
-            <value>Protocol:
+            <value>#### Protocol:
+
 - Distribute **21 Amoxicillin 500mg tablets** to be taken 3 times daily for 7 days
 - Distribute **Acetaminophen 500mg tablets** based on weight to be taken 3 times daily for 3 days</value>
           </text>
           <text id="/data/grp_pneumonia/pneu_yellow_counseling:label">
-            <value>Counseling:
+            <value>##### Counseling:
+
 - Complete the full 7-day course of antibiotics even if feeling better
 - Go to the hospital if fever does not go down or respiratory distress worsens
 - Drink plenty of liquids (soup, juice, treated water)</value>
@@ -925,12 +949,14 @@
             <value>Flu-Like Syndrome</value>
           </text>
           <text id="/data/grp_flu_like/flu_protocol:label">
-            <value>Protocol:
+            <value>#### Protocol:
+
 - Distribute anti-flu supportive care medication
 - If green nasal discharge is present, distribute **15 Amoxicillin 500mg tablets** (taken 3 times daily for 5 days)</value>
           </text>
           <text id="/data/grp_flu_like/flu_counseling:label">
-            <value>Counseling:
+            <value>##### Counseling:
+
 - Get adequate rest and drink plenty of fluids
 - Use saline nasal drops to clear nasal passages
 - Watch out for danger signs: high fever and breathing difficulty</value>
@@ -957,12 +983,14 @@
             <value>Tonsillitis</value>
           </text>
           <text id="/data/grp_tonsillitis/tonsillitis_protocol:label">
-            <value>Protocol:
+            <value>#### Protocol:
+
 - Distribute **15 Amoxicillin 500mg tablets** to be taken 3 times daily for 5 days
 - Distribute **Paracetamol 500mg tablets** based on weight to be taken 3 times daily for 3 days</value>
           </text>
           <text id="/data/grp_tonsillitis/tonsillitis_counseling:label">
-            <value>Counseling:
+            <value>##### Counseling:
+
 - Complete full 5-day antibiotic regimen even if throat feels better
 - Drink warm soothing liquids and eat soft foods
 - Nurse will follow up in 7 days</value>
@@ -989,13 +1017,15 @@
             <value>Dehydration</value>
           </text>
           <text id="/data/grp_dehydration/dehydration_protocol:label">
-            <value>Protocol:
+            <value>#### Protocol:
+
 - Administer on-site **ORS** rehydration
 - Distribute **3 packets of ORS** for home therapy
 - Distribute **10 Zinc 20mg tablets** to be taken 1 tablet daily for 10 days</value>
           </text>
           <text id="/data/grp_dehydration/dehydration_counseling:label">
-            <value>Counseling:
+            <value>##### Counseling:
+
 - Prepare each ORS packet in 1 liter of clean treated water
 - Give frequent sips after every loose stool
 - Return immediately if child becomes lethargic or vomiting prevents drinking</value>
@@ -1022,12 +1052,14 @@
             <value>Bacterial or Parasitic Dysentery</value>
           </text>
           <text id="/data/grp_dysentery/dysentery_protocol:label">
-            <value>Protocol:
+            <value>#### Protocol:
+
 - Distribute **Ciprofloxacin 500mg tablets** based on weight twice daily for 3 days (&lt;35kg: 3 tablets; &gt;=35kg: 6 tablets)
 - Administer **1 ORS packet** for rehydration</value>
           </text>
           <text id="/data/grp_dysentery/dysentery_counseling:label">
-            <value>Counseling:
+            <value>##### Counseling:
+
 - Maintain hydration with plenty of clean treated fluids
 - Go to the hospital if condition does not improve within 48 hours
 - Wash hands with soap and water after defecation and before eating</value>
@@ -1060,13 +1092,15 @@
             <value>Impetigo or Folliculitis</value>
           </text>
           <text id="/data/grp_impetigo/impetigo_protocol:label">
-            <value>Protocol:
+            <value>#### Protocol:
+
 - Clean sores with antiseptic and drain pus if fluctuant
 - Apply Triple Antibiotic Ointment until healed
 - If lesions &gt;4cm, red streaks, or multiple abscesses: distribute **Cloxacillin 500mg** every 6 hours for 5 days (15-39.9kg: 20 tabs; &gt;=40kg: 40 tabs)</value>
           </text>
           <text id="/data/grp_impetigo/impetigo_counseling:label">
-            <value>Counseling:
+            <value>##### Counseling:
+
 - Practice diligent hygiene; wash affected area with clean water and soap
 - Avoid scratching lesions to prevent spreading
 - URGENT referral if child develops fever or infection spreads to muscle</value>
@@ -1096,13 +1130,15 @@
             <value>Ringworm (Tinea)</value>
           </text>
           <text id="/data/grp_ringworm/ringworm_protocol:label">
-            <value>Protocol:
+            <value>#### Protocol:
+
 - Distribute **1 tube Ketoconazole Antifungal Cream** (apply twice daily for 2 weeks)
 - If extensive: distribute **84 Griseofulvin 125mg tablets** (2 tablets daily with fatty meal for 6 weeks)
 - If infected: add **Cloxacillin 500mg** for 5 days (15-39.9kg: 20 tabs; &gt;=40kg: 40 tabs)</value>
           </text>
           <text id="/data/grp_ringworm/ringworm_counseling:label">
-            <value>Counseling:
+            <value>##### Counseling:
+
 - Wash skin with soap before applying cream
 - If located in scalp, shave hair to facilitate treatment
 - Do not share hats, towels, combs, or bedding</value>
@@ -1144,13 +1180,15 @@
             <value>Scabies</value>
           </text>
           <text id="/data/grp_scabies/scabies_protocol:label">
-            <value>Protocol:
+            <value>#### Protocol:
+
 - Apply **Calamine lotion** to relieve itching
 - Distribute **1 bottle Benzyl Benzoate 25% lotion** (apply at night, repeat for 3 days after washing)
 - If infected: add **Cloxacillin 500mg** for 5 days (15-39.9kg: 20 tabs; &gt;=40kg: 40 tabs)</value>
           </text>
           <text id="/data/grp_scabies/scabies_counseling:label">
-            <value>Counseling:
+            <value>##### Counseling:
+
 - Treat all members of the household at the same time
 - Wash bed sheets, blankets, and clothes in hot water and hang in the direct sun
 - Wash affected persons thoroughly before application</value>
@@ -1183,12 +1221,14 @@
             <value>Urinary Tract Infection</value>
           </text>
           <text id="/data/grp_uti/uti_protocol:label">
-            <value>Protocol:
+            <value>#### Protocol:
+
 - Distribute **Trimethoprim/Sulfamethoxazole 400/80mg tablets** twice daily for 7 days (15-24.9kg: 14 tabs; &gt;=25kg: 28 tabs)
 - Encourage generous fluid intake</value>
           </text>
           <text id="/data/grp_uti/uti_counseling:label">
-            <value>Counseling:
+            <value>##### Counseling:
+
 - Drink plenty of clean treated water throughout the day
 - Practice personal hygiene with clean water; wear loose cotton underwear
 - Take the full treatment even after symptoms resolve
@@ -1213,12 +1253,14 @@
             <value>Moderate Anemia</value>
           </text>
           <text id="/data/grp_anemia/anemia_protocol:label">
-            <value>Protocol:
+            <value>#### Protocol:
+
 - Distribute **14 Iron + Folic Acid tablets** to be taken 1 tablet daily for 14 days
 - Distribute **1 Albendazole 400mg tablet** for deworming</value>
           </text>
           <text id="/data/grp_anemia/anemia_counseling:label">
-            <value>Counseling:
+            <value>##### Counseling:
+
 - Provide dietary counseling on iron-rich foods: green leaves (moringa, panzou, boujon pwa), fruits, carrots, beets
 - Drink clean water and practice good food hygiene</value>
           </text>
@@ -1244,12 +1286,14 @@
             <value>Vision Referral Details</value>
           </text>
           <text id="/data/grp_vision_refer/vision_va_disp:label">
-            <value> Visual acuity:
+            <value> ###### Visual acuity:
+
 - Right eye, distance: <output value=" /data/_va_distance_right_label "/>
 - Left eye, distance: <output value=" /data/_va_distance_left_label "/></value>
           </text>
           <text id="/data/grp_vision_refer/vision_refer_protocol:label">
-            <value>Protocol:
+            <value>#### Protocol:
+
 - Refer patient to appropriate service.
 - Provide counseling on eye protection and hygiene.</value>
           </text>
@@ -1272,13 +1316,15 @@
             <value>Wound Care Details</value>
           </text>
           <text id="/data/grp_wound/wound_protocol:label">
-            <value>Protocol:
+            <value>#### Protocol:
+
 - Clean wound with antiseptic solution and apply sterile dressing.
 - Administer analgesics and antibiotics as indicated by clinical protocol.
 - Refer immediately if severe infection, active heavy bleeding, or deep tissue involvement.</value>
           </text>
           <text id="/data/grp_wound/wound_findings:label">
-            <value> Wound Assessment Findings:
+            <value> ###### Wound Assessment Findings:
+
 - Body Part: <output value=" /data/_body_part_label "/>
 - Wound Type: <output value=" /data/_wound_types_label "/>
 - Severity: <output value=" /data/_severity_level_label "/>
@@ -1294,12 +1340,14 @@
             <value>Other Symptoms Details</value>
           </text>
           <text id="/data/grp_other_symptoms/other_symptoms_protocol:label">
-            <value>Protocol:
+            <value>#### Protocol:
+
 - Evaluate presenting symptoms, monitor vital signs if necessary.
 - Provide targeted symptom relief, lifestyle advice, or refer to specialist as required.</value>
           </text>
           <text id="/data/grp_other_symptoms/other_symptoms_findings:label">
-            <value> Other Symptoms Findings:
+            <value> ###### Other Symptoms Findings:
+
 - Primary Body System: <output value=" /data/_primary_body_system_label "/>
 - Severity: <output value=" /data/_symptom_severity_label "/>
 - Duration: <output value=" /data/_other_symptom_duration_label "/>
@@ -1344,9 +1392,10 @@
             <value>Select Paracetamol or Iron and Folic Acid if needed.</value>
           </text>
           <text id="/data/grp_additional_prescriptions/additional_med_protocol:label">
-            <value>Protocol:
+            <value>#### Protocol:
+
 - Distribute **20 Paracetamol 500mg tablets** to be taken every 6-8 hours as needed
-OR
+**OR**
 - Distribute **14 Iron + Folic Acid tablets** to be taken 1 daily for 14 days</value>
           </text>
           <text id="/data/grp_additional_prescriptions/confirm_paracetamol_500mg_additional:label">
@@ -1484,7 +1533,7 @@ OR
             <value> &lt;div style="margin-left:-2rem"&gt;Résumé du bilan de santé pour adolescents de <output value=" /data/patient_name "/>&lt;/div&gt;</value>
           </text>
           <text id="/data/summary_header/summary_instructions:label">
-            <value>Résultats cliniques et actions recommandées</value>
+            <value>Résultats cliniques et actions recommandées&lt;style&gt;.question-label h4,.question-label h5,.question-label h6{display:block;margin:14px 0 10px !important;padding:7px 12px !important;font-size:17px !important;font-weight:bold !important;line-height:1.3;color:#1f2d3a !important;text-align:left;border-left:5px solid}.question-label h4{background:#dcebf7;border-color:#2a7ab8}.question-label h5{background:#e3f1e4;border-color:#4c9a56}.question-label h6{background:#ececec;border-color:#8a8a8a}.question-label h4::before,.question-label h5::before,.question-label h6::before{display:none !important}.or .question-label ul{margin:0 !important;padding:0 0 0 24px !important}.or .question-label ul li{list-style:disc outside !important;margin:0 0 9px !important;padding:0 !important;line-height:1.4}.or .question-label li span{line-height:1.4}&lt;/style&gt;</value>
           </text>
           <text id="/data/summary_header/res_urgent_ref:label">
             <value>&lt;div style="margin-left:-2rem"&gt;Orientation urgente/en urgence requise&lt;/div&gt;</value>
@@ -1718,12 +1767,14 @@ OR
             <value>Pré-éclampsie</value>
           </text>
           <text id="/data/grp_pre_eclampsia/pre_eclampsia_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
+
 - Administrer immédiatement **20 mg de nifédipine**
 - Référer immédiatement à l'hôpital</value>
           </text>
           <text id="/data/grp_pre_eclampsia/pre_eclampsia_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
+
 - (À FAIRE : conseils non fournis dans les protocoles de soins ; ajouté en attendant les commentaires des infirmières)</value>
           </text>
           <text id="/data/grp_pre_eclampsia/pre_eclampsia_notification:label">
@@ -1745,16 +1796,15 @@ OR
             <value>Menace de fausse couche (&gt;20 semaines)</value>
           </text>
           <text id="/data/grp_threatened_miscarriage_gt20/miscarriage_gt20_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
 
 - Administrer immédiatement **1 comprimé de nifédipine 20 mg**
-
 - Administrer immédiatement **1 comprimé de paracétamol 500 mg**
-
 - Orientation immédiate vers un hôpital.</value>
           </text>
           <text id="/data/grp_threatened_miscarriage_gt20/miscarriage_gt20_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
+
 - (À FAIRE : conseils non fournis dans les protocoles de soins ; ajouté en attendant les commentaires des infirmières)</value>
           </text>
           <text id="/data/grp_threatened_miscarriage_gt20/miscarriage_gt20_notification:label">
@@ -1779,12 +1829,14 @@ OR
             <value>Menace de fausse couche (&lt;20 semaines)</value>
           </text>
           <text id="/data/grp_threatened_miscarriage_lt20/miscarriage_lt20_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
+
 - Administrer immédiatement **1 comprimé de paracétamol 500 mg**
 - Référer immédiatement à l'hôpital</value>
           </text>
           <text id="/data/grp_threatened_miscarriage_lt20/miscarriage_lt20_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
+
 - (À FAIRE : conseils non fournis dans les protocoles de soins ; ajouté en attendant les commentaires des infirmières)</value>
           </text>
           <text id="/data/grp_threatened_miscarriage_lt20/miscarriage_lt20_notification:label">
@@ -1806,12 +1858,14 @@ OR
             <value>Hypertension gestationnelle (sévère)</value>
           </text>
           <text id="/data/grp_gestational_htn_sev/gest_htn_sev_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
+
 - Administrer immédiatement **1 comprimé de nifédipine 20 mg**
 - Référer immédiatement à l'hôpital</value>
           </text>
           <text id="/data/grp_gestational_htn_sev/gest_htn_sev_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
+
 - (À FAIRE : conseils non fournis dans les protocoles de soins ; ajouté en attendant les commentaires des infirmières)</value>
           </text>
           <text id="/data/grp_gestational_htn_sev/gest_htn_sev_notification:label">
@@ -1833,12 +1887,12 @@ OR
             <value>Infection génito-urinaire pendant la grossesse</value>
           </text>
           <text id="/data/grp_preg_uti/preg_uti_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
 
-Distribuer **21 comprimés d'amoxicilline 500 mg** à prendre 3 fois par jour pendant 7 jours</value>
+- Distribuer **21 comprimés d'amoxicilline 500 mg** à prendre 3 fois par jour pendant 7 jours</value>
           </text>
           <text id="/data/grp_preg_uti/preg_uti_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
 
 - Fournir des conseils en matière d'hygiène</value>
           </text>
@@ -1861,12 +1915,14 @@ Distribuer **21 comprimés d'amoxicilline 500 mg** à prendre 3 fois par jour pe
             <value>Pneumonie grave</value>
           </text>
           <text id="/data/grp_pneumonia_severe/pneu_sev_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
+
 - Administrer du **métamizole 500 mg/ml en injection IM** selon le poids
 - Référer D'URGENCE à l'hôpital immédiatement</value>
           </text>
           <text id="/data/grp_pneumonia_severe/pneu_sev_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
+
 - Avertir les parents qu'une évaluation hospitalière immédiate est vitale
 - Garder le patient au calme et au chaud pendant le transport</value>
           </text>
@@ -1889,13 +1945,15 @@ Distribuer **21 comprimés d'amoxicilline 500 mg** à prendre 3 fois par jour pe
             <value>Gastrite</value>
           </text>
           <text id="/data/grp_gastritis/gastritis_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
+
 - Administrer **1 sachet de SRO** pour la réhydratation
 - Distribuer **1 flacon de gel Litacid 20 cc** (1-2 cuillères à soupe 3 fois par jour entre les repas et avant le coucher)
 - Référer d'urgence si les vomissements ne s'arrêtent pas ou contiennent du sang</value>
           </text>
           <text id="/data/grp_gastritis/gastritis_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
+
 - Manger de petits repas fréquents ; éviter les aliments épicés, frits, salés ou acides
 - Se laver les mains au savon avant les repas et après les latrines
 - Retourner au centre de santé si les symptômes s'aggravent</value>
@@ -1922,12 +1980,14 @@ Distribuer **21 comprimés d'amoxicilline 500 mg** à prendre 3 fois par jour pe
             <value>Risque de glomérulonéphrite</value>
           </text>
           <text id="/data/grp_glomerulonephritis/gn_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
+
 - Administrer **1 dose de furosémide 20 mg IM/IV**
 - Référer IMMÉDIATEMENT à l'hôpital</value>
           </text>
           <text id="/data/grp_glomerulonephritis/gn_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
+
 - Expliquer l'urgence d'une prise en charge à l'hôpital à cause de l'atteinte des reins et de la tension élevée
 - Surveiller la quantité d'urine et les œdèmes</value>
           </text>
@@ -1950,13 +2010,15 @@ Distribuer **21 comprimés d'amoxicilline 500 mg** à prendre 3 fois par jour pe
             <value>Risque de syphilis (ulcère génital)</value>
           </text>
           <text id="/data/grp_syphilis/syphilis_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
+
 - Administrer une **injection IM de pénicilline benzathine 2,4 MUI** (lentement !)
 - Traiter tous les partenaires sexuels
 - Conseiller l'utilisation du préservatif</value>
           </text>
           <text id="/data/grp_syphilis/syphilis_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
+
 - Rapports protégés et utilisation systématique du préservatif
 - S'assurer que tous les partenaires sont traités pour éviter la réinfection</value>
           </text>
@@ -1979,13 +2041,15 @@ Distribuer **21 comprimés d'amoxicilline 500 mg** à prendre 3 fois par jour pe
             <value>Risque d'autres IST (écoulement)</value>
           </text>
           <text id="/data/grp_other_std/other_std_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
+
 - Distribuer **6 comprimés de ciprofloxacine 500 mg** 2 fois par jour pendant 3 jours
 - Distribuer **28 comprimés de doxycycline 100 mg** 2 fois par jour pendant 14 jours
 - Traiter tous les partenaires sexuels</value>
           </text>
           <text id="/data/grp_other_std/other_std_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
+
 - Suivre scrupuleusement la durée complète du traitement
 - Tous les partenaires doivent être traités en même temps
 - Utiliser systématiquement des préservatifs</value>
@@ -2018,12 +2082,14 @@ Distribuer **21 comprimés d'amoxicilline 500 mg** à prendre 3 fois par jour pe
             <value>Hypertension gestationnelle (légère)</value>
           </text>
           <text id="/data/grp_gestational_htn_mild/gest_htn_mild_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
+
 - Distribuer **30 comprimés de nifédipine 20 mg** à prendre une fois par jour.
 - Référer la patiente à sa consultation prénatale habituelle.</value>
           </text>
           <text id="/data/grp_gestational_htn_mild/gest_htn_mild_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
+
 - Dire à la patiente de ne pas trop attendre pour se rendre à la consultation prénatale.
 - Dire à la patiente de réduire sa consommation de sel.</value>
           </text>
@@ -2046,12 +2112,14 @@ Distribuer **21 comprimés d'amoxicilline 500 mg** à prendre 3 fois par jour pe
             <value>Pneumonie</value>
           </text>
           <text id="/data/grp_pneumonia/pneu_yellow_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
+
 - Distribuer **21 comprimés d'amoxicilline 500 mg** à prendre 3 fois par jour pendant 7 jours
 - Distribuer des **comprimés de paracétamol 500 mg** selon le poids, à prendre 3 fois par jour pendant 3 jours</value>
           </text>
           <text id="/data/grp_pneumonia/pneu_yellow_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
+
 - Terminer les 7 jours complets d'antibiotique même en cas d'amélioration
 - Aller à l'hôpital si la fièvre ne baisse pas ou si la détresse respiratoire s'aggrave
 - Boire beaucoup de liquides (soupe, jus, eau traitée)</value>
@@ -2078,12 +2146,14 @@ Distribuer **21 comprimés d'amoxicilline 500 mg** à prendre 3 fois par jour pe
             <value>Syndrome grippal</value>
           </text>
           <text id="/data/grp_flu_like/flu_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
+
 - Distribuer un traitement symptomatique anti-grippal
 - En cas d'écoulement nasal verdâtre, distribuer **15 comprimés d'amoxicilline 500 mg** (3 fois par jour pendant 5 jours)</value>
           </text>
           <text id="/data/grp_flu_like/flu_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
+
 - Repos suffisant et hydratation abondante
 - Utiliser du sérum physiologique pour déboucher le nez
 - Surveiller les signes d'alerte : forte fièvre et gêne respiratoire</value>
@@ -2110,12 +2180,14 @@ Distribuer **21 comprimés d'amoxicilline 500 mg** à prendre 3 fois par jour pe
             <value>Amygdalite</value>
           </text>
           <text id="/data/grp_tonsillitis/tonsillitis_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
+
 - Distribuer **15 comprimés d'amoxicilline 500 mg** à prendre 3 fois par jour pendant 5 jours
 - Distribuer des **comprimés de paracétamol 500 mg** selon le poids, à prendre 3 fois par jour pendant 3 jours</value>
           </text>
           <text id="/data/grp_tonsillitis/tonsillitis_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
+
 - Suivre le traitement antibiotique complet de 5 jours même si la gorge va mieux
 - Boire des liquides tièdes et manger des aliments mous
 - L'infirmière assurera un suivi dans 7 jours</value>
@@ -2142,13 +2214,15 @@ Distribuer **21 comprimés d'amoxicilline 500 mg** à prendre 3 fois par jour pe
             <value>Déshydratation</value>
           </text>
           <text id="/data/grp_dehydration/dehydration_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
+
 - Administrer une réhydratation par **SRO** sur place
 - Distribuer **3 sachets de SRO** pour traitement à domicile
 - Distribuer **10 comprimés de zinc 20 mg** à prendre 1 comprimé par jour pendant 10 jours</value>
           </text>
           <text id="/data/grp_dehydration/dehydration_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
+
 - Préparer chaque sachet de SRO dans 1 litre d'eau propre traitée
 - Donner de petites gorgées fréquentes après chaque selle liquide
 - Revenir immédiatement si l'enfant devient léthargique ou si les vomissements l'empêchent de boire</value>
@@ -2175,12 +2249,14 @@ Distribuer **21 comprimés d'amoxicilline 500 mg** à prendre 3 fois par jour pe
             <value>Dysenterie bactérienne ou parasitaire</value>
           </text>
           <text id="/data/grp_dysentery/dysentery_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
+
 - Distribuer des **comprimés de ciprofloxacine 500 mg** selon le poids 2 fois par jour pendant 3 jours (&lt;35 kg : 3 comp ; &gt;=35 kg : 6 comp)
 - Administrer **1 sachet de SRO** pour réhydratation</value>
           </text>
           <text id="/data/grp_dysentery/dysentery_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
+
 - Maintenir une hydratation abondante avec de l'eau traitée
 - Aller à l'hôpital si pas d'amélioration sous 48 heures
 - Se laver les mains au savon après défécation et avant de manger</value>
@@ -2213,13 +2289,15 @@ Distribuer **21 comprimés d'amoxicilline 500 mg** à prendre 3 fois par jour pe
             <value>Impétigo ou folliculite</value>
           </text>
           <text id="/data/grp_impetigo/impetigo_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
+
 - Nettoyer les plaies avec un antiseptique et drainer le pus si l'abcès est mou (fluctuant)
 - Appliquer la pommade triple antibiotique jusqu'à la guérison
 - Si lésions &gt;4 cm, stries rouges ou abcès multiples : distribuer **cloxacilline 500 mg** toutes les 6 heures pendant 5 jours (15-39,9 kg : 20 comp ; &gt;=40 kg : 40 comp)</value>
           </text>
           <text id="/data/grp_impetigo/impetigo_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
+
 - Hygiène rigoureuse ; laver à l'eau propre et au savon
 - Éviter de gratter pour ne pas propager l'infection
 - Référer d'URGENCE en cas de fièvre ou atteinte musculaire</value>
@@ -2249,13 +2327,15 @@ Distribuer **21 comprimés d'amoxicilline 500 mg** à prendre 3 fois par jour pe
             <value>Teigne (Tinea)</value>
           </text>
           <text id="/data/grp_ringworm/ringworm_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
+
 - Distribuer **1 tube de crème antifongique au kétoconazole** (appliquer 2 fois par jour pendant 2 semaines)
 - Si étendu : distribuer **84 comprimés de griséofulvine 125 mg** (2 comprimés par jour avec un repas gras pendant 6 semaines)
 - Si infecté : ajouter **cloxacilline 500 mg** pendant 5 jours (15-39,9 kg : 20 comp ; &gt;=40 kg : 40 comp)</value>
           </text>
           <text id="/data/grp_ringworm/ringworm_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
+
 - Laver au savon avant d'appliquer la crème
 - Si sur le cuir chevelu, raser les cheveux pour le traitement
 - Ne pas partager bonnets, serviettes, peignes ou draps</value>
@@ -2297,13 +2377,15 @@ Distribuer **21 comprimés d'amoxicilline 500 mg** à prendre 3 fois par jour pe
             <value>Gale</value>
           </text>
           <text id="/data/grp_scabies/scabies_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
+
 - Appliquer de la **lotion à la calamine** pour les démangeaisons
 - Distribuer **1 flacon de benzoate de benzyle 25%** (appliquer le soir, répéter 3 jours après lavage)
 - Si infecté : ajouter **cloxacilline 500 mg** pendant 5 jours (15-39,9 kg : 20 comp ; &gt;=40 kg : 40 comp)</value>
           </text>
           <text id="/data/grp_scabies/scabies_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
+
 - Traiter tous les membres du foyer en même temps
 - Laver draps, couvertures et vêtements à l'eau chaude et les étendre en plein soleil
 - Bien laver les personnes touchées avant l'application</value>
@@ -2336,12 +2418,14 @@ Distribuer **21 comprimés d'amoxicilline 500 mg** à prendre 3 fois par jour pe
             <value>Infection des voies urinaires</value>
           </text>
           <text id="/data/grp_uti/uti_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
+
 - Distribuer des **comprimés de triméthoprime/sulfaméthoxazole 400/80 mg** 2 fois par jour pendant 7 jours (15-24,9 kg : 14 comp ; &gt;=25 kg : 28 comp)
 - Encourager une hydratation abondante</value>
           </text>
           <text id="/data/grp_uti/uti_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
+
 - Boire beaucoup d'eau propre traitée tout au long de la journée
 - Bonne hygiène corporelle à l'eau propre ; porter des sous-vêtements amples en coton
 - Prendre tout le traitement même après la disparition des symptômes
@@ -2366,12 +2450,14 @@ Distribuer **21 comprimés d'amoxicilline 500 mg** à prendre 3 fois par jour pe
             <value>Anémie modérée</value>
           </text>
           <text id="/data/grp_anemia/anemia_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
+
 - Distribuer **14 comprimés de fer et acide folique** (1 comprimé par jour pendant 14 jours)
 - Distribuer **1 comprimé d'albendazole 400 mg** pour le déparasitage</value>
           </text>
           <text id="/data/grp_anemia/anemia_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
+
 - Conseils nutritionnels sur les aliments riches en fer : feuilles vertes (moringa, panzou, boujon pwa), fruits, carottes, betteraves
 - Boire de l'eau propre et respecter l'hygiène alimentaire</value>
           </text>
@@ -2397,15 +2483,15 @@ Distribuer **21 comprimés d'amoxicilline 500 mg** à prendre 3 fois par jour pe
             <value>Détails de l'orientation visuelle</value>
           </text>
           <text id="/data/grp_vision_refer/vision_va_disp:label">
-            <value> Acuité visuelle :
+            <value> ###### Acuité visuelle :
+
 - Œil droit, de loin: <output value=" /data/_va_distance_right_label "/>
 - Œil gauche, de loin: <output value=" /data/_va_distance_left_label "/></value>
           </text>
           <text id="/data/grp_vision_refer/vision_refer_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
 
 - Orienter le patient vers le service approprié.
-
 - Fournir des conseils sur la protection et l'hygiène oculaires.</value>
           </text>
           <text id="/data/grp_vision_refer/referral_reasons_title:label">
@@ -2427,13 +2513,15 @@ Distribuer **21 comprimés d'amoxicilline 500 mg** à prendre 3 fois par jour pe
             <value>Détails des soins de plaie</value>
           </text>
           <text id="/data/grp_wound/wound_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
+
 - Nettoyer la plaie avec une solution antiseptique et appliquer un pansement stérile.
 - Administrer des analgésiques et des antibiotiques selon le protocole clinique.
 - Référer immédiatement en cas d'infection grave, de saignement actif important ou d'atteinte des tissus profonds.</value>
           </text>
           <text id="/data/grp_wound/wound_findings:label">
-            <value> Résultats de l'évaluation de la plaie :
+            <value> ###### Résultats de l'évaluation de la plaie :
+
 - Partie du corps : <output value=" /data/_body_part_label "/>
 - Type de plaie : <output value=" /data/_wound_types_label "/>
 - Gravité : <output value=" /data/_severity_level_label "/>
@@ -2449,14 +2537,14 @@ Distribuer **21 comprimés d'amoxicilline 500 mg** à prendre 3 fois par jour pe
             <value>Détails des autres symptômes</value>
           </text>
           <text id="/data/grp_other_symptoms/other_symptoms_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
 
 - Évaluer les symptômes présentés et surveiller les signes vitaux si nécessaire.
-
 - Apporter un soulagement ciblé des symptômes, des conseils sur le mode de vie ou orienter vers un spécialiste au besoin.</value>
           </text>
           <text id="/data/grp_other_symptoms/other_symptoms_findings:label">
-            <value> Constatations sur les autres symptômes :
+            <value> ###### Constatations sur les autres symptômes :
+
 - Système corporel principal : <output value=" /data/_primary_body_system_label "/>
 - Gravité : <output value=" /data/_symptom_severity_label "/>
 - Durée : <output value=" /data/_other_symptom_duration_label "/>
@@ -2501,9 +2589,10 @@ Distribuer **21 comprimés d'amoxicilline 500 mg** à prendre 3 fois par jour pe
             <value>Sélectionnez le paracétamol ou le fer et acide folique si nécessaire.</value>
           </text>
           <text id="/data/grp_additional_prescriptions/additional_med_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
+
 - Distribuer **20 comprimés de paracétamol 500 mg** à prendre toutes les 6 à 8 heures au besoin
-OU
+**OU**
 - Distribuer **14 comprimés de fer et d'acide folique** à prendre 1 par jour pendant 14 jours</value>
           </text>
           <text id="/data/grp_additional_prescriptions/confirm_paracetamol_500mg_additional:label">
@@ -2875,7 +2964,7 @@ OU
             <value> &lt;div style="margin-left:-2rem"&gt;Rezime Tcheke Sante pou Jèn pou <output value=" /data/patient_name "/>&lt;/div&gt;</value>
           </text>
           <text id="/data/summary_header/summary_instructions:label">
-            <value>Rezilta Klinik ak Aksyon Rekòmande</value>
+            <value>Rezilta Klinik ak Aksyon Rekòmande&lt;style&gt;.question-label h4,.question-label h5,.question-label h6{display:block;margin:14px 0 10px !important;padding:7px 12px !important;font-size:17px !important;font-weight:bold !important;line-height:1.3;color:#1f2d3a !important;text-align:left;border-left:5px solid}.question-label h4{background:#dcebf7;border-color:#2a7ab8}.question-label h5{background:#e3f1e4;border-color:#4c9a56}.question-label h6{background:#ececec;border-color:#8a8a8a}.question-label h4::before,.question-label h5::before,.question-label h6::before{display:none !important}.or .question-label ul{margin:0 !important;padding:0 0 0 24px !important}.or .question-label ul li{list-style:disc outside !important;margin:0 0 9px !important;padding:0 !important;line-height:1.4}.or .question-label li span{line-height:1.4}&lt;/style&gt;</value>
           </text>
           <text id="/data/summary_header/res_urgent_ref:label">
             <value>&lt;div style="margin-left:-2rem"&gt;Referans Ijan/Ijans Obligatwa&lt;/div&gt;</value>
@@ -3109,12 +3198,14 @@ OU
             <value>Pre-eklanpsi</value>
           </text>
           <text id="/data/grp_pre_eclampsia/pre_eclampsia_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Administre **Nifedipine 20mg** imedyatman
 - Voye pasyan an lopital imedyatman</value>
           </text>
           <text id="/data/grp_pre_eclampsia/pre_eclampsia_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - (POU FÈ: konsèy yo pa nan pwotokòl swen yo - ajoute kòm espas vid pou kòmantè enfimyè yo)</value>
           </text>
           <text id="/data/grp_pre_eclampsia/pre_eclampsia_notification:label">
@@ -3136,13 +3227,15 @@ OU
             <value>Menas pou fè foskouch (&gt;20 semèn)</value>
           </text>
           <text id="/data/grp_threatened_miscarriage_gt20/miscarriage_gt20_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Bay **1 Nifedipine 20mg** imedyatman
 - Bay **1 Parasetamol 500mg** imedyatman
 - Referans lopital imedyat.</value>
           </text>
           <text id="/data/grp_threatened_miscarriage_gt20/miscarriage_gt20_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - (POU FÈ: konsèy yo pa nan pwotokòl swen yo - ajoute kòm espas vid pou kòmantè enfimyè yo)</value>
           </text>
           <text id="/data/grp_threatened_miscarriage_gt20/miscarriage_gt20_notification:label">
@@ -3167,12 +3260,14 @@ OU
             <value>Menas pou fè foskouch (&lt;20 semèn)</value>
           </text>
           <text id="/data/grp_threatened_miscarriage_lt20/miscarriage_lt20_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Administre **1 Parasetamol 500mg** imedyatman
 - Voye pasyan an lopital imedyatman</value>
           </text>
           <text id="/data/grp_threatened_miscarriage_lt20/miscarriage_lt20_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - (POU FÈ: konsèy yo pa nan pwotokòl swen yo - ajoute kòm espas vid pou kòmantè enfimyè yo)</value>
           </text>
           <text id="/data/grp_threatened_miscarriage_lt20/miscarriage_lt20_notification:label">
@@ -3194,12 +3289,14 @@ OU
             <value>Tansyon wo jestasyonèl (grav)</value>
           </text>
           <text id="/data/grp_gestational_htn_sev/gest_htn_sev_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Administre **1 Nifedipine 20mg** imedyatman
 - Voye pasyan an lopital imedyatman</value>
           </text>
           <text id="/data/grp_gestational_htn_sev/gest_htn_sev_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - (POU FÈ: konsèy yo pa nan pwotokòl swen yo - ajoute kòm espas vid pou kòmantè enfimyè yo)</value>
           </text>
           <text id="/data/grp_gestational_htn_sev/gest_htn_sev_notification:label">
@@ -3221,11 +3318,13 @@ OU
             <value>Enfeksyon jenitourinè pandan gwosès</value>
           </text>
           <text id="/data/grp_preg_uti/preg_uti_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Distribye **21 Amoksisilin 500mg** pou pran 3 fwa/jou pandan 7 jou.</value>
           </text>
           <text id="/data/grp_preg_uti/preg_uti_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - Bay konsèy sou ijyèn</value>
           </text>
           <text id="/data/grp_preg_uti/preg_uti_notification:label">
@@ -3247,12 +3346,14 @@ OU
             <value>Nemoni grav</value>
           </text>
           <text id="/data/grp_pneumonia_severe/pneu_sev_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Administre **piki Metamizol 500mg/mL IM** selon pwa a
 - Refere AN IJANS nan lopital imedyatman</value>
           </text>
           <text id="/data/grp_pneumonia_severe/pneu_sev_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - Avèti paran yo ke evalyasyon lopital imedyat enpòtan anpil pou sove lavi timoun nan
 - Kenbe pasyan an kalm epi cho pandan transpò a</value>
           </text>
@@ -3275,13 +3376,15 @@ OU
             <value>Gastrit</value>
           </text>
           <text id="/data/grp_gastritis/gastritis_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Bay **1 pake SRO** pou re-idratasyon
 - Distribye **1 boutèy jèl Litacid 20cc** (1-2 kiyè soup 3 fwa pa jou ant repa yo ak anvan dòmi)
 - Refere an ijans si vomisman an pa ka sispann oswa si gen san ladan l</value>
           </text>
           <text id="/data/grp_gastritis/gastritis_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - Manje ti repa souvan; evite manje ki gen epis, fri, sale oswa asid
 - Lave men ak dlo ak savon anvan ou manje ak apre ou sot nan latrin
 - Retounen nan klinik la si sentòm yo vin pi mal</value>
@@ -3308,12 +3411,14 @@ OU
             <value>Risk pou glomerulonefrit</value>
           </text>
           <text id="/data/grp_glomerulonephritis/gn_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Administre **1 dòz Furosemide 20mg IM/IV**
 - Refere IMEDYATMAN nan lopital</value>
           </text>
           <text id="/data/grp_glomerulonephritis/gn_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - Eksplike ijans pou ale lopital akoz pwoblèm ren ak tansyon wo
 - Siveye pipi a ak anfle a</value>
           </text>
@@ -3336,13 +3441,15 @@ OU
             <value>Risk pou sifilis (Ilsè jenital)</value>
           </text>
           <text id="/data/grp_syphilis/syphilis_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Bay **1 piki Benzathine Penisilin 2.4 MUI IM** (bay dousman!)
 - Trete tout patnè seksyèl yo
 - Bay konsèy sou itilizasyon kapòt</value>
           </text>
           <text id="/data/grp_syphilis/syphilis_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - Pratike relasyon pwoteje epi toujou sèvi ak kapòt
 - Asire tout patnè yo jwenn tretman pou maladi a pa tounen ankò</value>
           </text>
@@ -3365,13 +3472,15 @@ OU
             <value>Risk pou lòt MST (ekoulman)</value>
           </text>
           <text id="/data/grp_other_std/other_std_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Distribye **6 grenn Siprofloksasin 500mg** pou pran 2 fwa pa jou pandan 3 jou
 - Distribye **28 grenn Doksisiklin 100mg** pou pran 2 fwa pa jou pandan 14 jou
 - Trete tout patnè seksyèl yo</value>
           </text>
           <text id="/data/grp_other_std/other_std_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - Pran tout medikaman yo nèt jan yo preskri a
 - Tout patnè dwe jwenn tretman an menm tan
 - Toujou itilize kapòt</value>
@@ -3404,12 +3513,14 @@ OU
             <value>Tansyon wo jestasyonèl (lejè)</value>
           </text>
           <text id="/data/grp_gestational_htn_mild/gest_htn_mild_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Distribye **30 Nifedipine 20mg** pou pran yon fwa pa jou
 - Voye pasyan an nan klinik prenatal regilye a.</value>
           </text>
           <text id="/data/grp_gestational_htn_mild/gest_htn_mild_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - Enfòme pasyan an pou l pa tann twò lontan pou l ale nan klinik prenatal la
 - Enfòme pasyan an pou l diminye konsomasyon sèl la</value>
           </text>
@@ -3432,12 +3543,14 @@ OU
             <value>Nemoni</value>
           </text>
           <text id="/data/grp_pneumonia/pneu_yellow_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Distribye **21 grenn Amoksisilin 500mg** pou pran 3 fwa pa jou pandan 7 jou
 - Distribye **grenn Parasetamol 500mg** selon pwa a pou pran 3 fwa pa jou pandan 3 jou</value>
           </text>
           <text id="/data/grp_pneumonia/pneu_yellow_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - Fini tout tretman antibyotik 7 jou a menm si pasyan an santi l pi byen
 - Ale lopital si lafyèv la pa desann oswa difikilte pou respire vin pi mal
 - Bwè anpil likid (soup, ji, dlo trete)</value>
@@ -3464,12 +3577,14 @@ OU
             <value>Sendwòm grip la</value>
           </text>
           <text id="/data/grp_flu_like/flu_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Distribye medikaman pou soulaje sentòm grip
 - Si gen nen k ap koule vèt, distribye **15 grenn Amoksisilin 500mg** (pou pran 3 fwa pa jou pandan 5 jou)</value>
           </text>
           <text id="/data/grp_flu_like/flu_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - Repo epi bwè anpil likid
 - Sèvi ak seròm fizyolojik pou netwaye nen an
 - Veye siy danje tankou gwo lafyèv ak difikilte pou respire</value>
@@ -3496,12 +3611,14 @@ OU
             <value>Tonsilit</value>
           </text>
           <text id="/data/grp_tonsillitis/tonsillitis_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Distribye **15 grenn Amoksisilin 500mg** pou pran 3 fwa pa jou pandan 5 jou
 - Distribye **grenn Parasetamol 500mg** selon pwa a pou pran 3 fwa pa jou pandan 3 jou</value>
           </text>
           <text id="/data/grp_tonsillitis/tonsillitis_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - Fini tout 5 jou tretman antibyotik la menm si gòj la santi l pi byen
 - Bwè likid tyèd epi manje manje mou
 - Enfimyè a ap fè swivi nan 7 jou</value>
@@ -3528,13 +3645,15 @@ OU
             <value>Dezidratasyon</value>
           </text>
           <text id="/data/grp_dehydration/dehydration_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Bay re-idratasyon ak **sewòm SRO** sou plas
 - Distribye **3 pake sewòm SRO** pou tretman lakay
 - Distribye **10 grenn Zenk 20mg** pou pran 1 grenn pa jou pandan 10 jou</value>
           </text>
           <text id="/data/grp_dehydration/dehydration_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - Prepare chak pake SRO nan 1 lit dlo pwòp trete
 - Bay ti gòje souvan apre chak poupou likid
 - Retounen touswit si timoun nan vin letaji oswa si vomisman anpeche l bwè</value>
@@ -3561,12 +3680,14 @@ OU
             <value>Disantri bakteri oswa parazit</value>
           </text>
           <text id="/data/grp_dysentery/dysentery_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Distribye **grenn Siprofloksasin 500mg** selon pwa de fwa pa jou pandan 3 jou (&lt;35kg: 3 grenn; &gt;=35kg: 6 grenn)
 - Bay **1 pake sewòm SRO** pou re-idratasyon</value>
           </text>
           <text id="/data/grp_dysentery/dysentery_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - Bwè anpil dlo pwòp trete pou pa dezidrate
 - Ale lopital si pa gen amelyorasyon nan 48 èdtan
 - Lave men ak dlo ak savon apre watè ak anvan ou manje</value>
@@ -3599,13 +3720,15 @@ OU
             <value>Enpetigo oswa Folikulit</value>
           </text>
           <text id="/data/grp_impetigo/impetigo_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Netwaye maleng yo ak antiseptik epi vide pi a si li mou (likid anba po a)
 - Aplike ponmad trip antibyotik jiskaske yo geri
 - Si blesi &gt;4cm, tras wouj oswa plizyè absè: distribye **Cloxacillin 500mg** chak 6 èdtan pandan 5 jou (15-39.9kg: 20 grenn; &gt;=40kg: 40 grenn)</value>
           </text>
           <text id="/data/grp_impetigo/impetigo_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - Fè bon ijyèn; lave zòn ki malad la ak dlo pwòp ak savon
 - Pa grate blesi yo pou l pa gaye
 - Refere AN IJANS si timoun nan gen lafyèv oswa enfeksyon an antre nan misk</value>
@@ -3635,13 +3758,15 @@ OU
             <value>Vè anèl (Tinea)</value>
           </text>
           <text id="/data/grp_ringworm/ringworm_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Distribye **1 tib krèm Ketoconazole** (aplike 2 fwa pa jou pandan 2 semèn)
 - Si li gaye anpil: **84 grenn Griseofulvin 125mg** (2 grenn pa jou pandan 6 semèn ak manje gra)
 - Si li enfekte: ajoute **Cloxacillin 500mg** pandan 5 jou (15-39.9kg: 20 grenn; &gt;=40kg: 40 grenn)</value>
           </text>
           <text id="/data/grp_ringworm/ringworm_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - Lave po a ak savon anvan ou mete krèm nan
 - Si li nan tèt, raze cheve a pou tretman an ka mache byen
 - Pa pataje chapo, sèvyèt, peny, oswa dra</value>
@@ -3683,13 +3808,15 @@ OU
             <value>Gal</value>
           </text>
           <text id="/data/grp_scabies/scabies_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Aplike **losyon kalamin** pou soulaje gratèl
 - Distribye **1 boutèy Benzyl Benzoate 25%** (aplike lannwit, repete pandan 3 jou apre benyen)
 - Si li enfekte: ajoute **Cloxacillin 500mg** pandan 5 jou (15-39.9kg: 20 grenn; &gt;=40kg: 40 grenn)</value>
           </text>
           <text id="/data/grp_scabies/scabies_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - Trete tout moun nan kay la an menm tan
 - Lave tout dra ak rad ak dlo cho epi seche yo nan gwo solèy
 - Byen lave moun ki malad yo anvan ou pase losyon an</value>
@@ -3722,12 +3849,14 @@ OU
             <value>Enfeksyon nan aparèy urinè</value>
           </text>
           <text id="/data/grp_uti/uti_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Distribye **grenn Trimethoprim/Sulfamethoxazole 400/80mg** de fwa pa jou pandan 7 jou (15-24.9kg: 14 grenn; &gt;=25kg: 28 grenn)
 - Ankouraje pasyan an pou l bwè anpil dlo</value>
           </text>
           <text id="/data/grp_uti/uti_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - Bwè anpil dlo pwòp trete tout lajounen
 - Fè bon ijyèn pèsonèl ak dlo pwòp; mete kilòt koton ki lach
 - Pran tout tretman an nèt menm apre sentòm yo pase
@@ -3752,12 +3881,14 @@ OU
             <value>Anemi modere</value>
           </text>
           <text id="/data/grp_anemia/anemia_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Distribye **14 grenn Fè ak Asid Folik** (1 grenn pa jou pandan 14 jou)
 - Distribye **1 grenn Albendazole 400mg** pou vè</value>
           </text>
           <text id="/data/grp_anemia/anemia_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - Bay konsèy sou manje ki rich an fè: fèy vèt (moringa, panzou, boujon pwa), fwi, kawòt, bètrav
 - Bwè dlo pwòp epi respekte bon ijyèn nan manje</value>
           </text>
@@ -3783,12 +3914,14 @@ OU
             <value>Detay Referans Vizyon</value>
           </text>
           <text id="/data/grp_vision_refer/vision_va_disp:label">
-            <value> Vizyon:
+            <value> ###### Vizyon:
+
 - Je dwat, lwen: <output value=" /data/_va_distance_right_label "/>
 - Je gòch, lwen: <output value=" /data/_va_distance_left_label "/></value>
           </text>
           <text id="/data/grp_vision_refer/vision_refer_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Voye pasyan an nan sèvis ki apwopriye a.
 - Bay konsèy sou pwoteksyon je ak ijyèn.</value>
           </text>
@@ -3811,13 +3944,15 @@ OU
             <value>Detay Swen Blesi</value>
           </text>
           <text id="/data/grp_wound/wound_protocol:label">
-            <value>Pwotokòl :
+            <value>#### Pwotokòl :
+
 - Netwaye blesi a ak solisyon antiseptik epi mete pansman esteril.
 - Bay kalman ak antibyotik dapre pwotokòl klinik la.
 - Refere imedyatman si gen enfeksyon grav, gwo senyen ki pa rete, oswa si tisi fon yo touche.</value>
           </text>
           <text id="/data/grp_wound/wound_findings:label">
-            <value> Rezilta evalyasyon blesi a:
+            <value> ###### Rezilta evalyasyon blesi a:
+
 - Pati nan kò a: <output value=" /data/_body_part_label "/>
 - Kalite blesi: <output value=" /data/_wound_types_label "/>
 - Gravite: <output value=" /data/_severity_level_label "/>
@@ -3833,12 +3968,14 @@ OU
             <value>Detay Lòt Sentòm</value>
           </text>
           <text id="/data/grp_other_symptoms/other_symptoms_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Evalye sentòm ki parèt yo, kontwole siy vital yo si sa nesesè.
 - Bay soulajman sentòm espesifik, konsèy sou fason pou viv, oubyen refere pasyan an bay yon espesyalis jan sa nesesè.</value>
           </text>
           <text id="/data/grp_other_symptoms/other_symptoms_findings:label">
-            <value> Sa nou jwenn sou lòt sentòm yo:
+            <value> ###### Sa nou jwenn sou lòt sentòm yo:
+
 - Sistèm prensipal nan kò a: <output value=" /data/_primary_body_system_label "/>
 - Gravite: <output value=" /data/_symptom_severity_label "/>
 - Dire: <output value=" /data/_other_symptom_duration_label "/>
@@ -3883,9 +4020,10 @@ OU
             <value>Chwazi Parasetamol oswa Fè ak Asid Folik si sa nesesè.</value>
           </text>
           <text id="/data/grp_additional_prescriptions/additional_med_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Distribye **20 grenn Parasetamol 500mg** pou pran chak 6-8 èdtan jan sa nesesè
-OSWA
+**OSWA**
 - Distribye **14 grenn Fè ak Asid Folik** pou pran 1 pa jou pandan 14 jou</value>
           </text>
           <text id="/data/grp_additional_prescriptions/confirm_paracetamol_500mg_additional:label">

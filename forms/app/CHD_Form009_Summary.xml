@@ -279,7 +279,7 @@
             <value> &lt;div style="margin-left:-2rem"&gt;Child Health Checkup Summary for <output value=" /data/patient_name "/>&lt;/div&gt;</value>
           </text>
           <text id="/data/summary_header/summary_instructions:label">
-            <value>Clinical Findings &amp; Recommended Actions</value>
+            <value>Clinical Findings &amp; Recommended Actions&lt;style&gt;.question-label h4,.question-label h5,.question-label h6{display:block;margin:14px 0 10px !important;padding:7px 12px !important;font-size:17px !important;font-weight:bold !important;line-height:1.3;color:#1f2d3a !important;text-align:left;border-left:5px solid}.question-label h4{background:#dcebf7;border-color:#2a7ab8}.question-label h5{background:#e3f1e4;border-color:#4c9a56}.question-label h6{background:#ececec;border-color:#8a8a8a}.question-label h4::before,.question-label h5::before,.question-label h6::before{display:none !important}.or .question-label ul{margin:0 !important;padding:0 0 0 24px !important}.or .question-label ul li{list-style:disc outside !important;margin:0 0 9px !important;padding:0 !important;line-height:1.4}.or .question-label li span{line-height:1.4}&lt;/style&gt;</value>
           </text>
           <text id="/data/summary_header/res_urgent_ref:label">
             <value>&lt;div style="margin-left:-2rem"&gt;Urgent / Emergency Referral Required&lt;/div&gt;</value>
@@ -523,14 +523,16 @@ For the product selected above you will dispense <output value=" /data/grp_amox_
             <value>Severe Pneumonia or Very Severe Disease</value>
           </text>
           <text id="/data/grp_severe_pneumonia/sev_pneu_protocol:label">
-            <value>Protocol:
+            <value>#### Protocol:
+
 - Give **first dose of Amoxicillin oral suspension (250mg/5ml)**: &lt;10kg: 5ml; 10-14kg: 10ml; 15-19kg: 15ml
 - Give **single dose Acetaminophen oral suspension (120mg/5ml)**: 4-&lt;6kg: 1.25ml; 6-&lt;10kg: 2.5ml; 10-&lt;14kg: 3.75ml; 14-19kg: 5ml
 - URGENT HOSPITAL REFERRAL: Warn parent immediately that the child requires emergency hospital care</value>
           </text>
           <text id="/data/grp_severe_pneumonia/sev_pneu_counseling:label">
-            <value>Counseling:
-- Keep the child warm 
+            <value>##### Counseling:
+
+- Keep the child warm
 - Continue breast feeding as often as the child wants to
 - After 24 hours with respiratory distress and fever, go to the hospital</value>
           </text>
@@ -556,13 +558,15 @@ For the product selected above you will dispense <output value=" /data/grp_amox_
             <value>Severe Dehydration</value>
           </text>
           <text id="/data/grp_severe_dehydration/sev_dehyd_protocol:label">
-            <value>Protocol:
+            <value>#### Protocol:
+
 - Place Levin tube and administer Oral Rehydration Salts (**ORS**) by syringe immediately
 - URGENT REFERRAL TO HOSPITAL: Mother to administer frequent sips of ORS continuously on the way
 - Advise mother to continue breastfeeding if possible</value>
           </text>
           <text id="/data/grp_severe_dehydration/sev_dehyd_counseling:label">
-            <value>Counseling:
+            <value>##### Counseling:
+
 - TODO: Determine if counseling is necessary</value>
           </text>
           <text id="/data/grp_severe_dehydration/sev_dehyd_notification:label">
@@ -584,12 +588,14 @@ For the product selected above you will dispense <output value=" /data/grp_amox_
             <value>Persistent Diarrhea (&gt;=14 days)</value>
           </text>
           <text id="/data/grp_persistent_diarrhea/pers_diarrhea_protocol:label">
-            <value>Protocol:
+            <value>#### Protocol:
+
 - Treat dehydration with **ORS** before hospital referral
 - REFERRAL TO HOSPITAL for full medical workup and specialized nutritional support</value>
           </text>
           <text id="/data/grp_persistent_diarrhea/pers_diarrhea_counseling:label">
-            <value>Counseling:
+            <value>##### Counseling:
+
 - Continue feeding small, frequent, easily digestible meals and ORS
 - Emphasize the importance of formal hospital evaluation to determine underlying cause</value>
           </text>
@@ -612,12 +618,14 @@ For the product selected above you will dispense <output value=" /data/grp_amox_
             <value>Risk of Cholera</value>
           </text>
           <text id="/data/grp_cholera/cholera_protocol:label">
-            <value>Protocol:
+            <value>#### Protocol:
+
 - Start IV Ringer's Lactate (500ml) immediately if severely dehydrated and administer **ORS** continuously
 - REFER IMMEDIATELY to a cholera treatment center or hospital prepared with ORS</value>
           </text>
           <text id="/data/grp_cholera/cholera_counseling:label">
-            <value>Counseling:
+            <value>##### Counseling:
+
 - Infection control: treat all household drinking water with Aquatabs or boil; disinfect waste with chlorine
 - All family contacts should practice rigorous hand hygiene</value>
           </text>
@@ -640,7 +648,8 @@ For the product selected above you will dispense <output value=" /data/grp_amox_
             <value>Severe or Moderate Acute Malnutrition with Anemia</value>
           </text>
           <text id="/data/grp_severe_malnutrition/sev_malnutrition_protocol:label">
-            <value>Protocol:
+            <value>#### Protocol:
+
 - REFER IMMEDIATELY to the malnutrition treatment clinic.</value>
           </text>
           <text id="/data/grp_severe_malnutrition/sev_malnutrition_notification:label">
@@ -653,7 +662,8 @@ For the product selected above you will dispense <output value=" /data/grp_amox_
             <value>Severe Anemia</value>
           </text>
           <text id="/data/grp_severe_anemia/severe_anemia_protocol:label">
-            <value>Protocol:
+            <value>#### Protocol:
+
 - REFER URGENTLY to the hospital for investigation and blood transfusion assessment.</value>
           </text>
           <text id="/data/grp_severe_anemia/severe_anemia_notification:label">
@@ -666,15 +676,14 @@ For the product selected above you will dispense <output value=" /data/grp_amox_
             <value>Pneumonia</value>
           </text>
           <text id="/data/grp_pneumonia/pneu_protocol:label">
-            <value>Protocol:
-- Distribute **Amoxicillin oral suspension (250mg/5ml)** twice daily for 5 days:
- * &lt;10kg: 5ml twice daily (50ml total)
- * 10-14kg: 10ml twice daily (100ml total)
- * 15-19kg: 15ml twice daily (150ml total)
+            <value>#### Protocol:
+
+- Distribute **Amoxicillin oral suspension (250mg/5ml)** twice daily for 5 days:&lt;span style="display:list-item;list-style:circle outside;margin:6px 0 0 18px"&gt;&lt;10kg: 5ml twice daily (50ml total)&lt;/span&gt;&lt;span style="display:list-item;list-style:circle outside;margin:6px 0 0 18px"&gt;10-14kg: 10ml twice daily (100ml total)&lt;/span&gt;&lt;span style="display:list-item;list-style:circle outside;margin:6px 0 0 18px"&gt;15-19kg: 15ml twice daily (150ml total)&lt;/span&gt;
 - If wheezing present: Nebulization in situ with **2.5mg Salbutamol** in saline for 15 min. If wheezing persists, Salbutamol syrup (2mg/5ml) 3 times/day for 5 days: 4-&lt;6kg: 1ml; 6-&lt;10kg: 2ml; 10-14kg: 2.5ml; 14-19kg: 5ml</value>
           </text>
           <text id="/data/grp_pneumonia/pneu_counseling:label">
-            <value>Counseling:
+            <value>##### Counseling:
+
 - Advise mother to go immediately to hospital if breathing becomes more difficult or fever does not decline
 - Continue breastfeeding and provide abundant fluids (soup, juice, clean water)
 - Explain how to measure and administer suspension with a syringe or spoon; nurse follow-up call in 7 days</value>
@@ -701,13 +710,15 @@ For the product selected above you will dispense <output value=" /data/grp_amox_
             <value>Cough or Cold</value>
           </text>
           <text id="/data/grp_cough_or_cold/cough_cold_protocol:label">
-            <value>Protocol:
+            <value>#### Protocol:
+
 - **Acetaminophen oral suspension (120mg/5ml)** 3 times daily for 3 days for fever/pain: 4-&lt;6kg: 1.25ml; 6-&lt;10kg: 2.5ml; 10-&lt;14kg: 3.75ml; 14-19kg: 5ml
 - Prescribe syringe and normal saline drops to clear nasal discharge
 - If coughing persists &gt;14 days or recurrent wheezing, refer for TB/asthma assessment</value>
           </text>
           <text id="/data/grp_cough_or_cold/cough_cold_counseling:label">
-            <value>Counseling:
+            <value>##### Counseling:
+
 - Keep the child warm, comfortable, and well-hydrated
 - Watch for danger signs: fast breathing, chest indrawing, or inability to drink</value>
           </text>
@@ -730,12 +741,14 @@ For the product selected above you will dispense <output value=" /data/grp_amox_
             <value>Tonsillitis</value>
           </text>
           <text id="/data/grp_tonsillitis/tonsillitis_protocol:label">
-            <value>Protocol:
+            <value>#### Protocol:
+
 - Distribute **Amoxicillin oral suspension (250mg/5ml)** twice daily for 5 days: &lt;10kg: 5ml; 10-14kg: 10ml; 15-19kg: 15ml
 - **Acetaminophen oral suspension (120mg/5ml)** 3 times daily for 3 days for throat pain and fever</value>
           </text>
           <text id="/data/grp_tonsillitis/tonsillitis_counseling:label">
-            <value>Counseling:
+            <value>##### Counseling:
+
 - Provide soft foods and plenty of liquids; do not force solid foods if swallowing is painful
 - Complete the full 5-day antibiotic course even if fever resolves within 2 days
 - Nurse follow-up call in 7 days</value>
@@ -762,13 +775,15 @@ For the product selected above you will dispense <output value=" /data/grp_amox_
             <value>Flu-Like Syndrome</value>
           </text>
           <text id="/data/grp_flu_like/flu_protocol:label">
-            <value>Protocol:
+            <value>#### Protocol:
+
 - **Acetaminophen oral suspension (120mg/5ml)** 3 to 4 times per day: 4-6kg: 2.5ml; &gt;6-9kg: 3.75ml; &gt;9-13kg: 5.5ml; &gt;13-19kg: 8ml
 - Nasal saline drops and Vitamin C
 - Amoxicillin oral suspension only if purulent/green nasal discharge develops</value>
           </text>
           <text id="/data/grp_flu_like/flu_counseling:label">
-            <value>Counseling:
+            <value>##### Counseling:
+
 - Rest and continuous hydration with clean water, breastmilk, and fruit juice
 - Return to clinic if fever persists beyond 3 days or if respiratory distress appears</value>
           </text>
@@ -791,15 +806,15 @@ For the product selected above you will dispense <output value=" /data/grp_amox_
             <value>Some Dehydration</value>
           </text>
           <text id="/data/grp_some_dehydration/some_dehyd_protocol:label">
-            <value>Protocol:
+            <value>#### Protocol:
+
 - Administer **ORS solution** on-site over 4 hours (Plan B) and distribute 3 packets of ORS for home use
-- Distribute **Zinc 20mg tablets** for 10 days:
- * &lt;6 months: 1/2 tablet (10mg) once daily
- * 6-59 months: 1 tablet (20mg) once daily (10 tablets total)
+- Distribute **Zinc 20mg tablets** for 10 days:&lt;span style="display:list-item;list-style:circle outside;margin:6px 0 0 18px"&gt;&lt;6 months: 1/2 tablet (10mg) once daily&lt;/span&gt;&lt;span style="display:list-item;list-style:circle outside;margin:6px 0 0 18px"&gt;6-59 months: 1 tablet (20mg) once daily (10 tablets total)&lt;/span&gt;
 - Advise mother to continue breastfeeding frequently</value>
           </text>
           <text id="/data/grp_some_dehydration/some_dehyd_counseling:label">
-            <value>Counseling:
+            <value>##### Counseling:
+
 - Dissolve zinc tablet in a small amount of clean water or breastmilk; finish the entire 10-day zinc course even if diarrhea stops
 - Offer ORS after each loose stool
 - Return immediately if child develops high fever, repeated vomiting, or blood in stool</value>
@@ -826,13 +841,15 @@ For the product selected above you will dispense <output value=" /data/grp_amox_
             <value>Diarrhea with No Dehydration</value>
           </text>
           <text id="/data/grp_no_dehydration/no_dehyd_protocol:label">
-            <value>Protocol:
+            <value>#### Protocol:
+
 - Distribute **2 packets of ORS** for home rehydration (Plan A)
 - Distribute **Zinc 20mg tablets** for 10 days (&lt;6 months: 1/2 tablet daily; 6-59 months: 1 tablet daily)
 - Continue feeding and increase fluid intake</value>
           </text>
           <text id="/data/grp_no_dehydration/no_dehyd_counseling:label">
-            <value>Counseling:
+            <value>##### Counseling:
+
 - Provide fluids after each loose stool: clean water, coconut water, soup, breastmilk
 - Maintain strict hand washing with soap before preparing food and after defecation
 - Seek care if diarrhea lasts &gt;5 days or danger signs appear</value>
@@ -859,15 +876,14 @@ For the product selected above you will dispense <output value=" /data/grp_amox_
             <value>Dysentery (Blood in Stool)</value>
           </text>
           <text id="/data/grp_dysentery/dysentery_protocol:label">
-            <value>Protocol:
-- Distribute **Ciprofloxacin oral suspension (250mg/5ml)** twice daily for 3 days:
- * 4-7kg: 2ml twice daily (12ml total)
- * 8-14kg: 3ml twice daily (18ml total)
- * 15-25kg: 5ml twice daily (30ml total)
+            <value>#### Protocol:
+
+- Distribute **Ciprofloxacin oral suspension (250mg/5ml)** twice daily for 3 days:&lt;span style="display:list-item;list-style:circle outside;margin:6px 0 0 18px"&gt;4-7kg: 2ml twice daily (12ml total)&lt;/span&gt;&lt;span style="display:list-item;list-style:circle outside;margin:6px 0 0 18px"&gt;8-14kg: 3ml twice daily (18ml total)&lt;/span&gt;&lt;span style="display:list-item;list-style:circle outside;margin:6px 0 0 18px"&gt;15-25kg: 5ml twice daily (30ml total)&lt;/span&gt;
 - Provide **ORS** to prevent dehydration</value>
           </text>
           <text id="/data/grp_dysentery/dysentery_counseling:label">
-            <value>Counseling:
+            <value>##### Counseling:
+
 - Finish the entire 3 days of ciprofloxacin even if blood clears from stool
 - Go to hospital immediately if child is not improving within 48 hours or fever spikes</value>
           </text>
@@ -893,12 +909,14 @@ For the product selected above you will dispense <output value=" /data/grp_amox_
             <value>Gastritis / Repeated Vomiting</value>
           </text>
           <text id="/data/grp_gastritis/gastritis_protocol:label">
-            <value>Protocol:
+            <value>#### Protocol:
+
 - Give small frequent spoonfuls of **ORS**
 - Distribute **Litacid antacid gel**: 1 to 2 tablespoons up to 3 times per day between meals and before bedtime (1 bottle)</value>
           </text>
           <text id="/data/grp_gastritis/gastritis_counseling:label">
-            <value>Counseling:
+            <value>##### Counseling:
+
 - Feeding practices: no spicy, acidic, or fried food; no tomato sauce; provide small bland meals
 - Hand washing with soap before feeding; wash all fruit thoroughly</value>
           </text>
@@ -924,15 +942,16 @@ For the product selected above you will dispense <output value=" /data/grp_amox_
             <value>Impetigo or Folliculitis</value>
           </text>
           <text id="/data/grp_impetigo/impetigo_protocol:label">
-            <value>Protocol:
+            <value>#### Protocol:
+
 - Clean sores with antiseptic; drain fluctuant pus safely
 - Apply Triple Antibiotic Ointment until lesions heal
-- If &gt;4cm sores, red streaks, tender lymph nodes, or multiple abscesses for &gt;=5 days:
- * **Cloxacillin oral solution (250mg/5ml)** 3 times daily for 5 days: &lt;10kg: 2.5ml; 10-&lt;15kg: 4ml; 15-20kg: 5ml
+- If &gt;4cm sores, red streaks, tender lymph nodes, or multiple abscesses for &gt;=5 days:&lt;span style="display:list-item;list-style:circle outside;margin:6px 0 0 18px"&gt;**Cloxacillin oral solution (250mg/5ml)** 3 times daily for 5 days: &lt;10kg: 2.5ml; 10-&lt;15kg: 4ml; 15-20kg: 5ml&lt;/span&gt;
 - Refer URGENTLY if fever develops or infection extends to muscle</value>
           </text>
           <text id="/data/grp_impetigo/impetigo_counseling:label">
-            <value>Counseling:
+            <value>##### Counseling:
+
 - Keep fingernails trimmed and clean; do not scratch or pick at crusts
 - Wash child's clothes and washcloths separately with soap and warm water</value>
           </text>
@@ -958,12 +977,14 @@ For the product selected above you will dispense <output value=" /data/grp_amox_
             <value>Ringworm (Tinea)</value>
           </text>
           <text id="/data/grp_ringworm/ringworm_protocol:label">
-            <value>Protocol:
+            <value>#### Protocol:
+
 - Limited patches: Apply Ketoconazole antifungal cream in a thin layer daily on and around lesion for 2 weeks (1 tube)
 - If extensive lesions or in scalp hair: Shave hair; if age &gt;2 years, **Griseofulvin 125mg tablets** with a fatty meal, 2 tablets once daily for 6 weeks (84 tablets total)</value>
           </text>
           <text id="/data/grp_ringworm/ringworm_counseling:label">
-            <value>Counseling:
+            <value>##### Counseling:
+
 - Keep the affected area clean and dry
 - Do not share hats, combs, headwraps, or pillows
 - Administer griseofulvin with food containing milk or oil to improve absorption</value>
@@ -990,14 +1011,14 @@ For the product selected above you will dispense <output value=" /data/grp_amox_
             <value>Scabies</value>
           </text>
           <text id="/data/grp_scabies/scabies_protocol:label">
-            <value>Protocol:
+            <value>#### Protocol:
+
 - Apply **Calamine lotion** to soothe itching (1 bottle)
-- Apply **Benzyl Benzoate 25% topical lotion** at night, repeat for 3 days after washing (1 bottle):
- * &lt;2 years: dilute 1 part lotion + 3 parts water (6.25%), apply once for 12h (6h if &lt;6 mo) then rinse
- * 2-12 years: dilute 1 part lotion + 1 part water (12.5%), apply for 24h then rinse</value>
+- Apply **Benzyl Benzoate 25% topical lotion** at night, repeat for 3 days after washing (1 bottle):&lt;span style="display:list-item;list-style:circle outside;margin:6px 0 0 18px"&gt;&lt;2 years: dilute 1 part lotion + 3 parts water (6.25%), apply once for 12h (6h if &lt;6 mo) then rinse&lt;/span&gt;&lt;span style="display:list-item;list-style:circle outside;margin:6px 0 0 18px"&gt;2-12 years: dilute 1 part lotion + 1 part water (12.5%), apply for 24h then rinse&lt;/span&gt;</value>
           </text>
           <text id="/data/grp_scabies/scabies_counseling:label">
-            <value>Counseling:
+            <value>##### Counseling:
+
 - Treat ALL household members simultaneously even if they do not yet itch
 - Wash all bedding, clothing, and towels in warm water and place in direct hot sunlight</value>
           </text>
@@ -1038,17 +1059,15 @@ For the product selected above you will dispense <output value=" /data/grp_amox_
             <value>Moderate Anemia</value>
           </text>
           <text id="/data/grp_moderate_anemia/moderate_anemia_protocol:label">
-            <value>Protocol:
+            <value>#### Protocol:
+
 - Distribute **14 Iron + Folic acid tablets** (1 tablet once daily for 14 days)
-- Deworming **Albendazole 400mg**:
- * 12-23 months: 1/2 tablet (200mg)
- * 24-59 months: 1 tablet (400mg)
-- Routine Vitamin A (if due):
- * 6-11 months: 100,000 UI
- * 12-59 months: 200,000 UI</value>
+- Deworming **Albendazole 400mg**:&lt;span style="display:list-item;list-style:circle outside;margin:6px 0 0 18px"&gt;12-23 months: 1/2 tablet (200mg)&lt;/span&gt;&lt;span style="display:list-item;list-style:circle outside;margin:6px 0 0 18px"&gt;24-59 months: 1 tablet (400mg)&lt;/span&gt;
+- Routine Vitamin A (if due):&lt;span style="display:list-item;list-style:circle outside;margin:6px 0 0 18px"&gt;6-11 months: 100,000 UI&lt;/span&gt;&lt;span style="display:list-item;list-style:circle outside;margin:6px 0 0 18px"&gt;12-59 months: 200,000 UI&lt;/span&gt;</value>
           </text>
           <text id="/data/grp_moderate_anemia/moderate_anemia_counseling:label">
-            <value>Counseling:
+            <value>##### Counseling:
+
 - Nutrition counseling: encourage dark green leaves (moringa, panzou, lyann panye, boujon manyok, boujon pwa), fruits, grated carrots, and beets
 - Encourage routine deworming and Vitamin A every 6 months for all children &gt;6 months</value>
           </text>
@@ -1077,7 +1096,8 @@ For the product selected above you will dispense <output value=" /data/grp_amox_
             <value>Other Symptoms</value>
           </text>
           <text id="/data/grp_other_symptoms/other_symptoms_protocol:label">
-            <value>Protocol:
+            <value>#### Protocol:
+
 - Evaluate presenting symptoms, monitor vital signs if necessary.
 - Provide targeted symptom relief, or refer to a specialist as required.</value>
           </text>
@@ -1085,7 +1105,8 @@ For the product selected above you will dispense <output value=" /data/grp_amox_
             <value>The child has Other Symptoms recorded</value>
           </text>
           <text id="/data/grp_other_symptoms/other_symptoms_findings:label">
-            <value> Other Symptoms Findings:
+            <value> ###### Other Symptoms Findings:
+
 - Primary Body System: <output value=" /data/_primary_body_system_label "/>
 - Severity: <output value=" /data/_symptom_severity_label "/>
 - Duration: <output value=" /data/_other_symptom_duration_label "/>
@@ -1106,7 +1127,8 @@ For the product selected above you will dispense <output value=" /data/grp_amox_
             <value>Vaccination Status</value>
           </text>
           <text id="/data/grp_vaccinations/vaccination_protocol:label">
-            <value>Protocol:
+            <value>#### Protocol:
+
 - Ask for vaccination card
 - Child is not vaccinated as expected: Refer the child to a vaccination post.</value>
           </text>
@@ -1117,14 +1139,11 @@ For the product selected above you will dispense <output value=" /data/grp_amox_
             <value>Deworming &amp; Vitamin A</value>
           </text>
           <text id="/data/grp_vit_a_dewormer/vit_a_dewormer_protocol:label">
-            <value>Protocol:
+            <value>#### Protocol:
+
 - Routine administration only for children over 6 months
-- Vitamin A:
- * 6-11 months: 100,000 UI every 6 months
- * 12-59 months: 200,000 UI every 6 months
-- **Albendazole (400 mg)**:
- * 12-23 months: 1/2 tablet (200 mg) every 6 months
- * 24-59 months: 1 tablet (400 mg) every 6 months</value>
+- Vitamin A:&lt;span style="display:list-item;list-style:circle outside;margin:6px 0 0 18px"&gt;6-11 months: 100,000 UI every 6 months&lt;/span&gt;&lt;span style="display:list-item;list-style:circle outside;margin:6px 0 0 18px"&gt;12-59 months: 200,000 UI every 6 months&lt;/span&gt;
+- **Albendazole (400 mg)**:&lt;span style="display:list-item;list-style:circle outside;margin:6px 0 0 18px"&gt;12-23 months: 1/2 tablet (200 mg) every 6 months&lt;/span&gt;&lt;span style="display:list-item;list-style:circle outside;margin:6px 0 0 18px"&gt;24-59 months: 1 tablet (400 mg) every 6 months&lt;/span&gt;</value>
           </text>
           <text id="/data/grp_vit_a_dewormer/vit_a_dewormer_notification:label">
             <value>Routine Vitamin A and Deworming Administration</value>
@@ -1255,7 +1274,7 @@ For the product selected above you will dispense <output value=" /data/grp_amox_
             <value> &lt;div style="margin-left:-2rem"&gt;Résumé du bilan de santé pour enfant de <output value=" /data/patient_name "/>&lt;/div&gt;</value>
           </text>
           <text id="/data/summary_header/summary_instructions:label">
-            <value>Résultats cliniques et actions recommandées</value>
+            <value>Résultats cliniques et actions recommandées&lt;style&gt;.question-label h4,.question-label h5,.question-label h6{display:block;margin:14px 0 10px !important;padding:7px 12px !important;font-size:17px !important;font-weight:bold !important;line-height:1.3;color:#1f2d3a !important;text-align:left;border-left:5px solid}.question-label h4{background:#dcebf7;border-color:#2a7ab8}.question-label h5{background:#e3f1e4;border-color:#4c9a56}.question-label h6{background:#ececec;border-color:#8a8a8a}.question-label h4::before,.question-label h5::before,.question-label h6::before{display:none !important}.or .question-label ul{margin:0 !important;padding:0 0 0 24px !important}.or .question-label ul li{list-style:disc outside !important;margin:0 0 9px !important;padding:0 !important;line-height:1.4}.or .question-label li span{line-height:1.4}&lt;/style&gt;</value>
           </text>
           <text id="/data/summary_header/res_urgent_ref:label">
             <value>&lt;div style="margin-left:-2rem"&gt;Orientation urgente / en urgence requise&lt;/div&gt;</value>
@@ -1499,18 +1518,17 @@ Avec le produit choisi ci-dessus, vous distribuerez <output value=" /data/grp_am
             <value>Pneumonie grave ou maladie très grave</value>
           </text>
           <text id="/data/grp_severe_pneumonia/sev_pneu_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
+
 - Administrer la **première dose d'amoxicilline suspension (250mg/5ml)** : &lt;10kg: 5ml; 10-14kg: 10ml; 15-19kg: 15ml
 - Administrer une **dose unique de paracétamol sirop (120mg/5ml)** : 4-&lt;6kg: 1.25ml; 6-&lt;10kg: 2.5ml; 10-&lt;14kg: 3.75ml; 14-19kg: 5ml
 - RÉFÉRENCE D'URGENCE À L'HÔPITAL : avertir immédiatement le parent que l'enfant a besoin de soins hospitaliers d'urgence</value>
           </text>
           <text id="/data/grp_severe_pneumonia/sev_pneu_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
 
 - Gardez l'enfant au chaud.
-
 - Continuez à allaiter aussi souvent que l'enfant le souhaite.
-
 - Après 24 heures de détresse respiratoire et de fièvre, rendez-vous à l'hôpital.</value>
           </text>
           <text id="/data/grp_severe_pneumonia/sev_pneu_notification:label">
@@ -1535,13 +1553,15 @@ Avec le produit choisi ci-dessus, vous distribuerez <output value=" /data/grp_am
             <value>Déshydratation sévère</value>
           </text>
           <text id="/data/grp_severe_dehydration/sev_dehyd_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
+
 - Placer une sonde de Levin et administrer immédiatement des sels de réhydratation orale (**SRO**) à la seringue
 - RÉFÉRENCE D'URGENCE À L'HÔPITAL : la mère doit donner sans arrêt de petites gorgées fréquentes de SRO en route
 - Conseiller à la mère de poursuivre l'allaitement si possible</value>
           </text>
           <text id="/data/grp_severe_dehydration/sev_dehyd_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
+
 - À FAIRE : Déterminer si des conseils sont nécessaires</value>
           </text>
           <text id="/data/grp_severe_dehydration/sev_dehyd_notification:label">
@@ -1563,12 +1583,14 @@ Avec le produit choisi ci-dessus, vous distribuerez <output value=" /data/grp_am
             <value>Diarrhée persistante (&gt;=14 jours)</value>
           </text>
           <text id="/data/grp_persistent_diarrhea/pers_diarrhea_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
+
 - Traiter la déshydratation avec des **SRO** avant la référence à l'hôpital
 - RÉFÉRENCE À L'HÔPITAL pour bilan médical complet et soutien nutritionnel spécialisé</value>
           </text>
           <text id="/data/grp_persistent_diarrhea/pers_diarrhea_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
+
 - Continuer à donner de petits repas fréquents, faciles à digérer, et des SRO
 - Insister sur l'importance d'une évaluation à l'hôpital pour trouver la cause</value>
           </text>
@@ -1591,12 +1613,14 @@ Avec le produit choisi ci-dessus, vous distribuerez <output value=" /data/grp_am
             <value>Risque de choléra</value>
           </text>
           <text id="/data/grp_cholera/cholera_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
+
 - Commencer immédiatement du Ringer Lactate IV (500ml) si déshydratation sévère et administrer des **SRO** en continu
 - RÉFÉRER IMMÉDIATEMENT à un centre de traitement du choléra ou à un hôpital disposant de SRO</value>
           </text>
           <text id="/data/grp_cholera/cholera_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
+
 - Contrôle de l'infection : traiter toute l'eau de boisson du foyer avec Aquatabs ou la faire bouillir ; désinfecter les déchets au chlore
 - Tous les contacts familiaux doivent pratiquer une hygiène rigoureuse des mains</value>
           </text>
@@ -1619,7 +1643,8 @@ Avec le produit choisi ci-dessus, vous distribuerez <output value=" /data/grp_am
             <value>Malnutrition aiguë sévère/modérée avec anémie</value>
           </text>
           <text id="/data/grp_severe_malnutrition/sev_malnutrition_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
+
 - RÉFÉRER IMMÉDIATEMENT à la clinique de traitement de la malnutrition.</value>
           </text>
           <text id="/data/grp_severe_malnutrition/sev_malnutrition_notification:label">
@@ -1632,7 +1657,8 @@ Avec le produit choisi ci-dessus, vous distribuerez <output value=" /data/grp_am
             <value>Anémie sévère</value>
           </text>
           <text id="/data/grp_severe_anemia/severe_anemia_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
+
 - RÉFÉRER D'URGENCE à l'hôpital pour bilan et évaluation du besoin de transfusion sanguine.</value>
           </text>
           <text id="/data/grp_severe_anemia/severe_anemia_notification:label">
@@ -1645,15 +1671,14 @@ Avec le produit choisi ci-dessus, vous distribuerez <output value=" /data/grp_am
             <value>Pneumonie</value>
           </text>
           <text id="/data/grp_pneumonia/pneu_protocol:label">
-            <value>Protocole :
-- Distribuer **amoxicilline suspension (250mg/5ml)** 2 fois par jour pendant 5 jours :
-* &lt;10kg : 5ml 2 fois par jour (50ml au total)
-* 10-14kg : 10ml 2 fois par jour (100ml au total)
-* 15-19kg : 15ml 2 fois par jour (150ml au total)
+            <value>#### Protocole :
+
+- Distribuer **amoxicilline suspension (250mg/5ml)** 2 fois par jour pendant 5 jours :&lt;span style="display:list-item;list-style:circle outside;margin:6px 0 0 18px"&gt;&lt;10kg : 5ml 2 fois par jour (50ml au total)&lt;/span&gt;&lt;span style="display:list-item;list-style:circle outside;margin:6px 0 0 18px"&gt;10-14kg : 10ml 2 fois par jour (100ml au total)&lt;/span&gt;&lt;span style="display:list-item;list-style:circle outside;margin:6px 0 0 18px"&gt;15-19kg : 15ml 2 fois par jour (150ml au total)&lt;/span&gt;
 - En cas de sifflement : nébulisation sur place de **2.5mg de salbutamol** dans du sérum physiologique pendant 15 min. Si le sifflement persiste, sirop de salbutamol (2mg/5ml) 3 fois par jour pendant 5 jours : 4-&lt;6kg: 1ml; 6-&lt;10kg: 2ml; 10-14kg: 2.5ml; 14-19kg: 5ml</value>
           </text>
           <text id="/data/grp_pneumonia/pneu_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
+
 - Conseiller à la mère d'aller immédiatement à l'hôpital si la respiration devient plus difficile ou si la fièvre ne baisse pas
 - Poursuivre l'allaitement et donner beaucoup de liquides (soupe, jus, eau propre)
 - Expliquer comment mesurer et donner la suspension avec une seringue ou une cuillère ; appel de suivi de l'infirmière dans 7 jours</value>
@@ -1680,13 +1705,15 @@ Avec le produit choisi ci-dessus, vous distribuerez <output value=" /data/grp_am
             <value>Toux ou rhume</value>
           </text>
           <text id="/data/grp_cough_or_cold/cough_cold_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
+
 - **Paracétamol sirop (120mg/5ml)** 3 fois par jour pendant 3 jours contre la fièvre ou la douleur : 4-&lt;6kg: 1.25ml; 6-&lt;10kg: 2.5ml; 10-&lt;14kg: 3.75ml; 14-19kg: 5ml
 - Prescrire une seringue et des gouttes de sérum physiologique pour dégager le nez
 - Si la toux dure &gt;14 jours ou si le sifflement se répète, référer pour évaluation tuberculose/asthme</value>
           </text>
           <text id="/data/grp_cough_or_cold/cough_cold_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
+
 - Garder l'enfant au chaud, à l'aise et bien hydraté
 - Surveiller les signes de danger : respiration rapide, tirage thoracique ou incapacité à boire</value>
           </text>
@@ -1709,12 +1736,14 @@ Avec le produit choisi ci-dessus, vous distribuerez <output value=" /data/grp_am
             <value>Amygdalite</value>
           </text>
           <text id="/data/grp_tonsillitis/tonsillitis_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
+
 - Distribuer **amoxicilline suspension (250mg/5ml)** 2 fois par jour pendant 5 jours : &lt;10kg: 5ml; 10-14kg: 10ml; 15-19kg: 15ml
 - **Paracétamol sirop (120mg/5ml)** 3 fois par jour pendant 3 jours contre le mal de gorge et la fièvre</value>
           </text>
           <text id="/data/grp_tonsillitis/tonsillitis_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
+
 - Donner des aliments mous et beaucoup de liquides ; ne pas forcer les aliments solides si avaler est douloureux
 - Terminer les 5 jours complets d'antibiotique même si la fièvre disparaît en 2 jours
 - Appel de suivi de l'infirmière dans 7 jours</value>
@@ -1741,13 +1770,15 @@ Avec le produit choisi ci-dessus, vous distribuerez <output value=" /data/grp_am
             <value>Syndrome grippal</value>
           </text>
           <text id="/data/grp_flu_like/flu_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
+
 - **Paracétamol sirop (120mg/5ml)** 3 à 4 fois par jour : 4-6kg: 2.5ml; &gt;6-9kg: 3.75ml; &gt;9-13kg: 5.5ml; &gt;13-19kg: 8ml
 - Gouttes nasales de sérum physiologique et vitamine C
 - Amoxicilline suspension uniquement si un écoulement nasal purulent/vert apparaît</value>
           </text>
           <text id="/data/grp_flu_like/flu_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
+
 - Repos et hydratation continue avec de l'eau propre, du lait maternel et du jus de fruit
 - Revenir au centre de santé si la fièvre dure plus de 3 jours ou en cas de détresse respiratoire</value>
           </text>
@@ -1770,15 +1801,15 @@ Avec le produit choisi ci-dessus, vous distribuerez <output value=" /data/grp_am
             <value>Déshydratation modérée</value>
           </text>
           <text id="/data/grp_some_dehydration/some_dehyd_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
+
 - Administrer la **solution de SRO** sur place pendant 4 heures (Plan B) et distribuer 3 sachets de SRO pour la maison
-- Distribuer des **comprimés de zinc 20mg** pendant 10 jours :
-* &lt;6 mois : 1/2 comprimé (10mg) une fois par jour
-* 6-59 mois : 1 comprimé (20mg) une fois par jour (10 comprimés au total)
+- Distribuer des **comprimés de zinc 20mg** pendant 10 jours :&lt;span style="display:list-item;list-style:circle outside;margin:6px 0 0 18px"&gt;&lt;6 mois : 1/2 comprimé (10mg) une fois par jour&lt;/span&gt;&lt;span style="display:list-item;list-style:circle outside;margin:6px 0 0 18px"&gt;6-59 mois : 1 comprimé (20mg) une fois par jour (10 comprimés au total)&lt;/span&gt;
 - Conseiller à la mère de continuer à allaiter fréquemment</value>
           </text>
           <text id="/data/grp_some_dehydration/some_dehyd_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
+
 - Dissoudre le comprimé de zinc dans un peu d'eau propre ou de lait maternel ; finir les 10 jours de zinc même si la diarrhée s'arrête
 - Donner des SRO après chaque selle liquide
 - Revenir immédiatement en cas de forte fièvre, de vomissements répétés ou de sang dans les selles</value>
@@ -1805,13 +1836,15 @@ Avec le produit choisi ci-dessus, vous distribuerez <output value=" /data/grp_am
             <value>Diarrhée sans déshydratation</value>
           </text>
           <text id="/data/grp_no_dehydration/no_dehyd_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
+
 - Distribuer **2 sachets de SRO** pour la réhydratation à domicile (Plan A)
 - Distribuer des **comprimés de zinc 20mg** pendant 10 jours (&lt;6 mois : 1/2 comprimé par jour ; 6-59 mois : 1 comprimé par jour)
 - Continuer l'alimentation et augmenter les boissons</value>
           </text>
           <text id="/data/grp_no_dehydration/no_dehyd_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
+
 - Donner des liquides après chaque selle liquide : eau propre, eau de coco, soupe, lait maternel
 - Bien se laver les mains au savon avant de préparer à manger et après la selle
 - Consulter si la diarrhée dure &gt;5 jours ou si des signes de danger apparaissent</value>
@@ -1838,15 +1871,14 @@ Avec le produit choisi ci-dessus, vous distribuerez <output value=" /data/grp_am
             <value>Dysenterie (sang dans les selles)</value>
           </text>
           <text id="/data/grp_dysentery/dysentery_protocol:label">
-            <value>Protocole :
-- Distribuer **ciprofloxacine suspension (250mg/5ml)** 2 fois par jour pendant 3 jours :
-* 4-7kg : 2ml 2 fois par jour (12ml au total)
-* 8-14kg : 3ml 2 fois par jour (18ml au total)
-* 15-25kg : 5ml 2 fois par jour (30ml au total)
+            <value>#### Protocole :
+
+- Distribuer **ciprofloxacine suspension (250mg/5ml)** 2 fois par jour pendant 3 jours :&lt;span style="display:list-item;list-style:circle outside;margin:6px 0 0 18px"&gt;4-7kg : 2ml 2 fois par jour (12ml au total)&lt;/span&gt;&lt;span style="display:list-item;list-style:circle outside;margin:6px 0 0 18px"&gt;8-14kg : 3ml 2 fois par jour (18ml au total)&lt;/span&gt;&lt;span style="display:list-item;list-style:circle outside;margin:6px 0 0 18px"&gt;15-25kg : 5ml 2 fois par jour (30ml au total)&lt;/span&gt;
 - Donner des **SRO** pour prévenir la déshydratation</value>
           </text>
           <text id="/data/grp_dysentery/dysentery_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
+
 - Finir les 3 jours de ciprofloxacine même si le sang disparaît des selles
 - Aller immédiatement à l'hôpital si l'enfant ne va pas mieux dans les 48 heures ou si la fièvre monte</value>
           </text>
@@ -1872,12 +1904,14 @@ Avec le produit choisi ci-dessus, vous distribuerez <output value=" /data/grp_am
             <value>Gastrite / Vomissements répétés</value>
           </text>
           <text id="/data/grp_gastritis/gastritis_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
+
 - Donner souvent de petites cuillerées de **SRO**
 - Distribuer **gel antiacide Litacid** : 1 à 2 cuillères à soupe jusqu'à 3 fois par jour entre les repas et avant le coucher (1 flacon)</value>
           </text>
           <text id="/data/grp_gastritis/gastritis_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
+
 - Alimentation : pas d'aliments épicés, acides ou frits ; pas de sauce tomate ; donner de petits repas doux
 - Se laver les mains au savon avant de donner à manger ; bien laver tous les fruits</value>
           </text>
@@ -1903,15 +1937,16 @@ Avec le produit choisi ci-dessus, vous distribuerez <output value=" /data/grp_am
             <value>Impétigo ou folliculite</value>
           </text>
           <text id="/data/grp_impetigo/impetigo_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
+
 - Nettoyer les plaies avec un antiseptique ; drainer le pus sans danger si l'abcès est mou (fluctuant)
 - Appliquer la pommade triple antibiotique jusqu'à la guérison des lésions
-- Si plaies &gt;4cm, stries rouges, ganglions douloureux ou abcès multiples depuis &gt;=5 jours :
-* **Cloxacilline solution orale (250mg/5ml)** 3 fois par jour pendant 5 jours : &lt;10kg: 2.5ml; 10-&lt;15kg: 4ml; 15-20kg: 5ml
+- Si plaies &gt;4cm, stries rouges, ganglions douloureux ou abcès multiples depuis &gt;=5 jours :&lt;span style="display:list-item;list-style:circle outside;margin:6px 0 0 18px"&gt;**Cloxacilline solution orale (250mg/5ml)** 3 fois par jour pendant 5 jours : &lt;10kg: 2.5ml; 10-&lt;15kg: 4ml; 15-20kg: 5ml&lt;/span&gt;
 - Référer D'URGENCE si une fièvre apparaît ou si l'infection atteint le muscle</value>
           </text>
           <text id="/data/grp_impetigo/impetigo_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
+
 - Garder les ongles courts et propres ; ne pas gratter ni arracher les croûtes
 - Laver les vêtements et serviettes de l'enfant à part, au savon et à l'eau tiède</value>
           </text>
@@ -1937,12 +1972,14 @@ Avec le produit choisi ci-dessus, vous distribuerez <output value=" /data/grp_am
             <value>Teigne (Tinea)</value>
           </text>
           <text id="/data/grp_ringworm/ringworm_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
+
 - Plaques limitées : appliquer la crème antifongique au kétoconazole en couche fine chaque jour sur la lésion et autour pendant 2 semaines (1 tube)
 - Si atteinte étendue ou cuir chevelu : raser les cheveux ; si âge &gt;2 ans, **comprimés de griséofulvine 125mg** avec un repas gras, 2 comprimés une fois par jour pendant 6 semaines (84 comprimés au total)</value>
           </text>
           <text id="/data/grp_ringworm/ringworm_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
+
 - Garder la zone touchée propre et sèche
 - Ne pas partager chapeaux, peignes, foulards ou oreillers
 - Donner la griséofulvine avec un aliment contenant du lait ou de l'huile pour une meilleure absorption</value>
@@ -1969,14 +2006,14 @@ Avec le produit choisi ci-dessus, vous distribuerez <output value=" /data/grp_am
             <value>Gale</value>
           </text>
           <text id="/data/grp_scabies/scabies_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
+
 - Appliquer la **lotion à la calamine** pour calmer les démangeaisons (1 flacon)
-- Appliquer la **lotion de benzoate de benzyle 25%** le soir, répéter pendant 3 jours après le lavage (1 flacon) :
-* &lt;2 ans : diluer 1 part de lotion + 3 parts d'eau (6.25%), appliquer une fois pendant 12h (6h si &lt;6 mois) puis rincer
-* 2-12 ans : diluer 1 part de lotion + 1 part d'eau (12.5%), appliquer pendant 24h puis rincer</value>
+- Appliquer la **lotion de benzoate de benzyle 25%** le soir, répéter pendant 3 jours après le lavage (1 flacon) :&lt;span style="display:list-item;list-style:circle outside;margin:6px 0 0 18px"&gt;&lt;2 ans : diluer 1 part de lotion + 3 parts d'eau (6.25%), appliquer une fois pendant 12h (6h si &lt;6 mois) puis rincer&lt;/span&gt;&lt;span style="display:list-item;list-style:circle outside;margin:6px 0 0 18px"&gt;2-12 ans : diluer 1 part de lotion + 1 part d'eau (12.5%), appliquer pendant 24h puis rincer&lt;/span&gt;</value>
           </text>
           <text id="/data/grp_scabies/scabies_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
+
 - Traiter TOUS les membres du foyer en même temps, même s'ils n'ont pas encore de démangeaisons
 - Laver toute la literie, les vêtements et les serviettes à l'eau tiède et les mettre en plein soleil</value>
           </text>
@@ -2017,17 +2054,15 @@ Avec le produit choisi ci-dessus, vous distribuerez <output value=" /data/grp_am
             <value>Anémie modérée</value>
           </text>
           <text id="/data/grp_moderate_anemia/moderate_anemia_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
+
 - Distribuer **14 comprimés de fer + acide folique** (1 comprimé une fois par jour pendant 14 jours)
-- Déparasitage **Albendazole 400mg** :
-* 12-23 mois : 1/2 comprimé (200mg)
-* 24-59 mois : 1 comprimé (400mg)
-- Vitamine A de routine (si elle est due) :
-* 6-11 mois : 100 000 UI
-* 12-59 mois : 200 000 UI</value>
+- Déparasitage **Albendazole 400mg** :&lt;span style="display:list-item;list-style:circle outside;margin:6px 0 0 18px"&gt;12-23 mois : 1/2 comprimé (200mg)&lt;/span&gt;&lt;span style="display:list-item;list-style:circle outside;margin:6px 0 0 18px"&gt;24-59 mois : 1 comprimé (400mg)&lt;/span&gt;
+- Vitamine A de routine (si elle est due) :&lt;span style="display:list-item;list-style:circle outside;margin:6px 0 0 18px"&gt;6-11 mois : 100 000 UI&lt;/span&gt;&lt;span style="display:list-item;list-style:circle outside;margin:6px 0 0 18px"&gt;12-59 mois : 200 000 UI&lt;/span&gt;</value>
           </text>
           <text id="/data/grp_moderate_anemia/moderate_anemia_counseling:label">
-            <value>Conseils :
+            <value>##### Conseils :
+
 - Conseils nutritionnels : encourager les feuilles vert foncé (moringa, panzou, lyann panye, boujon manyok, boujon pwa), les fruits, les carottes râpées et les betteraves
 - Encourager le déparasitage de routine et la vitamine A tous les 6 mois pour tous les enfants &gt;6 mois</value>
           </text>
@@ -2056,7 +2091,8 @@ Avec le produit choisi ci-dessus, vous distribuerez <output value=" /data/grp_am
             <value>Autres symptômes</value>
           </text>
           <text id="/data/grp_other_symptoms/other_symptoms_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
+
 - Évaluer les symptômes présentés et surveiller les signes vitaux si nécessaire.
 - Soulager les symptômes ou orienter vers un spécialiste au besoin.</value>
           </text>
@@ -2064,7 +2100,8 @@ Avec le produit choisi ci-dessus, vous distribuerez <output value=" /data/grp_am
             <value>D'autres symptômes ont été notés pour l'enfant</value>
           </text>
           <text id="/data/grp_other_symptoms/other_symptoms_findings:label">
-            <value> Constatations sur les autres symptômes :
+            <value> ###### Constatations sur les autres symptômes :
+
 - Système corporel principal : <output value=" /data/_primary_body_system_label "/>
 - Gravité : <output value=" /data/_symptom_severity_label "/>
 - Durée : <output value=" /data/_other_symptom_duration_label "/>
@@ -2085,7 +2122,8 @@ Avec le produit choisi ci-dessus, vous distribuerez <output value=" /data/grp_am
             <value>Statut vaccinal</value>
           </text>
           <text id="/data/grp_vaccinations/vaccination_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
+
 - Demander le carnet de vaccination
 - L'enfant n'est pas vacciné comme prévu : Référer l'enfant à un poste de vaccination.</value>
           </text>
@@ -2096,14 +2134,11 @@ Avec le produit choisi ci-dessus, vous distribuerez <output value=" /data/grp_am
             <value>Vermifuge et vitamine A</value>
           </text>
           <text id="/data/grp_vit_a_dewormer/vit_a_dewormer_protocol:label">
-            <value>Protocole :
+            <value>#### Protocole :
+
 - Administration systématique uniquement pour les enfants de plus de 6 mois
-- Vitamine A :
- * 6-11 mois : 100 000 UI tous les 6 mois
- * 12-59 mois : 200 000 UI tous les 6 mois
-- **Albendazole (400 mg)** :
- * 12-23 mois : 1/2 comprimé (200 mg) tous les 6 mois
- * 24-59 mois : 1 comprimé (400 mg) tous les 6 mois</value>
+- Vitamine A :&lt;span style="display:list-item;list-style:circle outside;margin:6px 0 0 18px"&gt;6-11 mois : 100 000 UI tous les 6 mois&lt;/span&gt;&lt;span style="display:list-item;list-style:circle outside;margin:6px 0 0 18px"&gt;12-59 mois : 200 000 UI tous les 6 mois&lt;/span&gt;
+- **Albendazole (400 mg)** :&lt;span style="display:list-item;list-style:circle outside;margin:6px 0 0 18px"&gt;12-23 mois : 1/2 comprimé (200 mg) tous les 6 mois&lt;/span&gt;&lt;span style="display:list-item;list-style:circle outside;margin:6px 0 0 18px"&gt;24-59 mois : 1 comprimé (400 mg) tous les 6 mois&lt;/span&gt;</value>
           </text>
           <text id="/data/grp_vit_a_dewormer/vit_a_dewormer_notification:label">
             <value>Administration systématique de vitamine A et déparasitant</value>
@@ -2417,7 +2452,7 @@ Avec le produit choisi ci-dessus, vous distribuerez <output value=" /data/grp_am
             <value> &lt;div style="margin-left:-2rem"&gt;Rezime Tcheke Sante pou Timoun pou <output value=" /data/patient_name "/>&lt;/div&gt;</value>
           </text>
           <text id="/data/summary_header/summary_instructions:label">
-            <value>Rezilta Klinik ak Aksyon Rekòmande</value>
+            <value>Rezilta Klinik ak Aksyon Rekòmande&lt;style&gt;.question-label h4,.question-label h5,.question-label h6{display:block;margin:14px 0 10px !important;padding:7px 12px !important;font-size:17px !important;font-weight:bold !important;line-height:1.3;color:#1f2d3a !important;text-align:left;border-left:5px solid}.question-label h4{background:#dcebf7;border-color:#2a7ab8}.question-label h5{background:#e3f1e4;border-color:#4c9a56}.question-label h6{background:#ececec;border-color:#8a8a8a}.question-label h4::before,.question-label h5::before,.question-label h6::before{display:none !important}.or .question-label ul{margin:0 !important;padding:0 0 0 24px !important}.or .question-label ul li{list-style:disc outside !important;margin:0 0 9px !important;padding:0 !important;line-height:1.4}.or .question-label li span{line-height:1.4}&lt;/style&gt;</value>
           </text>
           <text id="/data/summary_header/res_urgent_ref:label">
             <value>&lt;div style="margin-left:-2rem"&gt;Referans Ijan / Ijans Obligatwa&lt;/div&gt;</value>
@@ -2661,13 +2696,15 @@ Avèk pwodwi ou chwazi anwo a, w ap bay <output value=" /data/grp_amox_susp_prod
             <value>Nemoni grav oswa maladi ki trè grav</value>
           </text>
           <text id="/data/grp_severe_pneumonia/sev_pneu_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Bay **premye dòz siwo Amoksisilin (250mg/5ml)**: &lt;10kg: 5ml; 10-14kg: 10ml; 15-19kg: 15ml
 - Bay yon **sèl dòz siwo Parasetamol (120mg/5ml)**: 4-&lt;6kg: 1.25ml; 6-&lt;10kg: 2.5ml; 10-&lt;14kg: 3.75ml; 14-19kg: 5ml
 - REFERANS IJANS NAN LOPITAL: avèti paran an touswit ke timoun nan bezwen swen ijans nan lopital</value>
           </text>
           <text id="/data/grp_severe_pneumonia/sev_pneu_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - Kenbe timoun nan cho
 - Kontinye bay tete osi souvan ke timoun nan vle
 - Apre 24 èdtan ak detrès respiratwa ak lafyèv, ale lopital</value>
@@ -2694,13 +2731,15 @@ Avèk pwodwi ou chwazi anwo a, w ap bay <output value=" /data/grp_amox_susp_prod
             <value>Dezidratasyon grav</value>
           </text>
           <text id="/data/grp_severe_dehydration/sev_dehyd_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Mete tib Levin epi bay sewòm oral (**SRO**) ak sereng touswit
 - REFERANS IJANS NAN LOPITAL: manman an dwe bay ti gòje SRO souvan san rete sou wout la
 - Konseye manman an pou l kontinye bay tete si sa posib</value>
           </text>
           <text id="/data/grp_severe_dehydration/sev_dehyd_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - POU FÈ: Detèmine si konsèy nesesè</value>
           </text>
           <text id="/data/grp_severe_dehydration/sev_dehyd_notification:label">
@@ -2722,12 +2761,14 @@ Avèk pwodwi ou chwazi anwo a, w ap bay <output value=" /data/grp_amox_susp_prod
             <value>Dyare pèsistan (&gt;=14 jou)</value>
           </text>
           <text id="/data/grp_persistent_diarrhea/pers_diarrhea_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Trete dezidratasyon an ak **SRO** anvan referans lopital la
 - REFERE NAN LOPITAL pou yon egzamen medikal konplè ak sipò nitrisyonèl espesyalize</value>
           </text>
           <text id="/data/grp_persistent_diarrhea/pers_diarrhea_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - Kontinye bay ti repa fasil pou dijere souvan ansanm ak SRO
 - Mete aksan sou enpòtans pou ale lopital pou jwenn kòz pwoblèm nan</value>
           </text>
@@ -2750,12 +2791,14 @@ Avèk pwodwi ou chwazi anwo a, w ap bay <output value=" /data/grp_amox_susp_prod
             <value>Risk pou pran kolera</value>
           </text>
           <text id="/data/grp_cholera/cholera_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Kòmanse sewòm Ringer Lactate IV (500ml) touswit si dezidratasyon grav epi bay **SRO** san rete
 - REFERE IMEDYATMAN nan yon sant tretman kolera oswa lopital ki pare ak SRO</value>
           </text>
           <text id="/data/grp_cholera/cholera_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - Kontwòl enfeksyon: trete tout dlo pou bwè nan kay la ak Aquatabs oswa bouyi l; dezenfekte dechè yo ak klò
 - Tout moun nan fanmi an dwe lave men yo byen souvan</value>
           </text>
@@ -2778,7 +2821,8 @@ Avèk pwodwi ou chwazi anwo a, w ap bay <output value=" /data/grp_amox_susp_prod
             <value>Malnitrisyon egi grav/modere ak anemi</value>
           </text>
           <text id="/data/grp_severe_malnutrition/sev_malnutrition_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - REFERE IMEDYATMAN nan klinik malnitrisyon an.</value>
           </text>
           <text id="/data/grp_severe_malnutrition/sev_malnutrition_notification:label">
@@ -2791,7 +2835,8 @@ Avèk pwodwi ou chwazi anwo a, w ap bay <output value=" /data/grp_amox_susp_prod
             <value>Anemi grav</value>
           </text>
           <text id="/data/grp_severe_anemia/severe_anemia_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - REFERE AN IJANS nan lopital pou egzamen ak evalyasyon pou transfizyon san.</value>
           </text>
           <text id="/data/grp_severe_anemia/severe_anemia_notification:label">
@@ -2804,15 +2849,14 @@ Avèk pwodwi ou chwazi anwo a, w ap bay <output value=" /data/grp_amox_susp_prod
             <value>Nemoni</value>
           </text>
           <text id="/data/grp_pneumonia/pneu_protocol:label">
-            <value>Pwotokòl:
-- Distribye **siwo Amoksisilin (250mg/5ml)** 2 fwa pa jou pandan 5 jou:
-* &lt;10kg: 5ml 2 fwa pa jou (50ml total)
-* 10-14kg: 10ml 2 fwa pa jou (100ml total)
-* 15-19kg: 15ml 2 fwa pa jou (150ml total)
+            <value>#### Pwotokòl:
+
+- Distribye **siwo Amoksisilin (250mg/5ml)** 2 fwa pa jou pandan 5 jou:&lt;span style="display:list-item;list-style:circle outside;margin:6px 0 0 18px"&gt;&lt;10kg: 5ml 2 fwa pa jou (50ml total)&lt;/span&gt;&lt;span style="display:list-item;list-style:circle outside;margin:6px 0 0 18px"&gt;10-14kg: 10ml 2 fwa pa jou (100ml total)&lt;/span&gt;&lt;span style="display:list-item;list-style:circle outside;margin:6px 0 0 18px"&gt;15-19kg: 15ml 2 fwa pa jou (150ml total)&lt;/span&gt;
 - Si gen souf k ap sifle: nebilizasyon sou plas ak **2.5mg Salbutamol** nan dlo sale (salin) pandan 15 min. Si souf la ap sifle toujou, siwo Salbutamol (2mg/5ml) 3 fwa pa jou pandan 5 jou: 4-&lt;6kg: 1ml; 6-&lt;10kg: 2ml; 10-14kg: 2.5ml; 14-19kg: 5ml</value>
           </text>
           <text id="/data/grp_pneumonia/pneu_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - Konseye manman an pou l ale lopital imedyatman si respirasyon an vin pi difisil oswa lafyèv la pa tonbe
 - Kontinye bay tete epi bay anpil likid (soup, ji, dlo pwòp)
 - Eksplike kijan pou mezire epi bay siwo a ak yon sereng oswa yon kiyè; enfimyè a ap rele pou swivi nan 7 jou</value>
@@ -2839,13 +2883,15 @@ Avèk pwodwi ou chwazi anwo a, w ap bay <output value=" /data/grp_amox_susp_prod
             <value>Tous oswa grip</value>
           </text>
           <text id="/data/grp_cough_or_cold/cough_cold_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - **Siwo Parasetamol (120mg/5ml)** 3 fwa pa jou pandan 3 jou pou lafyèv/doulè: 4-&lt;6kg: 1.25ml; 6-&lt;10kg: 2.5ml; 10-&lt;14kg: 3.75ml; 14-19kg: 5ml
 - Preskri yon sereng ak gout dlo sale (salin) pou netwaye nen an
 - Si tous la dire &gt;14 jou oswa si souf k ap sifle a repete, refere pou evalyasyon tibèkiloz/asm</value>
           </text>
           <text id="/data/grp_cough_or_cold/cough_cold_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - Kenbe timoun nan cho, alèz, epi ba li anpil likid
 - Veye siy danje tankou respirasyon rapid, pwatrin k ap rale antre, oswa si l pa ka bwè</value>
           </text>
@@ -2868,12 +2914,14 @@ Avèk pwodwi ou chwazi anwo a, w ap bay <output value=" /data/grp_amox_susp_prod
             <value>Tonsilit</value>
           </text>
           <text id="/data/grp_tonsillitis/tonsillitis_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Distribye **siwo Amoksisilin (250mg/5ml)** 2 fwa pa jou pandan 5 jou: &lt;10kg: 5ml; 10-14kg: 10ml; 15-19kg: 15ml
 - **Siwo Parasetamol (120mg/5ml)** 3 fwa pa jou pandan 3 jou pou gòj fè mal ak lafyèv</value>
           </text>
           <text id="/data/grp_tonsillitis/tonsillitis_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - Bay manje mou ak anpil likid; pa fòse manje di si li fè mal pou vale
 - Fini tout tretman antibyotik 5 jou a nèt menm si lafyèv la pase nan 2 jou
 - Enfimyè a ap rele pou swivi nan 7 jou</value>
@@ -2900,13 +2948,15 @@ Avèk pwodwi ou chwazi anwo a, w ap bay <output value=" /data/grp_amox_susp_prod
             <value>Sendwòm grip la</value>
           </text>
           <text id="/data/grp_flu_like/flu_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - **Siwo Parasetamol (120mg/5ml)** 3 a 4 fwa pa jou: 4-6kg: 2.5ml; &gt;6-9kg: 3.75ml; &gt;9-13kg: 5.5ml; &gt;13-19kg: 8ml
 - Gout dlo sale (salin) pou nen ak Vitamin C
 - Siwo Amoksisilin sèlman si larim vèt oswa pi kòmanse soti nan nen an</value>
           </text>
           <text id="/data/grp_flu_like/flu_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - Repo ak bwè dlo pwòp, bay tete, ak ji fwi san rete
 - Retounen nan klinik si lafyèv la dire plis pase 3 jou oswa si gen difikilte pou respire</value>
           </text>
@@ -2929,15 +2979,15 @@ Avèk pwodwi ou chwazi anwo a, w ap bay <output value=" /data/grp_amox_susp_prod
             <value>Kèk dezidratasyon</value>
           </text>
           <text id="/data/grp_some_dehydration/some_dehyd_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Bay **solisyon SRO** sou plas pandan 4 èdtan (Plan B) epi distribye 3 pake SRO pou lakay
-- Distribye **grenn Zenk 20mg** pandan 10 jou:
-* &lt;6 mwa: 1/2 grenn (10mg) yon fwa pa jou
-* 6-59 mwa: 1 grenn (20mg) yon fwa pa jou (10 grenn total)
+- Distribye **grenn Zenk 20mg** pandan 10 jou:&lt;span style="display:list-item;list-style:circle outside;margin:6px 0 0 18px"&gt;&lt;6 mwa: 1/2 grenn (10mg) yon fwa pa jou&lt;/span&gt;&lt;span style="display:list-item;list-style:circle outside;margin:6px 0 0 18px"&gt;6-59 mwa: 1 grenn (20mg) yon fwa pa jou (10 grenn total)&lt;/span&gt;
 - Konseye manman an pou l kontinye bay tete souvan</value>
           </text>
           <text id="/data/grp_some_dehydration/some_dehyd_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - Fonn grenn zenk la nan yon ti dlo pwòp oswa lèt manman; fini tout 10 jou zenk yo menm si dyare a kanpe
 - Bay SRO apre chak poupou likid
 - Retounen touswit si timoun nan gen gwo lafyèv, vomisman repete, oswa san nan poupou a</value>
@@ -2964,13 +3014,15 @@ Avèk pwodwi ou chwazi anwo a, w ap bay <output value=" /data/grp_amox_susp_prod
             <value>Dyare san dezidratasyon</value>
           </text>
           <text id="/data/grp_no_dehydration/no_dehyd_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Distribye **2 pake SRO** pou re-idratasyon lakay (Plan A)
 - Distribye **grenn Zenk 20mg** pandan 10 jou (&lt;6 mwa: 1/2 grenn pa jou; 6-59 mwa: 1 grenn pa jou)
 - Kontinye bay manje epi ogmante kantite likid timoun nan ap bwè</value>
           </text>
           <text id="/data/grp_no_dehydration/no_dehyd_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - Bay likid apre chak poupou: dlo trete, dlo kokoye, soup, lèt manman
 - Lave men byen ak savon anvan prepare manje ak apre poupou
 - Chèche swen si dyare a dire plis pase 5 jou oswa si gen siy danje</value>
@@ -2997,15 +3049,14 @@ Avèk pwodwi ou chwazi anwo a, w ap bay <output value=" /data/grp_amox_susp_prod
             <value>Disantri (san nan poupou)</value>
           </text>
           <text id="/data/grp_dysentery/dysentery_protocol:label">
-            <value>Pwotokòl:
-- Distribye **siwo Siprofloksasin (250mg/5ml)** 2 fwa pa jou pandan 3 jou:
-* 4-7kg: 2ml 2 fwa pa jou (12ml total)
-* 8-14kg: 3ml 2 fwa pa jou (18ml total)
-* 15-25kg: 5ml 2 fwa pa jou (30ml total)
+            <value>#### Pwotokòl:
+
+- Distribye **siwo Siprofloksasin (250mg/5ml)** 2 fwa pa jou pandan 3 jou:&lt;span style="display:list-item;list-style:circle outside;margin:6px 0 0 18px"&gt;4-7kg: 2ml 2 fwa pa jou (12ml total)&lt;/span&gt;&lt;span style="display:list-item;list-style:circle outside;margin:6px 0 0 18px"&gt;8-14kg: 3ml 2 fwa pa jou (18ml total)&lt;/span&gt;&lt;span style="display:list-item;list-style:circle outside;margin:6px 0 0 18px"&gt;15-25kg: 5ml 2 fwa pa jou (30ml total)&lt;/span&gt;
 - Bay **SRO** pou anpeche dezidratasyon</value>
           </text>
           <text id="/data/grp_dysentery/dysentery_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - Fini tout 3 jou siprofloksasin nan menm si san an disparèt nan poupou a
 - Ale lopital touswit si pa gen amelyorasyon nan 48 èdtan oswa si lafyèv monte</value>
           </text>
@@ -3031,12 +3082,14 @@ Avèk pwodwi ou chwazi anwo a, w ap bay <output value=" /data/grp_amox_susp_prod
             <value>Gastrit / Vomisman repete</value>
           </text>
           <text id="/data/grp_gastritis/gastritis_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Bay ti kiyè **SRO** souvan
 - Distribye **jèl antiasid Litacid**: 1 a 2 kiyè soup jiska 3 fwa pa jou ant repa yo ak anvan dòmi (1 boutèy)</value>
           </text>
           <text id="/data/grp_gastritis/gastritis_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - Manje: pa gen manje pike, asid, oswa fri; pa gen sòs tomat; bay ti repa dou
 - Lave men ak savon anvan ou bay timoun nan manje; lave tout fwi byen</value>
           </text>
@@ -3062,15 +3115,16 @@ Avèk pwodwi ou chwazi anwo a, w ap bay <output value=" /data/grp_amox_susp_prod
             <value>Enpetigo oswa Folikulit</value>
           </text>
           <text id="/data/grp_impetigo/impetigo_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Netwaye maleng yo ak antiseptik; vide pi a san danje si li mou (likid anba po a)
 - Aplike ponmad trip antibyotik jiskaske blesi yo geri
-- Si maleng &gt;4cm, tras wouj, gangliyon ki fè mal, oswa plizyè absè pandan &gt;=5 jou:
-* **Siwo Cloxacillin (250mg/5ml)** 3 fwa pa jou pandan 5 jou: &lt;10kg: 2.5ml; 10-&lt;15kg: 4ml; 15-20kg: 5ml
+- Si maleng &gt;4cm, tras wouj, gangliyon ki fè mal, oswa plizyè absè pandan &gt;=5 jou:&lt;span style="display:list-item;list-style:circle outside;margin:6px 0 0 18px"&gt;**Siwo Cloxacillin (250mg/5ml)** 3 fwa pa jou pandan 5 jou: &lt;10kg: 2.5ml; 10-&lt;15kg: 4ml; 15-20kg: 5ml&lt;/span&gt;
 - Refere AN IJANS si lafyèv parèt oswa enfeksyon an gaye nan misk</value>
           </text>
           <text id="/data/grp_impetigo/impetigo_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - Koupe zong kout epi kenbe yo pwòp; pa grate oswa rache kwout yo
 - Lave rad ak sèvyèt timoun nan apa ak dlo tyèd ak savon</value>
           </text>
@@ -3096,12 +3150,14 @@ Avèk pwodwi ou chwazi anwo a, w ap bay <output value=" /data/grp_amox_susp_prod
             <value>Vè anèl (Tinea)</value>
           </text>
           <text id="/data/grp_ringworm/ringworm_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Si se kèk tach sèlman: pase yon ti kouch krèm antifonjik Ketoconazole chak jou sou blesi a ak alantou l pandan 2 semèn (1 tib)
 - Si l gaye anpil oswa nan cheve: raze cheve a; si laj &gt;2 zan, bay **grenn Griseofulvin 125mg** ak manje gra, 2 grenn 1 fwa pa jou pandan 6 semèn (84 grenn total)</value>
           </text>
           <text id="/data/grp_ringworm/ringworm_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - Kenbe zòn ki malad la pwòp epi sèch
 - Pa pataje chapo, peny, mouchwa tèt oswa zòrye
 - Bay griseofulvin ak manje ki gen lèt oswa lwil pou kò a ka absòbe l byen</value>
@@ -3128,14 +3184,14 @@ Avèk pwodwi ou chwazi anwo a, w ap bay <output value=" /data/grp_amox_susp_prod
             <value>Gal</value>
           </text>
           <text id="/data/grp_scabies/scabies_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Aplike **losyon Kalamin** pou kalme gratèl la (1 boutèy)
-- Aplike **losyon Benzyl Benzoate 25%** nan lannwit, repete pandan 3 jou apre benyen (1 boutèy):
-* &lt;2 zan: melanje 1 pati losyon ak 3 pati dlo (6.25%), aplike yon sèl fwa pandan 12èdtan (6èdtan si &lt;6 mwa) epi rense
-* 2-12 zan: melanje 1 pati losyon ak 1 pati dlo (12.5%), aplike pandan 24èdtan epi rense</value>
+- Aplike **losyon Benzyl Benzoate 25%** nan lannwit, repete pandan 3 jou apre benyen (1 boutèy):&lt;span style="display:list-item;list-style:circle outside;margin:6px 0 0 18px"&gt;&lt;2 zan: melanje 1 pati losyon ak 3 pati dlo (6.25%), aplike yon sèl fwa pandan 12èdtan (6èdtan si &lt;6 mwa) epi rense&lt;/span&gt;&lt;span style="display:list-item;list-style:circle outside;margin:6px 0 0 18px"&gt;2-12 zan: melanje 1 pati losyon ak 1 pati dlo (12.5%), aplike pandan 24èdtan epi rense&lt;/span&gt;</value>
           </text>
           <text id="/data/grp_scabies/scabies_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - Trete TOUT moun nan kay la ansanm menm si yo poko grate
 - Lave tout dra, rad, ak sèvyèt nan dlo tyèd epi seche yo nan gwo solèy cho</value>
           </text>
@@ -3176,17 +3232,15 @@ Avèk pwodwi ou chwazi anwo a, w ap bay <output value=" /data/grp_amox_susp_prod
             <value>Anemi modere</value>
           </text>
           <text id="/data/grp_moderate_anemia/moderate_anemia_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Distribye **14 grenn Fè + asid folik** (1 grenn yon fwa pa jou pandan 14 jou)
-- **Albendazole 400mg** pou vè:
-* 12-23 mwa: 1/2 grenn (200mg)
-* 24-59 mwa: 1 grenn (400mg)
-- Vitamin A woutin (si lè l rive):
-* 6-11 mwa: 100,000 UI
-* 12-59 mwa: 200,000 UI</value>
+- **Albendazole 400mg** pou vè:&lt;span style="display:list-item;list-style:circle outside;margin:6px 0 0 18px"&gt;12-23 mwa: 1/2 grenn (200mg)&lt;/span&gt;&lt;span style="display:list-item;list-style:circle outside;margin:6px 0 0 18px"&gt;24-59 mwa: 1 grenn (400mg)&lt;/span&gt;
+- Vitamin A woutin (si lè l rive):&lt;span style="display:list-item;list-style:circle outside;margin:6px 0 0 18px"&gt;6-11 mwa: 100,000 UI&lt;/span&gt;&lt;span style="display:list-item;list-style:circle outside;margin:6px 0 0 18px"&gt;12-59 mwa: 200,000 UI&lt;/span&gt;</value>
           </text>
           <text id="/data/grp_moderate_anemia/moderate_anemia_counseling:label">
-            <value>Konsèy:
+            <value>##### Konsèy:
+
 - Bon manje ki rich an fè: fèy vèt (moringa, panzou, lyann panye, boujon manyok, boujon pwa), fwi, kawòt gratine, bètrav
 - Vèminasyon ak Vitamin A regilye chak 6 mwa pou tout timoun plis pase 6 mwa</value>
           </text>
@@ -3215,7 +3269,8 @@ Avèk pwodwi ou chwazi anwo a, w ap bay <output value=" /data/grp_amox_susp_prod
             <value>Lòt sentòm</value>
           </text>
           <text id="/data/grp_other_symptoms/other_symptoms_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Evalye sentòm yo, kontwole siy vital yo si sa nesesè.
 - Soulaje sentòm yo, oswa refere bay yon espesyalis si sa nesesè.</value>
           </text>
@@ -3223,7 +3278,8 @@ Avèk pwodwi ou chwazi anwo a, w ap bay <output value=" /data/grp_amox_susp_prod
             <value>Yo note lòt sentòm pou timoun nan</value>
           </text>
           <text id="/data/grp_other_symptoms/other_symptoms_findings:label">
-            <value> Sa nou jwenn sou lòt sentòm yo:
+            <value> ###### Sa nou jwenn sou lòt sentòm yo:
+
 - Sistèm prensipal nan kò a: <output value=" /data/_primary_body_system_label "/>
 - Gravite: <output value=" /data/_symptom_severity_label "/>
 - Dire: <output value=" /data/_other_symptom_duration_label "/>
@@ -3244,7 +3300,8 @@ Avèk pwodwi ou chwazi anwo a, w ap bay <output value=" /data/grp_amox_susp_prod
             <value>Estati Vaksen</value>
           </text>
           <text id="/data/grp_vaccinations/vaccination_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Mande kanè vaksen an
 - Timoun nan pa pran vaksen jan yo te prevwa a: Refere timoun nan nan yon pòs vaksinasyon.</value>
           </text>
@@ -3255,14 +3312,11 @@ Avèk pwodwi ou chwazi anwo a, w ap bay <output value=" /data/grp_amox_susp_prod
             <value>Deparazitasyon ak Vitamin A</value>
           </text>
           <text id="/data/grp_vit_a_dewormer/vit_a_dewormer_protocol:label">
-            <value>Pwotokòl:
+            <value>#### Pwotokòl:
+
 - Administrasyon woutin sèlman pou timoun ki gen plis pase 6 mwa
-- Vitamin A:
- * 6-11 mwa: 100,000 UI chak 6 mwa
- * 12-59 mwa: 200,000 UI chak 6 mwa
-- **Albendazole (400 mg)**:
- * 12-23 mwa: 1/2 grenn (200 mg) chak 6 mwa
- * 24-59 mwa: 1 grenn (400 mg) chak 6 mwa</value>
+- Vitamin A:&lt;span style="display:list-item;list-style:circle outside;margin:6px 0 0 18px"&gt;6-11 mwa: 100,000 UI chak 6 mwa&lt;/span&gt;&lt;span style="display:list-item;list-style:circle outside;margin:6px 0 0 18px"&gt;12-59 mwa: 200,000 UI chak 6 mwa&lt;/span&gt;
+- **Albendazole (400 mg)**:&lt;span style="display:list-item;list-style:circle outside;margin:6px 0 0 18px"&gt;12-23 mwa: 1/2 grenn (200 mg) chak 6 mwa&lt;/span&gt;&lt;span style="display:list-item;list-style:circle outside;margin:6px 0 0 18px"&gt;24-59 mwa: 1 grenn (400 mg) chak 6 mwa&lt;/span&gt;</value>
           </text>
           <text id="/data/grp_vit_a_dewormer/vit_a_dewormer_notification:label">
             <value>Administrasyon woutin Vitamin A ak medikaman pou vè</value>

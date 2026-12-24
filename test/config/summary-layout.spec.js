@@ -23,6 +23,15 @@ describe('summary layout', () => {
       const controls = [...body.matchAll(/<(?:input|select1?|trigger)[^>]*ref="\/data\/prescription_summary\/[^"]*"/g)];
       expect(controls).to.deep.equal([]);
     });
+
+    it(`${name}: every Protocol and Counseling heading is a section bar in every language`, () => {
+      const values = [...xml.matchAll(/<value>([\s\S]*?)<\/value>/g)].map(m => m[1]);
+      const plain = values.filter(v => /^(Protocole?|Pwotokòl|Counseling|Conseils( diététiques)?|Konsèy)\s*:\s*$/m.test(v));
+      expect(plain).to.deep.equal([]);
+      expect(values.filter(v => /^#{4,5} /m.test(v)).length).to.be.above(100);
+      // The colours and spacing come from one <style> at the end of the summary_instructions label.
+      expect(values.filter(v => v.includes('&lt;style&gt;'))).to.have.length(3);
+    });
   });
 
   ['en', 'fr', 'ht'].forEach(lang => {
